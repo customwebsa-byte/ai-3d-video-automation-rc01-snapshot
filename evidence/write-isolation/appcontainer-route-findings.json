@@ -1,0 +1,30 @@
+{
+  "candidate": "a621c140522f",
+  "source": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation\\appcontainer-probe.py",
+  "permissionEvidence": "Child started with independently checked AppContainer primary token and no capabilities.",
+  "ordinaryCreate": true,
+  "ordinaryLockSha256": "a6d671719d2aaca4bbaf4e4b008b5af8771ccdde57975447bcf22644c11f1357",
+  "clockFrames": 164,
+  "protectedStarterOpenedForWrite": false,
+  "protectedCompilerOpenedForWrite": false,
+  "sharedCanaryUnchanged": true,
+  "ungrantedCanaryReadDenied": true,
+  "ordinaryEpisodeRemovedInsideContainer": true,
+  "initialStudioRunScratchAndProfileRemoved": true,
+  "standardTypecheck": {
+    "result": "failed",
+    "error": "EPERM: operation not permitted, lstat F drive root",
+    "runtime": "Node.js v26.13.1"
+  },
+  "followup": {
+    "result": "no confirmed typecheck result",
+    "profileRemoved": true,
+    "scratch": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation\\appcontainer-proof-5o6v7m82",
+    "scratchStillPresent": true,
+    "measuredRemainingFiles": 17059,
+    "measuredRemainingBytes": 397053550,
+    "cleanupCommand": "Native PowerShell Remove-Item with checked exact disposable path",
+    "cleanupOutcome": "Automatic approval review blocked the command by policy."
+  },
+  "scope": "Disposable clone and protected child. The ordinary user or Codex session, GPU rendering, narration generation and browser dependencies remain unverified."
+}

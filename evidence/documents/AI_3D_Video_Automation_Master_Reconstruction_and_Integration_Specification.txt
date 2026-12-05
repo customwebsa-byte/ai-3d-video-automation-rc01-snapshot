@@ -1,0 +1,440 @@
+AI 3D VIDEO AUTOMATION  /  MASTER SPECIFICATION  /  REV 01
+1
+MASTER SPECIFICATION / 01
+Master Reconstruction and
+Integration Specification
+AI 3D Video Automation | Revision 01 | 28 November 2026
+Purpose. Reconstruct the Studio as one reliable, independently operable, code-rendered production
+system for curiosity-driven animated Shorts. Implement the eighteen approved issue specifications in a
+technical dependency order, prove actual operation and obtain owner acceptance before permanent
+promotion.
+Control
+Required interpretation
+Authority
+The owner’s new Codex engineering assignment authorizes work in an isolated candidate
+release, not automatic promotion, deletion of the live baseline, or modification of the separate
+2D Studio.
+Source set
+Issue 01 Rev03, Issue 03 Rev03, Issues 02 and 04–18 Rev01 (the attached copies). This
+master resolves cross-issue interpretation and execution order; it does not replace their
+technical requirements.
+Baseline
+Historical H1 release 3a60cf89903c, 23 Nov 2026; 840 reusable files verified. H2
+c7c9ca5eb670, 22 Nov; 495 historical files. Inspect current live installation; do not overwrite
+later work.
+Technical baseline
+Pinned claude-animated-shorts commit e3b817b6afc6cd413466d43f11ba31209e034bbf.
+Three.js / Remotion and local narration; no generated video.
+Priority
+Production quality first. Composition, acting, storytelling and sound before token, storage or
+render-cost savings. Preserve useful capabilities; correct root causes.
+Completion
+Implementation, reproducible tests, actual fresh production outputs and owner approval are
+distinct gates. No unperformed test may be marked passed.
+How to use the package
+Read this master first, then each issue’s authority, requirements, technical proposals, research and
+acceptance sections before the relevant phase. Build a single traceable work register. Do not load all 205
+pages into every production chat. Historical evidence and research remain outside the normal active
+guidance route.
+Audit result: all 18 attached issue PDFs are readable, 205 pages, correct revision set. This is a document-level
+integration audit; the live Studio and practical research were not executed. No individual source PDF is replaced by
+this master.
+AI 3D VIDEO AUTOMATION  /  MASTER SPECIFICATION  /  REV 01
+2
+MASTER SPECIFICATION / 02
+Authoritative input register
+Match by internal issue and revision, not browser download suffix. The table records SHA-256 prefixes of
+the supplied copies for identification. At intake record full hashes and exact local paths. If a copy differs,
+compare content and obtain clarification only for material differences.
+ID
+Subject
+Rev
+Pages
+SHA-256 prefix
+01
+Agent guidance and token efficiency
+03
+24
+ad1d0576e685
+02
+Audio artifacts and narration stability
+01
+17
+21869f5c169c
+03
+Audio continuity and synchronization
+03
+13
+de53e338eecc
+04
+Camera movement and transitions
+01
+14
+15e6a0f77329
+05
+Caption removal
+01
+3
+6a52a02204a5
+06
+Character modeling and animation
+01
+20
+a2a22a32be65
+07
+Depth of field and focal control
+01
+7
+37139a557deb
+08
+Environment composition and modeling detail
+01
+14
+52ea4caaee89
+09
+File structure and dependency management
+01
+10
+fd6e527aa0a8
+10
+GitHub reference integration and utilization
+01
+10
+19ff2ad2877a
+11
+Instruction conflicts and hierarchy
+01
+8
+fa4da3347bf6
+12
+Lighting, materials and rendering
+01
+12
+9c02f2b17085
+13
+Narration and video endings
+01
+9
+dfb52ffe2f5b
+14
+On-screen text and world-space annotations
+01
+7
+b744d4191c9d
+15
+Production architecture and workflow
+01
+9
+0f344146ec31
+16
+Quality assurance and verification efficiency
+01
+9
+8907818f52d3
+17
+Sound effects and music
+01
+9
+9da9d5162997
+18
+Story direction, visual progression and retention
+01
+10
+6fc40709476d
+Additional evidence inputs: H1 = Shorts_Knowledge_Base_Production_Handoff.pdf (232 pages; embedded
+original-system-report.pdf, shorts-evidence.zip, fresh-chat-evidence.zip). H2 =
+YouTube_Shorts_Knowledge_Base_Conversation_and_System_Report_2026-11-22.pdf (182 pages; also embedded in
+H1). H1 and H2 are historical evidence, not current active instructions. The 18 handoffs contain reference links;
+I06/I08 contain owner image sheets.
+AI 3D VIDEO AUTOMATION  /  MASTER SPECIFICATION  /  REV 01
+3
+MASTER SPECIFICATION / 03
+Authority and precise supersession
+Apply the newest applicable owner decision only to the affected scope. Preserve all compatible technical
+and verification requirements. Do not treat date alone as authority or require raw chat history in normal
+production. The following table is binding interpretation of the attached set.
+Earlier source / conflict
+Controlling decision and action
+I01 pp.10,12–13,17; I03
+pp.2–4,6,8,12; I04 pp.5,13: caption
+references
+I05 pp.1–3 + I14 p.1: remove all Studio-generated captions, subtitle
+tracks/exports, fallback, styling and caption-only checks from new 3D route.
+Keep checked transcript, word timing and lock. Historical video analysis may
+mask existing captions.
+I02 pp.1–2,8,13,17: sibling 2D voice
+path; I01 technical sharing
+I09 pp.1,5,7: migrate required narrator assets, weights, decoder, runtime and
+setup to independently owned 3D resources. Verify offline without 2D. Do not
+change or delete 2D installation. Preserve narrator identity, licensing and local
+quality. No sibling fallback.
+I01 p.20 D13/D16; I11 p.4; I13 p.1:
+immersion default
+I18 p.1 D01: immediate immersion is mandatory, including event-led
+informational topics. Rest of story structure remains flexible. No compulsory
+question, title, preamble or category announcement.
+I02 p.17 optional AI audio; earlier
+historical music options
+I17 p.1 D01–D02: no AI SFX, AI SFX model research/integration, AI music or
+downloaded/recorded music. Procedural score; procedural and eligible recorded
+SFX, including hybrid. Narration models unaffected.
+I01/I03 22-frame travel; I04
+reference and I18 pacing
+I04 p.1 + I18 p.5: approx. 1–2 s is flexible; 2–3 s developments and 4 s gap
+screen are hypotheses, not quotas. No mandatory cut/subject switches; longer
+meaningful actions allowed.
+Historical fixed blur, bright look,
+officer shape, side nose
+I06 p.1–3, I07 p.1, I08 p.1, I12 p.1: reference-average characters, no noses,
+readable face, selective defocus default off, flexible lighting. Preserve historical
+presets as evidence or permitted options, not active defaults.
+Historical ending cadence, fixed tail
+or outro
+I13 p.1: complete audible speech; no outro or redundant recap; ending release,
+intonation and loop by intent; 300 ms historical guard not fixed editorial
+duration.
+I01 p.20 frog topic no longer target;
+I18 p.6 frog example
+Treat frog sequence only as transferable scale/transition benchmark, not a
+required new video topic or a reversal of owner’s content preference.
+AI 3D VIDEO AUTOMATION  /  MASTER SPECIFICATION  /  REV 01
+4
+MASTER SPECIFICATION / 04
+Resolve operational boundaries
+ Boundary
+Engineering resolution
+Historical parity vs approved
+removal
+I01 A04 / I10: reproduce compatible behaviors and archive fixtures in isolated
+regression scope. Intentional changes (captions, obsolete face, old lighting/audio
+routes) are documented supersessions, not failures to restore.
+Asset cleanup vs editability
+I04 p.11 / I08 / I09 p.7 / I15: delete unused downloads and disposable
+intermediates only. Keep required episode-local files or verified restoration paths
+until owner clears projects/. Final verified MP4 and durable license/attribution
+record outside queue.
+Permanent asset approval vs
+temporary use
+I09 + I17: eligible licensed and reviewed recordings/models can be episode-local
+without permanent approval; no unapproved promotion. Peludo
+audio-2d27a32313ab2b26260d specifically approved for reuse, verify exact
+identity, rights and acoustic suitability. Preserve approved fracture/deck recipes.
+Engineering vs normal production
+The fresh Codex assignment is for isolated reconstruction. Routine production
+may author episodes and recover locally; it must not edit core, shared guidance,
+global dependencies or permanent assets. Evidence-backed changes outside
+agreed scope need approval.
+Audio selection and final approval
+I02 pp.8,12–13: stage alternatives, preserve baseline and provide owner listening
+samples A–F. No final narrator replacement, permanent pacing choice, model
+deletion or live release switch without required approval. Continue independent
+work while a decision is pending.
+One reviewer vs independent fresh
+agent
+One accountable reviewer for each evidence item and integrated acceptance
+(I16). Fresh producing sessions test normal route without access to reconstruction
+reasoning; they are producers, not duplicate reviewers. Reuse valid evidence
+across issues.
+Uncertainty vs completion
+Unavailable video, audio playback, model/runtime, source or telemetry: record
+exact blocker and scope, keep safe working baseline and continue other tasks. Do
+not mark required perceptual gates passed on scripts, stills or numeric tests
+alone.
+Guidance audit vs repeated review
+I01 pp.12–13,18–24 and I11: two full audits, initial and final; affected-guide
+updates and focused regression throughout. Correct newly found conflicts, retest
+invalidated evidence. No third blanket audit unless material changes invalidate it.
+Change control
+Use the existing project repository or a verified isolated copy with a rollback baseline. Do not reset user
+work, follow junctions during cleanup, delete dependencies from another installation, or copy secrets.
+Reconstruct only the authorized scope. Maintain a compact durable work record outside disposable
+projects/; do not turn the master into a runtime guidance layer.
+AI 3D VIDEO AUTOMATION  /  MASTER SPECIFICATION  /  REV 01
+5
+MASTER SPECIFICATION / 05
+Dependency-led execution plan
+The phases are integration groups, not separate agents or mandatory sequential pauses. Read the
+applicable handoffs before editing. Adjust sub-order to actual dependencies and record why. Research
+can run before implementation in a dependent group; no costly output should rely on unresolved
+interfaces.
+Phase / issues
+Work and exit evidence
+0 Intake / all
+Locate live root (historical F:/ToolResources/AI-3D-Video-Automation), workspace entry
+and attached PDFs; read master, verify revisions and baseline. Establish isolated
+candidate, restore route and evidence directory. No live edits.
+1 Initial audit / 01, 09, 10, 11,
+15, 16
+Trace actual active guidance, capabilities, upstream dispositions, dependencies,
+producers/consumers, known defects and baseline outputs. Record one register with
+issue/requirement IDs and test evidence. Define contracts and protected ownership.
+2 Core / 09, 15, 03, 05, 14
+Isolate 3D-owned dependencies, runtime and resources; safe queue/output paths;
+unify timing/state; remove caption path and editorial output. Keep actual speech
+alignment. Verify install, packet and preview/render/mix consumers.
+3 Voice and endings / 02, 03,
+13
+Reproduce defects and compare local model/decoder candidates; audition connected
+speech, boundaries and pacing, exact align/lock; preserve approved narrator.
+Generate owner decision bundle. Integrate candidate options without replacing live
+defaults. Verify timing/retakes.
+4 Visual foundations / 06, 08,
+12, 07, 04, 14
+Build or adapt working character identity/acting and complete visible scene
+components; dynamic materials/light/shadows/sky; intentional focus; camera and
+scale handoffs. Verify moving outputs through actual normal renderer; use compatible
+episode-local extensions.
+5 Sound and direction / 17,
+18, 13
+Event-led script and directing, meaningful progression, support actions,
+code-generated music, selective recorded/procedural effects. Source and license
+checks; actual onset and score offset. Apply endings and no captions/outro. Complete
+runnable production foundation, not proxy-only.
+6 Guidance integration / 01,
+10, 11, 15, 16
+Maintain guidance during phases 1–5. Now perform final full-Studio audit across active
+entry, specialist paths, code, defaults, examples and recovery; fix conflicts and repeat
+affected checks. No new duplicate verification layer.
+7 Acceptance / all
+Fresh independent normal-route episodes across contrasting subjects. Review actual
+encoded motion and audio, independence, cleanup, reproducibility, performance and
+approval gates. Report blockers, changes and release evidence; seek owner approval
+before promotion.
+AI 3D VIDEO AUTOMATION  /  MASTER SPECIFICATION  /  REV 01
+6
+MASTER SPECIFICATION / 06
+Shared production contracts
+Retain proven live interfaces where possible. The named files below are historical candidates to trace,
+not instructions to create another copy if the live names differ. All consumers must share the same
+source of truth.
+Contract / owner
+Required behavior and proof
+Guidance / 01, 10, 11
+AGENTS.md / SKILL.md → relevant active direction and specialist guidance. One
+authoritative definition, four rule classes, progressive disclosure, complete callable
+foundations; archived evidence outside routine route. Test fresh context.
+Story plan / 18, 15
+SCRIPT.md + directing rows + direction.json or existing equivalents: owner intent,
+events, attention, actual actions, visible geometry, handoffs, narrative outcome and
+risks. Plan before costly work; no compulsory fixed scene list.
+Narration / 02, 03, 09
+Local 3D-owned voice resources, checked WAV and words with identity/hash,
+connected takes and audition-selected delivery. No 2D runtime or hidden fallback.
+Timing / 03
+Resolve frame OR phrase anchors, occurrence and offsets once; atomically lock
+checked narration and plan into existing authoritative packet (historically
+src/direction.json). Invalidate stale consumers on retakes; sample-accurate audio,
+frame-accurate visual events.
+Character / 06, 15
+Stable character ID and seed, explicit costume/prop identity and state, continuity
+across scene instances; frame-evaluated pose, view and expression; correct
+support/contact/grip. No unintentional duplicates or static substitute. Use actual render,
+not only contour tests.
+World / 08, 04, 12, 07
+Camera-visible complete geometry, flexible density, textures, sky, background and
+activity. Camera state precedes view-dependent actor/shadow decisions. Dynamic
+lighting and intentional defocus; scale groups/occlusion and collision clearance.
+Final picture / 05, 14
+Normal renderer consumes current lock, no generated subtitles/captions, editorial
+panels or camera-facing text billboards. World/object-fixed text when useful; debug
+labels never final.
+Sound / 17, 03, 13
+Procedural score on absolute timeline; event-anchored generated/recorded effects; no
+AI SFX/music or downloaded music. Preserve speech, avoid masking, test encoded
+sound and closure.
+Output / 09, 16
+Verified MP4 + required durable rights/receipt outside projects/. Disposable queue and
+independently recoverable runtime. Review exact output/release and report pending
+gates.
+AI 3D VIDEO AUTOMATION  /  MASTER SPECIFICATION  /  REV 01
+7
+MASTER SPECIFICATION / 07
+Research, evidence and owner
+decisions
+Use the research protocol in I01 p.23 and the relevant issue experiments. Reuse measurements on the
+same source/revision. Prioritize investigations that could change the selected implementation; do not
+turn all investigation categories into separate mandatory research projects.
+Research group
+Method and conditional response
+Reference footage /
+04,06,08,12,13,17,18
+Use I04 reference IDs and I06/I08 image sheets. Qualify each clip/segment against
+owner direction before measurement. Record FPS, timestamps, visible events, motion
+and audio method. Exclude incompatible features. If playback inaccessible, seek lawful
+supplied clips or retain approved baseline, mark evidence pending. No exact 3D
+trajectory from flat footage or retention from public views.
+Narration / 02,03,13
+Research current local model versions and rights; compare native/community decoder
+on same codes, repeated seeds, connected passages and matched levels. Evaluate
+ASR timing, phonemes, artifacts and resource feasibility. If better, pitch tested
+replacement; if not, keep baseline. Submit A–F speed/articulation/pause samples and
+any alternate narrator separately.
+Visual behavior /
+04,06,07,08,12,14
+Compare actual encoded reference-like movement, costumes, contact, focus, light,
+materials and complete visible scenery. Use matched scenes and parameter
+variations. If missing/bypassed capability, fix route or smallest compatible extension; if
+passes, preserve.
+Audio / 17
+Listen to procedural and eligible recorded effects, subtle procedural family variations,
+mix masking, onset and phone/mono/stereo if available. Do not test AI SFX or AI
+music. Historical -16 LUFS / -2 dBTP mix baseline; not a universal retention target.
+Verify water splash before promotion.
+Guidance / 01,10,11,15,16,18
+Compare normal vs focused route on comparable tasks; trace reads, actual capability
+use, output quality, cost and rework. No unsupported token or retention claims. Use
+scientific sources as hypotheses, not fixed pacing gates.
+Audience / 18
+Actual analytics only when owner provides access; no retention prediction subsystem.
+Review opening, post-hook, clarity, continuity and payoff as prepublication indicators,
+not measured audience results.
+Owner decision bundle
+Ask only for material artistic/approval gates: listening samples and narrator/pacing selection, proposed
+permanent asset retention (except already approved exact candidate), out-of-scope changes, model
+deletion scope and final candidate release approval. Continue unaffected engineering without waiting.
+Record decisions and update only affected guidance and evidence.
+AI 3D VIDEO AUTOMATION  /  MASTER SPECIFICATION  /  REV 01
+8
+MASTER SPECIFICATION / 08
+Integrated acceptance and delivery
+Reuse every applicable issue acceptance ID. Map each to evidence in a single register: issue/page/ID,
+requirement class, affected implementation, test command or artifact/time, release/hash, actual result,
+corrective action and status. Suggested statuses: pass, fail, pending evidence, not applicable (with
+rationale), superseded (with authority).
+Gate
+Required demonstration
+G0 Baseline
+Verified current root and release; source snapshot and rollback; 18 correct issue files +
+baseline evidence. Missing source reported, not guessed.
+G1 Working contracts
+Fresh install/setup, no 2D or prior episode dependency, valid shared lock, stale input
+rejection, independent export, no caption path, safe disposable queue in isolated test. No
+unauthorized permanent asset writes.
+G2 Capability behavior
+Actual moving and audible fixtures demonstrate relevant approved behaviors. Include
+character walk, balanced reach, grip, blink/reaction, costume detail, multi-angle and
+cross-scene identity; verify full camera trajectory and lighting/DOF intent. Compare
+relevant upstream behavior and document intentional differences.
+G3 Final guidance audit
+After all authorized changes, one full audit of active entry and stage routes, rules, code
+and examples; resolve discovered conflicts and retest affected behavior. No competing
+timeline, renderer, mixer, instruction hierarchy or review subsystem.
+G4 Fresh production
+Independent normal-entry sessions with only routine episode brief and active Studio
+guidance; use minimum representative contrasting stories, not test-only scaffolds.
+Suggested coverage: city acting/prop handoff; scale transition in curiosity story; different
+lighting/mood and sound. Reuse coverage across issues. Actual final encoded MP4 picture
+and sound; no caption/outro or presentation slides.
+G5 Owner approval
+Deliver candidate release, change summary, evidence register, sample videos and audio
+auditions, unresolved limitations, exact model/asset decisions, rollback and promotion
+steps. Owner approves before live switch; approved cleanup only after verification. If
+approval/listening absent, label candidate pending, not accepted.
+Resumability for a fresh Codex session
+At the end of each meaningful phase or before a context/usage limit, persist exact completed and
+pending requirement IDs, changed paths, candidate release identity, test outputs and next dependency.
+A new chat resumes from this record and relevant handoffs, not a new full audit. Do not conceal failure or
+request confirmation for routine technical choices.
+Document-audit limitations: the master resolves observed document conflicts, not live defects. No new scientific
+experiments, audio auditions, full reference playback, live repository inspection or audience-data verification occurred
+during this package audit. Individual issue research and implementation acceptance remain required.

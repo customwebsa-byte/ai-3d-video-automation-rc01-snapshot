@@ -1,0 +1,388 @@
+
+===== 1 =====
+AI 3D VIDEO AUTOMATION  /  ISSUE 12  /  SUPP 01
+1
+ENGINEERING HANDOFF  •  01 DECEMBER 2026
+ISSUE 12 / SUPPLEMENT 01 / 01
+Expressive lighting and rendering
+calibration
+Purpose. Correct the recurring gray/dull appearance and blocky shadows in RC01 using the actual
+owner-supplied reference footage. The target is art-directed stylized illumination: bright, colorful and
+expressive when appropriate, convincing material behavior, purposeful contrast and well-resolved
+shadows. Physical realism supports the artistic result; it is not the dominant objective.
+Controlling decisions
+ Class
+Operational rule
+Mandatory
+Retain Three.js. Correct objectionable shadow aliasing and color-pipeline
+defects in the normal route. Preserve approved character and camera
+capabilities, shared clock, no captions, recovery and protected baseline.
+Default
+Ordinary daylight is bright, colorful and expressive; preserve material identity,
+coherent spatial depth and readable focal detail. Human contact shadows and
+subtle/selective environmental ink remain the defaults.
+Conditional
+Use colored fill, warm/cool relationships, cast shadows, strong or subdued
+contrast, local illumination, reflections, bloom and atmosphere according to
+scene intent. Deliberate darkness is valid.
+Discretionary
+Choose verified light types, intensity, tone mapping, shaders, texture methods
+and filtering based on comparisons. No fixed palettes, lux values, shadow map
+size, bloom strength or per-environment preset.
+Issue 12 Rev01 already defines dynamic illumination, shadows, materials, atmosphere, color
+management and E01–E16 research. This supplement sharpens the target and sequence; it does not
+replace those requirements. Issue 08 Supplement 01 owns surface/prop development. Use the current
+reconstruction register and preserve the approved Master Specification gates.
+Do not start a Blender migration, introduce a competing renderer or force repeated fixture revisions without a reason.
+Engineering may adjust sequence, improve existing guidance and fix genuine defects within authorized scope. Owner
+approval remains necessary for release promotion.
+Preservation and engineering discretion
+Preserving approved artistic characteristics does not prohibit necessary changes to their technical
+implementation. Modify supporting systems within the authorized scope when required, while
+preserving accepted appearance and functional capabilities.
+The listed investigations and priorities define expected coverage and a preferred starting sequence, not
+an exhaustive list of causes or compulsory experiment order. Reuse valid evidence and adjust the
+investigation according to actual findings.
+REVISION 02
+
+===== 2 =====
+AI 3D VIDEO AUTOMATION  /  ISSUE 12  /  SUPP 01
+2
+ENGINEERING HANDOFF  •  01 DECEMBER 2026
+ISSUE 12 / SUPPLEMENT 01 / 02
+Measured evidence and its limits
+ Video / control
+Frames
+Mean Y′
+Mean P95
+Mean P99
+ROL • Roller coaster
+1,895
+40.9%
+72.9%
+89.6%
+GRV • Grave bell
+1,785
+40.6%
+74.5%
+86.0%
+AST • Spacecraft
+1,836
+24.2%
+73.2%
+92.2%
+DRW • Western
+1,682
+43.0%
+79.1%
+89.9%
+BRN • Brain
+1,172
+25.1%
+66.2%
+83.2%
+MIN • Mine
+1,832
+38.4%
+75.7%
+90.8%
+GEN • Market
+200
+42.8%
+69.5%
+78.1%
+GEN • Platform
+164
+63.8%
+93.8%
+95.5%
+GEN • Marble
+157
+28.0%
+53.8%
+64.3%
+10,202 reference frames and 521 generated control frames measured at 180 × 320. Y′ = (0.2126 R′ +
+0.7152 G′ + 0.0722 B′)/255 × 100. P95/P99 are means of per-frame pixel percentiles, not pooled
+quantiles or scene-linear luminance. All statistics include captions, characters, sky, transitions and
+source compression. Full data in metrics/summary.json.
+Engineering interpretation
+Market mean 42.8% is close to western 43.0%, but market bright coverage (Y′ ≥ 192/255 of full scale) is
+3.23% vs 9.74%, and bright/chromatic coverage is 26.83% vs 43.3%. Platform mean is higher than
+every reference mean but appearance remains unaccepted. Marble has limited bright detail. These
+comparisons motivate isolation of material, illumination, grade and export effects; they do not prove a
+causal lighting defect or establish numerical targets.
+Reference metadata: limited-range BT.709 matrix, transfer and primaries. Generated controls: full-range BT.470BG matrix,
+unspecified transfer/primaries. Decode used reported matrix/range. This is a diagnostic lead, not proof of incorrect
+encoding.
+REVISION 02
+
+===== 3 =====
+AI 3D VIDEO AUTOMATION  /  ISSUE 12  /  SUPP 01
+3
+ENGINEERING HANDOFF  •  01 DECEMBER 2026
+ISSUE 12 / SUPPLEMENT 01 / 03
+Daylight, evening and contrast
+DRW f0 • 0.00 s: colorful daylight street.
+DRW f795 • 26.50 s: golden illumination
+and cool shadows.
+ROL f915 • 30.50 s: bright outdoor depth
+and vegetation.
+Reference appearance to reproduce
+Daylight: preserve color on illuminated materials; use directional illumination and environmental fill to
+reveal surfaces and depth. Golden light: warm direct illumination and cooler shaded areas can produce
+expressive contrast without black shadows. Match the visible quality, not the original source’s unknown
+renderer or exact light setup.
+Sampled reference region
+Decoded RGB / brightness
+DRW f795 illuminated road
+#D08A48 / 58.09%
+DRW f795 shadowed road
+#49456F / 28.58%
+DRW f795 warmer sky / cooler
+sky
+#D8A483 / 67.71%; #526FB4 / 43.07%
+Patch colors are 11 × 11 native-image medians at archive coordinates. They are final encoded surface colors, not
+light-source RGB values or physical intensity ratios. Do not paste these hex values into a light configuration without testing.
+REVISION 02
+
+===== 4 =====
+AI 3D VIDEO AUTOMATION  /  ISSUE 12  /  SUPP 01
+4
+ENGINEERING HANDOFF  •  01 DECEMBER 2026
+ISSUE 12 / SUPPLEMENT 01 / 04
+Night, interiors and localized light
+GRV f735 • 24.50 s: blue snow with
+warm porch lights.
+ROL f495 • 16.50 s: local ground/rail
+illumination.
+BRN f135 • 4.50 s: bright face and bulb
+against a dark room.
+Reference / region
+Decoded RGB / brightness
+GRV f735 cool / warm wall
+#476EEC / 43.45%; #F1B46A / 73.58%
+ROL f495 sky / light pool
+#192968 / 16.53%; #EDEEE0 / 92.85%
+BRN f135 near / distant wall
+#40372A / 21.95%; #171714 / 8.93%
+Night should be intentionally directed, not merely reduced daytime exposure. A local source can
+illuminate a focal subject while surrounding surfaces remain dark. Test appropriate source color,
+intensity, distance, falloff, cone and shadow response. Use inverse-square behavior as a useful starting
+model where appropriate, not a compulsory physical constraint on all custom lights.
+The same principle applies to mine, spacecraft, suspense or intentionally subdued scenes. Preserve pale illustrated faces,
+scene-dependent tint and material detail; no mandatory brightness floor, blue nighttime palette or visible light source in
+every scene.
+REVISION 02
+
+===== 5 =====
+AI 3D VIDEO AUTOMATION  /  ISSUE 12  /  SUPP 01
+5
+ENGINEERING HANDOFF  •  01 DECEMBER 2026
+ISSUE 12 / SUPPLEMENT 01 / 05
+Priority 1: trace the color and export
+route
+Before global artistic changes, trace the actual installed Three.js version, shader code, composer, target
+formats and export commands. The current controls may reach the output without producing the target.
+Do not insert another conversion pass by assumption.
+Stage
+Required investigation
+Input and textures
+Check authored hex/CSS and numeric colors; map/emissiveMap color space,
+data maps, imported asset interpretation, custom character shader
+assumptions. Use known neutral and saturated swatches.
+Scene-linear render
+Check target precision, lighting range, material response and clipping before
+tone mapping. Verify whether HDR values above 1 survive where bloom needs
+them. Compare actual shader inputs and outputs.
+Composer and grading
+Trace ink, lens, bloom, output conversion, exposure and inherited seven-knot
+display-referred grade. Compare existing grade with bypass/neutral control at
+matched lighting; determine whether old compensation is now harmful.
+Display and export
+Compare raw final rendered PNG with decoded MP4 using tagged matrix/range
+and known swatches, gradients and ordinary scene patches. Inspect transfer,
+primaries, range and chroma subsampling; distinguish tagging errors from
+actual conversion. Do not simply retag wrong pixel values.
+Decision
+If source-to-export mismatch is established, correct the responsible transform
+and retest. If source already looks dull, investigate scene/material/grade. If both
+are correct, retain working implementation.
+Required output
+Record exact installed versions, relevant shader/pass paths, pixel format, export command, tags,
+before/after patches and whether the observed difference is material to the visual target. Keep a single
+verified output conversion appropriate to the installed route; do not duplicate tone mapping or sRGB
+conversion. Preserve existing encoded audio/timing contracts.
+Official Three.js documentation: threejs.org/manual/pages/color-management.html;
+threejs.org/docs/pages/OutputPass.html. These document current behavior; confirm compatibility with the installed version.
+REVISION 02
+
+===== 6 =====
+AI 3D VIDEO AUTOMATION  /  ISSUE 12  /  SUPP 01
+6
+ENGINEERING HANDOFF  •  01 DECEMBER 2026
+ISSUE 12 / SUPPLEMENT 01 / 06
+Priority 2: resolve blocky shadows
+The platform wall silhouette and market environmental shadows show recurring staircase edges. This is
+a technical quality issue, not an artistic choice between sharp and soft shadows. The current RC01
+record acknowledges open shadow edge calibration. Prior platform report: directional 2048² over 28 ×
+28 units, spotlight 1024², PCF, canvas antialiasing disabled, alpha-tested character caster. Verify current
+values; do not assume these settings are unchanged.
+Test
+Decision and evidence
+12-S02a • isolate
+Use ordinary geometry and alpha-aware character caster separately, with
+native frames and moving samples. Inspect pre/post effects and final encode to
+locate the artifact.
+12-S02b • coverage
+Compare fitted light-space bounds/spot frustum with existing coverage,
+preserving all required moving casters and receivers. Measure effective
+resolution; check edges throughout camera travel.
+12-S02c • filtering
+Compare supported map resolution, filter modes, bias/normal bias and caster
+representation. Inspect acne, detached shadows, leakage, aliasing and
+temporal shimmer. Canvas AA is not a substitute for shadow-map resolution.
+12-S02d • choose
+Directional sampling illustration: Δx ≈ W/N. 28/2048 ≈ 0.0137 units per texel; 14/2048 or 28/4096 ≈
+0.0068. Spot projection differs and depends on distance and cone. No universal map size is mandated.
+Preserve the approved shadow policy
+Contact shadows default for humans; full cast shadows conditional when appropriate and convincing. Preserve the separate
+clipped footprint improvement and receiver layers. Do not remove environmental cast shadows wholesale. Hard or soft
+resolved edges are valid according to scene intent. Check RTX 2060 VRAM and render cost under actual workload. Official
+documentation: threejs.org/manual/pages/shadows.html.
+Choose clean, stable shadow edges at final output; prefer lower cost only at
+comparable quality and reliability. If needed, improve filtering or use a suitable
+proxy. Do not conceal defects with excessive blur.
+Quality before computational cost
+Select the configuration that achieves the required shadow quality and temporal stability. Among
+configurations with comparable visual quality and reliability, prefer the less computationally expensive
+option. Do not accept a visibly inferior result solely to reduce resource consumption.
+REVISION 02
+
+===== 7 =====
+AI 3D VIDEO AUTOMATION  /  ISSUE 12  /  SUPP 01
+7
+ENGINEERING HANDOFF  •  01 DECEMBER 2026
+ISSUE 12 / SUPPLEMENT 01 / 07
+Priority 3: calibrate materials and
+illumination
+MIN f135: rock and timber contrast.
+AST f615: glass and reflective surfaces.
+AST f795: localized emissive elements.
+Investigation
+Required approach
+Direct and fill
+Compare main light direction, color, fill and exposure with same materials.
+Warm key/cool fill is a candidate, not mandatory. Avoid both uniformly flat
+ambient and exaggerated frontal floodlight.
+Materials
+Coordinate Issue 08 maps/geometry; test matte wood, cloth, rubber,
+metallic/glossy objects and glass under the same illumination. Keep useful
+dynamic reflection improvement; verify broader response.
+Bloom / atmosphere
+Compare disabled, inherited and tuned bloom after inspecting highlight range.
+Control spread and preserve shape/color. Emission and glow do not cast light;
+add actual source where justified. Use haze/particles only when story/location
+benefits.
+Character integration
+Preserve approved face, clothing, outlines, poses and attachment. Compare
+light response with environment under day and contrasting local light; no
+independent overbright character or mandatory darkening.
+Reference MIN f135 lit rock #F0B558 / 73.27%; shadow rock #472C21 / 19.19%. These sample different apparent regions,
+not a physical light ratio. Match appearance through material and illumination together.
+REVISION 02
+
+===== 8 =====
+AI 3D VIDEO AUTOMATION  /  ISSUE 12  /  SUPP 01
+8
+ENGINEERING HANDOFF  •  01 DECEMBER 2026
+ISSUE 12 / SUPPLEMENT 01 / 08
+Focused experiments and acceptance
+gates
+ ID / existing owner
+Action and evidence
+12-S01 / E01,E13,E14
+Color route audit and swatch/scene export comparison. Correct proven defects
+first; no blanket retag or conversion.
+12-S02 / E06
+Shadow edge isolation and correction in motion. Keep tested contact default
+and conditional cast treatment.
+12-S03 / E03,E07,E08
+Use market or equally useful approved scene: hold camera/geometry fixed for
+initial light comparison; coordinate surface tests; isolate grade, light and
+materials. Combine winning treatment; compare with suitable daylight
+reference.
+12-S04 / E04,E05,E11
+Use one contrasting dark/local-light environment initially. Verify sky/fill,
+practical falloff, readable actor and purposeful contrast. Extend to evening or
+subdued scenes as coverage warrants.
+12-S05 / E09,E10,E12,E14
+12-S06 / E15,E16
+Measure resource cost, integrate proven controls into actual production route
+and stage-specific guidance. Reuse G3 audit and G4 fresh topic tests. One
+accountable reviewer; no test-only shortcuts.
+Acceptance extensions to Issue 12 Rev01 A01–A14
+Accept only when native encoded moving footage demonstrates resolved shadow edges, intentional
+contrast and color, distinct materials, appropriate highlights/glow, coherent character response and
+scene-specific light behavior. Compare to the approved reference traits in at least daylight and a
+contrasting treatment; use existing independent productions for generalization. A functioning control,
+numerical brightness match, or one reflective bell cannot establish artistic acceptance.
+Record controlled variables, exact source/frame, settings, changes, native before/after output, resource costs and
+remaining limitations. Reuse existing evidence when valid. Seek owner visual review of representative winning
+comparisons, not every minor change. No new global scoring threshold.
+Verify ink, bloom, atmosphere and other effects with matched frames and short
+motion. Keep restrained ink by default. Correct demonstrated technical defects
+and artistic shortcomings; no fixed effects quota.
+Technical function and artistic quality
+A technically functional capability may still require refinement if its output does not achieve the
+approved artistic direction. Use controlled comparisons to identify and correct demonstrated technical
+defects and artistic shortcomings.
+REVISION 02
+
+===== 9 =====
+AI 3D VIDEO AUTOMATION  /  ISSUE 12  /  SUPP 01
+9
+ENGINEERING HANDOFF  •  01 DECEMBER 2026
+ISSUE 12 / SUPPLEMENT 01 / 09
+Guidance integration and source
+register
+Route the result into ordinary production
+Convert winning methods into the existing shared capabilities and concise stage-specific guidance.
+Directing establishes scene intent and focal hierarchy; construction selects suitable materials; lighting
+authors the treatment and time changes; verification inspects actual encoded motion. Avoid a
+mandatory scene template, fixed palette or compulsory per-episode experimental grid. The producer
+should discover and use the verified tools without receiving the full reconstruction PDFs.
+Treat reviewed environments and props as diagnostic examples, not the limits of the improvements.
+Determine why ordinary production produced the shortcomings. Correct responsible shared capabilities,
+defaults, guidance or application methods so equivalent improvements are achievable across previously
+unseen topics, environments and objects. Do not require ordinary producers to repeat
+reconstruction-level research or manually rebuild established technical solutions.
+Standardize reliable technical foundations; keep artistic parameters adjustable for the scene. Verified
+technical defaults are permitted where they improve consistency and reliability. Do not convert
+successful scene-specific lighting, material or color settings into compulsory universal artistic settings.
+If a demonstrated technique works only in the fixture, investigate missing shared integration, routing,
+application or capability before adding guards. Resolve any instruction conflicts under Issue 11; final
+project-wide Issue 01 audit after integration. Continue unaffected reconstruction. Keep ordinary episode
+files isolated and preserve the live baseline. No duplicate permanent rendering system or additional
+reviewer.
+Evidence inputs
+Original Issue 12 Engineering Handoff Rev01 pp. 1–12; Issue 08 Rev01 pp. 4–10; Issue 08 Supplement
+01; Master Reconstruction and Integration Specification. RC01 RECONSTRUCTION(2).md, sections dated
+30 November: foot support, camera continuity, environmental ink. Owner-supplied c6c13f81b9a1
+report: market moving-reflection comparison and outstanding visual calibration.
+AI_3D_Video_Automation_Visual_Reference_Study.zip: README.md; screenshot_index.csv/json;
+metrics/summary.json, generated_controls_summary.json, region_samples.csv, selected_windows.csv,
+all-frame CSVs; screenshots/ and contact_sheets/. Source IDs ROL, GRV, AST, DRW, BRN, MIN.
+Study-only source frames; no permission to reproduce third-party artwork. Full original video files are
+separate inputs. Use full native frames and source cadence for unresolved motion analysis.
+Technical references and limitations
+Three.js official documentation: threejs.org/manual/pages/color-management.html;
+threejs.org/manual/pages/shadows.html; threejs.org/manual/pages/post-processing.html;
+threejs.org/docs/pages/OutputPass.html; threejs.org/docs/pages/MeshStandardMaterial.html. Validate
+against installed version. The image analysis cannot recover source light powers, precise light positions,
+algorithms, texture maps or renderer. All 10,202 reference frames were measured automatically;
+selected frames inspected visually, not every frame manually rated. No current RC01 shader or
+hardware benchmark was performed for this supplement. No live modifications or artistic acceptance
+claimed.
+Keep the original 18 specifications and Master document. Apply the two supplements as later owner clarifications within
+Issues 08 and 12, with precise overrides only where necessary.
+REVISION 02

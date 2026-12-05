@@ -1,0 +1,502 @@
+{
+  "date": "2026-11-22",
+  "specificationSha256": "80eb3ce2cef4c50b686e8d0a8b4136a459f662857873ec416bc9a55bc54d0fa6",
+  "overallComplete": false,
+  "statusMeaning": {
+    "implemented": "Active instructions and implementation present",
+    "demonstrated": "Specified technical or visual behavior observed in the cited fixtures; not universal/artistic acceptance",
+    "partial": "Some required evidence is present and an explicit check remains open",
+    "conditional": "Available when the stated need, authorized asset/service, or publication data exists"
+  },
+  "requirements": [
+    {
+      "id": 1,
+      "requirement": "Accept general descriptions of video topics.",
+      "status": "implemented",
+      "evidence": "SKILL.md; references/story-direction.md; five SCRIPT.md plans",
+      "finding": "The studio makes story, action, camera and sound choices from a topic. This is an agent workflow, not an installed unattended topic-to-video service."
+    },
+    {
+      "id": 2,
+      "requirement": "Independently create suitable 50â€“70-second stories.",
+      "status": "demonstrated",
+      "evidence": "Five rendered direction-regression fixtures and locked narration lengths",
+      "finding": "All five are 50â€“70 seconds. Opening alternatives are documented retrospectively; prospective scratch-read comparison remains required for a new story."
+    },
+    {
+      "id": 3,
+      "requirement": "Preserve continuous, fast-paced narration.",
+      "status": "partial",
+      "evidence": "final-narration-screening.json; references/voice.md",
+      "finding": "Continuous source speech and timing checks exist. Four ASR packets are provisional; perceptual speech/caption review is open and narrator instability repair remains deferred. Scale ending has now been confirmed by user listening; remaining word checks are still provisional."
+    },
+    {
+      "id": 4,
+      "requirement": "Use the existing consistent visual style.",
+      "status": "demonstrated",
+      "evidence": "compact-torso-qa.json; selected-style-source-qa.json; visual-review.json",
+      "finding": "The latest user-selected torso, limbs and bright lighting override the older appearance restriction. New accessories still need individual review."
+    },
+    {
+      "id": 5,
+      "requirement": "Plan meaningful visual progression.",
+      "status": "demonstrated",
+      "evidence": "Five SCRIPT plans, animatics, decoded-qa.json and visual-review.json",
+      "finding": "Causal changes and focal handoffs are worked across five subjects; this does not establish audience retention."
+    },
+    {
+      "id": 6,
+      "requirement": "Choose slow, moderate, and rapid camera movements according to narrative purpose.",
+      "status": "demonstrated",
+      "evidence": "camera-profile-qa.json; scripts/action-camera.ts",
+      "finding": "Actual shared helper tested at 90/45/22-frame main moves, plus controlled inspections in the fixtures. Brisk remains the selected default."
+    },
+    {
+      "id": 7,
+      "requirement": "Preserve smooth camera behavior and controlled cuts.",
+      "status": "demonstrated",
+      "evidence": "history-timeline-qa.json; final-staging-qa.json; visual-review.json",
+      "finding": "Linked motion, readable arrivals and three declared history cuts checked. Future scenery needs its own clearance test."
+    },
+    {
+      "id": 8,
+      "requirement": "Use permitted captions, labels, indicators, and diagrams when useful.",
+      "status": "demonstrated",
+      "evidence": "references/captions.md; actual captioned exports and diagram overlays",
+      "finding": "Captions and explanatory labels remain permitted. Four provisional speech packets prevent publication-level caption acceptance."
+    },
+    {
+      "id": 9,
+      "requirement": "Select sound effects according to narrative importance.",
+      "status": "demonstrated",
+      "evidence": "audio-adapter-tests.json; episode acoustic selection records",
+      "finding": "Priority 0â€“3 controls select or omit sounds according to their narrative job."
+    },
+    {
+      "id": 10,
+      "requirement": "Generate simple synthetic sounds efficiently.",
+      "status": "demonstrated",
+      "evidence": "approved-effect-integration-qa.json; actual ding/whoosh cues",
+      "finding": "Retained generators reused; approved stylized fracture/impact match the audition within PCM rounding."
+    },
+    {
+      "id": 11,
+      "requirement": "Reuse approved realistic recordings for complex sounds.",
+      "status": "conditional",
+      "evidence": "assets/audio/registry.json; audio-library-and-score-tests.json",
+      "finding": "Approved-recording selection/promotion route tested in an isolated fixture. The real splash remains a candidate. No unreviewed realistic recording was promoted."
+    },
+    {
+      "id": 12,
+      "requirement": "Obtain missing audio from authorized online sources when needed.",
+      "status": "demonstrated",
+      "evidence": "references/audio-direction.md; registry provenance and provider-access records",
+      "finding": "Authorized online acquisition tested; denied providers are not bypassed. Rights and listening approval remain item-specific."
+    },
+    {
+      "id": 13,
+      "requirement": "Use hybrid or AI-generated effects when they provide a verified improvement.",
+      "status": "conditional",
+      "evidence": "hybrid-layer-qa.json; references/audio-direction.md",
+      "finding": "Shared-event layers reproduce the sum of individual stems within PCM rounding. AI sourcing is optional; no installed AI service or unproved quality improvement is claimed."
+    },
+    {
+      "id": 14,
+      "requirement": "Cache valuable reusable audio assets.",
+      "status": "demonstrated",
+      "evidence": "audio-library-and-score-tests.json; immutable audio run reports",
+      "finding": "Content hashes, duplicate rejection, candidate/approved separation and atomic publication tested."
+    },
+    {
+      "id": 15,
+      "requirement": "Preserve licensing and provenance records.",
+      "status": "demonstrated",
+      "evidence": "reference-capabilities.json; audio registry and approved-presets.json",
+      "finding": "Pinned MIT source, generator hashes, licenses, source URLs and use-case approvals retained."
+    },
+    {
+      "id": 16,
+      "requirement": "Keep narration intelligible.",
+      "status": "partial",
+      "evidence": "Encoded export measurements; pending full-mix-listening-review.json",
+      "finding": "Speech ducking and headroom pass technical checks. Complete encoded listening and physical-phone playback have not been established."
+    },
+    {
+      "id": 17,
+      "requirement": "Make important effects clearly audible.",
+      "status": "partial",
+      "evidence": "sound-listening-review.json; history event cues and exported mix",
+      "finding": "User approved fracture/impact in the supplied narration audition. Recognizability throughout the complete final episode is a separate listening decision."
+    },
+    {
+      "id": 18,
+      "requirement": "Avoid unnecessary audio clutter.",
+      "status": "demonstrated",
+      "evidence": "Priority-zero omissions in all five packets; visual/audio cue plans",
+      "finding": "Irrelevant bridge, clothing and decorative ambience omitted; frog has no added focal effect."
+    },
+    {
+      "id": 19,
+      "requirement": "Use coherent, appropriately adaptive background music.",
+      "status": "partial",
+      "evidence": "score-section-after-qa.json; five score plans and encoded exports",
+      "finding": "Coherent palette, event-driven arrangement, deliberate fades and corrected later-section clock implemented. Musical quality/mood across complete exports awaits listening."
+    },
+    {
+      "id": 20,
+      "requirement": "Verify visual and audio behavior before final rendering.",
+      "status": "partial",
+      "evidence": "Audiovisual animatics; camera/action tests; look and audio review guides",
+      "finding": "Working previews now include actual sound/event/music markers and the mix. Current five opening alternatives were consolidated after existing voice; do not claim their full prospective process was performed."
+    },
+    {
+      "id": 21,
+      "requirement": "Learn carefully from measured published-video performance.",
+      "status": "conditional",
+      "evidence": "references/story-direction.md#evidence-and-audience-review",
+      "finding": "Published-comparison workflow is documented. No publishing was authorized, no audience data supplied, and no retention improvement is claimed."
+    },
+    {
+      "id": 22,
+      "requirement": "Audit every feature of the original reference repository.",
+      "status": "demonstrated",
+      "evidence": "reference-capabilities.json; source-scope-audit.json",
+      "finding": "All 98 pinned original files audited and mapped with path, purpose, dependencies, hashes and disposition. Runtime/artistic acceptance remains separately stated."
+    },
+    {
+      "id": 23,
+      "requirement": "Restore applicable missing capabilities without duplication.",
+      "status": "demonstrated",
+      "evidence": "implementation-verification.md; source inventory and runtime reports",
+      "finding": "Missing reusable routes restored through existing camera, actions, DSP and QA; episode-specific originals remain examples rather than duplicate universal controllers."
+    },
+    {
+      "id": 24,
+      "requirement": "Preserve all newer user customizations.",
+      "status": "demonstrated",
+      "evidence": "production-decisions.md; protected baseline hashes",
+      "finding": "Latest character, light, camera, captions, narration and sound choices preserved; rejected old proofs explicitly superseded."
+    },
+    {
+      "id": 25,
+      "requirement": "Avoid unauthorized changes to unrelated systems.",
+      "status": "demonstrated",
+      "evidence": "source-scope-audit.json",
+      "finding": "All baseline files retained; only enumerated authorized changes allowed. Narrator source/settings and original voice recordings unchanged."
+    },
+    {
+      "id": 26,
+      "requirement": "Perform double verification before and after every permitted modification.",
+      "status": "demonstrated",
+      "evidence": "Baseline snapshots, failure reproductions, before/after reports and frozen render receipts",
+      "finding": "Pre/post verification exists for amended components, including actual later-score regression and the rejected/reverted ground-ink experiment. It does not retroactively establish unobserved listening."
+    },
+    {
+      "id": 27,
+      "requirement": "Produce complete evidence of implemented, preserved, missing, and unresolved features.",
+      "status": "partial",
+      "evidence": "implementation-verification.md; requirements-verification.md; release manifest",
+      "finding": "Inventory and exact evidence/limits are saved. Overall completion remains false while required sensory/output checks are open; unresolved items are not marked complete. Scale ending correction and its raw-audit preservation are recorded separately."
+    }
+  ],
+  "acceptanceTests": [
+    {
+      "section": "19. Video-direction tests",
+      "test": "Opening",
+      "failureCondition": "Premise remains visually unclear or uninteresting for an unjustified interval",
+      "status": "reviewed",
+      "finding": "See requirement mapping and retained technical/visual evidence."
+    },
+    {
+      "section": "19. Video-direction tests",
+      "test": "Visual progression",
+      "failureCondition": "Long interval with no meaningful change",
+      "status": "reviewed",
+      "finding": "See requirement mapping and retained technical/visual evidence."
+    },
+    {
+      "section": "19. Video-direction tests",
+      "test": "Camera visibility",
+      "failureCondition": "Important movement is perceptually insignificant",
+      "status": "reviewed",
+      "finding": "See requirement mapping and retained technical/visual evidence."
+    },
+    {
+      "section": "19. Video-direction tests",
+      "test": "Rapid movement",
+      "failureCondition": "Destination becomes confusing or unreadable",
+      "status": "reviewed",
+      "finding": "See requirement mapping and retained technical/visual evidence."
+    },
+    {
+      "section": "19. Video-direction tests",
+      "test": "Controlled cut",
+      "failureCondition": "Unmotivated jump or continuity error",
+      "status": "reviewed",
+      "finding": "See requirement mapping and retained technical/visual evidence."
+    },
+    {
+      "section": "19. Video-direction tests",
+      "test": "Narration alignment",
+      "failureCondition": "Visual demonstration does not support the spoken content",
+      "status": "partial",
+      "finding": "Technical/source checks are present; complete sensory acceptance is not inferred."
+    },
+    {
+      "section": "19. Video-direction tests",
+      "test": "Captions",
+      "failureCondition": "Important text is unreadable or obstructed",
+      "status": "partial",
+      "finding": "Technical/source checks are present; complete sensory acceptance is not inferred."
+    },
+    {
+      "section": "19. Video-direction tests",
+      "test": "Duration",
+      "failureCondition": "Outside 50â€“70 seconds",
+      "status": "reviewed",
+      "finding": "See requirement mapping and retained technical/visual evidence."
+    },
+    {
+      "section": "19. Video-direction tests",
+      "test": "Narration",
+      "failureCondition": "Unnecessary dramatic gaps or unapproved pacing changes",
+      "status": "partial",
+      "finding": "Technical/source checks are present; complete sensory acceptance is not inferred."
+    },
+    {
+      "section": "19.1 Sound tests",
+      "test": "Simple generated ding",
+      "failureCondition": "Unnecessarily outsourced or poor synthesis quality",
+      "status": "partial",
+      "finding": "Technical/source checks are present; complete sensory acceptance is not inferred."
+    },
+    {
+      "section": "19.1 Sound tests",
+      "test": "Water splash",
+      "failureCondition": "Unrealistic result where a suitable recording is available",
+      "status": "context-specific",
+      "finding": "User approved this stylized history effect. Realistic-recording route remains candidate-only; no realism approval claimed."
+    },
+    {
+      "section": "19.1 Sound tests",
+      "test": "Bubble ambience",
+      "failureCondition": "Distracts from the focal event",
+      "status": "reviewed",
+      "finding": "See requirement mapping and retained technical/visual evidence."
+    },
+    {
+      "section": "19.1 Sound tests",
+      "test": "Boat creaking",
+      "failureCondition": "Included without narrative justification",
+      "status": "reviewed",
+      "finding": "See requirement mapping and retained technical/visual evidence."
+    },
+    {
+      "section": "19.1 Sound tests",
+      "test": "Focal impact",
+      "failureCondition": "Not clearly recognizable in the final mix",
+      "status": "partial",
+      "finding": "Technical/source checks are present; complete sensory acceptance is not inferred."
+    },
+    {
+      "section": "19.1 Sound tests",
+      "test": "Music ducking",
+      "failureCondition": "Narration becomes difficult to understand",
+      "status": "partial",
+      "finding": "Technical/source checks are present; complete sensory acceptance is not inferred."
+    },
+    {
+      "section": "19.1 Sound tests",
+      "test": "Sound repetition",
+      "failureCondition": "Identical effects create obvious artificial repetition",
+      "status": "partial",
+      "finding": "Technical/source checks are present; complete sensory acceptance is not inferred."
+    },
+    {
+      "section": "19.1 Sound tests",
+      "test": "Licensing",
+      "failureCondition": "Source rights cannot be verified",
+      "status": "reviewed",
+      "finding": "See requirement mapping and retained technical/visual evidence."
+    },
+    {
+      "section": "19.1 Sound tests",
+      "test": "Cache",
+      "failureCondition": "Duplicate or unapproved assets enter permanent storage",
+      "status": "reviewed",
+      "finding": "See requirement mapping and retained technical/visual evidence."
+    },
+    {
+      "section": "19.1 Sound tests",
+      "test": "Timing",
+      "failureCondition": "Effect does not match the visual event",
+      "status": "reviewed",
+      "finding": "See requirement mapping and retained technical/visual evidence."
+    },
+    {
+      "section": "19.2 Music tests",
+      "test": "A coherent musical identity.",
+      "status": "partial",
+      "finding": "Arrangement/source evidence exists; complete musical listening is still open."
+    },
+    {
+      "section": "19.2 Music tests",
+      "test": "Suitable overall mood.",
+      "status": "partial",
+      "finding": "Arrangement/source evidence exists; complete musical listening is still open."
+    },
+    {
+      "section": "19.2 Music tests",
+      "test": "Controlled musical development.",
+      "status": "partial",
+      "finding": "Arrangement/source evidence exists; complete musical listening is still open."
+    },
+    {
+      "section": "19.2 Music tests",
+      "test": "Appropriate changes in intensity.",
+      "status": "partial",
+      "finding": "Arrangement/source evidence exists; complete musical listening is still open."
+    },
+    {
+      "section": "19.2 Music tests",
+      "test": "Clear narration.",
+      "status": "partial",
+      "finding": "Arrangement/source evidence exists; complete musical listening is still open."
+    },
+    {
+      "section": "19.2 Music tests",
+      "test": "No unnecessary abrupt musical transitions.",
+      "status": "partial",
+      "finding": "Arrangement/source evidence exists; complete musical listening is still open."
+    },
+    {
+      "section": "19.2 Music tests",
+      "test": "Acceptable instrument quality.",
+      "status": "partial",
+      "finding": "Arrangement/source evidence exists; complete musical listening is still open."
+    },
+    {
+      "section": "19.2 Music tests",
+      "test": "A deliberate ending.",
+      "status": "partial",
+      "finding": "Arrangement/source evidence exists; complete musical listening is still open."
+    },
+    {
+      "section": "19.2 Music tests",
+      "test": "Verified usage rights.",
+      "status": "partial",
+      "finding": "Arrangement/source evidence exists; complete musical listening is still open."
+    },
+    {
+      "section": "19.3 Protected-system regression tests",
+      "test": "Character appearance remains unchanged.",
+      "status": "scope-checked",
+      "finding": "Baseline hashes and authorized later user changes govern this check. Later explicit user torso/lighting preferences supersede the earlier restriction; retained underlying systems are audited."
+    },
+    {
+      "section": "19.3 Protected-system regression tests",
+      "test": "Environment appearance remains unchanged.",
+      "status": "scope-checked",
+      "finding": "Baseline hashes and authorized later user changes govern this check. Later explicit user torso/lighting preferences supersede the earlier restriction; retained underlying systems are audited."
+    },
+    {
+      "section": "19.3 Protected-system regression tests",
+      "test": "Lighting and rendering style remain unchanged.",
+      "status": "scope-checked",
+      "finding": "Baseline hashes and authorized later user changes govern this check. Later explicit user torso/lighting preferences supersede the earlier restriction; retained underlying systems are audited."
+    },
+    {
+      "section": "19.3 Protected-system regression tests",
+      "test": "Existing resolution and output requirements remain unchanged.",
+      "status": "scope-checked",
+      "finding": "Baseline hashes and authorized later user changes govern this check."
+    },
+    {
+      "section": "19.3 Protected-system regression tests",
+      "test": "Existing asset libraries remain intact.",
+      "status": "scope-checked",
+      "finding": "Baseline hashes and authorized later user changes govern this check."
+    },
+    {
+      "section": "19.3 Protected-system regression tests",
+      "test": "Existing narration rules remain active.",
+      "status": "scope-checked",
+      "finding": "Baseline hashes and authorized later user changes govern this check."
+    },
+    {
+      "section": "19.3 Protected-system regression tests",
+      "test": "Captions and labels remain permitted.",
+      "status": "scope-checked",
+      "finding": "Baseline hashes and authorized later user changes govern this check."
+    },
+    {
+      "section": "19.3 Protected-system regression tests",
+      "test": "No unrelated source files changed.",
+      "status": "scope-checked",
+      "finding": "Baseline hashes and authorized later user changes govern this check."
+    },
+    {
+      "section": "19.3 Protected-system regression tests",
+      "test": "No duplicate controllers or conflicting instruction files were introduced.",
+      "status": "scope-checked",
+      "finding": "Baseline hashes and authorized later user changes govern this check."
+    }
+  ],
+  "componentCompletionGates": [
+    {
+      "id": 1,
+      "gate": "Implementation is present",
+      "status": "Implemented routes and file inventory recorded"
+    },
+    {
+      "id": 2,
+      "gate": "Instructions are aligned",
+      "status": "Active guides route through current user decisions; historical research is labelled"
+    },
+    {
+      "id": 3,
+      "gate": "Dependencies are functional",
+      "status": "Tested local runtimes; historical unavailable tools are identified"
+    },
+    {
+      "id": 4,
+      "gate": "Tests pass",
+      "status": "Recorded technical checks pass; listening gates remain open"
+    },
+    {
+      "id": 5,
+      "gate": "Output demonstrates intended behavior",
+      "status": "Visual and technical demonstrations exist; complete acoustic acceptance remains partial"
+    },
+    {
+      "id": 6,
+      "gate": "Changes remain within scope",
+      "status": "Baseline comparison records authorized paths and preserved narration"
+    },
+    {
+      "id": 7,
+      "gate": "No duplicate/conflicting system introduced",
+      "status": "Existing renderer, DSP and action helpers reused; source-specific examples retained as examples"
+    }
+  ],
+  "remainingRequiredChecks": [
+    "Complete encoded soundtrack listening for clarity, important effects and musical quality",
+    "Confirm provisional speech/caption packets against actual narration before any publication master",
+    "Record actual-device playback if that review is performed; do not infer it from a filtered simulation"
+  ],
+  "deferredByUser": [
+    "Narration cracking/robotic-instability modifications"
+  ],
+  "conditionalNotPerformed": [
+    "Publishing and measured audience-retention comparisons",
+    "AI audio generation where it supplies a verified benefit",
+    "Promoting a suitable realistic recording only after item-specific listening approval"
+  ],
+  "resolvedListeningDecisions": [
+    {
+      "item": "Scale ending",
+      "evidence": "scale-caption-ending-listening-review.json",
+      "result": "User confirmed narration ends at a meaning; remove only unsupported recognizer/caption tail, preserve audio."
+    }
+  ]
+}

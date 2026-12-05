@@ -1,0 +1,50 @@
+{
+  "condition": "archived",
+  "case": "scale",
+  "guideRoot": "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670",
+  "guideFilesActuallyRead": [
+    "F:\\ToolResources\\AI-3D-Video-Automation\\archives\\c7c9ca5eb670\\AGENTS.md",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\archives\\c7c9ca5eb670\\SKILL.md",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\archives\\c7c9ca5eb670\\references\\story-direction.md",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\archives\\c7c9ca5eb670\\references\\production-decisions.md",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\archives\\c7c9ca5eb670\\references\\look-and-review.md",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\archives\\c7c9ca5eb670\\references\\audio-direction.md",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\archives\\c7c9ca5eb670\\references\\production.md"
+  ],
+  "factualBrief": "F:/ToolResources/AI-3D-Video-Automation/references/evaluation/scale-prompt.md",
+  "input": {
+    "whitespaceWords": 9751,
+    "bytes": 70681
+  },
+  "output": {
+    "whitespaceWords": 3482,
+    "bytes": 28650
+  },
+  "metricScope": "Input raw file bytes and decoded whitespace words for guides actually read plus supplied brief. Output SCRIPT.md and direction.json only; metadata excluded to avoid self-reference. Prompt and tool wrappers excluded.",
+  "outputs": {
+    "direction.json": {
+      "whitespaceWords": 1860,
+      "bytes": 18271
+    },
+    "SCRIPT.md": {
+      "whitespaceWords": 1622,
+      "bytes": 10379
+    }
+  },
+  "utcStart": "2026-11-22T20:19:55Z",
+  "utcStartNote": "First explicit UTC clock observation, immediately after initial guide/brief read.",
+  "utcEnd": "2026-11-22T20:25:09Z",
+  "reasoningEffort": "medium",
+  "model": "inherited parent model, no override",
+  "actualTokenTelemetry": null,
+  "tokenTelemetryNote": "Unavailable; no estimated token metrics supplied.",
+  "publicRationale": "Show the one-dimensional ruler first, explain cubic scaling with a small generic-sphere example, apply that operation to 109 and return to the unchanged Earth.",
+  "implementationAmbiguities": [
+    "No formal source schema or compiler was inspected. Custom geometry, global worldBoxes and staging fields need adapter implementation and compiler validation.",
+    "Delayed opening and final within-beat close/pullback require additional phrase-resolved camera keys; one endpoint pose per beat does not encode every path.",
+    "Estimated beat ranges are not actual read timing; the final long sentence needs alignment and possible redistribution within 50–70 seconds.",
+    "Bounding boxes are staging proxies and do not establish label readability, sphere appearance, fine clearance or actual material acceptance.",
+    "Narration duration, perspective landings, Earth locator readability, camera interpolation and audio quality remain untested."
+  ],
+  "workPerformed": "Assigned archived guide routes and supplied notes only; saved text source plan. No browsing, synthesis, rendering or real episode changes."
+}

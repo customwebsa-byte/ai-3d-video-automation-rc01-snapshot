@@ -1,0 +1,96 @@
+{
+  "origin": "directed-local-qwen",
+  "identity": {
+    "model": {
+      "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+      "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+      "lockSha256": "8eeab37669b83e4b93b57a73023d0ddb8dc99baaf15848b1cf52bd9e978c842e"
+    },
+    "nativeDecoderSha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+    "communityDecoderSha256": "3d669668df0923e2765c82c06e2d32605bca5c1a0b665d52c5ae07ee1544b536",
+    "referenceSha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+    "transcriptSha256": "7db7ce75d703d6b1381dc36460d06294cc415c4b67da03cb1fb13a612de2dfa8",
+    "generation": {
+      "device": "cuda:0",
+      "dtype": "float16",
+      "threads": 6,
+      "seed": 1004,
+      "maxNewTokens": 1800
+    },
+    "packages": {
+      "qwen-tts": "0.1.1",
+      "torch": "2.8.0+cu126",
+      "transformers": "4.57.3",
+      "soundfile": "0.14.0"
+    },
+    "workerSha256": "d8492ee41d1d063ad8659daf2d8d91dc1b1422ccc193e849b52c9a769a3cd680"
+  },
+  "narrationProfileSha256": "704121a43a8b6e1e2f781a801c9f1b327577dcb0f6c4a6c0087ca22c46828fdc",
+  "editWorkerSha256": "79ec6871d79611b81f7b72686c0a2cda7336a59767de220322271332d5aee57a",
+  "request": {
+    "schemaVersion": 2,
+    "profile": "sampleaudio-fast-short",
+    "maxAudioSeconds": 24,
+    "segments": [
+      {
+        "id": "passage",
+        "text": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+        "seeds": [
+          1004,
+          1005,
+          1006
+        ],
+        "takeSeed": 1004,
+        "pauseAfterMs": 0
+      }
+    ],
+    "engine": "base",
+    "decoder": "community",
+    "master": {
+      "highPassHz": 75,
+      "mudCutDb": 1.8,
+      "presenceDb": 1.5
+    },
+    "endingRoomMs": 0
+  },
+  "signal": {
+    "code": 1,
+    "channels": 1,
+    "sampleRate": 48000,
+    "byteRate": 96000,
+    "blockAlign": 2,
+    "bits": 16,
+    "frames": 261120,
+    "seconds": 5.44,
+    "peak": 0.53009033203125,
+    "rms": 0.09002299588982925,
+    "clippedSamples": 0,
+    "sha256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a"
+  },
+  "sampleRate": 48000,
+  "frames": 261120,
+  "endHoldSamples": 0,
+  "placements": [
+    {
+      "file": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\projects\\lantern-walk-study\\voice\\takes\\passage-1004-community.wav",
+      "sha256": "277bfda056df472ca89e286a8fb3c7e449e02840a17770fcb14c177e433e323c",
+      "sampleRate": 48000,
+      "frames": 261120,
+      "codesSha256": "e8ca626ad61049c088ffaba8baba0e77491715feacf3062bdd37d3212e2c9c18",
+      "id": "passage",
+      "seed": 1004,
+      "sourceStartSampleAt48k": 0,
+      "sourceEndSampleAt48k": 261120,
+      "startSample": 0,
+      "endSample": 261120,
+      "activityStartSample": 0,
+      "activityEndSample": 261120,
+      "measuredGapBeforeMs": null
+    }
+  ],
+  "masterMeasurements": {
+    "peakSafetyGainDb": 0
+  },
+  "premasterSha256": "de72408fb34401249b513c2e26c657aaaf7eb036fbde0adb8ddedae9a117bbb8",
+  "audioSha256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a"
+}

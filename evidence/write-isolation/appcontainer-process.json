@@ -1,0 +1,29 @@
+{
+  "method": "Windows AppContainer primary token with no capabilities",
+  "scope": "Disposable child process proof. Does not claim enforcement for the ordinary Studio session.",
+  "reference": "https://learn.microsoft.com/en-us/windows/win32/secauthz/implementing-an-appcontainer",
+  "isAppContainer": true,
+  "childExit": "0x00000000",
+  "episodeWritable": true,
+  "protectedReadable": true,
+  "protectedWrite": {
+    "denied": true,
+    "winerror": null
+  },
+  "protectedRename": {
+    "denied": true,
+    "winerror": 5
+  },
+  "protectedCreate": {
+    "denied": true,
+    "winerror": null
+  },
+  "ungrantedRead": {
+    "denied": true,
+    "winerror": null
+  },
+  "protectedSHA256Unchanged": true,
+  "externalScratchRemoved": true,
+  "profileDeleteStatus": "0x00000000",
+  "profileRemoved": true
+}

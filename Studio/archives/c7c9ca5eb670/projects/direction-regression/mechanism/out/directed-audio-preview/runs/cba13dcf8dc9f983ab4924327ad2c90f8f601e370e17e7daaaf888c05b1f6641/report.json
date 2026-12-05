@@ -1,0 +1,42 @@
+{
+  "preview": true,
+  "seconds": 56.96666666666667,
+  "masterGain": 1.035633666245614,
+  "integratedLUFS": -16.00000000000019,
+  "truePeakDBTP": -3.2218400732967174,
+  "cues": [
+    {
+      "id": "inlet-cue",
+      "frame": 161,
+      "priority": 2,
+      "purpose": "Clarify opening inlet in the schematic",
+      "effectPeakDBFS": -27.994472624968928,
+      "localVoiceRMS": 0.14988014412989828,
+      "listeningReview": "required"
+    },
+    {
+      "id": "outlet-cue",
+      "frame": 579,
+      "priority": 2,
+      "purpose": "Clarify the alternating outlet",
+      "effectPeakDBFS": -27.994472624968928,
+      "localVoiceRMS": 0.1542788313510034,
+      "listeningReview": "required"
+    },
+    {
+      "id": "incidental-foley",
+      "omitted": true,
+      "purpose": "Omit unrelated bridge and clothing sounds"
+    }
+  ],
+  "attribution": [],
+  "artisticReview": "pending listening",
+  "monoPeakDBFS": -3.2412243388390705,
+  "runId": "cba13dcf8dc9f983ab4924327ad2c90f8f601e370e17e7daaaf888c05b1f6641",
+  "files": {
+    "voice.wav": "2492799143aecf28a8d08cd6047bbf4ce33af5754ed511ee577730d9ed68de98",
+    "effects.wav": "13242dd0c4019929d4e4e1f88d3d02f09ff05d80a837bedec0d693a1644ee4ce",
+    "music.wav": "c52230c1833f828712846539c92722e646cacdf98cb3e2dc8c7544cd05ea780d",
+    "mix.wav": "521a5d8c5b4d2b26200d7068e4f7f79426d69740425a79339ddf4d44b5a7c547"
+  }
+}

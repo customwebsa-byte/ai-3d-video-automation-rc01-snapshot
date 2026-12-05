@@ -1,0 +1,93 @@
+{
+  "reviewDate": "2026-11-22",
+  "source": {
+    "path": "C:/Users/USER/Downloads/I Have Nine Steps Left 🔢 [S9L8mMP3ll0].mkv",
+    "sha256": "6e28b614075e66097b944d38a0d2770c4022691095d2635c03c10cc1ccbc60be",
+    "bytes": 177523038,
+    "videoCodec": "av1",
+    "width": 2160,
+    "height": 2880,
+    "fps": 60,
+    "decodedFrames": 8540,
+    "decodedPictureSeconds": 142.33333333333334
+  },
+  "method": {
+    "computationalCoverage": "Every decoded frame; every adjacent pair after frame zero",
+    "analysisResolution": [
+      384,
+      512
+    ],
+    "tracking": "Pyramidal feature tracking and robust partial-affine fitting; usual caption region masked",
+    "visualCoverage": "Six half-second overview sheets and two consecutive-frame sheets covering nine transition candidate groups",
+    "validAffineFits": 7389,
+    "caveats": [
+      "Moving actors and parallax can affect image-motion estimates.",
+      "Image motion does not identify physical camera speed, focal length or 3D angles.",
+      "Feature loss or a changed number on clothing is not proof of an edit.",
+      "Candidate screening is not an exhaustive cut detector.",
+      "This example does not establish a causal retention improvement."
+    ]
+  },
+  "findings": {
+    "principles": [
+      "Large viewpoint changes, tracking, rises, banked turns and reframes connect visible actions.",
+      "Recognizable people, landmarks and motion direction maintain apparent spatial continuity.",
+      "Camera travel settles enough to show expressions, numbers and the relevant action.",
+      "Cuts are permitted where subject, time or location changes make them useful.",
+      "The camera reference does not replace the approved character, materials or world style."
+    ],
+    "clearHardCutExamplesSeconds": [
+      29.583333,
+      137.783333
+    ],
+    "clearHardCutExamplesAreCompleteCount": false,
+    "candidateGroupSeconds": [
+      3.483,
+      3.583,
+      23.5,
+      29.583,
+      123.267,
+      124.333,
+      127.733,
+      132.783,
+      137.783
+    ]
+  },
+  "userSelection": {
+    "camera": "Brisk",
+    "mainTravelFramesAt30Fps": 22,
+    "mainTravelSeconds": 0.7333333333333333,
+    "lighting": "A — bright neutral",
+    "heroAppearance": "Canonical fisherman face, outfit and thin ink construction with the later selected officer-shaped torso",
+    "productionRule": "Use this movement character with action-led paths; the comparison's regular handoff spacing is not a mandatory production interval."
+  },
+  "evidenceDirectory": "C:/Users/USER/Documents/ChatGPT/05_Youtube/Lighting_Camera_Comparisons_2026-11-21/reference-analysis",
+  "comparisonDirectory": "C:/Users/USER/Documents/ChatGPT/05_Youtube/Lighting_Camera_Comparisons_2026-11-21",
+  "characterRefinement": {
+    "date": "2026-11-22",
+    "reference": "assets/character-reference/round-body-preference.jpg",
+    "chosen": "Left-hand sign officer torso; latest correction requires actual contour replication",
+    "defaultBuild": "compact",
+    "construction": "Canonical officer torso contour shared by front and profile, independent of individual head seed",
+    "guide": "assets/character-reference/compact-proportion-guide.png",
+    "lighting": "Approved as perfect by user; unchanged",
+    "supersedes": "Earlier narrow fisherman torso and width-only compact approximation"
+  },
+  "walkingReference": {
+    "url": "https://youtube.com/shorts/QlDPMzGmYac",
+    "title": "This Shape Saved Roller Coasters",
+    "creator": "Ricks Clips",
+    "fps": 30,
+    "decodedFrames": 1895,
+    "review": "Three half-second overview sheets, plus consecutive selected frames for entrance walking, grabbing the hammer and seating/camera turns",
+    "visualLessons": [
+      "Continuous thin curved limbs and coordinated pose changes",
+      "Accessories stay attached to the head",
+      "Graphic character readability remains stable while the environment perspective changes"
+    ],
+    "sourceAlgorithm": "Retained toon.ts curve helper, now exported as limbCurve and reused for full-limb pose morphs",
+    "initialProofOmission": "Initial proof bypassed the reference cast view-selection route and used one fixed side drawing",
+    "currentEvidence": "projects/character-locomotion-proof/REVIEW.json",
+    "limitations": "Visual observations do not identify the linked video's underlying software or rig."
+  }
+}

@@ -1,0 +1,1027 @@
+{
+  "topic": "Worked baggage example - replace the story and geometry",
+  "fps": 30,
+  "cameraMode": "inspection-v2",
+  "events": {},
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "A suitcase slides past the waiting worker.",
+      "narration": "The worker can see the yellow suitcase, but it is already rolling past him.",
+      "camera": {
+        "world": {
+          "pos": [
+            -1.7,
+            1.4,
+            3.3
+          ],
+          "look": [
+            0,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 78
+          },
+          "pose": {
+            "pos": [
+              0.8,
+              1.6,
+              3
+            ],
+            "look": [
+              0,
+              1,
+              0
+            ],
+            "fov": 42,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "A suitcase slides past the waiting worker.",
+        "farBlurPx": 0
+      },
+      "stage": {
+        "zone": "Loading belt",
+        "move": "side track",
+        "change": "A suitcase slides past the waiting worker.",
+        "handoff": "Its yellow strap catches the light."
+      },
+      "worldBoxes": [
+        {
+          "label": "Loading belt focal volume",
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 100,
+      "purpose": "The strap clears the junction while the gate is still open.",
+      "narration": "Look down at the fork. Its gate is still pointing straight ahead.",
+      "camera": {
+        "world": {
+          "pos": [
+            3,
+            5,
+            3
+          ],
+          "look": [
+            4,
+            1,
+            0
+          ],
+          "fov": 46,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 178
+          },
+          "pose": {
+            "pos": [
+              5,
+              5.8,
+              2
+            ],
+            "look": [
+              4,
+              1,
+              0
+            ],
+            "fov": 44,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "The strap clears the junction while the gate is still open.",
+        "farBlurPx": 0
+      },
+      "stage": {
+        "zone": "Sorter fork",
+        "move": "overhead reveal",
+        "change": "The strap clears the junction while the gate is still open.",
+        "handoff": "Follow the gap behind the case."
+      },
+      "worldBoxes": [
+        {
+          "label": "Sorter fork focal volume",
+          "center": [
+            4,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 200,
+      "purpose": "The next wheel arrives beside the gate hinge.",
+      "narration": "Now watch the next bag. Its front wheel is almost at that same fork",
+      "camera": {
+        "world": {
+          "pos": [
+            3.8,
+            1.4,
+            2.3
+          ],
+          "look": [
+            6,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 278
+          },
+          "pose": {
+            "pos": [
+              7.2,
+              1.7,
+              2.8
+            ],
+            "look": [
+              6,
+              1,
+              0
+            ],
+            "fov": 40,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "The next wheel arrives beside the gate hinge.",
+        "inspectionPath": "orbit",
+        "farBlurPx": 8
+      },
+      "stage": {
+        "zone": "Gate housing",
+        "move": "low arc",
+        "change": "The next wheel arrives beside the gate hinge.",
+        "handoff": "Keep the wheel in view as the hinge turns."
+      },
+      "worldBoxes": [
+        {
+          "label": "Gate housing focal volume",
+          "center": [
+            6,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 300,
+      "purpose": "The actuator starts pushing the gate across.",
+      "narration": "when the little arm pushes the gate across the moving belt.",
+      "camera": {
+        "world": {
+          "pos": [
+            5.1,
+            1.3,
+            2.2
+          ],
+          "look": [
+            6,
+            1,
+            0
+          ],
+          "fov": 42,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 378
+          },
+          "pose": {
+            "pos": [
+              5.65,
+              1.2,
+              1.9
+            ],
+            "look": [
+              6,
+              1,
+              0
+            ],
+            "fov": 37,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "The actuator starts pushing the gate across.",
+        "farBlurPx": 12
+      },
+      "stage": {
+        "zone": "Gate housing",
+        "move": "contact insert",
+        "change": "The actuator starts pushing the gate across.",
+        "handoff": "Follow the moving edge to the belt."
+      },
+      "worldBoxes": [
+        {
+          "label": "Gate housing focal volume",
+          "center": [
+            6,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 400,
+      "purpose": "The second bag follows the angled face.",
+      "narration": "The blue bag hits the sloping face and rolls down the side passage.",
+      "camera": {
+        "world": {
+          "pos": [
+            2.3,
+            1.4,
+            3.3
+          ],
+          "look": [
+            4,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 478
+          },
+          "pose": {
+            "pos": [
+              4.8,
+              1.6,
+              3
+            ],
+            "look": [
+              4,
+              1,
+              0
+            ],
+            "fov": 42,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "The second bag follows the angled face.",
+        "farBlurPx": 0
+      },
+      "stage": {
+        "zone": "Sorter fork",
+        "move": "tracking reverse",
+        "change": "The second bag follows the angled face.",
+        "handoff": "Its blue handle crosses the tunnel rim."
+      },
+      "worldBoxes": [
+        {
+          "label": "Sorter fork focal volume",
+          "center": [
+            4,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 500,
+      "purpose": "The blue handle emerges under the rubber curtain.",
+      "narration": "See that blue handle come out under the curtain in the claim hall?",
+      "camera": {
+        "world": {
+          "pos": [
+            9.3,
+            1.4,
+            3.3
+          ],
+          "look": [
+            11,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 578
+          },
+          "pose": {
+            "pos": [
+              11.8,
+              1.6,
+              3
+            ],
+            "look": [
+              11,
+              1,
+              0
+            ],
+            "fov": 42,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "The blue handle emerges under the rubber curtain.",
+        "cut": true,
+        "farBlurPx": 0
+      },
+      "stage": {
+        "zone": "Claim hall",
+        "move": "threshold follow",
+        "change": "The blue handle emerges under the rubber curtain.",
+        "handoff": "Keep the handle as the belt rounds the corner."
+      },
+      "worldBoxes": [
+        {
+          "label": "Claim hall focal volume",
+          "center": [
+            11,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 600,
+      "purpose": "A passenger lifts the second bag off the belt.",
+      "narration": "The passenger lifts it off. But where did the yellow suitcase go?",
+      "camera": {
+        "world": {
+          "pos": [
+            10.3,
+            1.4,
+            3.3
+          ],
+          "look": [
+            12,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 678
+          },
+          "pose": {
+            "pos": [
+              12.8,
+              1.6,
+              3
+            ],
+            "look": [
+              12,
+              1,
+              0
+            ],
+            "fov": 42,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "A passenger lifts the second bag off the belt.",
+        "farBlurPx": 0
+      },
+      "stage": {
+        "zone": "Claim hall",
+        "move": "low reverse",
+        "change": "A passenger lifts the second bag off the belt.",
+        "handoff": "The empty space leads back to the curtain."
+      },
+      "worldBoxes": [
+        {
+          "label": "Claim hall focal volume",
+          "center": [
+            12,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 700,
+      "purpose": "The first bag passes an empty return chute.",
+      "narration": "Back at the fork, there is another belt behind the empty chute.",
+      "camera": {
+        "world": {
+          "pos": [
+            1.0,
+            1.7,
+            3.2
+          ],
+          "look": [
+            0,
+            1,
+            0
+          ],
+          "fov": 44,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 778
+          },
+          "pose": {
+            "pos": [
+              2.1,
+              2.4,
+              4.3
+            ],
+            "look": [
+              0,
+              1,
+              0
+            ],
+            "fov": 49,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "The first bag passes an empty return chute.",
+        "cut": true,
+        "farBlurPx": 0
+      },
+      "stage": {
+        "zone": "Loading belt",
+        "move": "wide reveal",
+        "change": "The first bag passes an empty return chute.",
+        "handoff": "Pick up the yellow strap again."
+      },
+      "worldBoxes": [
+        {
+          "label": "Loading belt focal volume",
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 800,
+      "purpose": "The yellow strap swings as the belt curves.",
+      "narration": "Follow the loose yellow strap as the case disappears around that corner.",
+      "camera": {
+        "world": {
+          "pos": [
+            -5.7,
+            1.4,
+            3.3
+          ],
+          "look": [
+            -4,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 878
+          },
+          "pose": {
+            "pos": [
+              -3.2,
+              1.6,
+              3
+            ],
+            "look": [
+              -4,
+              1,
+              0
+            ],
+            "fov": 42,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "The yellow strap swings as the belt curves.",
+        "farBlurPx": 0
+      },
+      "stage": {
+        "zone": "Return loop",
+        "move": "object follow",
+        "change": "The yellow strap swings as the belt curves.",
+        "handoff": "Carry that arc into the return corridor."
+      },
+      "worldBoxes": [
+        {
+          "label": "Return loop focal volume",
+          "center": [
+            -4,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 900,
+      "purpose": "A high view reveals that the corridor loops back.",
+      "narration": "From up here you can see the belt bend all the way back.",
+      "camera": {
+        "world": {
+          "pos": [
+            -6,
+            5,
+            3
+          ],
+          "look": [
+            -5,
+            1,
+            0
+          ],
+          "fov": 46,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 978
+          },
+          "pose": {
+            "pos": [
+              -4,
+              5.8,
+              2
+            ],
+            "look": [
+              -5,
+              1,
+              0
+            ],
+            "fov": 44,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "A high view reveals that the corridor loops back.",
+        "farBlurPx": 0
+      },
+      "stage": {
+        "zone": "Return loop",
+        "move": "rising track",
+        "change": "A high view reveals that the corridor loops back.",
+        "handoff": "Frame the fork through the railing."
+      },
+      "worldBoxes": [
+        {
+          "label": "Return loop focal volume",
+          "center": [
+            -5,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1000,
+      "purpose": "The case reaches the same fork from the return belt.",
+      "narration": "That painted stripe is the very same stripe the first bag passed.",
+      "camera": {
+        "world": {
+          "pos": [
+            2.3,
+            1.4,
+            3.3
+          ],
+          "look": [
+            4,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 1078
+          },
+          "pose": {
+            "pos": [
+              4.8,
+              1.6,
+              3
+            ],
+            "look": [
+              4,
+              1,
+              0
+            ],
+            "fov": 42,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "The case reaches the same fork from the return belt.",
+        "cut": true,
+        "farBlurPx": 0
+      },
+      "stage": {
+        "zone": "Sorter fork",
+        "move": "reverse angle",
+        "change": "The case reaches the same fork from the return belt.",
+        "handoff": "Match its leading wheel to the painted stripe."
+      },
+      "worldBoxes": [
+        {
+          "label": "Sorter fork focal volume",
+          "center": [
+            4,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1100,
+      "purpose": "The stripe passes under the wheel while the gate swings.",
+      "narration": "This time, keep one eye on the gate and one on the wheel.",
+      "camera": {
+        "world": {
+          "pos": [
+            4.3,
+            1.4,
+            3.3
+          ],
+          "look": [
+            6,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 1178
+          },
+          "pose": {
+            "pos": [
+              6.8,
+              1.6,
+              3
+            ],
+            "look": [
+              6,
+              1,
+              0
+            ],
+            "fov": 42,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "The stripe passes under the wheel while the gate swings.",
+        "farBlurPx": 0
+      },
+      "stage": {
+        "zone": "Gate housing",
+        "move": "lateral reveal",
+        "change": "The stripe passes under the wheel while the gate swings.",
+        "handoff": "Carry the moving hinge to its stop."
+      },
+      "worldBoxes": [
+        {
+          "label": "Gate housing focal volume",
+          "center": [
+            6,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1200,
+      "purpose": "The gate reaches its stop before the case arrives.",
+      "narration": "The gate reaches its stop while the wheel is still behind the stripe.",
+      "camera": {
+        "world": {
+          "pos": [
+            3.8,
+            1.4,
+            2.3
+          ],
+          "look": [
+            6,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 1278
+          },
+          "pose": {
+            "pos": [
+              7.2,
+              1.7,
+              2.8
+            ],
+            "look": [
+              6,
+              1,
+              0
+            ],
+            "fov": 40,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "The gate reaches its stop before the case arrives.",
+        "inspectionPath": "orbit",
+        "farBlurPx": 8
+      },
+      "stage": {
+        "zone": "Gate housing",
+        "move": "low arc",
+        "change": "The gate reaches its stop before the case arrives.",
+        "handoff": "Keep the contact edge just ahead of the wheel."
+      },
+      "worldBoxes": [
+        {
+          "label": "Gate housing focal volume",
+          "center": [
+            6,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1300,
+      "purpose": "The case changes direction along the gate face.",
+      "narration": "The wheel meets the sloping face and the yellow case turns with it.",
+      "camera": {
+        "world": {
+          "pos": [
+            3.1,
+            1.3,
+            2.2
+          ],
+          "look": [
+            4,
+            1,
+            0
+          ],
+          "fov": 42,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 1378
+          },
+          "pose": {
+            "pos": [
+              3.65,
+              1.2,
+              1.9
+            ],
+            "look": [
+              4,
+              1,
+              0
+            ],
+            "fov": 37,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "The case changes direction along the gate face.",
+        "farBlurPx": 12
+      },
+      "stage": {
+        "zone": "Sorter fork",
+        "move": "contact insert",
+        "change": "The case changes direction along the gate face.",
+        "handoff": "Track its strap around the corner."
+      },
+      "worldBoxes": [
+        {
+          "label": "Sorter fork focal volume",
+          "center": [
+            4,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1400,
+      "purpose": "The yellow strap appears beyond the rubber curtain.",
+      "narration": "Under the curtain comes a yellow strap. There is the waiting hand.",
+      "camera": {
+        "world": {
+          "pos": [
+            9.3,
+            1.4,
+            3.3
+          ],
+          "look": [
+            11,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 1478
+          },
+          "pose": {
+            "pos": [
+              11.8,
+              1.6,
+              3
+            ],
+            "look": [
+              11,
+              1,
+              0
+            ],
+            "fov": 42,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "The yellow strap appears beyond the rubber curtain.",
+        "cut": true,
+        "farBlurPx": 0
+      },
+      "stage": {
+        "zone": "Claim hall",
+        "move": "threshold follow",
+        "change": "The yellow strap appears beyond the rubber curtain.",
+        "handoff": "A hand reaches into the same frame."
+      },
+      "worldBoxes": [
+        {
+          "label": "Claim hall focal volume",
+          "center": [
+            11,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1500,
+      "purpose": "The passenger collects the case and the belt continues empty.",
+      "narration": "One extra trip around the belt gave that suitcase a second chance.",
+      "camera": {
+        "world": {
+          "pos": [
+            13.0,
+            1.7,
+            3.2
+          ],
+          "look": [
+            12,
+            1,
+            0
+          ],
+          "fov": 44,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "end": true
+          },
+          "pose": {
+            "pos": [
+              14.1,
+              2.4,
+              4.3
+            ],
+            "look": [
+              12,
+              1,
+              0
+            ],
+            "fov": 49,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "The passenger collects the case and the belt continues empty.",
+        "farBlurPx": 0
+      },
+      "stage": {
+        "zone": "Claim hall",
+        "move": "pullback reveal",
+        "change": "The passenger collects the case and the belt continues empty.",
+        "handoff": "Land on the recovered case as the wheel settles."
+      },
+      "worldBoxes": [
+        {
+          "label": "Claim hall focal volume",
+          "center": [
+            12,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.8,
+            0.65
+          ]
+        }
+      ]
+    }
+  ],
+  "actions": [],
+  "audio": {
+    "cues": [],
+    "music": []
+  }
+}

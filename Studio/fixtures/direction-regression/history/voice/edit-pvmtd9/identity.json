@@ -1,0 +1,29 @@
+{
+  "signature": "c40dddca91968bd34d607ee34e2cdbcd49e873225fcd43a79b072ecdd7b084c1",
+  "identity": {
+    "model": {
+      "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+      "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+      "lockSha256": "8eeab37669b83e4b93b57a73023d0ddb8dc99baaf15848b1cf52bd9e978c842e"
+    },
+    "nativeDecoderSha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+    "communityDecoderSha256": "3d669668df0923e2765c82c06e2d32605bca5c1a0b665d52c5ae07ee1544b536",
+    "referenceSha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+    "transcriptSha256": "7db7ce75d703d6b1381dc36460d06294cc415c4b67da03cb1fb13a612de2dfa8",
+    "generation": {
+      "device": "cuda:0",
+      "dtype": "float16",
+      "threads": 6,
+      "seed": 1004,
+      "maxNewTokens": 1800
+    },
+    "packages": {
+      "qwen-tts": "0.1.1",
+      "torch": "2.8.0+cu126",
+      "transformers": "4.57.3",
+      "soundfile": "0.14.0"
+    },
+    "workerSha256": "d8492ee41d1d063ad8659daf2d8d91dc1b1422ccc193e849b52c9a769a3cd680"
+  },
+  "completeAudition": false
+}

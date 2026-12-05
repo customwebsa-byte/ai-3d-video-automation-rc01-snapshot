@@ -1,0 +1,31 @@
+{
+  "frames": 164,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "controlReceipt": {
+    "pictureSha256": "dff50a6fc07903d7c828869d37ba1455d624c981b6043a4bc01cf3a71049187f",
+    "packetSha256": "82219f29ebb69e20f0b08c0981225632145e2eea28f2c48d1719bb3deb62e25c",
+    "visualSourceSha256": "a16fbdda796e871b82d46d212b185f14489ed4ef51449ce5863be23b8aa1a815"
+  },
+  "correctedReceipt": {
+    "pictureSha256": "8ba4b37633f19c0ce6dc0d11859e4918310c883f4fbc7f2debb2fe73d6537c7e",
+    "packetSha256": "82219f29ebb69e20f0b08c0981225632145e2eea28f2c48d1719bb3deb62e25c",
+    "visualSourceSha256": "435abc2083f376862f9ea59928109cec27151f5a44fd55bad5680f9a397965d7"
+  },
+  "checkedVoiceSha256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a",
+  "sampleFrames": [
+    9,
+    24,
+    38,
+    52,
+    61,
+    70,
+    96,
+    113
+  ],
+  "matchedDecodedFrames": [],
+  "scope": "Both ordinary-entry pictures decoded in full. Same checked direction. Session frame examples cover walking yaw, landing, rest and the following standing turn."
+}

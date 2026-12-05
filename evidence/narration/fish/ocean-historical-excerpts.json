@@ -1,0 +1,69 @@
+{
+  "sourceRequest": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\direction-regression\\ocean\\voice-request.json",
+  "sourceRequestSha256": "89e78e7c448084ff626691648de90259db844595e6fb88e649dac1d63ad11956",
+  "sourceSpeechAudit": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\direction-regression\\ocean\\voice\\speech-audit.json",
+  "sourceSpeechAuditSha256": "0cf319ac231dbc3dcca58977dcac37e2858a16e8f71984e0b9b0e56cff098c4c",
+  "sourceBaselineAudioSha256": "780c3d6254e18821df5535f86187e9366a7c0d95bec4a83d73b4a66487e19bd5",
+  "fullBaselineNormalizedWordsMatch": false,
+  "selectedBaselineSentencesNormalizedWordsMatch": true,
+  "segments": [
+    {
+      "id": "ocean-pressure",
+      "text": "At the deepest ocean floor, the pressure is more than a thousand times the surface value."
+    },
+    {
+      "id": "ocean-person",
+      "text": "That makes an unprotected person very different from an animal adapted to the deep sea."
+    },
+    {
+      "id": "ocean-ending",
+      "text": "The pressure demonstration explains why the trip requires protection."
+    }
+  ],
+  "sourceSpeechSpans": [
+    {
+      "segmentId": "ocean-pressure",
+      "baselineSentenceSeconds": [
+        24.78,
+        28.66
+      ],
+      "historicallyReportedWindowSeconds": [
+        26.16,
+        26.24
+      ],
+      "alignedWordsInWindow": [
+        "the"
+      ]
+    },
+    {
+      "segmentId": "ocean-person",
+      "baselineSentenceSeconds": [
+        33.12,
+        37.02
+      ],
+      "historicallyReportedWindowSeconds": [
+        34.35,
+        34.46
+      ],
+      "alignedWordsInWindow": [
+        "person"
+      ]
+    },
+    {
+      "segmentId": "ocean-ending",
+      "baselineSentenceSeconds": [
+        57.64,
+        60.38
+      ],
+      "historicallyReportedWindowSeconds": [
+        57.79,
+        57.89
+      ],
+      "alignedWordsInWindow": [
+        "the",
+        "pressure"
+      ]
+    }
+  ],
+  "scope": "Three verbatim sentences in source order. Synthesis uses joined text, so surrounding delivery and timing can differ from the full recording."
+}

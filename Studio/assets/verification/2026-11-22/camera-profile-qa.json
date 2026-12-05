@@ -1,0 +1,28 @@
+{
+  "reports": [
+    {
+      "profile": "slow",
+      "mainTravelFrames": 90,
+      "arrivalFrame": 160,
+      "peakProjectedFocalMotionPxPerFrame": 1.7941708864454877,
+      "screenDisplacementPx": 78.79535414573414
+    },
+    {
+      "profile": "moderate",
+      "mainTravelFrames": 45,
+      "arrivalFrame": 160,
+      "peakProjectedFocalMotionPxPerFrame": 3.556631792382467,
+      "screenDisplacementPx": 78.79535414573414
+    },
+    {
+      "profile": "brisk",
+      "mainTravelFrames": 22,
+      "arrivalFrame": 160,
+      "peakProjectedFocalMotionPxPerFrame": 7.139230070112335,
+      "screenDisplacementPx": 78.79535414573414
+    }
+  ],
+  "limits": [
+    "Projected geometry confirms configurable movement and a perceptible focal displacement; rendered episode review remains separate."
+  ]
+}

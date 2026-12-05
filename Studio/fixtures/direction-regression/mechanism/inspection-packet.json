@@ -1,0 +1,1064 @@
+{
+  "preview": true,
+  "timingReview": "provisional ASR",
+  "wordTimingsPath": "voice/speech-audit.json",
+  "timing": {
+    "total": 1709,
+    "fps": 30,
+    "events": {
+      "opening": 0,
+      "reach": 102,
+      "inlet": 161,
+      "compress": 369,
+      "outlet": 579,
+      "refill": 753,
+      "failure": 936,
+      "cycle": 1063,
+      "pressure": 1213,
+      "illustration": 1331,
+      "qualify": 1428,
+      "payoff": 1623
+    },
+    "actions": [
+      {
+        "actor": "operator",
+        "target": "pump-handle",
+        "purpose": "Compress trapped air while already holding the handle",
+        "initialState": "holding",
+        "start": "opening",
+        "contact": "opening",
+        "effect": "compress",
+        "end": "outlet"
+      }
+    ]
+  },
+  "audio": {
+    "targetLUFS": -16,
+    "cues": [
+      {
+        "id": "inlet-cue",
+        "event": "inlet",
+        "priority": 2,
+        "purpose": "Clarify opening inlet in the schematic",
+        "duration": 0.16,
+        "realism": "synthetic",
+        "recipe": {
+          "kind": "ding",
+          "frequency": 440,
+          "brightness": 0.08,
+          "decay": 18
+        },
+        "peakDBFS": -28
+      },
+      {
+        "id": "outlet-cue",
+        "event": "outlet",
+        "priority": 2,
+        "purpose": "Clarify the alternating outlet",
+        "duration": 0.16,
+        "realism": "synthetic",
+        "recipe": {
+          "kind": "ding",
+          "frequency": 660,
+          "brightness": 0.08,
+          "decay": 18
+        },
+        "peakDBFS": -28
+      },
+      {
+        "id": "incidental-foley",
+        "priority": 0,
+        "purpose": "Omit unrelated bridge and clothing sounds"
+      }
+    ],
+    "music": [
+      {
+        "startFrame": 0,
+        "endFrame": 1709,
+        "gainDB": 0,
+        "identity": "Warm plucked curiosity theme",
+        "purpose": "Build through the mechanism and resolve",
+        "recipe": {
+          "kind": "score",
+          "mode": "major",
+          "tempo": 100,
+          "tonicMidi": 48,
+          "peakDBFS": -28,
+          "seed": 41,
+          "intensity": [
+            {
+              "event": "opening",
+              "value": 0.25
+            },
+            {
+              "event": "compress",
+              "value": 0.65
+            },
+            {
+              "event": "payoff",
+              "value": 0.2
+            }
+          ]
+        }
+      }
+    ],
+    "fps": 30
+  },
+  "plan": {
+    "topic": "The pump moves both ways; the air does not",
+    "fps": 30,
+    "total": 1709,
+    "beats": [
+      {
+        "frame": 0,
+        "purpose": "Show opposite motion and net progress",
+        "narration": "This handle moves up and down, but the air keeps going one way.",
+        "camera": {
+          "mode": "moderate",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              1.1,
+              7.05,
+              -19.2
+            ],
+            "look": [
+              0.2,
+              6.7,
+              -22
+            ],
+            "fov": 36,
+            "roll": -0.025
+          },
+          "worldStart": {
+            "pos": [
+              1.8,
+              7.8,
+              -16.7
+            ],
+            "look": [
+              0,
+              7.05,
+              -22
+            ],
+            "fov": 38,
+            "roll": 0
+          },
+          "openingArrivalFrames": 27,
+          "inspectionTarget": "Show opposite motion and net progress",
+          "departure": {
+            "frame": 80,
+            "pose": {
+              "pos": [
+                1.25,
+                7.13,
+                -19.2
+              ],
+              "look": [
+                0.2,
+                6.66,
+                -22
+              ],
+              "fov": 36,
+              "roll": -0.025
+            }
+          }
+        },
+        "boxes": [],
+        "sound": "Selective mechanical emphasis",
+        "music": "One coherent curiosity theme",
+        "start": 0,
+        "end": 102
+      },
+      {
+        "phrase": "Watch the two little doors",
+        "purpose": "Reveal inlet and outlet",
+        "narration": "Watch the two little doors inside our pump.",
+        "camera": {
+          "mode": "moderate",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              1.1,
+              7.05,
+              -19.2
+            ],
+            "look": [
+              0.2,
+              6.7,
+              -22
+            ],
+            "fov": 36,
+            "roll": -0.025
+          },
+          "inspectionTarget": "Reveal inlet and outlet",
+          "departure": {
+            "frame": 139,
+            "pose": {
+              "pos": [
+                0.9500000000000001,
+                7.13,
+                -19.2
+              ],
+              "look": [
+                0.2,
+                6.66,
+                -22
+              ],
+              "fov": 36,
+              "roll": -0.025
+            }
+          }
+        },
+        "boxes": [],
+        "sound": "Selective mechanical emphasis",
+        "music": "One coherent curiosity theme",
+        "start": 102,
+        "end": 161
+      },
+      {
+        "phrase": "Pull the piston upward",
+        "purpose": "Expand the chamber and admit air",
+        "narration": "Pull the piston upward and the chamber gets bigger.",
+        "camera": {
+          "mode": "controlled",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              0.8,
+              6.9,
+              -19.3
+            ],
+            "look": [
+              0,
+              6.4,
+              -22
+            ],
+            "fov": 36,
+            "roll": -0.025
+          },
+          "inspectionTarget": "Expand the chamber and admit air",
+          "departure": {
+            "frame": 347,
+            "pose": {
+              "pos": [
+                0.9500000000000001,
+                6.98,
+                -19.3
+              ],
+              "look": [
+                0,
+                6.36,
+                -22
+              ],
+              "fov": 36,
+              "roll": -0.025
+            }
+          }
+        },
+        "boxes": [],
+        "sound": "Selective mechanical emphasis",
+        "music": "One coherent curiosity theme",
+        "start": 161,
+        "end": 369
+      },
+      {
+        "phrase": "Now push the handle down",
+        "purpose": "Compress air and shut inlet",
+        "narration": "Now push the handle down.",
+        "camera": {
+          "mode": "moderate",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              1.1,
+              7.05,
+              -19.2
+            ],
+            "look": [
+              0.2,
+              6.7,
+              -22
+            ],
+            "fov": 36,
+            "roll": -0.025
+          },
+          "inspectionTarget": "Compress air and shut inlet",
+          "departure": {
+            "frame": 557,
+            "pose": {
+              "pos": [
+                0.9500000000000001,
+                7.13,
+                -19.2
+              ],
+              "look": [
+                0.2,
+                6.66,
+                -22
+              ],
+              "fov": 36,
+              "roll": -0.025
+            }
+          }
+        },
+        "boxes": [],
+        "sound": "Selective mechanical emphasis",
+        "music": "One coherent curiosity theme",
+        "start": 369,
+        "end": 579
+      },
+      {
+        "phrase": "When the chamber pressure",
+        "purpose": "Open outlet into container",
+        "narration": "When the chamber pressure is high enough, the outlet opens and air moves into the container.",
+        "camera": {
+          "mode": "moderate",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              1.45,
+              7.05,
+              -19.1
+            ],
+            "look": [
+              0.3,
+              6.45,
+              -22
+            ],
+            "fov": 36,
+            "roll": 0.025
+          },
+          "inspectionTarget": "Open outlet into container",
+          "departure": {
+            "frame": 731,
+            "pose": {
+              "pos": [
+                1.5999999999999999,
+                7.13,
+                -19.1
+              ],
+              "look": [
+                0.3,
+                6.41,
+                -22
+              ],
+              "fov": 36,
+              "roll": 0.025
+            }
+          }
+        },
+        "boxes": [],
+        "sound": "Selective mechanical emphasis",
+        "music": "One coherent curiosity theme",
+        "start": 579,
+        "end": 753
+      },
+      {
+        "phrase": "Pull the handle up again",
+        "purpose": "Close outlet before refilling",
+        "narration": "Pull the handle up again and the outlet closes.",
+        "camera": {
+          "mode": "moderate",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              0.8,
+              6.9,
+              -19.3
+            ],
+            "look": [
+              0,
+              6.4,
+              -22
+            ],
+            "fov": 36,
+            "roll": -0.025
+          },
+          "inspectionTarget": "Close outlet before refilling",
+          "departure": {
+            "frame": 914,
+            "pose": {
+              "pos": [
+                0.65,
+                6.98,
+                -19.3
+              ],
+              "look": [
+                0,
+                6.36,
+                -22
+              ],
+              "fov": 36,
+              "roll": -0.025
+            }
+          }
+        },
+        "boxes": [],
+        "sound": "Selective mechanical emphasis",
+        "music": "One coherent curiosity theme",
+        "start": 753,
+        "end": 936
+      },
+      {
+        "phrase": "Without that one way action",
+        "purpose": "Compare a missing-valve failure",
+        "narration": "Without that one way action, pulling the handle could undo the work of pushing it.",
+        "camera": {
+          "mode": "moderate",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              1.45,
+              7.05,
+              -19.1
+            ],
+            "look": [
+              0.3,
+              6.45,
+              -22
+            ],
+            "fov": 36,
+            "roll": 0.025
+          },
+          "inspectionTarget": "Compare a missing-valve failure",
+          "departure": {
+            "frame": 1041,
+            "pose": {
+              "pos": [
+                1.5999999999999999,
+                7.13,
+                -19.1
+              ],
+              "look": [
+                0.3,
+                6.41,
+                -22
+              ],
+              "fov": 36,
+              "roll": 0.025
+            }
+          }
+        },
+        "boxes": [],
+        "sound": "Selective mechanical emphasis",
+        "music": "One coherent curiosity theme",
+        "start": 936,
+        "end": 1063
+      },
+      {
+        "phrase": "same cycle",
+        "purpose": "Show a complete cycle side by side",
+        "narration": "Here is the same cycle from the side.",
+        "camera": {
+          "mode": "moderate",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              1.1,
+              7.05,
+              -19.2
+            ],
+            "look": [
+              0.2,
+              6.7,
+              -22
+            ],
+            "fov": 36,
+            "roll": -0.025
+          },
+          "inspectionTarget": "Show a complete cycle side by side",
+          "departure": {
+            "frame": 1191,
+            "pose": {
+              "pos": [
+                0.9500000000000001,
+                7.13,
+                -19.2
+              ],
+              "look": [
+                0.2,
+                6.66,
+                -22
+              ],
+              "fov": 36,
+              "roll": -0.025
+            }
+          }
+        },
+        "boxes": [],
+        "sound": "Selective mechanical emphasis",
+        "music": "One coherent curiosity theme",
+        "start": 1063,
+        "end": 1213
+      },
+      {
+        "phrase": "The doors respond",
+        "purpose": "Explain pressure-controlled doors",
+        "narration": "The doors respond to the pressure difference.",
+        "camera": {
+          "mode": "controlled",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              1.45,
+              7.05,
+              -19.1
+            ],
+            "look": [
+              0.3,
+              6.45,
+              -22
+            ],
+            "fov": 36,
+            "roll": 0.025
+          },
+          "inspectionTarget": "Explain pressure-controlled doors",
+          "departure": {
+            "frame": 1309,
+            "pose": {
+              "pos": [
+                1.5999999999999999,
+                7.13,
+                -19.1
+              ],
+              "look": [
+                0.3,
+                6.41,
+                -22
+              ],
+              "fov": 36,
+              "roll": 0.025
+            }
+          }
+        },
+        "boxes": [],
+        "sound": "Selective mechanical emphasis",
+        "music": "One coherent curiosity theme",
+        "start": 1213,
+        "end": 1331
+      },
+      {
+        "phrase": "We have slowed",
+        "purpose": "Identify the illustration choices",
+        "narration": "We have slowed the motion and enlarged the valves to make their jobs visible.",
+        "camera": {
+          "mode": "moderate",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              1.8,
+              7.8,
+              -16.7
+            ],
+            "look": [
+              0,
+              7.05,
+              -22
+            ],
+            "fov": 38,
+            "roll": 0
+          },
+          "inspectionTarget": "Identify the illustration choices",
+          "departure": {
+            "frame": 1406,
+            "pose": {
+              "pos": [
+                1.6500000000000001,
+                7.88,
+                -16.7
+              ],
+              "look": [
+                0,
+                7.01,
+                -22
+              ],
+              "fov": 38,
+              "roll": 0
+            }
+          }
+        },
+        "boxes": [],
+        "sound": "Selective mechanical emphasis",
+        "music": "One coherent curiosity theme",
+        "start": 1331,
+        "end": 1428
+      },
+      {
+        "phrase": "Real pumps",
+        "purpose": "Qualify the schematic",
+        "narration": "Real pumps can arrange their seals and valves differently.",
+        "camera": {
+          "mode": "moderate",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              1.1,
+              7.05,
+              -19.2
+            ],
+            "look": [
+              0.2,
+              6.7,
+              -22
+            ],
+            "fov": 36,
+            "roll": -0.025
+          },
+          "inspectionTarget": "Qualify the schematic",
+          "departure": {
+            "frame": 1601,
+            "pose": {
+              "pos": [
+                1.25,
+                7.13,
+                -19.2
+              ],
+              "look": [
+                0.2,
+                6.66,
+                -22
+              ],
+              "fov": 36,
+              "roll": -0.025
+            }
+          }
+        },
+        "boxes": [],
+        "sound": "Selective mechanical emphasis",
+        "music": "One coherent curiosity theme",
+        "start": 1428,
+        "end": 1623
+      },
+      {
+        "phrase": "One hand moves",
+        "purpose": "Resolve handle reversal versus air progress",
+        "narration": "One hand moves back and forth. The air makes progress.",
+        "camera": {
+          "mode": "moderate",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              1.8,
+              7.8,
+              -16.7
+            ],
+            "look": [
+              0,
+              7.05,
+              -22
+            ],
+            "fov": 38,
+            "roll": 0
+          },
+          "inspectionTarget": "Resolve handle reversal versus air progress",
+          "departure": {
+            "frame": 1708,
+            "pose": {
+              "pos": [
+                1.6500000000000001,
+                7.88,
+                -16.7
+              ],
+              "look": [
+                0,
+                7.01,
+                -22
+              ],
+              "fov": 38,
+              "roll": 0
+            }
+          }
+        },
+        "boxes": [],
+        "sound": "Selective mechanical emphasis",
+        "music": "One coherent curiosity theme",
+        "start": 1623,
+        "end": 1709
+      }
+    ],
+    "cameraMode": "inspection-v1"
+  },
+  "captions": [
+    {
+      "s": 0.0,
+      "e": 1.4300000000000002,
+      "text": "This handle moves up and down,"
+    },
+    {
+      "s": 1.56,
+      "e": 3.19,
+      "text": "but the air keeps going one way."
+    },
+    {
+      "s": 3.4,
+      "e": 4.72,
+      "text": "Watch the two little doors inside"
+    },
+    {
+      "s": 4.72,
+      "e": 6.3100000000000005,
+      "text": "our pump. Pull the piston upward,"
+    },
+    {
+      "s": 6.5,
+      "e": 7.65,
+      "text": "and the chamber gets bigger."
+    },
+    {
+      "s": 7.8,
+      "e": 9.09,
+      "text": "The pressure inside falls,"
+    },
+    {
+      "s": 9.32,
+      "e": 10.8,
+      "text": "the inlet opens, and outside"
+    },
+    {
+      "s": 10.8,
+      "e": 12.72,
+      "text": "air enters the space. Now push"
+    },
+    {
+      "s": 12.72,
+      "e": 14.02,
+      "text": "the handle down. The piston"
+    },
+    {
+      "s": 14.02,
+      "e": 15.54,
+      "text": "squeezes that air into a smaller"
+    },
+    {
+      "s": 15.54,
+      "e": 16.97,
+      "text": "volume, the inlet shuts,"
+    },
+    {
+      "s": 17.04,
+      "e": 18.14,
+      "text": "so the air cannot simply"
+    },
+    {
+      "s": 18.14,
+      "e": 19.4,
+      "text": "escape the way it came in. When"
+    },
+    {
+      "s": 19.4,
+      "e": 20.4,
+      "text": "the chamber pressure is high"
+    },
+    {
+      "s": 20.4,
+      "e": 21.67,
+      "text": "enough, the outlet opens,"
+    },
+    {
+      "s": 21.78,
+      "e": 23.25,
+      "text": "and air moves into the container."
+    },
+    {
+      "s": 23.38,
+      "e": 24.56,
+      "text": "Then something easy to miss"
+    },
+    {
+      "s": 24.56,
+      "e": 26.04,
+      "text": "happens. Pull the handle up again,"
+    },
+    {
+      "s": 26.04,
+      "e": 27.01,
+      "text": "and the outlet closes."
+    },
+    {
+      "s": 27.24,
+      "e": 28.46,
+      "text": "The air already delivered"
+    },
+    {
+      "s": 28.46,
+      "e": 29.68,
+      "text": "stays on the other side While"
+    },
+    {
+      "s": 29.68,
+      "e": 30.82,
+      "text": "the chamber fills for another"
+    },
+    {
+      "s": 30.82,
+      "e": 32.16,
+      "text": "stroke without that one -way"
+    },
+    {
+      "s": 32.16,
+      "e": 33.64,
+      "text": "action pulling the handle could"
+    },
+    {
+      "s": 33.64,
+      "e": 35.3,
+      "text": "undo the work of pushing it Here's"
+    },
+    {
+      "s": 35.3,
+      "e": 36.84,
+      "text": "the same cycle from the side more"
+    },
+    {
+      "s": 36.84,
+      "e": 38.62,
+      "text": "space draws air in less space"
+    },
+    {
+      "s": 38.62,
+      "e": 40.06,
+      "text": "raises its pressure and pushes"
+    },
+    {
+      "s": 40.06,
+      "e": 41.2,
+      "text": "it out the doors respond"
+    },
+    {
+      "s": 41.2,
+      "e": 42.32,
+      "text": "to The pressure difference so"
+    },
+    {
+      "s": 42.32,
+      "e": 43.5,
+      "text": "they take turns without a tiny"
+    },
+    {
+      "s": 43.5,
+      "e": 44.7,
+      "text": "person opening them We have"
+    },
+    {
+      "s": 44.7,
+      "e": 46.0,
+      "text": "slowed the motion and enlarge"
+    },
+    {
+      "s": 46.0,
+      "e": 47.2,
+      "text": "the valves to make their jobs"
+    },
+    {
+      "s": 47.2,
+      "e": 48.64,
+      "text": "visible real pumps can arrange"
+    },
+    {
+      "s": 48.64,
+      "e": 49.88,
+      "text": "their seals and valves differently"
+    },
+    {
+      "s": 49.88,
+      "e": 51.24,
+      "text": "But in this simplified piston"
+    },
+    {
+      "s": 51.24,
+      "e": 52.36,
+      "text": "pump the handle supplies"
+    },
+    {
+      "s": 52.36,
+      "e": 53.68,
+      "text": "the work and the valves decide"
+    },
+    {
+      "s": 53.68,
+      "e": 55.12,
+      "text": "the route one hand moves back"
+    },
+    {
+      "s": 55.12,
+      "e": 56.69,
+      "text": "and forth The air makes progress"
+    }
+  ],
+  "captionY": 1680,
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 102
+    },
+    {
+      "id": 2,
+      "a": 102,
+      "b": 161
+    },
+    {
+      "id": 3,
+      "a": 161,
+      "b": 369
+    },
+    {
+      "id": 4,
+      "a": 369,
+      "b": 579
+    },
+    {
+      "id": 5,
+      "a": 579,
+      "b": 753
+    },
+    {
+      "id": 6,
+      "a": 753,
+      "b": 936
+    },
+    {
+      "id": 7,
+      "a": 936,
+      "b": 1063
+    },
+    {
+      "id": 8,
+      "a": 1063,
+      "b": 1213
+    },
+    {
+      "id": 9,
+      "a": 1213,
+      "b": 1331
+    },
+    {
+      "id": 10,
+      "a": 1331,
+      "b": 1428
+    },
+    {
+      "id": 11,
+      "a": 1428,
+      "b": 1623
+    },
+    {
+      "id": 12,
+      "a": 1623,
+      "b": 1709
+    }
+  ],
+  "voiceSha256": "b646afc6bae246993b5989e75373311f58fafa488c609fc265eaaf296c707406",
+  "wordsSha256": "2df1b5cbc3af09140fccee0c24b11e2098248a560f1f9c2ec08302acb096cd6c",
+  "directionSha256": "d1d7ba942fd0169a429009e4fb797ec4ba5a699f1142d7dda9ffd86ab9a79b6a",
+  "planned": []
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "picture": "projects\\canal-lock\\out\\picture.mp4",
+    "validForCurrentEpisode": false,
+    "reason": "Picture or timing changed since rendering"
+  },
+  {
+    "picture": "projects\\canal-lock\\out\\picture-retake.mp4",
+    "validForCurrentEpisode": false,
+    "reason": "Picture or timing changed since rendering"
+  },
+  {
+    "picture": "projects\\canal-lock\\out\\picture-cues.mp4",
+    "validForCurrentEpisode": true,
+    "oldReceiptFormat": true
+  },
+  {
+    "picture": "projects\\rain-window\\out\\rain-window-retake.mp4",
+    "validForCurrentEpisode": false,
+    "reason": "Picture or timing changed since rendering"
+  },
+  {
+    "picture": "projects\\rain-window\\out\\rain-window-final.mp4",
+    "validForCurrentEpisode": false,
+    "reason": "Picture or timing changed since rendering"
+  },
+  {
+    "picture": "projects\\rain-window\\out\\rain-window-delivery.mp4",
+    "validForCurrentEpisode": true,
+    "oldReceiptFormat": true
+  },
+  {
+    "picture": "projects\\paper-bridge-colors\\out\\picture.mp4",
+    "validForCurrentEpisode": false,
+    "reason": "Picture or timing changed since rendering"
+  }
+]

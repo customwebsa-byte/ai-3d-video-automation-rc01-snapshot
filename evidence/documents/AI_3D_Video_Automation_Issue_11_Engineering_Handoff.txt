@@ -1,0 +1,368 @@
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+1
+ISSUE 11 / 01 / DECISION RECORD
+Instruction Conflicts and Hierarchy
+AI 3D Video Automation | Issue 11 of 18 | Revision 01 | 28 November 2026
+Purpose: maintain one coherent set of active requirements. Eliminate conflicting definitions,
+obsolete routes, misleading scope and unnecessary overlap. Make normal production consume
+resolved guidance rather than reconstruct the history of the owner’s decisions.
+Mandatory: Search for and resolve additional instruction conflicts discovered during
+every authorized modification. After all authorized issue changes, perform a
+comprehensive full-Studio audit, correct all newly discovered in-scope conflicts and
+retest affected routes. Do not restrict the audit to the examples in this handoff.
+ID / class
+Engineering requirement
+D01 Mandatory
+One authoritative definition per requirement where practical. Retain
+useful compatible cross-references; remove competing or redundant
+definitions.
+D02 Mandatory
+Respect authority, scope, applicability and the four guidance classes
+established by Issue 01 Rev03. Apply precise partial supersession.
+D03 Mandatory
+Correct instruction, configuration, code and actual production behavior
+together when they disagree.
+D04 Mandatory
+Update affected guidance during reconstruction; use the Issue 01 initial
+and final full-Studio audits, including the corrective closure loop.
+D05 Default
+Preserve existing working hierarchy and interfaces. Use focused
+deterministic checks rather than a separate AI conflict-auditing
+subsystem.
+D06 Discretionary
+Select suitable episode-local creative methods within mandatory
+constraints. Shared changes require engineering authorization and
+owner approval.
+Owner instruction: “it should check everything after all the changes have been made or at least along the way if
+they find any MORE things that overlap then they should resolve those too?” Both stages are required by this
+handoff.
+Status: planning only. No live Studio files have been modified. No implementation acceptance is claimed.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+2
+ISSUE 11 / 02 / BASELINE AND SCOPE
+Existing hierarchy and investigation
+areas
+H1 (23 November release) retains the historical instruction hierarchy. The research file identifies
+itself as historical and directs agents to SKILL.md, production-decisions.md and active specialist
+guides (physical p.81). The older decision matrix uses the newest applicable owner requirement
+(p.110). These are foundations, not proof of present correctness.
+Issue 01 Rev03 D04–D05 (p.3), pp.7–8 and A01 (p.13) already require rule classes, structured
+owner decisions, authoritative definitions and no stale routes. D11 and A18 (pp.18–19, 24) require
+the final audit. Preserve them. Do not add a raw-user-instruction priority layer (p.7).
+Area
+Investigation responsibility
+11-A Authority hierarchy
+Resolve which approved specification governs.
+11-B Conflict detection
+Find contradictions and misleading overlap.
+11-C Conflict resolution
+Select or reconcile applicable requirements.
+11-D Default behavior
+Prevent preferences becoming compulsory.
+11-E Duplicate instructions
+Consolidate redundant authoritative definitions.
+11-F Exception handling
+Allow permitted alternatives and recovery.
+11-G Historical separation
+Keep evidence outside active instruction routes.
+11-H Implementation
+alignment
+Check instructions against actual executable behavior.
+11-I Instruction ownership
+Assign a single responsible module/definition.
+11-J Instruction scope
+Determine applicability to Studio, module or episode.
+11-K Revision propagation
+Update affected consumers after approved changes.
+11-L Verification
+Demonstrate closure and normal-route behavior.
+These areas describe the audit scope, not twelve confirmed live defects. Inspect the actual release before changing
+files.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+3
+ISSUE 11 / 03 / AUTHORITY
+Resolve requirements before routing
+Authority is a logical relationship, not a demand for additional folders or a permanent layer of raw
+conversation instructions. Translate approved owner decisions into the current active
+specifications. The future Master Reconstruction and Integration Specification coordinates
+handoffs, not normal episode context.
+Source / scope
+Required interpretation
+Owner-approved permanent
+decisions
+Govern the authorized engineering work. Convert them to stable
+specifications with scope and provenance. Only explicit authorization
+changes protected shared requirements.
+Active stable specifications
+Authoritative project identity, mandatory invariants, technical contracts
+and current defaults; do not allow examples or episode plans to override
+mandatory rules.
+Episode brief and state
+Honor explicit episode requirements within permitted scope. They may
+replace defaults or select conditional techniques, not implicitly authorize
+permanent changes.
+Specialist guidance /
+interfaces
+Apply to their stage and capability. Must agree with stable requirements.
+Code implements technical mechanics; it is not independent policy
+authority.
+Approved references and
+research
+Use as evidence and creative/technical examples. Do not elevate
+measured values or an upstream example into compulsory rules without
+approval.
+Historical archive
+Preserve traceable evidence, superseded rules and rejected examples.
+Not an active route or production authority.
+Four existing rule classes
+Class
+Interpretation
+Mandatory
+Required when applicable; e.g., no spoken caption generation.
+Default
+Preferred starting point; e.g., sharp environments or reference-average
+character geometry.
+Conditional
+Applies when its condition is met; e.g., focus tracking if selected.
+Discretionary
+Episode-specific technique chosen by the agent within constraints.
+Check Studio-wide, module-specific and episode-specific scope separately. A recent decision supersedes the older
+rule only in the affected scope. A temporary creative choice is not a permanent policy revision.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+4
+ISSUE 11 / 04 / KNOWN SUPERSESSION
+Reconcile earlier decisions precisely
+The following examples are already known from planning and archived evidence. They are starting
+points only. Verify live application and discover additional conflicts across all modules.
+Earlier rule or behavior
+Current requirement and preserved functionality
+Spoken captions (03, 05)
+Remove caption generation, rendering and exports; retain checked
+words, narration and synchronization anchors. World-space text remains
+subject to Issue 14.
+Fixed officer torso / nose /
+routine side profile (06)
+Reference-average geometry, seeded variation, no nose on approved
+human design; camera-biased face, brief profile permitted. Retain useful
+contour math.
+22-frame travel example (04)
+Flexible approximately 1–2 s preference; select meaningful camera
+motion according to story. Preserve continuity and collision control.
+Forced zero blur or constant
+blur (07)
+Zero blur is valid when intended. Selective defocus only when beneficial;
+correct forced overrides.
+Dense environment (08)
+Reference-matched detail, complete visible objects, necessary coverage.
+No gratuitous geometry or fixed density.
+Fixed lighting look (08, 12)
+Adjustable scene-specific lighting. Presets optional; detailed engineering
+under Issue 12.
+2D Studio narrator path (02,
+09)
+Independent 3D Studio; preserve narrator identity and quality. Migrate
+and verify before any deletion.
+Automatic asset promotion
+(09)
+Explicit owner approval. Propose candidates; do not promote
+automatically.
+Technical-explainer identity /
+formulaic opening (01 Rev03)
+Curiosity-driven storytelling, immediate immersion by default, accessible
+language. Separate technical-explainer project.
+Repeated independent
+reviewing agents (01, 16)
+One accountable reviewer; appropriate tests and initial/final audits, not
+redundant review layers.
+Issue 05 protects the separate 2D installation; Issue 09 requires independent resources without authorizing
+changes to or deletion of that installation. Preserve both requirements.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+5
+ISSUE 11 / 05 / EXECUTION
+Mandatory continuous conflict
+closure
+Do not stop at the listed examples. Review all active instructions and their
+consumers, including issues that have not yet been specified at the time of this
+handoff. Resolve newly discovered material overlaps during implementation and after
+integration.
+Stage
+Required action and evidence
+1. Initial audit
+Reuse Issue 01 baseline audit. Trace entry, stable specifications,
+specialist routes, executable defaults, configuration, fixtures and
+historical access. Inventory active contradictions, scope and actual
+consumers.
+2. Before each change
+Identify responsible requirement, its authority, scope, class,
+dependencies and affected definitions. Resolve conflicts before editing
+the affected component.
+3. During each change
+Update code, configuration, instructions, references and relevant tests
+together. If additional overlap is discovered, correct root cause within
+authorized scope. Record exact paths and disposition.
+4. Focused verification
+Check affected routes, preserved capabilities and actual relevant output.
+Reuse existing tests. Do not perform another full-Studio audit after every
+change.
+5. Final comprehensive audit
+After ALL authorized issue-specific modifications, audit the complete
+active hierarchy and cross-module contracts. Include remaining and
+newly introduced conflicts, stale references, duplicated authority,
+implementation mismatch and archive leakage.
+6. Correct and retest
+Resolve all newly discovered in-scope material issues. Repeat affected
+checks and inspect dependencies for new conflicts. Recheck broader
+coverage where the correction changes shared authority or routing.
+7. Closure
+No known unresolved material conflict in accepted scope. Report
+findings, fixes, retests and evidence. If authority is genuinely ambiguous,
+report blocker, request owner decision and continue unaffected work
+where feasible. Do not claim completion until resolved.
+One accountable reviewer coordinates these tasks with Issue 01 D11/A18 and Issue 10 capability mapping. A known
+material defect cannot pass simply because it was not in the initial issue list.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+6
+ISSUE 11 / 06 / CONFLICT RESOLUTION
+Practical decisions and normal
+production
+ Finding
+Required response
+Equivalent or complementary
+guidance
+Keep concise contextual cross-references. Consolidate only redundant
+competing definitions; do not remove useful stage information.
+Contradictory current
+definitions
+Trace authority and applicability; retain the applicable rule, replace stale
+definitions, update consumers and test.
+Scope mismatch
+Clarify scope without deleting valid requirements. Example: no human
+nose does not remove animal anatomy.
+Default enforced as invariant
+Correct rule class, configuration or implementation; verify a permitted
+alternative works.
+Code disagrees with
+requirement
+Correct executable root cause, not just add another warning. Verify
+rendered/audio result.
+Historical example governs
+new output
+Separate archive from active route; preserve source evidence and adapt
+reusable technique.
+Ambiguous mandatory conflict
+Do not guess owner intent or silently relax mandatory requirements.
+Report precise conflict and seek authorization if necessary.
+Unverified or outside scope
+Preserve working baseline, document unknown and next test. Do not
+make unauthorized shared changes.
+Normal episode production
+Use resolved active guidance. Apply episode-specific choices and conditional techniques without
+unnecessary approval requests. Recover within episode files when permitted; report problem,
+corrective action and outcome. Do not modify shared Studio code, configuration or instructions.
+Propose shared improvements only with evidence and obtain owner approval. Respect the
+separate explicit asset promotion approval requirement.
+Lightweight implementation
+Reuse existing manifests, direction validation, capability inventory and release receipts.
+Deterministic checks may detect missing paths, duplicate IDs, stale keys or incompatible
+parameters. Semantic review and rendered output remain necessary. Do not add a new
+permanent agent layer or large registry merely to check instructions.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+7
+ISSUE 11 / 07 / RESEARCH AND ACCEPTANCE
+Evidence, tests and release gates
+Apply Issue 01 Rev03 D19 research protocol: identify unknown, relevant source/release, method,
+test, conditional outcome, correction and evidence limitations. Use one accountable reviewer.
+Share tests and evidence with affected issues.
+Research / acceptance ID
+Required proof
+E01 / A01 Authority
+Inventory actual active instruction paths. Each material rule has a clear
+owner, source, class and scope.
+E02 / A02 Consistency
+Trace overlapping definitions, contradictory requirements and newly
+discovered conflicts. No known unresolved material conflict in accepted
+scope.
+E03 / A03 Classification
+Show default and discretionary alternatives work without bypassing
+mandatory requirements.
+E04 / A04 Scope
+Prove rule applicability in representative contrasting scenes and episode
+requests.
+E05 / A05 Supersession
+Trace replacements to all affected guidance, configs, code and tests.
+Verify unaffected capabilities remain intact.
+E06 / A06 Implementation
+Run targeted tests and inspect actual behavior; text or file presence
+alone does not pass.
+E07 / A07 History
+Verify historical sources are available for lookup, not active
+dependencies or automatic authorities.
+E08 / A08 Flexibility
+Fresh normal-route production demonstrates appropriate alternatives to
+defaults and relevant optional capabilities.
+E09 / A09 Protection
+Normal episode changes do not alter protected Studio; approval
+boundaries remain effective.
+E10 / A10 Final continuity
+Initial and final Issue 01 audits plus affected-guide checks completed.
+Record final newly found defects, corrections and retests; integrated
+fresh-production evidence.
+Compare guidance reads, correction attempts, execution time and token telemetry where available. Quality
+precedes efficiency. Do not claim savings from fewer files or shorter instructions alone.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+8
+ISSUE 11 / 08 / INTEGRATION AND SOURCES
+One coordinated reconstruction
+ Issue
+Responsibility
+01 Guidance
+Existing hierarchy, routing, progressive disclosure, rule classification and
+initial/final audits.
+09 Files
+Physical separation, archive and protected resources.
+10 GitHub
+Shared capability inventory, upstream dispositions and behavioral
+evidence.
+11 Conflicts
+Authority, scope, supersession and corrective closure.
+15 Architecture
+Shared contracts, execution routes and interfaces.
+16 QA
+Integrated acceptance and efficient tests.
+Master Reconstruction and Integration Specification
+After all 18 issues are established, prepare a coordinated specification identifying current PDF
+revisions, precise supersession, module dependencies, shared contracts, protected requirements,
+dependency-led implementation order and integrated acceptance. Do not repeat the full content
+of every issue. Producing agents use resolved active specifications, not the entire handoff
+collection.
+Source register
+H1: Shorts_Knowledge_Base_Production_Handoff.pdf, physical pp. 81 and 110 (historical hierarchy and decision
+matrix). Archived baseline release 3a60cf89903c; verify live release.
+I01: AI_3D_Video_Automation_Issue_01_Engineering_Handoff_Rev03.pdf, pp.3, 7–8, 12–13, 18–20, 23–24. D04–D05,
+D11, D19, A01, A18. I10: Issue 10 handoff pp.1, 8–10. I03 Rev03 and Issues 04–09 govern their respective module
+decisions; I05 p.1, I06 p.1, I07 p.1, I08 p.1, I09 p.1 provide specific supersession examples.
+Owner clarification: current Issue 11 discussion, 28 November 2026. The mandatory continuous and final conflict
+closure on p.5 applies beyond the examples in this document.
+Limitations and change control
+Reopened historical handoff, Issue 01 Rev03 and relevant module handoffs. No complete live
+instruction inventory, semantic conflict count, actual runtime tests or token measurements were
+performed. Proposed authority/scope handling and lightweight checks are engineering decisions,
+consistent with Issue 01. No immediate revision of Issue 01 is needed; D11/A18 already mandate
+final audit and conflict resolution. Preserve latest owner decisions and integrate during authorized
+reconstruction. No live edits or promotion.

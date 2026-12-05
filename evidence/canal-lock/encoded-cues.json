@@ -1,0 +1,69 @@
+{
+  "studyStatus": "engineering study with approved Qwen baseline. Fresh independent production and listening remain open.",
+  "artifact": "Studio\\exports\\canal-lock-study-cues.mp4",
+  "renderReceipt": {
+    "pictureSha256": "2c0eb81ba47cb80b8bfc799392f40e044e238cf422765e4190eba45701d9d152",
+    "packetSha256": "4fdf9825f14cc5c6479fe60d7eaccd2d321d2628c8520b1fb881bee15f970621",
+    "visualSourceSha256": "312a51250e7b1bf1abebff808f1cdd3bf221810cb5830ca5e8b4f92f6ad0eb8d"
+  },
+  "exportHash": "1cf0120312c29a7d13ee44a0685ea91bb1bcd4cad258582f82eed69628df870f",
+  "video": {
+    "codec": "h264",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": "30/1",
+    "decodedFrames": 290,
+    "identicalDecodedPictureFrames": 290
+  },
+  "audio": {
+    "codec": "aac",
+    "sampleRate": 48000,
+    "channelLayout": "stereo",
+    "packetDurationSeconds": 9.666,
+    "decodedSamplesPerChannel": 463968,
+    "truePeakDBTP": -3.6047667075285466,
+    "integratedLUFS": -16.0097847642431,
+    "decodedAudioVideoDifferenceSeconds": 0.01866633333333212,
+    "artisticReview": "pending listening"
+  },
+  "timing": {
+    "total": 290,
+    "fps": 30,
+    "events": {
+      "start": 0,
+      "fill": 64,
+      "level": 168,
+      "open": 204,
+      "finish": 278
+    },
+    "actions": []
+  },
+  "cutCount": 0,
+  "cameraBeatStarts": [
+    0,
+    64,
+    204,
+    243
+  ],
+  "sampleFrames": [
+    0,
+    64,
+    84,
+    103,
+    135,
+    160,
+    168,
+    182,
+    204,
+    216,
+    225,
+    240,
+    247,
+    253,
+    266,
+    278,
+    289
+  ]
+}

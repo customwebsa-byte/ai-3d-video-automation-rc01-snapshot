@@ -1,0 +1,15 @@
+{
+  "reviewedUTC": "2026-11-22T10:52:53.741553+00:00",
+  "reviewer": "User",
+  "method": "Listened to 13-second history sound audition in this chat",
+  "verbatimFeedback": "The sound is perfect",
+  "accepted": true,
+  "scope": [
+    "Metal fracture and deck-impact effects in the supplied narration context"
+  ],
+  "limits": [
+    "Does not independently approve every full-length score, physical phone playback or future sound variation"
+  ],
+  "auditionPath": "assets/verification/2026-11-22/history-focal-sounds-in-context.wav",
+  "auditionSha256": "855c4fee39d920b2c594fef42835d61efd3943ed1cf26dcf60e19dd79b3b2eb2"
+}

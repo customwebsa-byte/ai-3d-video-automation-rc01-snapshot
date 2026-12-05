@@ -1,0 +1,28 @@
+{
+  "preview": false,
+  "seconds": 6.466666666666667,
+  "masterGain": 1.2226774002316123,
+  "integratedLUFS": -16.00000000000005,
+  "truePeakDBTP": -3.761237258167996,
+  "cues": [
+    {
+      "id": "contact",
+      "frame": 108,
+      "priority": 2,
+      "purpose": "The station button clicks under the free hand.",
+      "effectPeakDBFS": -27.987871468204947,
+      "localVoiceRMS": 0.0832651469017098,
+      "listeningReview": "required"
+    }
+  ],
+  "attribution": [],
+  "artisticReview": "pending listening",
+  "monoPeakDBFS": -3.766764633199066,
+  "runId": "3f4ac5566af254175f473f0dfe818da0e8496f4ab837c43b2a36bd1f60cf0bd5",
+  "files": {
+    "voice.wav": "d512198749cc895f4a2c9418f9b65455fabfb8499e63ec6e816c170283c0b791",
+    "effects.wav": "059ed2e21f90c4fd45ffed15a75f885867081a36c3b235e47dfb29eed73a6f87",
+    "music.wav": "d7d90a8756621d4ff7887c4bb5a02a62f8167021ffec2fad6bb29892a8631029",
+    "mix.wav": "1a7688b27a65e51340d5b82df3e18cb2d654f1f473d0a3a108af31c9af124c7c"
+  }
+}

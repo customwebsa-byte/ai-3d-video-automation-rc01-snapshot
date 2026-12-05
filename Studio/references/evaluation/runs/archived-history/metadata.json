@@ -1,0 +1,93 @@
+{
+  "condition": "archived",
+  "case": "history",
+  "guideRoot": "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670",
+  "guideFilesActuallyRead": [
+    "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/AGENTS.md",
+    "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/SKILL.md",
+    "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/story-direction.md",
+    "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/character-actions.md",
+    "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/look-and-review.md",
+    "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/audio-direction.md"
+  ],
+  "factualBrief": "F:/ToolResources/AI-3D-Video-Automation/references/evaluation/history-prompt.md",
+  "input": {
+    "files": [
+      {
+        "path": "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/AGENTS.md",
+        "bytes": 705,
+        "whitespaceWords": 94
+      },
+      {
+        "path": "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/SKILL.md",
+        "bytes": 7708,
+        "whitespaceWords": 1035
+      },
+      {
+        "path": "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/story-direction.md",
+        "bytes": 17594,
+        "whitespaceWords": 2549
+      },
+      {
+        "path": "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/character-actions.md",
+        "bytes": 13367,
+        "whitespaceWords": 1970
+      },
+      {
+        "path": "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/look-and-review.md",
+        "bytes": 12618,
+        "whitespaceWords": 1785
+      },
+      {
+        "path": "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/audio-direction.md",
+        "bytes": 11774,
+        "whitespaceWords": 1622
+      },
+      {
+        "path": "F:/ToolResources/AI-3D-Video-Automation/references/evaluation/history-prompt.md",
+        "bytes": 1348,
+        "whitespaceWords": 170
+      }
+    ],
+    "bytes": 65114,
+    "whitespaceWords": 9225,
+    "countBasis": "Unique complete source file contents and factual brief; rereads counted once. Task/tool wrappers excluded."
+  },
+  "output": {
+    "files": [
+      {
+        "path": "F:/ToolResources/AI-3D-Video-Automation/references/evaluation/runs/archived-history/SCRIPT.md",
+        "bytes": 11862,
+        "whitespaceWords": 1737
+      },
+      {
+        "path": "F:/ToolResources/AI-3D-Video-Automation/references/evaluation/runs/archived-history/direction.json",
+        "bytes": 29046,
+        "whitespaceWords": 2853
+      }
+    ],
+    "bytes": 40908,
+    "whitespaceWords": 4590,
+    "countBasis": "SCRIPT.md and direction.json as written; metadata excluded to avoid self-referential counts."
+  },
+  "utcStart": "2026-11-22T20:20:01.2197124Z",
+  "utcEnd": "2026-11-22T20:24:44.031Z",
+  "timeCaptureNote": "Start is first captured UTC clock during guide-reading phase; initial guide reads preceded clock capture. Exact initial-read start unavailable. End is metadata creation time.",
+  "reasoningEffort": "medium",
+  "model": "inherited parent model, no override",
+  "actualTokenTelemetry": null,
+  "actualTokenTelemetryNote": "Unavailable. Whitespace-word counts are not token telemetry.",
+  "narrationWhitespaceWords": 172,
+  "externalBrowsing": false,
+  "synthesis": false,
+  "rendering": false,
+  "episodeChanges": false,
+  "publicRationale": "Lead with the incident, demonstrate timed energy input separately, then return to connection/construction uncertainty; the final tableau keeps timing and structure together.",
+  "implementationAmbiguities": [
+    "Source plan schema has not been compiler-validated; added directing fields may require mapping.",
+    "All estimated ranges, contact frames and camera arrivals require actual word alignment; no voice generated.",
+    "Fastening type, exact location and deck-loss geometry deliberately unspecified.",
+    "Costume and world dimensions are illustrative choices, not surveyed historical reconstruction.",
+    "No actual audio source, rendered contact, camera clearance or lighting has been validated."
+  ]
+}

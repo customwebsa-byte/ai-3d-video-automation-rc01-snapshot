@@ -1,0 +1,13 @@
+{
+  "revision": "fa295338803e",
+  "scope": "all",
+  "filesChecked": 950,
+  "missing": [],
+  "changed": [],
+  "recordedHashesMatch": true,
+  "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+  "recordedAcceptance": {
+    "state": "candidate pending evidence and owner review",
+    "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "outputFramesChecked": 1868,
+  "motivatedCameraCuts": [
+    252,
+    715,
+    886
+  ],
+  "sourceClockResetFrames": [
+    886
+  ],
+  "boltFailure": {
+    "outputFrame": 1123,
+    "sourceFrame": 1038.6
+  },
+  "deckDrop": {
+    "outputFrame": 1207,
+    "sourceFrame": 1090.5
+  },
+  "deckSettled": {
+    "outputFrame": 1225,
+    "sourceFrame": 1108.5
+  },
+  "maxCameraStepOutsideCuts": 4.24166712122615,
+  "limits": [
+    "Timing remains provisional ASR.",
+    "Finite camera paths and word-aligned physics do not prove absence of occlusion; rendered review remains required."
+  ]
+}

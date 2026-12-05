@@ -1,0 +1,35 @@
+{
+  "audio-2d27a32313ab2b26260d": {
+    "provider": "OpenGameArt",
+    "creator": "Peludo",
+    "sourceUrl": "https://opengameart.org/content/water-splash-and-sand-footsteps",
+    "license": "CC0-1.0",
+    "licenseVerifiedOn": "2026-11-21",
+    "commercialUse": true,
+    "attribution": "Water splash by Peludo, https://opengameart.org/content/water-splash-and-sand-footsteps (CC0).",
+    "redistributionRestrictions": "CC0 dedication; no endorsement implied",
+    "usageConditions": "Use as water-entry recording after acoustic review",
+    "category": "water",
+    "tags": [
+      "splash",
+      "water",
+      "bucket",
+      "entry",
+      "recorded"
+    ],
+    "description": "Single water splash recorded with a webcam and bucket; candidate for small water entry",
+    "perspective": "near",
+    "id": "audio-2d27a32313ab2b26260d",
+    "status": "candidate",
+    "path": "assets/audio/candidates/audio-2d27a32313ab2b26260d.wav",
+    "sha256": "2d27a32313ab2b26260da301cf83bf12533768a024967143cd8cc4b4ef004654",
+    "originalSha256": "e45d466f7e63e5d566f8a822a7a1a3f7d5131319d17ca0436dcc615b251e9277",
+    "originalFilename": "splash1_0.wav",
+    "downloadedOn": "2026-11-21",
+    "sampleRate": 48000,
+    "duration": 2.5548125,
+    "channels": 1,
+    "peak": 0.6867251629733729,
+    "qualityStatus": "pending listening"
+  }
+}

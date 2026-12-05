@@ -1,0 +1,22 @@
+{
+  "narrator": "SampleAudio Narrator",
+  "profileSha256": "a0e22ea483842e4c31088180b0f3b69cd14cf6f5f0bf7eeca0ef36563afa53f5",
+  "fastShortProfile": "sampleaudio-fast-short",
+  "approvedExampleVerified": false,
+  "referenceAndDecoderVerified": true,
+  "modelFilesMissing": [],
+  "whisperFilesMissing": [],
+  "optionalModelFilesMissing": {
+    "customVoice": [],
+    "voiceDesign": []
+  },
+  "qwenRuntime": {
+    "qwen-tts": "0.1.1",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.3",
+    "soundfile": "0.14.0"
+  },
+  "auditRuntime": {
+    "faster-whisper": "1.2.1"
+  }
+}

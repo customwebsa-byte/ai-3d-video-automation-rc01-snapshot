@@ -1,0 +1,1383 @@
+{
+  "sourceSha256": "341fb9cdf4bff9eff632e00faf65e78c24339d5519b2d09c098e2dfc6c7e9730",
+  "expected": "A line of marching soldiers crosses a suspension bridge, and their ordinary footsteps become a serious problem. This happened at Broughton, near Manchester, in eighteen thirty one. The bridge carried its deck beneath iron chains. Watch how a load on the deck reaches those chains and their connections. The soldiers were crossing together, so many footfalls arrived in a repeated rhythm. A bridge can move under a changing load. If repeated pushes arrive at a favorable point in its motion, they can increase that movement. A playground swing gives us a simple demonstration. One push adds a little energy. Another well timed push adds more. That comparison helps explain the loading, but it does not tell the whole story of this bridge. Its connections and construction also mattered. Contemporary accounts describe the failure of a fastening in the suspension system, followed by the fall of part of the deck. A small component sat on the route carrying a much larger load. When that connection failed, the load no longer had its intended path. The animation follows the chain into the failed connection, then pulls back to reveal the consequence for the deck. We are showing a simplified reconstruction, not a frame accurate recording of the accident. The important lesson is the combination of repeated loading and vulnerable structure. An impressive bridge still depends on the details that join its parts.",
+  "recognized": "A line of marching soldiers crosses a suspension bridge, and their ordinary footsteps become a serious problem. This happened at Broughton near Manchester in 1831. The bridge carried its deck beneath iron chains. Watch how a load on the deck reaches those chains and their connections. The soldiers were crossing together. So many footfalls arrived in a repeated rhythm. A bridge can move under a changing load. If repeated pushes arrive at a favorable point in its motion, they can increase that movement. A playground swing gives us a simple demonstration. One push adds a little energy. Another well -timed push adds more. That comparison helps explain the loading, but it does not tell the whole story of this bridge. Its connections and construction also mattered. Contemporary accounts described the failure of a fastening in the suspension system, followed by the fall of part of the deck. A small component sat on the route, carrying a much larger load. When that connection failed, the load no longer had its intended path. The animation follows the chain into the failed connection, then pulls back to reveal the consequence for the deck. We are showing a simplified reconstruction, not a frame -accurate recording of the accident. The important lesson is the combination of of repeated loading and vulnerable structure, an impressive bridge still depends on the details that join its parts.",
+  "normalizedWordsMatch": false,
+  "validTimes": true,
+  "words": [
+    {
+      "w": "A",
+      "s": 0.0,
+      "e": 0.16,
+      "probability": 0.5880960822105408
+    },
+    {
+      "w": "line",
+      "s": 0.16,
+      "e": 0.34,
+      "probability": 0.9957696199417114
+    },
+    {
+      "w": "of",
+      "s": 0.34,
+      "e": 0.48,
+      "probability": 0.9977059364318848
+    },
+    {
+      "w": "marching",
+      "s": 0.48,
+      "e": 0.82,
+      "probability": 0.9708004593849182
+    },
+    {
+      "w": "soldiers",
+      "s": 0.82,
+      "e": 1.24,
+      "probability": 0.9789215922355652
+    },
+    {
+      "w": "crosses",
+      "s": 1.24,
+      "e": 1.6,
+      "probability": 0.9797043800354004
+    },
+    {
+      "w": "a",
+      "s": 1.6,
+      "e": 1.88,
+      "probability": 0.9746153354644775
+    },
+    {
+      "w": "suspension",
+      "s": 1.88,
+      "e": 2.18,
+      "probability": 0.9729204773902893
+    },
+    {
+      "w": "bridge,",
+      "s": 2.18,
+      "e": 2.56,
+      "probability": 0.9983541965484619
+    },
+    {
+      "w": "and",
+      "s": 2.72,
+      "e": 2.8,
+      "probability": 0.9899495840072632
+    },
+    {
+      "w": "their",
+      "s": 2.8,
+      "e": 2.94,
+      "probability": 0.9875786900520325
+    },
+    {
+      "w": "ordinary",
+      "s": 2.94,
+      "e": 3.38,
+      "probability": 0.9958651065826416
+    },
+    {
+      "w": "footsteps",
+      "s": 3.38,
+      "e": 3.84,
+      "probability": 0.9708266258239746
+    },
+    {
+      "w": "become",
+      "s": 3.84,
+      "e": 4.14,
+      "probability": 0.9696687459945679
+    },
+    {
+      "w": "a",
+      "s": 4.14,
+      "e": 4.34,
+      "probability": 0.9963646531105042
+    },
+    {
+      "w": "serious",
+      "s": 4.34,
+      "e": 4.66,
+      "probability": 0.9850986003875732
+    },
+    {
+      "w": "problem.",
+      "s": 4.66,
+      "e": 5.16,
+      "probability": 0.9977518916130066
+    },
+    {
+      "w": "This",
+      "s": 5.32,
+      "e": 5.44,
+      "probability": 0.9918836355209351
+    },
+    {
+      "w": "happened",
+      "s": 5.44,
+      "e": 5.7,
+      "probability": 0.9980809688568115
+    },
+    {
+      "w": "at",
+      "s": 5.7,
+      "e": 5.96,
+      "probability": 0.9941919445991516
+    },
+    {
+      "w": "Broughton",
+      "s": 5.96,
+      "e": 6.3,
+      "probability": 0.8501596053441366
+    },
+    {
+      "w": "near",
+      "s": 6.3,
+      "e": 6.46,
+      "probability": 0.6970078349113464
+    },
+    {
+      "w": "Manchester",
+      "s": 6.46,
+      "e": 6.92,
+      "probability": 0.9978748559951782
+    },
+    {
+      "w": "in",
+      "s": 6.92,
+      "e": 7.28,
+      "probability": 0.9397032856941223
+    },
+    {
+      "w": "1831.",
+      "s": 7.28,
+      "e": 8.14,
+      "probability": 0.9977608025074005
+    },
+    {
+      "w": "The",
+      "s": 8.42,
+      "e": 8.46,
+      "probability": 0.976250946521759
+    },
+    {
+      "w": "bridge",
+      "s": 8.46,
+      "e": 8.68,
+      "probability": 0.9956111311912537
+    },
+    {
+      "w": "carried",
+      "s": 8.68,
+      "e": 8.96,
+      "probability": 0.9940515160560608
+    },
+    {
+      "w": "its",
+      "s": 8.96,
+      "e": 9.16,
+      "probability": 0.9689082503318787
+    },
+    {
+      "w": "deck",
+      "s": 9.16,
+      "e": 9.38,
+      "probability": 0.995006799697876
+    },
+    {
+      "w": "beneath",
+      "s": 9.38,
+      "e": 9.66,
+      "probability": 0.998282790184021
+    },
+    {
+      "w": "iron",
+      "s": 9.66,
+      "e": 10.04,
+      "probability": 0.977841854095459
+    },
+    {
+      "w": "chains.",
+      "s": 10.04,
+      "e": 10.44,
+      "probability": 0.9965251088142395
+    },
+    {
+      "w": "Watch",
+      "s": 10.7,
+      "e": 10.84,
+      "probability": 0.9951140880584717
+    },
+    {
+      "w": "how",
+      "s": 10.84,
+      "e": 11.02,
+      "probability": 0.996013879776001
+    },
+    {
+      "w": "a",
+      "s": 11.02,
+      "e": 11.18,
+      "probability": 0.9884271025657654
+    },
+    {
+      "w": "load",
+      "s": 11.18,
+      "e": 11.36,
+      "probability": 0.9981260895729065
+    },
+    {
+      "w": "on",
+      "s": 11.36,
+      "e": 11.52,
+      "probability": 0.9956619143486023
+    },
+    {
+      "w": "the",
+      "s": 11.52,
+      "e": 11.62,
+      "probability": 0.987758219242096
+    },
+    {
+      "w": "deck",
+      "s": 11.62,
+      "e": 11.8,
+      "probability": 0.9993625283241272
+    },
+    {
+      "w": "reaches",
+      "s": 11.8,
+      "e": 12.16,
+      "probability": 0.9935038685798645
+    },
+    {
+      "w": "those",
+      "s": 12.16,
+      "e": 12.4,
+      "probability": 0.9895697832107544
+    },
+    {
+      "w": "chains",
+      "s": 12.4,
+      "e": 12.78,
+      "probability": 0.9979385733604431
+    },
+    {
+      "w": "and",
+      "s": 12.78,
+      "e": 13.06,
+      "probability": 0.8448243141174316
+    },
+    {
+      "w": "their",
+      "s": 13.06,
+      "e": 13.22,
+      "probability": 0.9945589900016785
+    },
+    {
+      "w": "connections.",
+      "s": 13.22,
+      "e": 13.62,
+      "probability": 0.9952678084373474
+    },
+    {
+      "w": "The",
+      "s": 13.88,
+      "e": 13.98,
+      "probability": 0.9881856441497803
+    },
+    {
+      "w": "soldiers",
+      "s": 13.98,
+      "e": 14.26,
+      "probability": 0.9963048696517944
+    },
+    {
+      "w": "were",
+      "s": 14.26,
+      "e": 14.48,
+      "probability": 0.9917305111885071
+    },
+    {
+      "w": "crossing",
+      "s": 14.48,
+      "e": 14.84,
+      "probability": 0.9989194869995117
+    },
+    {
+      "w": "together.",
+      "s": 14.84,
+      "e": 15.18,
+      "probability": 0.9978005290031433
+    },
+    {
+      "w": "So",
+      "s": 15.58,
+      "e": 15.72,
+      "probability": 0.9829868078231812
+    },
+    {
+      "w": "many",
+      "s": 15.72,
+      "e": 15.9,
+      "probability": 0.9990429282188416
+    },
+    {
+      "w": "footfalls",
+      "s": 15.9,
+      "e": 16.32,
+      "probability": 0.9795623123645782
+    },
+    {
+      "w": "arrived",
+      "s": 16.32,
+      "e": 16.72,
+      "probability": 0.9796916842460632
+    },
+    {
+      "w": "in",
+      "s": 16.72,
+      "e": 16.92,
+      "probability": 0.9947683811187744
+    },
+    {
+      "w": "a",
+      "s": 16.92,
+      "e": 17.02,
+      "probability": 0.9881592988967896
+    },
+    {
+      "w": "repeated",
+      "s": 17.02,
+      "e": 17.34,
+      "probability": 0.9993219375610352
+    },
+    {
+      "w": "rhythm.",
+      "s": 17.34,
+      "e": 17.7,
+      "probability": 0.9992069602012634
+    },
+    {
+      "w": "A",
+      "s": 17.9,
+      "e": 18.0,
+      "probability": 0.9950827360153198
+    },
+    {
+      "w": "bridge",
+      "s": 18.0,
+      "e": 18.22,
+      "probability": 0.9990342855453491
+    },
+    {
+      "w": "can",
+      "s": 18.22,
+      "e": 18.42,
+      "probability": 0.9943483471870422
+    },
+    {
+      "w": "move",
+      "s": 18.42,
+      "e": 18.62,
+      "probability": 0.9988608360290527
+    },
+    {
+      "w": "under",
+      "s": 18.62,
+      "e": 18.82,
+      "probability": 0.9964396357536316
+    },
+    {
+      "w": "a",
+      "s": 18.82,
+      "e": 18.96,
+      "probability": 0.9967150688171387
+    },
+    {
+      "w": "changing",
+      "s": 18.96,
+      "e": 19.22,
+      "probability": 0.9970966577529907
+    },
+    {
+      "w": "load.",
+      "s": 19.22,
+      "e": 19.56,
+      "probability": 0.998225748538971
+    },
+    {
+      "w": "If",
+      "s": 19.72,
+      "e": 19.8,
+      "probability": 0.9953829646110535
+    },
+    {
+      "w": "repeated",
+      "s": 19.8,
+      "e": 20.12,
+      "probability": 0.9991744160652161
+    },
+    {
+      "w": "pushes",
+      "s": 20.12,
+      "e": 20.46,
+      "probability": 0.9975016713142395
+    },
+    {
+      "w": "arrive",
+      "s": 20.46,
+      "e": 20.82,
+      "probability": 0.9838882088661194
+    },
+    {
+      "w": "at",
+      "s": 20.82,
+      "e": 21.0,
+      "probability": 0.9951919317245483
+    },
+    {
+      "w": "a",
+      "s": 21.0,
+      "e": 21.14,
+      "probability": 0.994418740272522
+    },
+    {
+      "w": "favorable",
+      "s": 21.14,
+      "e": 21.4,
+      "probability": 0.9866982698440552
+    },
+    {
+      "w": "point",
+      "s": 21.4,
+      "e": 21.74,
+      "probability": 0.9983863830566406
+    },
+    {
+      "w": "in",
+      "s": 21.74,
+      "e": 21.88,
+      "probability": 0.9941230416297913
+    },
+    {
+      "w": "its",
+      "s": 21.88,
+      "e": 22.0,
+      "probability": 0.9866427183151245
+    },
+    {
+      "w": "motion,",
+      "s": 22.0,
+      "e": 22.32,
+      "probability": 0.9988804459571838
+    },
+    {
+      "w": "they",
+      "s": 22.44,
+      "e": 22.58,
+      "probability": 0.9913000464439392
+    },
+    {
+      "w": "can",
+      "s": 22.58,
+      "e": 22.72,
+      "probability": 0.9979087114334106
+    },
+    {
+      "w": "increase",
+      "s": 22.72,
+      "e": 23.12,
+      "probability": 0.998855471611023
+    },
+    {
+      "w": "that",
+      "s": 23.12,
+      "e": 23.34,
+      "probability": 0.993122398853302
+    },
+    {
+      "w": "movement.",
+      "s": 23.34,
+      "e": 23.66,
+      "probability": 0.9977265000343323
+    },
+    {
+      "w": "A",
+      "s": 23.84,
+      "e": 23.94,
+      "probability": 0.9941959381103516
+    },
+    {
+      "w": "playground",
+      "s": 23.94,
+      "e": 24.32,
+      "probability": 0.9914484024047852
+    },
+    {
+      "w": "swing",
+      "s": 24.32,
+      "e": 24.68,
+      "probability": 0.9976947903633118
+    },
+    {
+      "w": "gives",
+      "s": 24.68,
+      "e": 24.9,
+      "probability": 0.9954943656921387
+    },
+    {
+      "w": "us",
+      "s": 24.9,
+      "e": 25.12,
+      "probability": 0.9936153888702393
+    },
+    {
+      "w": "a",
+      "s": 25.12,
+      "e": 25.26,
+      "probability": 0.9974178075790405
+    },
+    {
+      "w": "simple",
+      "s": 25.26,
+      "e": 25.5,
+      "probability": 0.9978341460227966
+    },
+    {
+      "w": "demonstration.",
+      "s": 25.5,
+      "e": 25.98,
+      "probability": 0.9983047246932983
+    },
+    {
+      "w": "One",
+      "s": 26.28,
+      "e": 26.52,
+      "probability": 0.9914206266403198
+    },
+    {
+      "w": "push",
+      "s": 26.52,
+      "e": 26.76,
+      "probability": 0.9986604452133179
+    },
+    {
+      "w": "adds",
+      "s": 26.76,
+      "e": 27.0,
+      "probability": 0.9961426854133606
+    },
+    {
+      "w": "a",
+      "s": 27.0,
+      "e": 27.14,
+      "probability": 0.9955989122390747
+    },
+    {
+      "w": "little",
+      "s": 27.14,
+      "e": 27.26,
+      "probability": 0.9995167255401611
+    },
+    {
+      "w": "energy.",
+      "s": 27.26,
+      "e": 27.72,
+      "probability": 0.9993786811828613
+    },
+    {
+      "w": "Another",
+      "s": 27.94,
+      "e": 28.12,
+      "probability": 0.9909393787384033
+    },
+    {
+      "w": "well",
+      "s": 28.12,
+      "e": 28.4,
+      "probability": 0.983073890209198
+    },
+    {
+      "w": "-timed",
+      "s": 28.4,
+      "e": 28.74,
+      "probability": 0.944614827632904
+    },
+    {
+      "w": "push",
+      "s": 28.74,
+      "e": 28.94,
+      "probability": 0.9983987212181091
+    },
+    {
+      "w": "adds",
+      "s": 28.94,
+      "e": 29.22,
+      "probability": 0.9942411184310913
+    },
+    {
+      "w": "more.",
+      "s": 29.22,
+      "e": 29.56,
+      "probability": 0.9990370273590088
+    },
+    {
+      "w": "That",
+      "s": 29.56,
+      "e": 29.86,
+      "probability": 0.4963759779930115
+    },
+    {
+      "w": "comparison",
+      "s": 29.86,
+      "e": 30.22,
+      "probability": 0.9670725464820862
+    },
+    {
+      "w": "helps",
+      "s": 30.22,
+      "e": 30.54,
+      "probability": 0.9909647703170776
+    },
+    {
+      "w": "explain",
+      "s": 30.54,
+      "e": 30.96,
+      "probability": 0.9879478812217712
+    },
+    {
+      "w": "the",
+      "s": 30.96,
+      "e": 31.1,
+      "probability": 0.9950405955314636
+    },
+    {
+      "w": "loading,",
+      "s": 31.1,
+      "e": 31.42,
+      "probability": 0.9984807372093201
+    },
+    {
+      "w": "but",
+      "s": 31.58,
+      "e": 31.68,
+      "probability": 0.9824801683425903
+    },
+    {
+      "w": "it",
+      "s": 31.68,
+      "e": 31.78,
+      "probability": 0.9527240991592407
+    },
+    {
+      "w": "does",
+      "s": 31.78,
+      "e": 31.9,
+      "probability": 0.990773618221283
+    },
+    {
+      "w": "not",
+      "s": 31.9,
+      "e": 32.14,
+      "probability": 0.9888394474983215
+    },
+    {
+      "w": "tell",
+      "s": 32.14,
+      "e": 32.3,
+      "probability": 0.9969989061355591
+    },
+    {
+      "w": "the",
+      "s": 32.3,
+      "e": 32.44,
+      "probability": 0.9955071210861206
+    },
+    {
+      "w": "whole",
+      "s": 32.44,
+      "e": 32.6,
+      "probability": 0.9920618534088135
+    },
+    {
+      "w": "story",
+      "s": 32.6,
+      "e": 32.86,
+      "probability": 0.9979822635650635
+    },
+    {
+      "w": "of",
+      "s": 32.86,
+      "e": 33.04,
+      "probability": 0.9972702860832214
+    },
+    {
+      "w": "this",
+      "s": 33.04,
+      "e": 33.18,
+      "probability": 0.9851505160331726
+    },
+    {
+      "w": "bridge.",
+      "s": 33.18,
+      "e": 33.46,
+      "probability": 0.995585560798645
+    },
+    {
+      "w": "Its",
+      "s": 33.82,
+      "e": 33.82,
+      "probability": 0.6947898268699646
+    },
+    {
+      "w": "connections",
+      "s": 33.82,
+      "e": 34.22,
+      "probability": 0.9752291440963745
+    },
+    {
+      "w": "and",
+      "s": 34.22,
+      "e": 34.48,
+      "probability": 0.9379382133483887
+    },
+    {
+      "w": "construction",
+      "s": 34.48,
+      "e": 34.86,
+      "probability": 0.9948893785476685
+    },
+    {
+      "w": "also",
+      "s": 34.86,
+      "e": 35.32,
+      "probability": 0.990720272064209
+    },
+    {
+      "w": "mattered.",
+      "s": 35.32,
+      "e": 35.72,
+      "probability": 0.9905897378921509
+    },
+    {
+      "w": "Contemporary",
+      "s": 36.28,
+      "e": 36.28,
+      "probability": 0.9527403116226196
+    },
+    {
+      "w": "accounts",
+      "s": 36.28,
+      "e": 36.8,
+      "probability": 0.9962682127952576
+    },
+    {
+      "w": "described",
+      "s": 36.8,
+      "e": 37.22,
+      "probability": 0.35247620940208435
+    },
+    {
+      "w": "the",
+      "s": 37.22,
+      "e": 37.46,
+      "probability": 0.9892219305038452
+    },
+    {
+      "w": "failure",
+      "s": 37.46,
+      "e": 37.72,
+      "probability": 0.9972301125526428
+    },
+    {
+      "w": "of",
+      "s": 37.72,
+      "e": 37.9,
+      "probability": 0.9981651902198792
+    },
+    {
+      "w": "a",
+      "s": 37.9,
+      "e": 38.04,
+      "probability": 0.9795962572097778
+    },
+    {
+      "w": "fastening",
+      "s": 38.04,
+      "e": 38.44,
+      "probability": 0.9725210666656494
+    },
+    {
+      "w": "in",
+      "s": 38.44,
+      "e": 38.56,
+      "probability": 0.9871259331703186
+    },
+    {
+      "w": "the",
+      "s": 38.56,
+      "e": 38.64,
+      "probability": 0.9941474199295044
+    },
+    {
+      "w": "suspension",
+      "s": 38.64,
+      "e": 38.98,
+      "probability": 0.9720421433448792
+    },
+    {
+      "w": "system,",
+      "s": 38.98,
+      "e": 39.52,
+      "probability": 0.9960318207740784
+    },
+    {
+      "w": "followed",
+      "s": 39.62,
+      "e": 39.88,
+      "probability": 0.9910174608230591
+    },
+    {
+      "w": "by",
+      "s": 39.88,
+      "e": 40.1,
+      "probability": 0.997735857963562
+    },
+    {
+      "w": "the",
+      "s": 40.1,
+      "e": 40.24,
+      "probability": 0.9936203360557556
+    },
+    {
+      "w": "fall",
+      "s": 40.24,
+      "e": 40.44,
+      "probability": 0.9965987801551819
+    },
+    {
+      "w": "of",
+      "s": 40.44,
+      "e": 40.58,
+      "probability": 0.9927428960800171
+    },
+    {
+      "w": "part",
+      "s": 40.58,
+      "e": 40.72,
+      "probability": 0.9693341255187988
+    },
+    {
+      "w": "of",
+      "s": 40.72,
+      "e": 40.84,
+      "probability": 0.9974279999732971
+    },
+    {
+      "w": "the",
+      "s": 40.84,
+      "e": 40.94,
+      "probability": 0.9928122162818909
+    },
+    {
+      "w": "deck.",
+      "s": 40.94,
+      "e": 41.14,
+      "probability": 0.9964518547058105
+    },
+    {
+      "w": "A",
+      "s": 41.32,
+      "e": 41.4,
+      "probability": 0.9844675660133362
+    },
+    {
+      "w": "small",
+      "s": 41.4,
+      "e": 41.72,
+      "probability": 0.9982858300209045
+    },
+    {
+      "w": "component",
+      "s": 41.72,
+      "e": 42.14,
+      "probability": 0.9961131811141968
+    },
+    {
+      "w": "sat",
+      "s": 42.14,
+      "e": 42.4,
+      "probability": 0.993823766708374
+    },
+    {
+      "w": "on",
+      "s": 42.4,
+      "e": 42.56,
+      "probability": 0.9945662021636963
+    },
+    {
+      "w": "the",
+      "s": 42.56,
+      "e": 42.66,
+      "probability": 0.9939242005348206
+    },
+    {
+      "w": "route,",
+      "s": 42.66,
+      "e": 42.9,
+      "probability": 0.9870970249176025
+    },
+    {
+      "w": "carrying",
+      "s": 43.0,
+      "e": 43.22,
+      "probability": 0.99901282787323
+    },
+    {
+      "w": "a",
+      "s": 43.22,
+      "e": 43.42,
+      "probability": 0.9973425269126892
+    },
+    {
+      "w": "much",
+      "s": 43.42,
+      "e": 43.6,
+      "probability": 0.994157075881958
+    },
+    {
+      "w": "larger",
+      "s": 43.6,
+      "e": 43.98,
+      "probability": 0.997815728187561
+    },
+    {
+      "w": "load.",
+      "s": 43.98,
+      "e": 44.3,
+      "probability": 0.9990322589874268
+    },
+    {
+      "w": "When",
+      "s": 44.46,
+      "e": 44.56,
+      "probability": 0.9945182204246521
+    },
+    {
+      "w": "that",
+      "s": 44.56,
+      "e": 44.76,
+      "probability": 0.991849422454834
+    },
+    {
+      "w": "connection",
+      "s": 44.76,
+      "e": 45.04,
+      "probability": 0.9986181259155273
+    },
+    {
+      "w": "failed,",
+      "s": 45.04,
+      "e": 45.36,
+      "probability": 0.9986594915390015
+    },
+    {
+      "w": "the",
+      "s": 45.56,
+      "e": 45.68,
+      "probability": 0.9939862489700317
+    },
+    {
+      "w": "load",
+      "s": 45.68,
+      "e": 45.88,
+      "probability": 0.9975099563598633
+    },
+    {
+      "w": "no",
+      "s": 45.88,
+      "e": 46.06,
+      "probability": 0.9955902099609375
+    },
+    {
+      "w": "longer",
+      "s": 46.06,
+      "e": 46.32,
+      "probability": 0.9993626475334167
+    },
+    {
+      "w": "had",
+      "s": 46.32,
+      "e": 46.52,
+      "probability": 0.9935259819030762
+    },
+    {
+      "w": "its",
+      "s": 46.52,
+      "e": 46.66,
+      "probability": 0.9799582362174988
+    },
+    {
+      "w": "intended",
+      "s": 46.66,
+      "e": 46.96,
+      "probability": 0.9975517392158508
+    },
+    {
+      "w": "path.",
+      "s": 46.96,
+      "e": 47.32,
+      "probability": 0.9985849857330322
+    },
+    {
+      "w": "The",
+      "s": 47.48,
+      "e": 47.56,
+      "probability": 0.9937151074409485
+    },
+    {
+      "w": "animation",
+      "s": 47.56,
+      "e": 47.86,
+      "probability": 0.9985700845718384
+    },
+    {
+      "w": "follows",
+      "s": 47.86,
+      "e": 48.28,
+      "probability": 0.9928836822509766
+    },
+    {
+      "w": "the",
+      "s": 48.28,
+      "e": 48.54,
+      "probability": 0.9965783953666687
+    },
+    {
+      "w": "chain",
+      "s": 48.54,
+      "e": 48.76,
+      "probability": 0.9965308308601379
+    },
+    {
+      "w": "into",
+      "s": 48.76,
+      "e": 48.94,
+      "probability": 0.9916346073150635
+    },
+    {
+      "w": "the",
+      "s": 48.94,
+      "e": 49.08,
+      "probability": 0.9967457056045532
+    },
+    {
+      "w": "failed",
+      "s": 49.08,
+      "e": 49.3,
+      "probability": 0.9913371801376343
+    },
+    {
+      "w": "connection,",
+      "s": 49.3,
+      "e": 49.74,
+      "probability": 0.9978244304656982
+    },
+    {
+      "w": "then",
+      "s": 49.88,
+      "e": 50.1,
+      "probability": 0.9925565123558044
+    },
+    {
+      "w": "pulls",
+      "s": 50.1,
+      "e": 50.34,
+      "probability": 0.9894893765449524
+    },
+    {
+      "w": "back",
+      "s": 50.34,
+      "e": 50.58,
+      "probability": 0.9990056157112122
+    },
+    {
+      "w": "to",
+      "s": 50.58,
+      "e": 50.74,
+      "probability": 0.9961004257202148
+    },
+    {
+      "w": "reveal",
+      "s": 50.74,
+      "e": 50.92,
+      "probability": 0.997408926486969
+    },
+    {
+      "w": "the",
+      "s": 50.92,
+      "e": 51.1,
+      "probability": 0.9969573020935059
+    },
+    {
+      "w": "consequence",
+      "s": 51.1,
+      "e": 51.4,
+      "probability": 0.9907886385917664
+    },
+    {
+      "w": "for",
+      "s": 51.4,
+      "e": 51.72,
+      "probability": 0.9808608889579773
+    },
+    {
+      "w": "the",
+      "s": 51.72,
+      "e": 51.82,
+      "probability": 0.9987241625785828
+    },
+    {
+      "w": "deck.",
+      "s": 51.82,
+      "e": 52.04,
+      "probability": 0.9979826211929321
+    },
+    {
+      "w": "We",
+      "s": 52.18,
+      "e": 52.26,
+      "probability": 0.9623240828514099
+    },
+    {
+      "w": "are",
+      "s": 52.26,
+      "e": 52.36,
+      "probability": 0.9825341105461121
+    },
+    {
+      "w": "showing",
+      "s": 52.36,
+      "e": 52.6,
+      "probability": 0.9975048899650574
+    },
+    {
+      "w": "a",
+      "s": 52.6,
+      "e": 52.78,
+      "probability": 0.9947768449783325
+    },
+    {
+      "w": "simplified",
+      "s": 52.78,
+      "e": 53.16,
+      "probability": 0.9976397752761841
+    },
+    {
+      "w": "reconstruction,",
+      "s": 53.16,
+      "e": 53.7,
+      "probability": 0.9884717464447021
+    },
+    {
+      "w": "not",
+      "s": 53.96,
+      "e": 54.12,
+      "probability": 0.9968348145484924
+    },
+    {
+      "w": "a",
+      "s": 54.12,
+      "e": 54.24,
+      "probability": 0.9973872303962708
+    },
+    {
+      "w": "frame",
+      "s": 54.24,
+      "e": 54.46,
+      "probability": 0.9958481788635254
+    },
+    {
+      "w": "-accurate",
+      "s": 54.46,
+      "e": 54.84,
+      "probability": 0.8388693928718567
+    },
+    {
+      "w": "recording",
+      "s": 54.84,
+      "e": 55.2,
+      "probability": 0.9968876242637634
+    },
+    {
+      "w": "of",
+      "s": 55.2,
+      "e": 55.38,
+      "probability": 0.9982342720031738
+    },
+    {
+      "w": "the",
+      "s": 55.38,
+      "e": 55.46,
+      "probability": 0.9976862668991089
+    },
+    {
+      "w": "accident.",
+      "s": 55.46,
+      "e": 55.84,
+      "probability": 0.996894121170044
+    },
+    {
+      "w": "The",
+      "s": 55.98,
+      "e": 56.08,
+      "probability": 0.9837608933448792
+    },
+    {
+      "w": "important",
+      "s": 56.08,
+      "e": 56.38,
+      "probability": 0.9959766268730164
+    },
+    {
+      "w": "lesson",
+      "s": 56.38,
+      "e": 56.66,
+      "probability": 0.9974498152732849
+    },
+    {
+      "w": "is",
+      "s": 56.66,
+      "e": 56.82,
+      "probability": 0.9980986714363098
+    },
+    {
+      "w": "the",
+      "s": 56.82,
+      "e": 56.94,
+      "probability": 0.9956911206245422
+    },
+    {
+      "w": "combination",
+      "s": 56.94,
+      "e": 57.2,
+      "probability": 0.9965490102767944
+    },
+    {
+      "w": "of",
+      "s": 57.2,
+      "e": 57.42,
+      "probability": 0.9983648657798767
+    },
+    {
+      "w": "of",
+      "s": 57.42,
+      "e": 57.52,
+      "probability": 0.5704552531242371
+    },
+    {
+      "w": "repeated",
+      "s": 57.52,
+      "e": 57.8,
+      "probability": 0.9954108595848083
+    },
+    {
+      "w": "loading",
+      "s": 57.8,
+      "e": 58.2,
+      "probability": 0.9990754127502441
+    },
+    {
+      "w": "and",
+      "s": 58.2,
+      "e": 58.34,
+      "probability": 0.9593425393104553
+    },
+    {
+      "w": "vulnerable",
+      "s": 58.34,
+      "e": 58.66,
+      "probability": 0.9931133389472961
+    },
+    {
+      "w": "structure,",
+      "s": 58.66,
+      "e": 59.1,
+      "probability": 0.9961863160133362
+    },
+    {
+      "w": "an",
+      "s": 59.26,
+      "e": 59.34,
+      "probability": 0.9345824122428894
+    },
+    {
+      "w": "impressive",
+      "s": 59.34,
+      "e": 59.74,
+      "probability": 0.9974563717842102
+    },
+    {
+      "w": "bridge",
+      "s": 59.74,
+      "e": 60.08,
+      "probability": 0.9965916872024536
+    },
+    {
+      "w": "still",
+      "s": 60.08,
+      "e": 60.32,
+      "probability": 0.9984263181686401
+    },
+    {
+      "w": "depends",
+      "s": 60.32,
+      "e": 60.58,
+      "probability": 0.9973176121711731
+    },
+    {
+      "w": "on",
+      "s": 60.58,
+      "e": 60.74,
+      "probability": 0.9936656355857849
+    },
+    {
+      "w": "the",
+      "s": 60.74,
+      "e": 60.84,
+      "probability": 0.9710002541542053
+    },
+    {
+      "w": "details",
+      "s": 60.84,
+      "e": 61.18,
+      "probability": 0.9957712292671204
+    },
+    {
+      "w": "that",
+      "s": 61.18,
+      "e": 61.38,
+      "probability": 0.9971036314964294
+    },
+    {
+      "w": "join",
+      "s": 61.38,
+      "e": 61.56,
+      "probability": 0.985625684261322
+    },
+    {
+      "w": "its",
+      "s": 61.56,
+      "e": 61.72,
+      "probability": 0.9877802133560181
+    },
+    {
+      "w": "parts.",
+      "s": 61.72,
+      "e": 61.96,
+      "probability": 0.9907121062278748
+    }
+  ]
+}

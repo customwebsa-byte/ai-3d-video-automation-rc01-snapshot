@@ -1,0 +1,124 @@
+{
+  "revision": "63677ed04fd0",
+  "stage": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\guidance-recovery-970a27a9d9",
+  "donorIsExisting3DRecovery": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6",
+  "physicalToolCopies": true,
+  "copiedToolFiles": {
+    "files": 19527,
+    "bytes": 826428281
+  },
+  "rendererSetupUsedPinnedNodeArchive": true,
+  "npmRendererResolution": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\guidance-recovery-970a27a9d9\\candidate\\assets\\remotion-starter\\node_modules\\@remotion\\cli\\package.json",
+  "localPythonPackages": {
+    "exe": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\guidance-recovery-970a27a9d9\\candidate\\Dependencies\\QwenTTS\\python.exe",
+    "numpy": [
+      "2.5.5",
+      "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\guidance-recovery-970a27a9d9\\candidate\\Dependencies\\QwenTTS\\Lib\\site-packages\\numpy\\__init__.py"
+    ],
+    "scipy": [
+      "1.18.1",
+      "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\guidance-recovery-970a27a9d9\\candidate\\Dependencies\\QwenTTS\\Lib\\site-packages\\scipy\\__init__.py"
+    ]
+  },
+  "verifiedRuntimeBinaries": {
+    "Dependencies/Node/node.exe": "f5109dc868ec38703ad8f305e0aceece717cb60d4889873f434017af4e96cccb",
+    "Dependencies/Node/npm.cmd": "21b46c69ad6e2f231f02a9e120f4ba6c8e75fef5a45637103002eab99f888ab8",
+    "assets/remotion-starter/node_modules/.remotion/chrome-headless-shell/win64/chrome-headless-shell-win64/chrome-headless-shell.exe": "40fcceffa39380a1188ead560d9dea125d1075284ad56448be0c1282e4f652a7",
+    "assets/remotion-starter/node_modules/@remotion/compositor-win32-x64-msvc/ffmpeg.exe": "5d1aa3706022b2f1814993c7108ca689a0a2e6fe9af91ec15dbf0bc05d6d39e4",
+    "assets/remotion-starter/node_modules/@remotion/compositor-win32-x64-msvc/ffprobe.exe": "66468651d02cec1beac8003fcb4aec42363390810ca4435165ef3cf1439c7261"
+  },
+  "retakePicturedPacketsIdentical": 15,
+  "newSoundPackets": true,
+  "pictureReceipt": {
+    "pictureSha256": "393d5ca23a7316aa9f4730e0e871ad782b141feb49245141ceb8f0ccc0bf5255",
+    "packetSha256": "9d6c47ac04b292c4cb020256a33dee191c4d026a621f7c50e94073a9c775d77f",
+    "visualSourceSha256": "d949a62bab060a3849744b889b5a658919f3b28f7486b882f84658d5eb342341",
+    "pictureInputsSha256": "9b814fd1270cfec3188e2bbe33a5f185226e2435201332b3c1b2ad6a5fa6eb5f"
+  },
+  "retainedExportsAfterEmptyQueue": {
+    "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\guidance-recovery-970a27a9d9\\candidate\\exports\\recovered-before.mp4": "5045c3f09e404a62bafa4a5c8965565b95cff27cf13d538df4ef82853b099485",
+    "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\guidance-recovery-970a27a9d9\\candidate\\exports\\recovered-before.export-qa.json": "9c47c737722aed32a861e4a4984a28d095130639ac30ad0ad41cab2b2a69782b",
+    "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\guidance-recovery-970a27a9d9\\candidate\\exports\\recovered-after.mp4": "c14b151cd987334dc6fe6a7465be9ce8735f3d2cbe97e15ec0da94bcc8b93c24",
+    "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\guidance-recovery-970a27a9d9\\candidate\\exports\\recovered-after.export-qa.json": "15b6e4a21d4dbd79d432ffb96223407a3ce27e5cb6678f2326c0edfe64ecfef4"
+  },
+  "finalManifestVerified": 951,
+  "protectedLiveAndCandidateHashesUnchanged": true,
+  "steps": [
+    {
+      "stage": "ordinary recovered renderer setup",
+      "seconds": 14.938
+    },
+    {
+      "stage": "recovered audio runtime locations",
+      "seconds": 2.438
+    },
+    {
+      "stage": "recovered browser entry and npm resolution",
+      "seconds": 0.344
+    },
+    {
+      "stage": "restored timing regression",
+      "seconds": 1.406
+    },
+    {
+      "stage": "restored renderer regression",
+      "seconds": 2.469
+    },
+    {
+      "stage": "ordinary recovered episode creation",
+      "seconds": 0.203
+    },
+    {
+      "stage": "ordinary restored timing lock",
+      "seconds": 0.157
+    },
+    {
+      "stage": "ordinary restored episode typecheck",
+      "seconds": 20.156
+    },
+    {
+      "stage": "ordinary recovered final picture",
+      "seconds": 62.437
+    },
+    {
+      "stage": "ordinary recovered export",
+      "seconds": 15.75
+    },
+    {
+      "stage": "relocked recovered sound-only change",
+      "seconds": 0.125
+    },
+    {
+      "stage": "ordinary recovered retake reusing picture",
+      "seconds": 4.438
+    },
+    {
+      "stage": "encoded packet verification",
+      "seconds": 0.047
+    },
+    {
+      "stage": "encoded packet verification",
+      "seconds": 0.031
+    },
+    {
+      "stage": "encoded packet verification",
+      "seconds": 0.047
+    },
+    {
+      "stage": "encoded packet verification",
+      "seconds": 0.047
+    },
+    {
+      "stage": "source identity after ordinary production and queue cleanup",
+      "seconds": 8.969
+    }
+  ],
+  "scope": "Isolated offline staging of already installed 3D tools and partial DSP-only Python closure. Ordinary create, lock, render, mix, retake, publish and cleanup. Synthetic tone and diagnostic geometry. No voice model staging, independent artistic acceptance, network isolation or hard 2D unavailability claimed.",
+  "disposableRecoveryWorkspaceCleared": true,
+  "requirementRegisterCheck": {
+    "updatedRows": 19,
+    "rows": 689,
+    "rowsWithLinks": 308,
+    "localReferencesResolved": 1155
+  }
+}

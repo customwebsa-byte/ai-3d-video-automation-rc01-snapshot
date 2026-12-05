@@ -1,0 +1,1144 @@
+{
+  "topic": "Earth/Sun diameter versus volume",
+  "fps": 30,
+  "cameraMode": "inspection-v1",
+  "status": "source plan; provisional, not voice-aligned or locked",
+  "format": {
+    "width": 1080,
+    "height": 1920
+  },
+  "estimatedDurationSeconds": 60,
+  "timingPolicy": {
+    "authority": "Future checked voice alignment and locked packet",
+    "estimatesOnly": true,
+    "mainTravelFrames": 22,
+    "finalDeparture": "end resolves total-1",
+    "ordering": "arrival < departure < next arrival; revise if alignment violates",
+    "noSynthesisPerformed": true
+  },
+  "evidence": [
+    {
+      "id": "S1",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+      "basis": "Supplied evidence notes only; not fetched",
+      "claims": [
+        "diameter ratio approximately 109",
+        "similar sphere doubling gives volume factor 8",
+        "109 cubed equals 1295029; approximately 1.3 million volume ratio"
+      ],
+      "limits": [
+        "not intact planet packing",
+        "no hollow-Sun model",
+        "illustrative spacing"
+      ]
+    }
+  ],
+  "geometry": {
+    "units": "illustrative model units",
+    "up": "+Y",
+    "floorY": 0,
+    "objects": [
+      {
+        "id": "E0",
+        "kind": "recognizable Earth marker sphere",
+        "center": [
+          -54,
+          3,
+          3
+        ],
+        "radius": 0.5,
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "invariant": "same object, geometry and geography throughout",
+        "identity": "white triangle pennant"
+      },
+      {
+        "id": "sunDiagram",
+        "kind": "closed painted diameter disk",
+        "center": [
+          0,
+          60,
+          0
+        ],
+        "radius": 54.5,
+        "label": "scale-comparison diagram"
+      },
+      {
+        "id": "ruler",
+        "kind": "109 contiguous width-1 slots",
+        "start": [
+          -54.5,
+          3,
+          3
+        ],
+        "end": [
+          54.5,
+          3,
+          3
+        ],
+        "markerCenters": "integer x=-54 through 54",
+        "spacing": "no gaps in measurement; display layout is illustrative"
+      },
+      {
+        "id": "doubleSphere",
+        "kind": "neutral mathematical sphere",
+        "center": [
+          -51.5,
+          3,
+          3
+        ],
+        "radius": 1,
+        "label": "2x diameter example; not a growing Earth"
+      },
+      {
+        "id": "cubeLattice",
+        "kind": "separate 2x2x2 unit-cell diagram",
+        "center": [
+          -49,
+          3,
+          3
+        ],
+        "size": [
+          2,
+          2,
+          2
+        ],
+        "label": "cubic scaling illustration; not packed planets"
+      }
+    ],
+    "earthInset": {
+      "sourceObject": "E0",
+      "mode": "second live camera, no geometry scaling",
+      "label": "same marker, magnified view",
+      "purpose": "recognition during wide reveal; never a comparative ratio"
+    },
+    "support": {
+      "actor": "floor",
+      "buttons": "fixed panel",
+      "models": "display sockets"
+    },
+    "cameraCorridor": "z>=8 close; z>=225 wide; sweep actual meshes before production",
+    "lighting": "bright neutral A",
+    "look": "painted ink-outlined 3D set, flat approved fisherman"
+  },
+  "events": {
+    "open": {
+      "frame": 0
+    },
+    "s01": {
+      "phrase": "Line up"
+    },
+    "s02": {
+      "phrase": "That compares"
+    },
+    "s03": {
+      "phrase": "But volume"
+    },
+    "s04": {
+      "phrase": "It becomes"
+    },
+    "s05": {
+      "phrase": "The same rule"
+    },
+    "s06": {
+      "phrase": "That gives"
+    },
+    "s07": {
+      "phrase": "That's equivalent volume"
+    },
+    "s08": {
+      "phrase": "One hundred and nine compares"
+    },
+    "rulerDepress": {
+      "phrase": "Line up"
+    },
+    "rulerComplete": {
+      "phrase": "one hundred and nine",
+      "occurrence": 1
+    },
+    "rulerTravelLaunch": {
+      "phrase": "That compares",
+      "offsetFrames": -22
+    },
+    "bayTravelLaunch": {
+      "phrase": "But volume",
+      "offsetFrames": -22
+    },
+    "bayPoint": {
+      "phrase": "watch what happens"
+    },
+    "doubleDiameter": {
+      "phrase": "diameter doubles"
+    },
+    "widthDouble": {
+      "phrase": "twice as wide"
+    },
+    "heightDouble": {
+      "phrase": "twice as tall"
+    },
+    "depthDouble": {
+      "phrase": "twice as deep"
+    },
+    "eightResult": {
+      "phrase": "eight times as large"
+    },
+    "equationAnticipate": {
+      "phrase": "The same rule"
+    },
+    "equationContact": {
+      "phrase": "Take the diameter ratio"
+    },
+    "factorOne": {
+      "phrase": "and cube it"
+    },
+    "factorTwo": {
+      "phrase": "by itself",
+      "occurrence": 1
+    },
+    "factorThree": {
+      "phrase": "then by itself again"
+    },
+    "exactResult": {
+      "phrase": "That gives"
+    },
+    "roundResult": {
+      "phrase": "roughly one point three million"
+    },
+    "limits": {
+      "phrase": "That's equivalent volume"
+    },
+    "returnLaunch": {
+      "phrase": "One hundred and nine compares",
+      "offsetFrames": -22
+    },
+    "diameterFinal": {
+      "phrase": "One hundred and nine compares"
+    },
+    "volumeFinal": {
+      "phrase": "About one point three million compares"
+    },
+    "earthFinal": {
+      "phrase": "Same Earth"
+    },
+    "settle": {
+      "phrase": "Different measurement"
+    }
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "frame": 0,
+      "purpose": "Establish fixed Earth unit and extend diameter ruler",
+      "narration": "Line up Earth-width markers across the Sun: about one hundred and nine.",
+      "estimatedStartSeconds": 0,
+      "camera": {
+        "world": {
+          "pos": [
+            -54,
+            4.3,
+            12
+          ],
+          "look": [
+            -54,
+            3,
+            3
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "E0 and extending ruler",
+        "travelFrames": 22,
+        "delayFrames": 0,
+        "departure": {
+          "at": {
+            "phrase": "That compares",
+            "offsetFrames": -22
+          },
+          "pose": {
+            "pos": [
+              -53.5,
+              4.5,
+              13
+            ],
+            "look": [
+              -53.5,
+              3,
+              3
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        }
+      },
+      "worldBoxes": [
+        {
+          "label": "E0 fixed Earth",
+          "center": [
+            -54,
+            3,
+            3
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "staging": {
+        "focus": "E0 and extending ruler",
+        "earthObject": "E0",
+        "liveEarthInset": false,
+        "source": "SCRIPT.md thought-to-picture row 1"
+      }
+    },
+    {
+      "id": "s02",
+      "phrase": "That compares",
+      "purpose": "Reveal full Sun diameter and distinguish length",
+      "narration": "That compares their diameters: one distance across each sphere.",
+      "estimatedStartSeconds": 6,
+      "camera": {
+        "world": {
+          "pos": [
+            0,
+            57,
+            225
+          ],
+          "look": [
+            0,
+            57,
+            0
+          ],
+          "fov": 38,
+          "roll": 0
+        },
+        "inspectionTarget": "Sun diameter guides and ruler endpoints",
+        "travelFrames": 22,
+        "delayFrames": 0,
+        "departure": {
+          "at": {
+            "phrase": "But volume",
+            "offsetFrames": -22
+          },
+          "pose": {
+            "pos": [
+              2,
+              57,
+              225
+            ],
+            "look": [
+              0,
+              57,
+              0
+            ],
+            "fov": 38,
+            "roll": 0
+          }
+        }
+      },
+      "worldBoxes": [
+        {
+          "label": "E0 fixed Earth",
+          "center": [
+            -54,
+            3,
+            3
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "Sun diameter diagram",
+          "center": [
+            0,
+            60,
+            0
+          ],
+          "size": [
+            109,
+            109,
+            0.2
+          ]
+        },
+        {
+          "label": "109-width ruler",
+          "center": [
+            0,
+            3,
+            3
+          ],
+          "size": [
+            109,
+            0.25,
+            0.25
+          ]
+        }
+      ],
+      "staging": {
+        "focus": "Sun diameter guides and ruler endpoints",
+        "earthObject": "E0",
+        "liveEarthInset": true,
+        "source": "SCRIPT.md thought-to-picture row 2"
+      }
+    },
+    {
+      "id": "s03",
+      "phrase": "But volume",
+      "purpose": "Return to the same Earth beside neutral doubling model",
+      "narration": "But volume measures the whole three-dimensional shape. So watch what happens when a sphere's diameter doubles.",
+      "estimatedStartSeconds": 10,
+      "camera": {
+        "world": {
+          "pos": [
+            -53,
+            5.3,
+            15
+          ],
+          "look": [
+            -52.8,
+            3,
+            3
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "E0 and neutral sphere",
+        "travelFrames": 22,
+        "delayFrames": 0,
+        "departure": {
+          "at": {
+            "phrase": "It becomes",
+            "offsetFrames": -22
+          },
+          "pose": {
+            "pos": [
+              -52.5,
+              5.3,
+              15
+            ],
+            "look": [
+              -52.2,
+              3,
+              3
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        }
+      },
+      "worldBoxes": [
+        {
+          "label": "E0 fixed Earth",
+          "center": [
+            -54,
+            3,
+            3
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "Neutral 2x-diameter sphere",
+          "center": [
+            -51.5,
+            3,
+            3
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ]
+        }
+      ],
+      "staging": {
+        "focus": "E0 and neutral sphere",
+        "earthObject": "E0",
+        "liveEarthInset": false,
+        "source": "SCRIPT.md thought-to-picture row 3"
+      }
+    },
+    {
+      "id": "s04",
+      "phrase": "It becomes",
+      "purpose": "Inspect all three doubled dimensions and eightfold volume",
+      "narration": "It becomes twice as wide, twice as tall, and twice as deep. Its volume becomes eight times as large.",
+      "estimatedStartSeconds": 15,
+      "camera": {
+        "world": {
+          "pos": [
+            -48,
+            6.5,
+            14
+          ],
+          "look": [
+            -52.2,
+            3,
+            3
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "three axes and cubic diagram",
+        "travelFrames": 22,
+        "delayFrames": 0,
+        "departure": {
+          "at": {
+            "phrase": "The same rule",
+            "offsetFrames": -22
+          },
+          "pose": {
+            "pos": [
+              -48.3,
+              6.6,
+              14
+            ],
+            "look": [
+              -52.2,
+              3,
+              3
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        }
+      },
+      "worldBoxes": [
+        {
+          "label": "E0 fixed Earth",
+          "center": [
+            -54,
+            3,
+            3
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "Neutral 2x-diameter sphere",
+          "center": [
+            -51.5,
+            3,
+            3
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ]
+        }
+      ],
+      "staging": {
+        "focus": "three axes and cubic diagram",
+        "earthObject": "E0",
+        "liveEarthInset": false,
+        "source": "SCRIPT.md thought-to-picture row 4"
+      }
+    },
+    {
+      "id": "s05",
+      "phrase": "The same rule",
+      "purpose": "Transfer cubic rule to three factors of 109",
+      "narration": "The same rule applies to the Sun and Earth. Take the diameter ratio, about one hundred and nine, and cube it: multiply it by itself, then by itself again.",
+      "estimatedStartSeconds": 23,
+      "camera": {
+        "world": {
+          "pos": [
+            -52.7,
+            5.8,
+            18
+          ],
+          "look": [
+            -52.7,
+            4.8,
+            1
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "equation panel",
+        "travelFrames": 22,
+        "delayFrames": 0,
+        "departure": {
+          "at": {
+            "phrase": "That gives",
+            "offsetFrames": -22
+          },
+          "pose": {
+            "pos": [
+              -52.5,
+              5.8,
+              18
+            ],
+            "look": [
+              -52.7,
+              4.8,
+              1
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        }
+      },
+      "worldBoxes": [
+        {
+          "label": "E0 fixed Earth",
+          "center": [
+            -54,
+            3,
+            3
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "Equation and comparison panel",
+          "center": [
+            -52.7,
+            4.8,
+            1
+          ],
+          "size": [
+            6,
+            3,
+            0.2
+          ]
+        }
+      ],
+      "staging": {
+        "focus": "equation panel",
+        "earthObject": "E0",
+        "liveEarthInset": true,
+        "source": "SCRIPT.md thought-to-picture row 5"
+      }
+    },
+    {
+      "id": "s06",
+      "phrase": "That gives",
+      "purpose": "Read arithmetic then approximate volume ratio",
+      "narration": "That gives one million, two hundred and ninety-five thousand, twenty-nine: roughly one point three million times Earth's volume.",
+      "estimatedStartSeconds": 33,
+      "camera": {
+        "world": {
+          "pos": [
+            -52.7,
+            5.8,
+            18
+          ],
+          "look": [
+            -52.7,
+            4.8,
+            1
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "rounded result and Earth inset",
+        "travelFrames": 22,
+        "delayFrames": 0,
+        "departure": {
+          "at": {
+            "phrase": "That's equivalent volume",
+            "offsetFrames": -22
+          },
+          "pose": {
+            "pos": [
+              -52.7,
+              5.8,
+              18
+            ],
+            "look": [
+              -52.7,
+              4.8,
+              1
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "holdReason": "Keep long numeric result stable while exact arithmetic gives way to rounded volume."
+      },
+      "worldBoxes": [
+        {
+          "label": "E0 fixed Earth",
+          "center": [
+            -54,
+            3,
+            3
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "Equation and comparison panel",
+          "center": [
+            -52.7,
+            4.8,
+            1
+          ],
+          "size": [
+            6,
+            3,
+            0.2
+          ]
+        }
+      ],
+      "staging": {
+        "focus": "rounded result and Earth inset",
+        "earthObject": "E0",
+        "liveEarthInset": true,
+        "source": "SCRIPT.md thought-to-picture row 6"
+      }
+    },
+    {
+      "id": "s07",
+      "phrase": "That's equivalent volume",
+      "purpose": "Qualify volume and illustrative spacing",
+      "narration": "That's equivalent volume, not a count of intact planets packed inside a hollow Sun. Our display spacing is illustrative, too.",
+      "estimatedStartSeconds": 42,
+      "camera": {
+        "world": {
+          "pos": [
+            -52.7,
+            5.8,
+            20
+          ],
+          "look": [
+            -52.7,
+            4.8,
+            1
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "equivalent-volume and spacing labels",
+        "travelFrames": 22,
+        "delayFrames": 0,
+        "departure": {
+          "at": {
+            "phrase": "One hundred and nine compares",
+            "offsetFrames": -22
+          },
+          "pose": {
+            "pos": [
+              -52,
+              6,
+              21
+            ],
+            "look": [
+              -52.7,
+              4.8,
+              1
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        }
+      },
+      "worldBoxes": [
+        {
+          "label": "E0 fixed Earth",
+          "center": [
+            -54,
+            3,
+            3
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "Equation and comparison panel",
+          "center": [
+            -52.7,
+            4.8,
+            1
+          ],
+          "size": [
+            6,
+            3,
+            0.2
+          ]
+        }
+      ],
+      "staging": {
+        "focus": "equivalent-volume and spacing labels",
+        "earthObject": "E0",
+        "liveEarthInset": true,
+        "source": "SCRIPT.md thought-to-picture row 7"
+      }
+    },
+    {
+      "id": "s08",
+      "phrase": "One hundred and nine compares",
+      "purpose": "Compare diameter and volume simultaneously",
+      "narration": "One hundred and nine compares diameter. About one point three million compares volume. Same Earth. Different measurement.",
+      "estimatedStartSeconds": 51,
+      "camera": {
+        "world": {
+          "pos": [
+            0,
+            57,
+            240
+          ],
+          "look": [
+            0,
+            57,
+            0
+          ],
+          "fov": 38,
+          "roll": 0
+        },
+        "inspectionTarget": "E0 plus two final result panels",
+        "travelFrames": 22,
+        "delayFrames": 0,
+        "departure": {
+          "at": {
+            "end": true
+          },
+          "pose": {
+            "pos": [
+              0,
+              57,
+              240
+            ],
+            "look": [
+              0,
+              57,
+              0
+            ],
+            "fov": 38,
+            "roll": 0
+          }
+        },
+        "holdReason": "Hold both ratios together while the narration explicitly compares the two quantities."
+      },
+      "worldBoxes": [
+        {
+          "label": "E0 fixed Earth",
+          "center": [
+            -54,
+            3,
+            3
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "Sun diameter diagram",
+          "center": [
+            0,
+            60,
+            0
+          ],
+          "size": [
+            109,
+            109,
+            0.2
+          ]
+        },
+        {
+          "label": "109-width ruler",
+          "center": [
+            0,
+            3,
+            3
+          ],
+          "size": [
+            109,
+            0.25,
+            0.25
+          ]
+        }
+      ],
+      "staging": {
+        "focus": "E0 plus two final result panels",
+        "earthObject": "E0",
+        "liveEarthInset": true,
+        "source": "SCRIPT.md thought-to-picture row 8"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "ruler_press",
+      "actor": "F0",
+      "target": "buttonA",
+      "purpose": "Extend ruler from a visible press",
+      "start": "open",
+      "contact": "open",
+      "effect": "rulerDepress",
+      "end": "s02",
+      "notes": "Already touching at frame zero; contact/effect may coincide at zero. Ruler extension completes at rulerComplete. Release on s02; validate equality support at lock."
+    },
+    {
+      "id": "equation_press",
+      "actor": "F0",
+      "target": "buttonB",
+      "purpose": "Apply demonstrated cubic rule",
+      "start": "equationAnticipate",
+      "contact": "equationContact",
+      "effect": "factorOne",
+      "end": "factorThree",
+      "notes": "Factors two and three follow their shared picture events; release at end."
+    }
+  ],
+  "actorStaging": {
+    "F0": {
+      "position": [
+        -55,
+        0,
+        4
+      ],
+      "height": 2.8,
+      "appearance": "approved fisherman face/clothing; rounded officer contour; curved thin limbs; attached cap",
+      "buttonA": [
+        -54.4,
+        1.8,
+        4
+      ],
+      "buttonB": [
+        -55.4,
+        1.8,
+        4
+      ],
+      "contactPlane": "fixed shared hand/button plane",
+      "gestureEvents": {
+        "bayPoint": "point to model with no physical contact",
+        "diameterFinal": "point ruler",
+        "volumeFinal": "point volume panel",
+        "earthFinal": "look at E0",
+        "settle": "rest"
+      },
+      "verification": "reach, cap, feet, hand and silhouette unverified"
+    }
+  },
+  "audio": {
+    "fps": 30,
+    "targetLUFS": -16,
+    "status": "ungenerated candidates; no listening approval",
+    "cues": [
+      {
+        "id": "rulerExtend",
+        "priority": 2,
+        "purpose": "support ruler growth",
+        "event": "rulerDepress",
+        "duration": 0.65,
+        "realism": "synthetic",
+        "peakDBFS": -20,
+        "recipe": {
+          "kind": "whoosh",
+          "seed": 31
+        },
+        "description": "soft airy sweep, no mechanical impact",
+        "perspective": "near button to diagram",
+        "envelope": "gentle start and decay",
+        "unwanted": "109 repeated ticks or masking",
+        "sourcePreference": "existing generator"
+      },
+      {
+        "id": "bayMove",
+        "priority": 1,
+        "purpose": "carry gaze back to fixed Earth",
+        "event": "bayTravelLaunch",
+        "duration": 0.73,
+        "realism": "synthetic",
+        "peakDBFS": -25,
+        "recipe": {
+          "kind": "whoosh",
+          "seed": 32
+        },
+        "description": "short soft sweep aligned to actual launch",
+        "perspective": "camera",
+        "envelope": "peak mid-travel",
+        "unwanted": "arrival-late whoosh",
+        "sourcePreference": "existing generator"
+      },
+      {
+        "id": "eight",
+        "priority": 2,
+        "purpose": "mark cubic result",
+        "event": "eightResult",
+        "duration": 0.35,
+        "realism": "synthetic",
+        "peakDBFS": -22,
+        "recipe": {
+          "kind": "ding",
+          "frequency": 660,
+          "decay": 0.3,
+          "seed": 33
+        },
+        "description": "single rounded tonal note",
+        "perspective": "diagram",
+        "envelope": "soft attack",
+        "unwanted": "sharp bell or masking",
+        "sourcePreference": "existing generator"
+      },
+      {
+        "id": "round",
+        "priority": 2,
+        "purpose": "highlight approximate remembered ratio",
+        "event": "roundResult",
+        "duration": 0.4,
+        "realism": "synthetic",
+        "peakDBFS": -23,
+        "recipe": {
+          "kind": "ding",
+          "frequency": 880,
+          "decay": 0.35,
+          "seed": 34
+        },
+        "description": "soft higher note after exact-number run",
+        "perspective": "panel",
+        "envelope": "brief rounded attack",
+        "unwanted": "tone over long digit phrase",
+        "sourcePreference": "existing generator"
+      },
+      {
+        "id": "arrow",
+        "priority": 0,
+        "purpose": "leave explanatory graphics silent"
+      },
+      {
+        "id": "limitsSilent",
+        "priority": 0,
+        "purpose": "protect qualification intelligibility"
+      },
+      {
+        "id": "factor1",
+        "priority": 1,
+        "purpose": "support successive multiplication factors",
+        "event": "factorOne",
+        "duration": 0.22,
+        "realism": "synthetic",
+        "peakDBFS": -27,
+        "recipe": {
+          "kind": "ding",
+          "frequency": 440,
+          "seed": 36
+        },
+        "description": "restrained rounded tonal step",
+        "perspective": "equation panel",
+        "envelope": "soft brief attack and decay",
+        "unwanted": "masking multiplication words",
+        "sourcePreference": "existing generator"
+      },
+      {
+        "id": "factor2",
+        "priority": 1,
+        "purpose": "support successive multiplication factors",
+        "event": "factorTwo",
+        "duration": 0.22,
+        "realism": "synthetic",
+        "peakDBFS": -27,
+        "recipe": {
+          "kind": "ding",
+          "frequency": 550,
+          "seed": 36
+        },
+        "description": "restrained rounded tonal step",
+        "perspective": "equation panel",
+        "envelope": "soft brief attack and decay",
+        "unwanted": "masking multiplication words",
+        "sourcePreference": "existing generator"
+      },
+      {
+        "id": "factor3",
+        "priority": 1,
+        "purpose": "support successive multiplication factors",
+        "event": "factorThree",
+        "duration": 0.22,
+        "realism": "synthetic",
+        "peakDBFS": -27,
+        "recipe": {
+          "kind": "ding",
+          "frequency": 660,
+          "seed": 36
+        },
+        "description": "restrained rounded tonal step",
+        "perspective": "equation panel",
+        "envelope": "soft brief attack and decay",
+        "unwanted": "masking multiplication words",
+        "sourcePreference": "existing generator"
+      }
+    ],
+    "music": [
+      {
+        "id": "scalePalette",
+        "purpose": "develop from extension to cubic insight, thin for limitation, resolve final comparison",
+        "identity": "light pluck and pad candidate; no recorded asset approval",
+        "startFrame": 0,
+        "gainDB": -8,
+        "recipe": {
+          "kind": "score",
+          "tempo": 100,
+          "tonicMidi": 60,
+          "mode": "major",
+          "seed": 35,
+          "peakDBFS": -22,
+          "intensity": [
+            {
+              "event": "open",
+              "value": 0.22
+            },
+            {
+              "event": "s02",
+              "value": 0.4
+            },
+            {
+              "event": "eightResult",
+              "value": 0.6
+            },
+            {
+              "event": "exactResult",
+              "value": 0.2
+            },
+            {
+              "event": "limits",
+              "value": 0.1
+            },
+            {
+              "event": "diameterFinal",
+              "value": 0.4
+            },
+            {
+              "event": "settle",
+              "value": 0
+            }
+          ]
+        }
+      }
+    ],
+    "mix": "Speech foreground; voice ducking from future alignment. Exact numeral passage has no percussion. No history fracture/impact approval applies."
+  },
+  "implementationAmbiguities": [
+    "No compiler schema execution in text exercise; custom geometry/staging metadata requires episode adapter.",
+    "Frame-zero pre-existing contact and immediate effect need compiler equality support; if unsupported omit ruler_press from compiled actions and drive button directly from open/rulerDepress while preserving zero-frame visible state.",
+    "Camera paths and six-unit equation panel need actual phone-size and corridor proof; wide E0 recognition depends on explicitly labeled live inset.",
+    "All phrase timing and 60-second estimate provisional until checked voice alignment; no scratch audio or audience proof exists."
+  ]
+}

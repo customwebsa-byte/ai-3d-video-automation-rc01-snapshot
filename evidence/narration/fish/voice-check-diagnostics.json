@@ -1,0 +1,24 @@
+{
+  "ordinary": {
+    "seconds": 13.61,
+    "qwenRuntime": {
+      "qwen-tts": "0.1.1",
+      "torch": "2.8.0+cu126",
+      "transformers": "4.57.3",
+      "soundfile": "0.14.0"
+    },
+    "auditRuntime": {
+      "faster-whisper": "1.2.1"
+    }
+  },
+  "timeout": {
+    "seconds": 3.109,
+    "qwenRuntime": "package version check timed out",
+    "auditRuntime": "package version check timed out"
+  },
+  "unavailable": {
+    "seconds": 3.625,
+    "qwenRuntime": "package versions unavailable",
+    "auditRuntime": "package versions unavailable"
+  }
+}

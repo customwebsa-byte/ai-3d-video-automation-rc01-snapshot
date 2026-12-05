@@ -1,0 +1,28 @@
+{
+  "prior": "72d777eeb059",
+  "record": {
+    "revision": "8624a6ada19d",
+    "files": 950,
+    "manifest": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json"
+  },
+  "verify": {
+    "revision": "8624a6ada19d",
+    "scope": "all",
+    "filesChecked": 950,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "state": "candidate pending evidence and owner review",
+      "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+    }
+  },
+  "changedFromPrior": [
+    "assets/remotion-starter/src/studio/human-walker.ts",
+    "assets/remotion-starter/src/videos/bridge/toon.ts"
+  ],
+  "bundle": "recovery\\8624a6ada19d-from-bac9d1e42ab6.zip",
+  "bundleMembersVerified": 41,
+  "bundleSha256": "2eb3e93fddad9542e3dbae5958055fa0b3e0e9ccb2862bd0a44ac82ae6842dcb"
+}

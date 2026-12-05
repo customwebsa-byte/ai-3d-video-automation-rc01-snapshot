@@ -1,0 +1,26 @@
+{
+  "state": "passed process",
+  "command": [
+    "E:\\3D-Studio-Reconstruction\\RC01\\fish\\build-vulkan\\s2.exe",
+    "--model",
+    "E:\\3D-Studio-Reconstruction\\RC01\\fish\\s2\\s2-pro-q8_0.gguf",
+    "--decode-acoustic-codes",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\s2-q8-tonga-vulkan-02\\acoustic.s2c",
+    "--codec-cpu",
+    "--threads",
+    "4",
+    "--no-trim-silence",
+    "--no-dynamic-normalize",
+    "--no-normalize",
+    "--output",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\s2-q8-tonga-vulkan-02\\decode-scratch-7cg4w6jk\\decoded.wav"
+  ],
+  "acousticSha256": "08b26f8ac856e3dc24666bdec7bd363887022473bb604acc227e8d78f5f2687f",
+  "pid": 18088,
+  "exitCode": 0,
+  "wallSeconds": 2642.468,
+  "nativeSha256": "dee93a8beaca928b13c90f9380ae86cdcbd1ac633a8ad745eeb8da58b5b2d08e",
+  "nativeBytes": 10502188,
+  "sampleRate": 44100,
+  "samples": 2625536
+}

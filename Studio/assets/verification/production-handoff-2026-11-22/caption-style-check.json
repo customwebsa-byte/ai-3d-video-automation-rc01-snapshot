@@ -1,0 +1,18 @@
+{
+  "source": "assets/remotion-starter/src/studio/DirectedEpisode.tsx",
+  "sourceSha256": "e6809b830011097354b375d189896936daba2cda4ea769f0a3d531a86df2cfce",
+  "reference": "retained working direction-regression HTML caption style; references/captions.md",
+  "font": "bold 52px Arial",
+  "color": "#edf7ff",
+  "stroke": "5px #2e1b1d",
+  "shadow": "0 1px 2px #19280d",
+  "anchorY": 1248,
+  "topOffset": -35,
+  "sideInsets": 68,
+  "testCaption": "The air keeps going one way.",
+  "frame": 120,
+  "image": "assets/verification/production-handoff-2026-11-22/caption-style-check.png",
+  "imageSha256": "605a486a9c37d8e97b2a84073219bef1a0d7bc74ba2fbe5f321cf4047f87ce69",
+  "starterTypecheckPassed": true,
+  "visualReview": "Caption is readable with the retained outline and placement; this is one sampled still, not whole-episode caption approval."
+}

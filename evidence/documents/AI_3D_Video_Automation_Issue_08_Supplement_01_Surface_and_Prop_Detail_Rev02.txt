@@ -1,0 +1,238 @@
+
+===== 1 =====
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  SUPP 01
+1
+ENGINEERING HANDOFF  •  01 DECEMBER 2026
+ISSUE 08 / SUPPLEMENT 01 / 01
+Environment surfaces and focal-object
+detail
+Purpose. Refine Issue 08 Rev01 in response to the owner’s review of RC01 and the six-video Visual
+Reference Study. Preserve accepted construction and improve the surfaces and focal props that make
+the environment read as a developed stylized world.
+Authority and protected decisions
+ Class
+Controlling direction
+Mandatory
+Retain Three.js and executable-code production. Preserve the approved
+character design and its animation/attachment contracts. Keep the existing
+timing, recovery and normal production route.
+Owner preference
+Architecture, market/stall construction, bicycle design and overall density are
+broadly satisfactory in the reviewed examples. Improve material and surface
+detail; clarify the bicycle seat. This is not final acceptance of all environments.
+Default
+Developed recognizable surface treatment, visible detail suited to camera
+distance and narrative importance. Avoid featureless single-color models where
+they reduce quality.
+Conditional
+Add folds, seams, tread, wear, street litter, vegetation or other detail only when
+it fits the scene. A flame-based lantern should show its flame when visible; do
+not assume every lamp is flame-based.
+Discretionary
+Choose procedural texture, painted maps, licensed asset, geometry,
+normal/bump or another demonstrated technique. No compulsory map set,
+density or polygon count.
+Issue 08 Rev01 remains authoritative except for this more precise artistic emphasis. This supplement is
+not a new issue. Issue 12 Supplement 01 owns light, color, shadow and material optical calibration. Issue
+06 owns character appearance, performance and grip; Issues 04/07/15/16/18 retain camera, focus,
+production, review and story responsibilities.
+Use in the active isolated reconstruction candidate. Record owner decisions in the existing requirement register. No
+permission to promote the release, permanently retain unapproved assets or change the separate 2D Studio is added.
+Preservation and engineering discretion
+Preserving approved artistic characteristics does not prohibit necessary changes to their technical
+implementation. Modify supporting systems within the authorized scope when required, while
+preserving accepted appearance and functional capabilities.
+Standardize reliable technical foundations; keep artistic parameters adjustable for the scene. Verified
+technical defaults are permitted where they improve consistency and reliability. Do not convert
+successful scene-specific lighting, material or color settings into compulsory universal artistic settings.
+REVISION 02
+
+===== 2 =====
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  SUPP 01
+2
+ENGINEERING HANDOFF  •  01 DECEMBER 2026
+ISSUE 08 / SUPPLEMENT 01 / 02
+Evidence: what we want to preserve
+The owner likes the current character face, clothing and overall style. The latest camera direction is
+preferable. Preserve those gains rather than reopen broad character or camera redesign. The latest
+concern is object detail and plain surface colors. The market layout and architectural design are liked;
+the lighting and shadows are not accepted.
+MIN f135 • 4.50 s: wood, rock and tools
+under warm illumination.
+GRV f1155 • 38.50 s: developed interior
+surfaces and furnishings.
+ROL f195 • 6.50 s: worker costume and
+contextual surroundings.
+These are decoded source frames from the Visual Reference Study. Study visible material and construction characteristics,
+not the original captions, graphics or specific third-party designs. Printed previews are resized; use the full PNGs for close
+inspection.
+Root-cause distinction
+A plain color, an insufficient material response, an incomplete silhouette, a weak light configuration and
+bad composition are different problems. Identify which one matters before modifying geometry. Issue
+08 Rev01 pp. 4–5 already assigns detail by visibility and interaction. Its pp. 8–10 require matched review
+and normal-route generalization.
+REVISION 02
+
+===== 3 =====
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  SUPP 01
+3
+ENGINEERING HANDOFF  •  01 DECEMBER 2026
+ISSUE 08 / SUPPLEMENT 01 / 03
+Surface construction and detail
+allocation
+ Surface / example
+Developed appearance and candidate methods
+Buildings and walls
+Preserve recognizable architecture. Use color variation, mortar, plaster/brick
+grain, trim, joints and appropriate relief. Use mapped detail for small joints;
+geometry for silhouette or functional depth.
+Market awning
+Red/white cloth can retain its pattern while showing subtle weave, seams, folds
+and suitable matte/rough highlights. Use geometry for visible sag or moving
+shape; use texture for fine weave.
+Bicycle
+Retain recognizable frame/wheels. Improve saddle silhouette and support,
+rubber tread and rim/metal distinction. Do not add unnecessary mechanical
+internals.
+Ground and pavement
+Use appropriate aggregate, slabs, seams, wear or dirt; vary scale and
+repetition. Contextual litter only where appropriate; not a mandatory clutter
+layer.
+Wood / metal / stone
+Grain and timber joints; recognizable metal finish; rock color/relief. Compare
+map detail with geometry at the actual camera distance.
+Vegetation and context
+Use coherent species/scale, variation and depth. Preserve open spaces.
+Supporting objects should explain location or enrich the story, not crowd the
+subject.
+Texture implementation
+• Audit active paint.ts, build.ts, material factories and actual episode consumers; confirm names in
+current candidate. Reuse useful procedural textures before adding another system.
+• For each chosen material, set scale, mapping and sampling appropriate to the intended camera view.
+Check seams, mipmaps, filtering, repetitive tiling, moiré and temporal stability.
+• Color maps and emissive color maps normally need their correct color-space annotation; normal,
+roughness and metalness data are not color maps. Coordinate with Issue 12 and the installed Three.js
+version.
+• Choose the simplest method that produces the required visible result. Do not require all surfaces to
+have every map or high-resolution texture.
+REVISION 02
+
+===== 4 =====
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  SUPP 01
+4
+ENGINEERING HANDOFF  •  01 DECEMBER 2026
+ISSUE 08 / SUPPLEMENT 01 / 04
+Focal props and interaction detail
+Owner example: the carried lantern. The current shape is recognizable but too basic for a visible
+interactive prop. Determine its intended type from the episode. For a traditional flame lantern, use a
+recognizable handle, frame, glass, base and visible internal flame where the camera can see them. A
+modern electric lamp may have a different construction. Avoid redesigning the approved actor.
+MIN f855 • 28.50 s: working objects and
+developed surfaces.
+MIN f1155 • 38.50 s: costumes and prop
+context.
+BRN f135 • 4.50 s: visible bulb and focal
+illumination.
+Integration constraints
+Keep the grip anchor and hand-relative transform. Inspect contact, clipping, silhouette, material
+ordering, animation and stable identity across shots. Add a flame animation or local illumination only
+when the intended prop and story justify it. A luminous texture or bloom does not itself light nearby
+geometry. Issue 12 owns the actual light falloff and glow.
+Test the prop from the planned close and wide views. If an internal part cannot be seen and is not
+required for interaction or reflection, do not construct it just to increase detail. If a prop is a focal object,
+prioritize its visible functional features.
+REVISION 02
+
+===== 5 =====
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  SUPP 01
+5
+ENGINEERING HANDOFF  •  01 DECEMBER 2026
+ISSUE 08 / SUPPLEMENT 01 / 05
+Experiments and conditional decisions
+ ID / existing owner
+Evidence and decision
+08-S01 / E01,E03
+Audit actual surface factories and consumer paths. If texture capability exists
+but is unused, fix routing/application. If insufficient, extend the reusable
+component.
+08-S02 / E02,E04
+08-S03 / E03,E05
+Inspect bicycle seat/tire and lantern at actual camera distances; compare detail
+choices. Preserve geometry that already works. Correct contact/attachment
+regression if the prop changes.
+08-S04 / E04,E05
+Add contextual details only when useful; check complete camera path,
+reflections, background continuity and occlusion. Remove details that distract
+or add no visible benefit.
+08-S05 / E06,E09
+For reusable or episode-local sources verify license, provenance and actual
+texture/geometry usage. Measure texture memory/render cost on RTX 2060;
+optimize demonstrated bottlenecks without reducing quality.
+08-S06 / E08,E10
+Combine the winning surface treatment with calibrated light under Issue 12.
+Inspect native frames and short moving footage. Generalize through the
+existing independent fresh production gate.
+Failure handling
+If materials look rich only in a close-up but disappear or shimmer in motion, correct scale/filtering or
+representation. If lighting still produces dull surfaces, coordinate Issue 12 rather than adding arbitrary
+textures. If guidance does not route the effective method, update the existing guidance at the
+appropriate production stage. If evidence is unavailable, report the limitation and retain the working
+baseline.
+Use existing QA, one accountable reviewer and one reconstruction register. Do not create a separate
+material catalogue mandate or duplicate testing infrastructure.
+Prefer the market for an initial matched test; use another representative set if
+more diagnostic. Hold relevant variables fixed. Compare plain and developed
+cloth, pavement, wood and other materials before combining lighting changes.
+Investigation scope and production integration
+The listed investigations and priorities define expected coverage and a preferred starting sequence, not
+an exhaustive list of causes or compulsory experiment order. Reuse valid evidence and adjust the
+investigation according to actual findings.
+Treat reviewed environments and props as diagnostic examples, not the limits of the improvements.
+Determine why ordinary production produced the shortcomings. Correct responsible shared capabilities,
+defaults, guidance or application methods so equivalent improvements are achievable across previously
+unseen topics, environments and objects. Do not require ordinary producers to repeat
+reconstruction-level research or manually rebuild established technical solutions.
+REVISION 02
+
+===== 6 =====
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  SUPP 01
+6
+ENGINEERING HANDOFF  •  01 DECEMBER 2026
+ISSUE 08 / SUPPLEMENT 01 / 06
+Acceptance and source register
+ Acceptance extension
+Required proof
+08-A01 / A03
+Visible structure and focal object construction are complete through intended
+camera travel; interaction remains correct.
+08-A02 / A04
+Developed surface appearance supports the approved reference style; textures
+are readable at intended distance, without gratuitous noise or clutter.
+08-A04 / A05
+Distinct materials remain convincing with the winning light/grade, not just in an
+isolated shader test; sharp environment default preserved.
+08-A06 / A08
+Actual cost, asset rights, stable resource ownership and affected regressions
+recorded. Protected baseline and rollback retained.
+08-A07
+Fresh normal-route production builds a different set and uses the revised
+capabilities with no hidden test-only assistance. Actual encoded video reviewed
+under Issue 16.
+Required handoff evidence
+Record selected material/prop methods, affected files, source revisions, before/after native frames and
+moving samples, comparison parameters, measured resource cost, remaining limitations and relevant
+requirement IDs. Retain sufficient evidence to reproduce consequential investigations and
+implementation decisions. Remove only confirmed disposable intermediates within the authorized
+scope. Preserve resources required by other active investigations, recovery procedures or pending
+owner decisions. Obtain owner approval for permanent shared assets and final candidate promotion.
+Sources and limits
+Issue 08 Engineering Handoff Rev01 pp. 1–10 and reference pp. 11–14; Issue 12 Rev01 pp. 5–8; latest
+owner critique of the platform/market renders; RC01 reconstruction record 30 November (environment
+ink, camera and foot-support studies) and subsequent owner-supplied market report. Visual Reference
+Study ZIP: README.md, screenshot_index.csv, screenshots/MIN, GRV, ROL, BRN, DRW, AST. Full videos
+remain separate local inputs.
+Three.js official documentation (confirm installed version): threejs.org/manual/pages/textures.html;
+threejs.org/docs/pages/MeshStandardMaterial.html; threejs.org/manual/pages/color-management.html. Reference renderer,
+original assets and exact texture parameters are not established. This supplement has not tested the live renderer or
+approved new assets.
+REVISION 02

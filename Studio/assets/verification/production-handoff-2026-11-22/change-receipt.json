@@ -1,0 +1,187 @@
+{
+  "baselineRevision": "c7c9ca5eb670",
+  "baselineVerifiedFiles": 495,
+  "changedBaselineFiles": [
+    {
+      "path": "AGENTS.md",
+      "beforeSha256": "8dac7f0a61e72f81cf86692853bb682021ad8cf2703c10eb64cc2c70468a086e",
+      "afterSha256": "88a4c8e1ffe2bcf1a9f7068a7b7631160d9a7d9fa01d152de112a22aac39b626"
+    },
+    {
+      "path": "SKILL.md",
+      "beforeSha256": "27df6c301bb72215e645a8b77972c61f8ae89b183c8786196da3ee737ab03598",
+      "afterSha256": "799d98f2eb2735cb944c9913d6b8ab88006e3b357f1a2edd52f443a2042b0485"
+    },
+    {
+      "path": "assets/remotion-starter/src/Root.tsx",
+      "beforeSha256": "1fa3a05f5c57f1b35688ad38ee9871763fff059045d3feec95f9e91fa504b627",
+      "afterSha256": "3d199a82be153085ad921f9f294d9140c57c040cb9090785af8b19f564fa36e4"
+    },
+    {
+      "path": "assets/remotion-starter/tsconfig.json",
+      "beforeSha256": "a9ed0abef82efc5655d43554a0f6437b1141597f9bd9f12dafdb5f7bcc5e3984",
+      "afterSha256": "85ed0989c1f7bb2d3cdd7ade39d37d6b751edeaf179e0d64551ccceb2482fbfb"
+    },
+    {
+      "path": "assets/verification/2026-11-22/listening-review/review.html",
+      "beforeSha256": "559422ded53de03cf8d8b1236110c1ba39a886099d0cc2bf51b486d72a211210",
+      "afterSha256": "c2be2bc953ab38d5ba82a2f38a0b07a95eb76721ed7010455e1bc3fb802275ad"
+    },
+    {
+      "path": "assets/verification/2026-11-22/review.html",
+      "beforeSha256": "bf90efd5af86f5dcc84ac63b52ebf871889dab1715894e9f6b1953375ec8e1e0",
+      "afterSha256": "f7835220670c49be9f55b4c89ac6cb0aa7707f89ed6538daf06144b18595e5c8"
+    },
+    {
+      "path": "references/captions.md",
+      "beforeSha256": "aa073ddd51a7341441a86dbc2c75e6ee8f1d3fb8053ce5e973643c394972703a",
+      "afterSha256": "7b587991c1a9166155248a375579013c9e07e7a63484bd7825020a27b1c6f7ca"
+    },
+    {
+      "path": "references/character-actions.md",
+      "beforeSha256": "41ea318fc19ef798413149d2f25a04a20e7b23548537f744d5507b8e08a4735b",
+      "afterSha256": "f3bd7824db32d9878b87d0994e09f80c2987e6e0568f5b66c51d83677f301fb7"
+    },
+    {
+      "path": "references/fast-narration-tutorial.md",
+      "beforeSha256": "dd561afc59d716d56a2ffcea44cf74bf590fbf8e2e3c24a6c7400cbe835ebd34",
+      "afterSha256": "3cafa629ac97484e42bdb39ccdc0143901ac1d376068d57a10e002703a779eac"
+    },
+    {
+      "path": "references/implementation-verification.md",
+      "beforeSha256": "d22e71351d8d412c5659b3bc39923a82f1443f2b79f1aed9b3e5a590e3747a0f",
+      "afterSha256": "2ce66c9b8097e6e7655b35d407c0d19d50fc009a5c9d56273a729dabc66fd732"
+    },
+    {
+      "path": "references/look-and-review.md",
+      "beforeSha256": "90e914abae796ca7f9fa126b262d1b42a8452506fcda7ec6ab32aaa36e0e9eb9",
+      "afterSha256": "45d11586da32253d07c416210e7efc952834636f459b86c7b13a0b2e439c6afb"
+    },
+    {
+      "path": "references/production-decisions.md",
+      "beforeSha256": "e77d0ea11eb581227d6a9c1778ca001a3a93fa89d5f62a21b04f93559214c650",
+      "afterSha256": "30505109c1257209604c59dc7e85fe57d9e774cda5bde353c472f47b127dbd5e"
+    },
+    {
+      "path": "references/production.md",
+      "beforeSha256": "01904ad099c728910e750fe3b4df2e105dae973faf1ae0f389eb72a4d21823f7",
+      "afterSha256": "fb7d865f4e7434a1f1d0dfd6bd56ca025b6e5845d37e669cabd51993f441104b"
+    },
+    {
+      "path": "references/reference-capabilities.json",
+      "beforeSha256": "e6cf99bb9ec5333108f62f4f49aee32823295caa510ff9044f1fe6ae79f00769",
+      "afterSha256": "b531eb76a6ed82f59245b00eaa46a02b821583ad8387b9487143541b1a11378c"
+    },
+    {
+      "path": "references/requirements-verification.md",
+      "beforeSha256": "e3ca4b5f3bdce76f3e5c1e0535cc3bbfbb5973e5edbe6e9aead4f43b7519f412",
+      "afterSha256": "b67138cd741c7536e4a74169c9e4e6257a7f722b4c5b000d5ad64e62af4d5e53"
+    },
+    {
+      "path": "references/story-direction.md",
+      "beforeSha256": "210159ff82bfcc37c22111f8f76504e4d6da76f193f322ff650e61fa89ff3dc4",
+      "afterSha256": "4e47de7a066b0440c0f69cfbc33727639f3c71faf43bd32c5dff1e736d84b128"
+    },
+    {
+      "path": "references/validation.md",
+      "beforeSha256": "cd5db7ef04d4f94c61ce7270bb1ee83cda1a04d8730029c867d98550c42868cd",
+      "afterSha256": "2e947bd6748526517dc5a78f52ce900f305ae701e8a2ed9d6c5c022bbbac8f7e"
+    },
+    {
+      "path": "references/voice.md",
+      "beforeSha256": "9bcc2a02445ebc4e1ea67cf0a7f1548c20653af1d23d15ab7b9d398f0418a38a",
+      "afterSha256": "70c02d63771a2d52496d889dd98ff7a2a183ffc45e8272ddf858b7888db9df8f"
+    },
+    {
+      "path": "scripts/action-camera.ts",
+      "beforeSha256": "4720a123f4c56868b2cce4fad80680e3780ec0cf0cbf036248180b4c3b1b62e8",
+      "afterSha256": "ec29e00ed3d24f7462660ac7a4e60daf3c860dec00164237d3c4802001b9b881"
+    },
+    {
+      "path": "scripts/animatic-cues.ts",
+      "beforeSha256": "2cc3a6da5d2adb62f2fddbc019747833f9a0363c9da6a1c5eae6f30a781ae705",
+      "afterSha256": "6b171b87568b5bc19f85ac36e625ce70629f6ee6fd9efd7415285e2b037411c2"
+    },
+    {
+      "path": "scripts/bright-look.ts",
+      "beforeSha256": "cdb2fc41f589bef35baaed9c9110ce61e96384a5ef3bb57f0d376384852f956f",
+      "afterSha256": "dcaf90e7839a7669ad61ddebb38de75bca922a313ebbdeb4ccb1b8e50d3edbe4"
+    },
+    {
+      "path": "scripts/character-action.ts",
+      "beforeSha256": "063787c77ebd0b4e3b9665f20ee0459d00972fd8919bcc24284cda51fefbb499",
+      "afterSha256": "300e05c72cf916675584107a57cfca19830bd44aa0fa51c561d53c996841da84"
+    },
+    {
+      "path": "scripts/direction-animatic.tsx",
+      "beforeSha256": "5a9be1755eaaeac80c55be28f15b71a15019db5a9a2406beb3504b9183e3d920",
+      "afterSha256": "e420c9809d11c1b5c5d542a8ac7745fb03d4f4a705c1e359ace21687a880a6c6"
+    },
+    {
+      "path": "scripts/episode-world.ts",
+      "beforeSha256": "f613ab7e58f84e1ebfdcb119314989c6b3403b7806e7b29955a65a387f0b2a7f",
+      "afterSha256": "72c644213c3c7c76d5f07e3e90f34ee81f52f52d53efa021286c6a3173c72c5c"
+    },
+    {
+      "path": "scripts/human-walker.ts",
+      "beforeSha256": "6102a2020a020419fe08c8451dd6baf8a251d82138874940840779217aac785c",
+      "afterSha256": "969a888aeef143f2ff02201b66a503b1553359d53deedc0d5f0662f7d6d5a611"
+    },
+    {
+      "path": "scripts/lock-direction.py",
+      "beforeSha256": "2dee50adc90ffeb2ab0803bc0dc49244a28f9a025b3b40842981dd57f333ef56",
+      "afterSha256": "d50f40fc09b6b4275eb35580464579af2406dff1e371841a0d86cb1b34c5d2f9"
+    },
+    {
+      "path": "scripts/verify-kb-release.py",
+      "beforeSha256": "c10172de1e4ab0dc59d7d2f6f35960a701e2f18be39fb84e7145ee77faa13374",
+      "afterSha256": "f1a04b88517df1ac571c218f88ff04c89d0a2ba98bc97b10d5fb4451321f0a1d"
+    },
+    {
+      "path": "scripts/walking-pose.ts",
+      "beforeSha256": "2fe419806638c664a68ea9ae02a7e88e4aa0a52453b24a5da6c5e0815a485747",
+      "afterSha256": "8236b3053bae3bbb8b07994c71a06260dc04a1e9f2cc35842f9486387abaa5b7"
+    }
+  ],
+  "entryWords": {
+    "AGENTS.md": {
+      "before": 94,
+      "after": 53
+    },
+    "SKILL.md": {
+      "before": 1035,
+      "after": 513
+    }
+  },
+  "freshEpisode": {
+    "root": "C:/Users/USER/Documents/ChatGPT/05_Youtube/Handoff_Implementation_2026-11-22/fresh-pilot",
+    "npmCi": true,
+    "typecheck": true,
+    "composition": "HandoffPilot",
+    "defaultFrames": 1800,
+    "inputPropsFrames": 1830,
+    "fps": 30,
+    "size": [
+      1080,
+      1920
+    ],
+    "bridgePreservedFrames": 2025,
+    "renderedStillFrames": [
+      0,
+      120,
+      1799
+    ]
+  },
+  "finalChecks": {
+    "starterTypecheck": true,
+    "activeFixtureTypecheck": true,
+    "cameraAndSetTests": true,
+    "compilerTests": true,
+    "audioAdapterHelpImports": true
+  },
+  "scope": "Knowledge-base modifications and full PDF page audit; nine actual model text runs plus a blind automated review. No new synthesis, full episode render, publication or controlled listening.",
+  "restoredUnrelatedNewlineChanges": [
+    "references/audio-direction.md",
+    "references/tutorial-analysis.md"
+  ]
+}

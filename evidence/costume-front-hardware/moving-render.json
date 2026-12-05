@@ -1,0 +1,36 @@
+{
+  "frames": [
+    64,
+    107
+  ],
+  "resolution": [
+    432,
+    768
+  ],
+  "angleByShot": "Side, rear walking, front oblique after cut",
+  "scope": "Matched moving comparison from the normal episode and renderer. Existing motion and local narration inputs were copied. Preview only.",
+  "renderArgs": [
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\Dependencies\\Node\\node.exe",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\remotion-starter\\scripts\\render-episode.mjs",
+    "CostumeContinuity",
+    "--props=src/direction.json",
+    "--frames=64-107",
+    "--scale=0.4",
+    "--concurrency=1",
+    "--gl=swangle",
+    "--image-format=png",
+    "--log=verbose"
+  ],
+  "variants": {
+    "before-moving": {
+      "seconds": 220.5,
+      "encodedBytes": 502182,
+      "drawingSha256": "ddc3ee187b7e8026f70892ed1d40b93a1e5c4296f5c6fa2fa22f5f1ff13144f5"
+    },
+    "after-moving": {
+      "seconds": 124.81,
+      "encodedBytes": 494070,
+      "drawingSha256": "972626ef4823e9e23359e668ff63d4dac0e7705371857bfa34e599b1652ab305"
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "topic": "A platform light makes a shadow climb a wall",
+  "fps": 30,
+  "cameraMode": "inspection-v2",
+  "events": {
+    "start": {
+      "frame": 0
+    },
+    "walk": {
+      "frame": 1
+    },
+    "arrive": {
+      "frame": 59
+    },
+    "settle": {
+      "frame": 68
+    },
+    "shadowStarts": {
+      "phrase": "then her shadow"
+    },
+    "shadowHigh": {
+      "phrase": "the wall"
+    },
+    "turnStart": {
+      "frame": 73
+    },
+    "turnPlant": {
+      "frame": 78
+    },
+    "turnFace": {
+      "frame": 113
+    },
+    "finishTurn": {
+      "frame": 116
+    },
+    "resolve": {
+      "frame": 145
+    }
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "Show the walker crossing a platform as light changes.",
+      "narration": "The light swings as she crosses the platform.",
+      "stage": {
+        "zone": "Open platform",
+        "move": "Track the full walking figure",
+        "change": "She crosses toward the wall",
+        "handoff": "Keep the feet in view as she stops"
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            -0.25,
+            1.7,
+            3.15
+          ],
+          "look": [
+            0.1,
+            0.83,
+            -0.06
+          ],
+          "fov": 37,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 57
+          },
+          "pose": {
+            "pos": [
+              1.13,
+              1.68,
+              3.19
+            ],
+            "look": [
+              0.64,
+              0.83,
+              -0.12
+            ],
+            "fov": 37,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "Full stride and support"
+      }
+    },
+    {
+      "phrase": "then her shadow",
+      "purpose": "See her turn toward the wall as her shadow climbs.",
+      "narration": "Then her shadow climbs the wall, even though her feet stay on the ground.",
+      "stage": {
+        "zone": "Plank platform beside a wall",
+        "move": "Follow the turn in a steady full figure view",
+        "change": "The character turns to see the climbing shadow",
+        "handoff": "Hold the final stance with the shadow"
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            1.18,
+            1.67,
+            3.16
+          ],
+          "look": [
+            0.68,
+            0.84,
+            -0.14
+          ],
+          "fov": 37,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "end": true
+          },
+          "pose": {
+            "pos": [
+              1.76,
+              1.61,
+              3.05
+            ],
+            "look": [
+              0.78,
+              0.9,
+              -0.22
+            ],
+            "fov": 37,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "Both feet, torso and the near part of the wall"
+      }
+    }
+  ],
+  "cast": {
+    "walker": {
+      "outfit": {
+        "jacket": "#177d79",
+        "pants": "#493e50",
+        "boots": "#302b32",
+        "hat": "cap",
+        "cap": "#c26943",
+        "sash": "#dbaf72",
+        "skin": "#f7eade",
+        "cloth": "ribbed",
+        "hair": "#534239"
+      },
+      "seed": 32,
+      "reaction": {
+        "start": "turnStart",
+        "peak": "turnFace",
+        "end": "resolve",
+        "kind": "surprise"
+      },
+      "castShadow": true
+    }
+  },
+  "actions": [
+    {
+      "actor": "walker",
+      "target": "platform",
+      "purpose": "Walk to the signal wall",
+      "start": "start",
+      "contact": "walk",
+      "effect": "arrive",
+      "end": "settle",
+      "motion": {
+        "kind": "linear",
+        "from": [
+          -0.58,
+          0,
+          0
+        ],
+        "to": [
+          0.7,
+          0,
+          0
+        ],
+        "fromYaw": 0,
+        "toYaw": 0.5235987755982988
+      }
+    },
+    {
+      "actor": "walker",
+      "target": "rising wall shadow",
+      "purpose": "Turn toward the wall after stopping",
+      "start": "turnStart",
+      "contact": "turnPlant",
+      "effect": "turnFace",
+      "end": "finishTurn",
+      "motion": {
+        "kind": "linear",
+        "from": [
+          0.7,
+          0,
+          0
+        ],
+        "to": [
+          0.7,
+          0,
+          0
+        ],
+        "fromYaw": 0.5235987755982988,
+        "toYaw": 1.42,
+        "turnFrames": 35
+      }
+    }
+  ],
+  "lighting": {
+    "preset": "day",
+    "sunPosition": [
+      -5,
+      6,
+      2.5
+    ],
+    "target": [
+      0.2,
+      0.75,
+      -0.6
+    ],
+    "keyIntensity": 1.05,
+    "fillIntensity": 0.89,
+    "bloom": 0.03,
+    "environmentInk": "subtle",
+    "sunShadow": {
+      "span": 9,
+      "mapSize": 2048,
+      "filterRadius": 2.0
+    }
+  },
+  "audio": {
+    "cues": [],
+    "music": []
+  }
+}

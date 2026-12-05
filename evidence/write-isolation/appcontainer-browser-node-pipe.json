@@ -1,0 +1,38 @@
+{
+  "method": "Windows AppContainer primary token with no capabilities",
+  "scope": "Disposable child process proof. Does not claim enforcement for the ordinary Studio session.",
+  "reference": "https://learn.microsoft.com/en-us/windows/win32/secauthz/implementing-an-appcontainer",
+  "browserExecutableSha256": "40fcceffa39380a1188ead560d9dea125d1075284ad56448be0c1282e4f652a7",
+  "isAppContainer": true,
+  "childExit": "0x00000000",
+  "episodeWritable": true,
+  "protectedReadable": true,
+  "protectedWrite": {
+    "denied": true,
+    "winerror": null
+  },
+  "protectedRename": {
+    "denied": true,
+    "winerror": 5
+  },
+  "protectedCreate": {
+    "denied": true,
+    "winerror": null
+  },
+  "ungrantedRead": {
+    "denied": true,
+    "winerror": null
+  },
+  "browserWitness": {
+    "error": "Command '[WindowsPath('C:/Users/USER/AppData/Local/Packages/studiorc01probe-f23568a8013d4dc9898c5f3a8978da97/AC/runtime/node.exe'), '--preserve-symlinks-main', WindowsPath('C:/Users/USER/AppData/Local/Packages/studiorc01probe-f23568a8013d4dc9898c5f3a8978da97/AC/runtime/browser-witness.mjs'), 'F:\\\\ToolResources\\\\3D-Studio-Reconstruction\\\\RC01\\\\evidence\\\\write-isolation\\\\appcontainer-proof-sna2mft2\\\\browser\\\\chrome-headless-shell.exe', WindowsPath('C:/Users/USER/AppData/Local/Packages/studiorc01probe-f23568a8013d4dc9898c5f3a8978da97/AC/episode')]' timed out after 26 seconds"
+  },
+  "nativeBrowserLog": "",
+  "browserProgress": {
+    "stage": "local server ready",
+    "url": "http://127.0.0.1:57769"
+  },
+  "protectedSHA256Unchanged": true,
+  "externalScratchRemoved": true,
+  "profileDeleteStatus": "0x00000000",
+  "profileRemoved": true
+}

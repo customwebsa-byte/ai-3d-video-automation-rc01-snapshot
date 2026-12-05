@@ -1,0 +1,30 @@
+{
+  "candidate": "e0a6a2641f51",
+  "staged": true,
+  "copies": [
+    {
+      "source": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6\\Dependencies",
+      "destination": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\Dependencies",
+      "exitCode": 1,
+      "seconds": 272.72
+    },
+    {
+      "source": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6\\assets\\remotion-starter\\node_modules",
+      "destination": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\assets\\remotion-starter\\node_modules",
+      "exitCode": 1,
+      "seconds": 164.3
+    },
+    {
+      "source": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6\\AI_Models\\Qwen3TTS_1.7B_Base",
+      "destination": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\AI_Models\\Qwen3TTS_1.7B_Base",
+      "exitCode": 1,
+      "seconds": 86.42
+    },
+    {
+      "source": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6\\AI_Models\\WhisperSmallEn",
+      "destination": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\AI_Models\\WhisperSmallEn",
+      "exitCode": 1,
+      "seconds": 10.52
+    }
+  ]
+}

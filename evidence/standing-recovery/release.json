@@ -1,0 +1,34 @@
+{
+  "record": {
+    "revision": "43be7062a602",
+    "files": 950,
+    "manifest": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json"
+  },
+  "verify": {
+    "revision": "43be7062a602",
+    "scope": "all",
+    "filesChecked": 950,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "state": "candidate pending evidence and owner review",
+      "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+    }
+  },
+  "changes": [
+    "assets/remotion-starter/DIRECTING.md",
+    "assets/remotion-starter/src/studio/human-walker.ts",
+    "assets/remotion-starter/src/studio/walking-pose.ts",
+    "references/look-and-review.md",
+    "references/production.md",
+    "references/story-direction.md",
+    "scripts/test-production-handoff.cjs"
+  ],
+  "previousCandidate": "2db0fa4aa146",
+  "membersVerified": 40,
+  "firstHop": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6-delta.zip",
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\43be7062a602-from-bac9d1e42ab6.zip",
+  "bundleSha256": "03127b853c0f12dfc564217a70d11635785635cb473d7c34708fd3fe4b2b7c4c"
+}

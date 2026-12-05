@@ -1,0 +1,46 @@
+{
+  "method": "Windows AppContainer primary token with no capabilities",
+  "scope": "Disposable child process proof. Does not claim enforcement for the ordinary Studio session.",
+  "reference": "https://learn.microsoft.com/en-us/windows/win32/secauthz/implementing-an-appcontainer",
+  "esbuildSourceSha256": "ec02ee9b14ab332416fedd10614dfb80eed5304d94f67745067c011934a8c3c3",
+  "isAppContainer": true,
+  "childExit": "0x00000000",
+  "episodeWritable": true,
+  "protectedReadable": true,
+  "protectedWrite": {
+    "denied": true,
+    "winerror": null
+  },
+  "protectedRename": {
+    "denied": true,
+    "winerror": 5
+  },
+  "protectedCreate": {
+    "denied": true,
+    "winerror": null
+  },
+  "ungrantedRead": {
+    "denied": true,
+    "winerror": null
+  },
+  "pipeWitness": {
+    "exit": 0,
+    "stdout": "{\"node\":\"v26.13.1\",\"libuv\":\"1.52.1\",\"esbuild\":\"0.28.1\",\"decodedExport\":323,\"compiledBytes\":1071,\"exitCode\":null,\"signal\":\"SIGTERM\",\"streamCount\":3,\"endpointScope\":\"Windows AppContainer local namespace\"}",
+    "stderr": "",
+    "result": {
+      "node": "v26.13.1",
+      "libuv": "1.52.1",
+      "esbuild": "0.28.1",
+      "decodedExport": 323,
+      "compiledBytes": 1071,
+      "exitCode": null,
+      "signal": "SIGTERM",
+      "streamCount": 3,
+      "endpointScope": "Windows AppContainer local namespace"
+    }
+  },
+  "protectedSHA256Unchanged": true,
+  "externalScratchRemoved": true,
+  "profileDeleteStatus": "0x00000000",
+  "profileRemoved": true
+}

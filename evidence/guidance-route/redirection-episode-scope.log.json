@@ -1,0 +1,82 @@
+[
+  {
+    "command": "lock-direction.py",
+    "status": 0,
+    "message": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\projects\\valid\\src\\direction.json"
+  },
+  {
+    "command": "directed-audio.py",
+    "status": 0,
+    "message": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\projects\\valid\\out\\directed-audio\\runs\\946dbfe59a77c0cfc929657a7419da8a16626056a98a510563f59bf826039dfb\nF:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\exports\\valid.mp4"
+  },
+  {
+    "command": "review-episode.py",
+    "status": 0,
+    "message": "7 frames sampled, 3 listening windows, 1 candidate transients"
+  },
+  {
+    "command": "lock-direction.py",
+    "status": 1,
+    "message": "  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\lock-direction.py\", line 464, in <module>\n    lock(managed_episode(studio, args.episode), args.preview)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\episode_scope.py\", line 19, in managed_episode\n    raise ValueError(f\"Choose an existing episode directly inside {queue}, without links\")\nValueError: Choose an existing episode directly inside F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\projects, without links"
+  },
+  {
+    "command": "directed-audio.py",
+    "status": 1,
+    "message": "  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\directed-audio.py\", line 565, in <module>\n    episode = managed_episode(ROOT, args.episode)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\episode_scope.py\", line 19, in managed_episode\n    raise ValueError(f\"Choose an existing episode directly inside {queue}, without links\")\nValueError: Choose an existing episode directly inside F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\projects, without links"
+  },
+  {
+    "command": "review-episode.py",
+    "status": 1,
+    "message": "  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\review-episode.py\", line 38, in main\n    output = output_in(episode, args.output)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\episode_scope.py\", line 9, in output_in\n    raise ValueError(f\"Write the output inside {directory}\")\nValueError: Write the output inside F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\projects\\encoded-review"
+  },
+  {
+    "command": "align",
+    "status": 1,
+    "message": "Choose an existing episode directly inside the Studio projects folder, without links"
+  },
+  {
+    "command": "c",
+    "status": 0,
+    "message": "Junction created for F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\projects\\linked-directory <<===>> F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\outside"
+  },
+  {
+    "command": "lock-direction.py",
+    "status": 1,
+    "message": "  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\lock-direction.py\", line 464, in <module>\n    lock(managed_episode(studio, args.episode), args.preview)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\episode_scope.py\", line 19, in managed_episode\n    raise ValueError(f\"Choose an existing episode directly inside {queue}, without links\")\nValueError: Choose an existing episode directly inside F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\projects, without links"
+  },
+  {
+    "command": "directed-audio.py",
+    "status": 1,
+    "message": "  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\directed-audio.py\", line 565, in <module>\n    episode = managed_episode(ROOT, args.episode)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\episode_scope.py\", line 19, in managed_episode\n    raise ValueError(f\"Choose an existing episode directly inside {queue}, without links\")\nValueError: Choose an existing episode directly inside F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\projects, without links"
+  },
+  {
+    "command": "c",
+    "status": 0,
+    "message": "Junction created for F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\projects\\linked-source\\src <<===>> F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\outside"
+  },
+  {
+    "command": "lock-direction.py",
+    "status": 1,
+    "message": "  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\lock-direction.py\", line 112, in lock\n    output = output_in(episode, episode / \"src\" / name)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\episode_scope.py\", line 11, in output_in\n    raise ValueError(f\"Use an ordinary output path without links inside {directory}\")\nValueError: Use an ordinary output path without links inside F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\projects\\linked-source"
+  },
+  {
+    "command": "c",
+    "status": 0,
+    "message": "Junction created for F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\projects\\encoded-review\\out\\linked-reports <<===>> F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\outside"
+  },
+  {
+    "command": "review-episode.py",
+    "status": 1,
+    "message": "  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\review-episode.py\", line 38, in main\n    output = output_in(episode, args.output)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\episode_scope.py\", line 11, in output_in\n    raise ValueError(f\"Use an ordinary output path without links inside {directory}\")\nValueError: Use an ordinary output path without links inside F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\projects\\encoded-review"
+  },
+  {
+    "command": "c",
+    "status": 0,
+    "message": "Junction created for F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\exports\\linked-subdirectory <<===>> F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\outside"
+  },
+  {
+    "command": "directed-audio.py",
+    "status": 1,
+    "message": "  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\directed-audio.py\", line 575, in <module>\n    destination = output_in(export_root, destination or export_root / (episode.name + \".mp4\"))\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\scripts\\episode_scope.py\", line 11, in output_in\n    raise ValueError(f\"Use an ordinary output path without links inside {directory}\")\nValueError: Use an ordinary output path without links inside F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\guidance-route\\episode-scope-51215b243a\\Studio\\exports"
+  }
+]

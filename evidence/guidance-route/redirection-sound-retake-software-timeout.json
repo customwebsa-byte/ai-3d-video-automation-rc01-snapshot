@@ -1,0 +1,17 @@
+{
+  "backend": "SwANGLE",
+  "timeoutSeconds": 350,
+  "isolatedEpisodeCleared": true,
+  "onlyOwnedWorkerTreeStopped": true,
+  "retainedSystemScratch": [
+    {
+      "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\remotion-webpack-bundle-eETirB",
+      "logicalBytes": 44969985.0
+    },
+    {
+      "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\remotion-v4.0.540-assetsheab2ymucg",
+      "logicalBytes": null
+    }
+  ],
+  "removalStatus": "Automatic approval review rejected the scoped recursive cleanup as blocked by policy."
+}

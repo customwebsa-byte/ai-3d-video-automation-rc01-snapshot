@@ -1,0 +1,1377 @@
+{
+  "sourceSha256": "780c3d6254e18821df5535f86187e9366a7c0d95bec4a83d73b4a66487e19bd5",
+  "expected": "You vanish from the sunshine and appear at the bottom of the ocean. The camera can race downward to show the distance, but you have already arrived. At almost eleven kilometers deep, the surroundings are dark and the water pressure is enormous. Here is what changes as the camera leaves the surface. More water sits above us, and its weight raises the pressure. Near sea level, we already live under atmospheric pressure. Go down another ten meters and the water adds roughly another atmosphere. Keep descending and the increase continues. At the deepest ocean floor, the pressure is more than a thousand times the surface value. Now look at the air spaces in our simplified diagram. Gas compresses when the pressure around it increases. That makes an unprotected person very different from an animal adapted to the deep sea. This fictional teleport does not give us a reliable survival stopwatch, so the animation shows the pressure problem instead of inventing a countdown. Change one thing. Put the same person inside a properly designed deep sea vehicle. The outside water still pushes on the hull. The structure carries that load while the cabin can maintain a breathable environment at a much lower pressure. The location has barely changed, but the boundary around the person has. Darkness tells us where we went. The pressure demonstration explains why the trip requires protection.",
+  "recognized": "You vanish from the sunshine and appear at the bottom of the ocean. The camera can race downward to show the distance, but you have already arrived at almost 11 kilometers deep. The surroundings are dark and the water pressure is enormous. Here's what changes as the camera leaves the surface. More water sits above us and its weight raises the pressure. Near sea level, we already live under atmospheric pressure. Go down another 10 meters and the water adds roughly another atmosphere. Keep descending and the increase continues. At the deepest ocean floor, the pressure is more than a thousand times the surface value. Now look at the air spaces in our simplified diagram gas compresses when the pressure around it increases that makes an unprotected person very different from an animal adapted to the deep sea this fictional teleport does not give us a reliable survival stopwatch so the animation shows the pressure problem instead of inventing a countdown change one thing put the same person inside a properly designed deep sea vehicle the outside water still pushes on the hall the structure carries that load while the cabin can maintain a breathable environment at a much lower pressure the location is barely changed but the boundary around the person has darkness tells us where we went the pressure demonstration explains why the trip requires protection.",
+  "normalizedWordsMatch": false,
+  "validTimes": true,
+  "words": [
+    {
+      "w": "You",
+      "s": 0.0,
+      "e": 0.18,
+      "probability": 0.2799950838088989
+    },
+    {
+      "w": "vanish",
+      "s": 0.18,
+      "e": 0.46,
+      "probability": 0.906642496585846
+    },
+    {
+      "w": "from",
+      "s": 0.46,
+      "e": 0.72,
+      "probability": 0.9945157170295715
+    },
+    {
+      "w": "the",
+      "s": 0.72,
+      "e": 0.84,
+      "probability": 0.9936984777450562
+    },
+    {
+      "w": "sunshine",
+      "s": 0.84,
+      "e": 1.24,
+      "probability": 0.9593273997306824
+    },
+    {
+      "w": "and",
+      "s": 1.24,
+      "e": 1.42,
+      "probability": 0.9692321419715881
+    },
+    {
+      "w": "appear",
+      "s": 1.42,
+      "e": 1.64,
+      "probability": 0.9915773868560791
+    },
+    {
+      "w": "at",
+      "s": 1.64,
+      "e": 1.8,
+      "probability": 0.9894312620162964
+    },
+    {
+      "w": "the",
+      "s": 1.8,
+      "e": 1.92,
+      "probability": 0.9984392523765564
+    },
+    {
+      "w": "bottom",
+      "s": 1.92,
+      "e": 2.14,
+      "probability": 0.9951564073562622
+    },
+    {
+      "w": "of",
+      "s": 2.14,
+      "e": 2.36,
+      "probability": 0.9955015778541565
+    },
+    {
+      "w": "the",
+      "s": 2.36,
+      "e": 2.4,
+      "probability": 0.9940350651741028
+    },
+    {
+      "w": "ocean.",
+      "s": 2.4,
+      "e": 2.7,
+      "probability": 0.9974391460418701
+    },
+    {
+      "w": "The",
+      "s": 2.88,
+      "e": 2.98,
+      "probability": 0.9887993931770325
+    },
+    {
+      "w": "camera",
+      "s": 2.98,
+      "e": 3.2,
+      "probability": 0.9981299042701721
+    },
+    {
+      "w": "can",
+      "s": 3.2,
+      "e": 3.42,
+      "probability": 0.9974821209907532
+    },
+    {
+      "w": "race",
+      "s": 3.42,
+      "e": 3.7,
+      "probability": 0.94598788022995
+    },
+    {
+      "w": "downward",
+      "s": 3.7,
+      "e": 4.14,
+      "probability": 0.9886099100112915
+    },
+    {
+      "w": "to",
+      "s": 4.14,
+      "e": 4.4,
+      "probability": 0.9430403709411621
+    },
+    {
+      "w": "show",
+      "s": 4.4,
+      "e": 4.58,
+      "probability": 0.9975249171257019
+    },
+    {
+      "w": "the",
+      "s": 4.58,
+      "e": 4.72,
+      "probability": 0.9881033301353455
+    },
+    {
+      "w": "distance,",
+      "s": 4.72,
+      "e": 5.06,
+      "probability": 0.9987373948097229
+    },
+    {
+      "w": "but",
+      "s": 5.24,
+      "e": 5.34,
+      "probability": 0.9739651679992676
+    },
+    {
+      "w": "you",
+      "s": 5.34,
+      "e": 5.46,
+      "probability": 0.9961510896682739
+    },
+    {
+      "w": "have",
+      "s": 5.46,
+      "e": 5.62,
+      "probability": 0.98731529712677
+    },
+    {
+      "w": "already",
+      "s": 5.62,
+      "e": 6.02,
+      "probability": 0.9751245975494385
+    },
+    {
+      "w": "arrived",
+      "s": 6.02,
+      "e": 6.54,
+      "probability": 0.9945129156112671
+    },
+    {
+      "w": "at",
+      "s": 6.54,
+      "e": 6.84,
+      "probability": 0.6747037172317505
+    },
+    {
+      "w": "almost",
+      "s": 6.84,
+      "e": 7.18,
+      "probability": 0.9735475778579712
+    },
+    {
+      "w": "11",
+      "s": 7.18,
+      "e": 7.68,
+      "probability": 0.9216063022613525
+    },
+    {
+      "w": "kilometers",
+      "s": 7.68,
+      "e": 8.08,
+      "probability": 0.6945607662200928
+    },
+    {
+      "w": "deep.",
+      "s": 8.08,
+      "e": 8.54,
+      "probability": 0.9967278242111206
+    },
+    {
+      "w": "The",
+      "s": 8.74,
+      "e": 8.82,
+      "probability": 0.9949020147323608
+    },
+    {
+      "w": "surroundings",
+      "s": 8.82,
+      "e": 9.22,
+      "probability": 0.9969262480735779
+    },
+    {
+      "w": "are",
+      "s": 9.22,
+      "e": 9.5,
+      "probability": 0.9989120960235596
+    },
+    {
+      "w": "dark",
+      "s": 9.5,
+      "e": 9.78,
+      "probability": 0.9984946250915527
+    },
+    {
+      "w": "and",
+      "s": 9.78,
+      "e": 10.02,
+      "probability": 0.5923348665237427
+    },
+    {
+      "w": "the",
+      "s": 10.02,
+      "e": 10.14,
+      "probability": 0.9929047226905823
+    },
+    {
+      "w": "water",
+      "s": 10.14,
+      "e": 10.36,
+      "probability": 0.9994749426841736
+    },
+    {
+      "w": "pressure",
+      "s": 10.36,
+      "e": 10.7,
+      "probability": 0.9991735816001892
+    },
+    {
+      "w": "is",
+      "s": 10.7,
+      "e": 10.94,
+      "probability": 0.9977139234542847
+    },
+    {
+      "w": "enormous.",
+      "s": 10.94,
+      "e": 11.28,
+      "probability": 0.9991119503974915
+    },
+    {
+      "w": "Here's",
+      "s": 11.66,
+      "e": 11.86,
+      "probability": 0.985529214143753
+    },
+    {
+      "w": "what",
+      "s": 11.86,
+      "e": 11.98,
+      "probability": 0.9981701374053955
+    },
+    {
+      "w": "changes",
+      "s": 11.98,
+      "e": 12.28,
+      "probability": 0.9962233304977417
+    },
+    {
+      "w": "as",
+      "s": 12.28,
+      "e": 12.54,
+      "probability": 0.9963412880897522
+    },
+    {
+      "w": "the",
+      "s": 12.54,
+      "e": 12.68,
+      "probability": 0.9992122650146484
+    },
+    {
+      "w": "camera",
+      "s": 12.68,
+      "e": 12.92,
+      "probability": 0.9994322657585144
+    },
+    {
+      "w": "leaves",
+      "s": 12.92,
+      "e": 13.16,
+      "probability": 0.998224675655365
+    },
+    {
+      "w": "the",
+      "s": 13.16,
+      "e": 13.32,
+      "probability": 0.9981669187545776
+    },
+    {
+      "w": "surface.",
+      "s": 13.32,
+      "e": 13.6,
+      "probability": 0.9986476302146912
+    },
+    {
+      "w": "More",
+      "s": 13.94,
+      "e": 14.08,
+      "probability": 0.9890430569648743
+    },
+    {
+      "w": "water",
+      "s": 14.08,
+      "e": 14.4,
+      "probability": 0.9992610812187195
+    },
+    {
+      "w": "sits",
+      "s": 14.4,
+      "e": 14.64,
+      "probability": 0.9967959523200989
+    },
+    {
+      "w": "above",
+      "s": 14.64,
+      "e": 14.96,
+      "probability": 0.9984822869300842
+    },
+    {
+      "w": "us",
+      "s": 14.96,
+      "e": 15.2,
+      "probability": 0.9985275268554688
+    },
+    {
+      "w": "and",
+      "s": 15.2,
+      "e": 15.38,
+      "probability": 0.8778990507125854
+    },
+    {
+      "w": "its",
+      "s": 15.38,
+      "e": 15.52,
+      "probability": 0.9257758855819702
+    },
+    {
+      "w": "weight",
+      "s": 15.52,
+      "e": 15.78,
+      "probability": 0.9978413581848145
+    },
+    {
+      "w": "raises",
+      "s": 15.78,
+      "e": 16.12,
+      "probability": 0.9970959424972534
+    },
+    {
+      "w": "the",
+      "s": 16.12,
+      "e": 16.3,
+      "probability": 0.9982730150222778
+    },
+    {
+      "w": "pressure.",
+      "s": 16.3,
+      "e": 16.62,
+      "probability": 0.999433696269989
+    },
+    {
+      "w": "Near",
+      "s": 16.84,
+      "e": 16.94,
+      "probability": 0.9876720905303955
+    },
+    {
+      "w": "sea",
+      "s": 16.94,
+      "e": 17.18,
+      "probability": 0.9975542426109314
+    },
+    {
+      "w": "level,",
+      "s": 17.18,
+      "e": 17.4,
+      "probability": 0.9875868558883667
+    },
+    {
+      "w": "we",
+      "s": 17.4,
+      "e": 17.62,
+      "probability": 0.9920995235443115
+    },
+    {
+      "w": "already",
+      "s": 17.62,
+      "e": 18.04,
+      "probability": 0.9967283010482788
+    },
+    {
+      "w": "live",
+      "s": 18.04,
+      "e": 18.28,
+      "probability": 0.998362123966217
+    },
+    {
+      "w": "under",
+      "s": 18.28,
+      "e": 18.52,
+      "probability": 0.9991176724433899
+    },
+    {
+      "w": "atmospheric",
+      "s": 18.52,
+      "e": 19.0,
+      "probability": 0.9924749732017517
+    },
+    {
+      "w": "pressure.",
+      "s": 19.0,
+      "e": 19.48,
+      "probability": 0.9994612336158752
+    },
+    {
+      "w": "Go",
+      "s": 19.62,
+      "e": 19.74,
+      "probability": 0.9927777647972107
+    },
+    {
+      "w": "down",
+      "s": 19.74,
+      "e": 19.96,
+      "probability": 0.9993284940719604
+    },
+    {
+      "w": "another",
+      "s": 19.96,
+      "e": 20.26,
+      "probability": 0.9973614811897278
+    },
+    {
+      "w": "10",
+      "s": 20.26,
+      "e": 20.48,
+      "probability": 0.8872427940368652
+    },
+    {
+      "w": "meters",
+      "s": 20.48,
+      "e": 20.68,
+      "probability": 0.9716581106185913
+    },
+    {
+      "w": "and",
+      "s": 20.68,
+      "e": 20.94,
+      "probability": 0.9052701592445374
+    },
+    {
+      "w": "the",
+      "s": 20.94,
+      "e": 21.06,
+      "probability": 0.9973137974739075
+    },
+    {
+      "w": "water",
+      "s": 21.06,
+      "e": 21.28,
+      "probability": 0.9996873140335083
+    },
+    {
+      "w": "adds",
+      "s": 21.28,
+      "e": 21.56,
+      "probability": 0.9944970011711121
+    },
+    {
+      "w": "roughly",
+      "s": 21.56,
+      "e": 21.9,
+      "probability": 0.9953203797340393
+    },
+    {
+      "w": "another",
+      "s": 21.9,
+      "e": 22.18,
+      "probability": 0.9969215989112854
+    },
+    {
+      "w": "atmosphere.",
+      "s": 22.18,
+      "e": 22.66,
+      "probability": 0.9969431757926941
+    },
+    {
+      "w": "Keep",
+      "s": 22.9,
+      "e": 23.02,
+      "probability": 0.9967246651649475
+    },
+    {
+      "w": "descending",
+      "s": 23.02,
+      "e": 23.42,
+      "probability": 0.9954521059989929
+    },
+    {
+      "w": "and",
+      "s": 23.42,
+      "e": 23.66,
+      "probability": 0.9285281896591187
+    },
+    {
+      "w": "the",
+      "s": 23.66,
+      "e": 23.76,
+      "probability": 0.995954155921936
+    },
+    {
+      "w": "increase",
+      "s": 23.76,
+      "e": 24.1,
+      "probability": 0.9975106716156006
+    },
+    {
+      "w": "continues.",
+      "s": 24.1,
+      "e": 24.52,
+      "probability": 0.9969039559364319
+    },
+    {
+      "w": "At",
+      "s": 24.78,
+      "e": 24.88,
+      "probability": 0.9901902079582214
+    },
+    {
+      "w": "the",
+      "s": 24.88,
+      "e": 25.04,
+      "probability": 0.9993249177932739
+    },
+    {
+      "w": "deepest",
+      "s": 25.04,
+      "e": 25.32,
+      "probability": 0.9995021820068359
+    },
+    {
+      "w": "ocean",
+      "s": 25.32,
+      "e": 25.7,
+      "probability": 0.9984472393989563
+    },
+    {
+      "w": "floor,",
+      "s": 25.7,
+      "e": 26.0,
+      "probability": 0.9988939166069031
+    },
+    {
+      "w": "the",
+      "s": 26.16,
+      "e": 26.26,
+      "probability": 0.9965266585350037
+    },
+    {
+      "w": "pressure",
+      "s": 26.26,
+      "e": 26.5,
+      "probability": 0.9992851614952087
+    },
+    {
+      "w": "is",
+      "s": 26.5,
+      "e": 26.68,
+      "probability": 0.998484194278717
+    },
+    {
+      "w": "more",
+      "s": 26.68,
+      "e": 26.86,
+      "probability": 0.9987680315971375
+    },
+    {
+      "w": "than",
+      "s": 26.86,
+      "e": 27.02,
+      "probability": 0.9966465830802917
+    },
+    {
+      "w": "a",
+      "s": 27.02,
+      "e": 27.14,
+      "probability": 0.7566260099411011
+    },
+    {
+      "w": "thousand",
+      "s": 27.14,
+      "e": 27.44,
+      "probability": 0.9767192602157593
+    },
+    {
+      "w": "times",
+      "s": 27.44,
+      "e": 27.8,
+      "probability": 0.9991598129272461
+    },
+    {
+      "w": "the",
+      "s": 27.8,
+      "e": 28.0,
+      "probability": 0.9978189468383789
+    },
+    {
+      "w": "surface",
+      "s": 28.0,
+      "e": 28.24,
+      "probability": 0.9986577033996582
+    },
+    {
+      "w": "value.",
+      "s": 28.24,
+      "e": 28.66,
+      "probability": 0.9987838864326477
+    },
+    {
+      "w": "Now",
+      "s": 28.66,
+      "e": 28.92,
+      "probability": 0.8685318231582642
+    },
+    {
+      "w": "look",
+      "s": 28.92,
+      "e": 29.06,
+      "probability": 0.9148271083831787
+    },
+    {
+      "w": "at",
+      "s": 29.06,
+      "e": 29.16,
+      "probability": 0.9977511763572693
+    },
+    {
+      "w": "the",
+      "s": 29.16,
+      "e": 29.24,
+      "probability": 0.9922122955322266
+    },
+    {
+      "w": "air",
+      "s": 29.24,
+      "e": 29.4,
+      "probability": 0.7952451705932617
+    },
+    {
+      "w": "spaces",
+      "s": 29.4,
+      "e": 29.68,
+      "probability": 0.6228933334350586
+    },
+    {
+      "w": "in",
+      "s": 29.68,
+      "e": 29.92,
+      "probability": 0.9730130434036255
+    },
+    {
+      "w": "our",
+      "s": 29.92,
+      "e": 30.04,
+      "probability": 0.9938042163848877
+    },
+    {
+      "w": "simplified",
+      "s": 30.04,
+      "e": 30.4,
+      "probability": 0.9841035604476929
+    },
+    {
+      "w": "diagram",
+      "s": 30.4,
+      "e": 30.88,
+      "probability": 0.9422940611839294
+    },
+    {
+      "w": "gas",
+      "s": 30.88,
+      "e": 31.24,
+      "probability": 0.21132774651050568
+    },
+    {
+      "w": "compresses",
+      "s": 31.24,
+      "e": 31.7,
+      "probability": 0.9804132580757141
+    },
+    {
+      "w": "when",
+      "s": 31.7,
+      "e": 31.92,
+      "probability": 0.9778701066970825
+    },
+    {
+      "w": "the",
+      "s": 31.92,
+      "e": 32.04,
+      "probability": 0.9986560344696045
+    },
+    {
+      "w": "pressure",
+      "s": 32.04,
+      "e": 32.28,
+      "probability": 0.9986969828605652
+    },
+    {
+      "w": "around",
+      "s": 32.28,
+      "e": 32.56,
+      "probability": 0.9935544729232788
+    },
+    {
+      "w": "it",
+      "s": 32.56,
+      "e": 32.7,
+      "probability": 0.9819347858428955
+    },
+    {
+      "w": "increases",
+      "s": 32.7,
+      "e": 33.12,
+      "probability": 0.9506493806838989
+    },
+    {
+      "w": "that",
+      "s": 33.12,
+      "e": 33.54,
+      "probability": 0.6844272017478943
+    },
+    {
+      "w": "makes",
+      "s": 33.54,
+      "e": 33.7,
+      "probability": 0.9787523150444031
+    },
+    {
+      "w": "an",
+      "s": 33.7,
+      "e": 33.84,
+      "probability": 0.9852032661437988
+    },
+    {
+      "w": "unprotected",
+      "s": 33.84,
+      "e": 34.3,
+      "probability": 0.9700158834457397
+    },
+    {
+      "w": "person",
+      "s": 34.3,
+      "e": 34.72,
+      "probability": 0.959385335445404
+    },
+    {
+      "w": "very",
+      "s": 34.72,
+      "e": 35.04,
+      "probability": 0.9083765745162964
+    },
+    {
+      "w": "different",
+      "s": 35.04,
+      "e": 35.34,
+      "probability": 0.6720397472381592
+    },
+    {
+      "w": "from",
+      "s": 35.34,
+      "e": 35.58,
+      "probability": 0.9767729043960571
+    },
+    {
+      "w": "an",
+      "s": 35.58,
+      "e": 35.7,
+      "probability": 0.8848820924758911
+    },
+    {
+      "w": "animal",
+      "s": 35.7,
+      "e": 35.96,
+      "probability": 0.794348955154419
+    },
+    {
+      "w": "adapted",
+      "s": 35.96,
+      "e": 36.28,
+      "probability": 0.990397572517395
+    },
+    {
+      "w": "to",
+      "s": 36.28,
+      "e": 36.48,
+      "probability": 0.9939940571784973
+    },
+    {
+      "w": "the",
+      "s": 36.48,
+      "e": 36.6,
+      "probability": 0.9803741574287415
+    },
+    {
+      "w": "deep",
+      "s": 36.6,
+      "e": 36.74,
+      "probability": 0.8665648698806763
+    },
+    {
+      "w": "sea",
+      "s": 36.74,
+      "e": 37.02,
+      "probability": 0.8037796020507812
+    },
+    {
+      "w": "this",
+      "s": 37.02,
+      "e": 37.34,
+      "probability": 0.7304455041885376
+    },
+    {
+      "w": "fictional",
+      "s": 37.34,
+      "e": 37.72,
+      "probability": 0.989591658115387
+    },
+    {
+      "w": "teleport",
+      "s": 37.72,
+      "e": 38.18,
+      "probability": 0.8907877802848816
+    },
+    {
+      "w": "does",
+      "s": 38.18,
+      "e": 38.38,
+      "probability": 0.9416239857673645
+    },
+    {
+      "w": "not",
+      "s": 38.38,
+      "e": 38.6,
+      "probability": 0.9814080595970154
+    },
+    {
+      "w": "give",
+      "s": 38.6,
+      "e": 38.74,
+      "probability": 0.9548975825309753
+    },
+    {
+      "w": "us",
+      "s": 38.74,
+      "e": 38.86,
+      "probability": 0.9958131909370422
+    },
+    {
+      "w": "a",
+      "s": 38.86,
+      "e": 38.94,
+      "probability": 0.989680826663971
+    },
+    {
+      "w": "reliable",
+      "s": 38.94,
+      "e": 39.26,
+      "probability": 0.9275590777397156
+    },
+    {
+      "w": "survival",
+      "s": 39.26,
+      "e": 39.68,
+      "probability": 0.9665701389312744
+    },
+    {
+      "w": "stopwatch",
+      "s": 39.68,
+      "e": 40.24,
+      "probability": 0.9625897705554962
+    },
+    {
+      "w": "so",
+      "s": 40.24,
+      "e": 40.56,
+      "probability": 0.4930182099342346
+    },
+    {
+      "w": "the",
+      "s": 40.56,
+      "e": 40.68,
+      "probability": 0.9827880263328552
+    },
+    {
+      "w": "animation",
+      "s": 40.68,
+      "e": 40.98,
+      "probability": 0.9086236357688904
+    },
+    {
+      "w": "shows",
+      "s": 40.98,
+      "e": 41.32,
+      "probability": 0.9891869425773621
+    },
+    {
+      "w": "the",
+      "s": 41.32,
+      "e": 41.5,
+      "probability": 0.992767333984375
+    },
+    {
+      "w": "pressure",
+      "s": 41.5,
+      "e": 41.76,
+      "probability": 0.9818791747093201
+    },
+    {
+      "w": "problem",
+      "s": 41.76,
+      "e": 42.1,
+      "probability": 0.9943397641181946
+    },
+    {
+      "w": "instead",
+      "s": 42.1,
+      "e": 42.42,
+      "probability": 0.9720730185508728
+    },
+    {
+      "w": "of",
+      "s": 42.42,
+      "e": 42.54,
+      "probability": 0.9975511431694031
+    },
+    {
+      "w": "inventing",
+      "s": 42.54,
+      "e": 42.92,
+      "probability": 0.96127650141716
+    },
+    {
+      "w": "a",
+      "s": 42.92,
+      "e": 43.04,
+      "probability": 0.9867933392524719
+    },
+    {
+      "w": "countdown",
+      "s": 43.04,
+      "e": 43.4,
+      "probability": 0.9522976279258728
+    },
+    {
+      "w": "change",
+      "s": 43.4,
+      "e": 43.78,
+      "probability": 0.7253375053405762
+    },
+    {
+      "w": "one",
+      "s": 43.78,
+      "e": 44.02,
+      "probability": 0.971341609954834
+    },
+    {
+      "w": "thing",
+      "s": 44.02,
+      "e": 44.26,
+      "probability": 0.9955193996429443
+    },
+    {
+      "w": "put",
+      "s": 44.26,
+      "e": 44.44,
+      "probability": 0.9058311581611633
+    },
+    {
+      "w": "the",
+      "s": 44.44,
+      "e": 44.58,
+      "probability": 0.9928616881370544
+    },
+    {
+      "w": "same",
+      "s": 44.58,
+      "e": 44.8,
+      "probability": 0.9778755903244019
+    },
+    {
+      "w": "person",
+      "s": 44.8,
+      "e": 45.04,
+      "probability": 0.9850805401802063
+    },
+    {
+      "w": "inside",
+      "s": 45.04,
+      "e": 45.36,
+      "probability": 0.9934146404266357
+    },
+    {
+      "w": "a",
+      "s": 45.36,
+      "e": 45.5,
+      "probability": 0.9930493831634521
+    },
+    {
+      "w": "properly",
+      "s": 45.5,
+      "e": 45.8,
+      "probability": 0.8764488697052002
+    },
+    {
+      "w": "designed",
+      "s": 45.8,
+      "e": 46.3,
+      "probability": 0.9835606813430786
+    },
+    {
+      "w": "deep",
+      "s": 46.3,
+      "e": 46.58,
+      "probability": 0.9391312599182129
+    },
+    {
+      "w": "sea",
+      "s": 46.58,
+      "e": 46.82,
+      "probability": 0.7019071578979492
+    },
+    {
+      "w": "vehicle",
+      "s": 46.82,
+      "e": 47.18,
+      "probability": 0.9096586108207703
+    },
+    {
+      "w": "the",
+      "s": 47.18,
+      "e": 47.42,
+      "probability": 0.7966668605804443
+    },
+    {
+      "w": "outside",
+      "s": 47.42,
+      "e": 47.76,
+      "probability": 0.9581580758094788
+    },
+    {
+      "w": "water",
+      "s": 47.76,
+      "e": 48.06,
+      "probability": 0.9882368445396423
+    },
+    {
+      "w": "still",
+      "s": 48.06,
+      "e": 48.34,
+      "probability": 0.9870601892471313
+    },
+    {
+      "w": "pushes",
+      "s": 48.34,
+      "e": 48.6,
+      "probability": 0.9950219392776489
+    },
+    {
+      "w": "on",
+      "s": 48.6,
+      "e": 48.78,
+      "probability": 0.9950182437896729
+    },
+    {
+      "w": "the",
+      "s": 48.78,
+      "e": 48.88,
+      "probability": 0.9948791265487671
+    },
+    {
+      "w": "hall",
+      "s": 48.88,
+      "e": 49.1,
+      "probability": 0.09500744193792343
+    },
+    {
+      "w": "the",
+      "s": 49.1,
+      "e": 49.26,
+      "probability": 0.9034895896911621
+    },
+    {
+      "w": "structure",
+      "s": 49.26,
+      "e": 49.52,
+      "probability": 0.9898641705513
+    },
+    {
+      "w": "carries",
+      "s": 49.52,
+      "e": 49.88,
+      "probability": 0.9898375272750854
+    },
+    {
+      "w": "that",
+      "s": 49.88,
+      "e": 50.06,
+      "probability": 0.9887491464614868
+    },
+    {
+      "w": "load",
+      "s": 50.06,
+      "e": 50.24,
+      "probability": 0.9975813627243042
+    },
+    {
+      "w": "while",
+      "s": 50.24,
+      "e": 50.44,
+      "probability": 0.994729220867157
+    },
+    {
+      "w": "the",
+      "s": 50.44,
+      "e": 50.56,
+      "probability": 0.9955326318740845
+    },
+    {
+      "w": "cabin",
+      "s": 50.56,
+      "e": 50.8,
+      "probability": 0.9934433698654175
+    },
+    {
+      "w": "can",
+      "s": 50.8,
+      "e": 51.0,
+      "probability": 0.9905906319618225
+    },
+    {
+      "w": "maintain",
+      "s": 51.0,
+      "e": 51.3,
+      "probability": 0.9908753633499146
+    },
+    {
+      "w": "a",
+      "s": 51.3,
+      "e": 51.44,
+      "probability": 0.9895992279052734
+    },
+    {
+      "w": "breathable",
+      "s": 51.44,
+      "e": 51.82,
+      "probability": 0.9822560846805573
+    },
+    {
+      "w": "environment",
+      "s": 51.82,
+      "e": 52.16,
+      "probability": 0.9808769822120667
+    },
+    {
+      "w": "at",
+      "s": 52.16,
+      "e": 52.42,
+      "probability": 0.9839375615119934
+    },
+    {
+      "w": "a",
+      "s": 52.42,
+      "e": 52.54,
+      "probability": 0.9885089993476868
+    },
+    {
+      "w": "much",
+      "s": 52.54,
+      "e": 52.74,
+      "probability": 0.9353265166282654
+    },
+    {
+      "w": "lower",
+      "s": 52.74,
+      "e": 52.96,
+      "probability": 0.9872663617134094
+    },
+    {
+      "w": "pressure",
+      "s": 52.96,
+      "e": 53.3,
+      "probability": 0.9579484462738037
+    },
+    {
+      "w": "the",
+      "s": 53.3,
+      "e": 53.5,
+      "probability": 0.834373950958252
+    },
+    {
+      "w": "location",
+      "s": 53.5,
+      "e": 53.82,
+      "probability": 0.9495633840560913
+    },
+    {
+      "w": "is",
+      "s": 53.82,
+      "e": 54.02,
+      "probability": 0.704899251461029
+    },
+    {
+      "w": "barely",
+      "s": 54.02,
+      "e": 54.26,
+      "probability": 0.9884772300720215
+    },
+    {
+      "w": "changed",
+      "s": 54.26,
+      "e": 54.7,
+      "probability": 0.9909284710884094
+    },
+    {
+      "w": "but",
+      "s": 54.7,
+      "e": 54.86,
+      "probability": 0.8061029314994812
+    },
+    {
+      "w": "the",
+      "s": 54.86,
+      "e": 55.0,
+      "probability": 0.9964600205421448
+    },
+    {
+      "w": "boundary",
+      "s": 55.0,
+      "e": 55.28,
+      "probability": 0.9875808954238892
+    },
+    {
+      "w": "around",
+      "s": 55.28,
+      "e": 55.54,
+      "probability": 0.9967065453529358
+    },
+    {
+      "w": "the",
+      "s": 55.54,
+      "e": 55.68,
+      "probability": 0.9984814524650574
+    },
+    {
+      "w": "person",
+      "s": 55.68,
+      "e": 55.92,
+      "probability": 0.9983227849006653
+    },
+    {
+      "w": "has",
+      "s": 55.92,
+      "e": 56.18,
+      "probability": 0.9968301653862
+    },
+    {
+      "w": "darkness",
+      "s": 56.18,
+      "e": 56.58,
+      "probability": 0.9919654130935669
+    },
+    {
+      "w": "tells",
+      "s": 56.58,
+      "e": 56.84,
+      "probability": 0.9964867830276489
+    },
+    {
+      "w": "us",
+      "s": 56.84,
+      "e": 57.02,
+      "probability": 0.9993159770965576
+    },
+    {
+      "w": "where",
+      "s": 57.02,
+      "e": 57.22,
+      "probability": 0.9977622032165527
+    },
+    {
+      "w": "we",
+      "s": 57.22,
+      "e": 57.4,
+      "probability": 0.9988622665405273
+    },
+    {
+      "w": "went",
+      "s": 57.4,
+      "e": 57.64,
+      "probability": 0.9974823594093323
+    },
+    {
+      "w": "the",
+      "s": 57.64,
+      "e": 57.88,
+      "probability": 0.9236894845962524
+    },
+    {
+      "w": "pressure",
+      "s": 57.88,
+      "e": 58.16,
+      "probability": 0.9975200295448303
+    },
+    {
+      "w": "demonstration",
+      "s": 58.16,
+      "e": 58.64,
+      "probability": 0.9812052249908447
+    },
+    {
+      "w": "explains",
+      "s": 58.64,
+      "e": 59.06,
+      "probability": 0.8206518292427063
+    },
+    {
+      "w": "why",
+      "s": 59.06,
+      "e": 59.36,
+      "probability": 0.9963866472244263
+    },
+    {
+      "w": "the",
+      "s": 59.36,
+      "e": 59.5,
+      "probability": 0.9944638609886169
+    },
+    {
+      "w": "trip",
+      "s": 59.5,
+      "e": 59.66,
+      "probability": 0.9765537977218628
+    },
+    {
+      "w": "requires",
+      "s": 59.66,
+      "e": 60.02,
+      "probability": 0.9983886480331421
+    },
+    {
+      "w": "protection.",
+      "s": 60.02,
+      "e": 60.38,
+      "probability": 0.9953832030296326
+    }
+  ]
+}

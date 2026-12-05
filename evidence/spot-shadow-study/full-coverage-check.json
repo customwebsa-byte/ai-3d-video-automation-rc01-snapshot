@@ -1,0 +1,111 @@
+{
+  "filmDecodedFrames": 164,
+  "matchedFrames": [
+    {
+      "frame": 0,
+      "weightedRGBMeanAbsoluteDifference": 1.139528394868827,
+      "pctPositiveDifferenceAbove10": 0.20597029320987653
+    },
+    {
+      "frame": 8,
+      "weightedRGBMeanAbsoluteDifference": 1.1181889454089504,
+      "pctPositiveDifferenceAbove10": 0.18668016975308643
+    },
+    {
+      "frame": 16,
+      "weightedRGBMeanAbsoluteDifference": 1.1547134192708333,
+      "pctPositiveDifferenceAbove10": 0.25419560185185186
+    },
+    {
+      "frame": 24,
+      "weightedRGBMeanAbsoluteDifference": 1.1401602105516977,
+      "pctPositiveDifferenceAbove10": 0.23717206790123457
+    },
+    {
+      "frame": 32,
+      "weightedRGBMeanAbsoluteDifference": 1.164514428626543,
+      "pctPositiveDifferenceAbove10": 0.2980806327160494
+    },
+    {
+      "frame": 40,
+      "weightedRGBMeanAbsoluteDifference": 1.1370818760609567,
+      "pctPositiveDifferenceAbove10": 0.2769579475308642
+    },
+    {
+      "frame": 48,
+      "weightedRGBMeanAbsoluteDifference": 1.148359066068673,
+      "pctPositiveDifferenceAbove10": 0.26263503086419754
+    },
+    {
+      "frame": 56,
+      "weightedRGBMeanAbsoluteDifference": 1.1694549168595678,
+      "pctPositiveDifferenceAbove10": 0.23659336419753085
+    },
+    {
+      "frame": 64,
+      "weightedRGBMeanAbsoluteDifference": 1.2144458587962963,
+      "pctPositiveDifferenceAbove10": 0.31534529320987653
+    },
+    {
+      "frame": 72,
+      "weightedRGBMeanAbsoluteDifference": 1.210764967496142,
+      "pctPositiveDifferenceAbove10": 0.30975115740740744
+    },
+    {
+      "frame": 80,
+      "weightedRGBMeanAbsoluteDifference": 1.1853650756172838,
+      "pctPositiveDifferenceAbove10": 0.25028935185185186
+    },
+    {
+      "frame": 88,
+      "weightedRGBMeanAbsoluteDifference": 1.2168475616319445,
+      "pctPositiveDifferenceAbove10": 0.32609953703703703
+    },
+    {
+      "frame": 96,
+      "weightedRGBMeanAbsoluteDifference": 1.2295393275462965,
+      "pctPositiveDifferenceAbove10": 0.302710262345679
+    },
+    {
+      "frame": 104,
+      "weightedRGBMeanAbsoluteDifference": 1.2100056697530863,
+      "pctPositiveDifferenceAbove10": 0.3170331790123457
+    },
+    {
+      "frame": 112,
+      "weightedRGBMeanAbsoluteDifference": 1.2076053734567902,
+      "pctPositiveDifferenceAbove10": 0.2973090277777778
+    },
+    {
+      "frame": 120,
+      "weightedRGBMeanAbsoluteDifference": 1.2003666023341049,
+      "pctPositiveDifferenceAbove10": 0.28641010802469136
+    },
+    {
+      "frame": 128,
+      "weightedRGBMeanAbsoluteDifference": 1.1939110480324073,
+      "pctPositiveDifferenceAbove10": 0.2700617283950617
+    },
+    {
+      "frame": 136,
+      "weightedRGBMeanAbsoluteDifference": 1.1688903044945986,
+      "pctPositiveDifferenceAbove10": 0.23630401234567902
+    },
+    {
+      "frame": 144,
+      "weightedRGBMeanAbsoluteDifference": 1.1683491043595677,
+      "pctPositiveDifferenceAbove10": 0.220727237654321
+    },
+    {
+      "frame": 152,
+      "weightedRGBMeanAbsoluteDifference": 1.161048911554784,
+      "pctPositiveDifferenceAbove10": 0.2189429012345679
+    },
+    {
+      "frame": 160,
+      "weightedRGBMeanAbsoluteDifference": 1.1592697584876543,
+      "pctPositiveDifferenceAbove10": 0.21257716049382716
+    }
+  ],
+  "scope": "Wide trial sampled every eight frames as a native PNG. Fitted trial decoded from the complete H.264 picture using the tagged full-range 601 matrix. Source-frame IDs checked against render log because Remotion renumbers sequence outputs at every-nth-frame. Positive differences include codec/run differences and help expose possible lost shadow coverage."
+}

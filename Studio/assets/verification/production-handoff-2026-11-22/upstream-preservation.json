@@ -1,0 +1,495 @@
+{
+  "files": 98,
+  "results": [
+    {
+      "source": "LICENSE",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "README.md",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "SKILL.md",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "references/STYLE_BIBLE.md",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short01_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short01_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short02_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short02_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short03_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short03_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short04_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short04_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short05_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short05_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short06_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short06_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short07_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short07_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short08_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short08_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short09_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short09_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short10_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short10_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short11_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short11_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short12_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short12_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short13_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short13_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short14_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short14_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short15_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short16_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short16_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short17_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short18_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short18_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short19_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short19_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short20_0060.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/frames/short20_0180.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/reports/CONTEXT.md",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "references/reports/characters.md",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "references/reports/depth.md",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "references/reports/grade.md",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "references/reports/lighting.md",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "references/reports/motion.md",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "references/reports/outlines.md",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "references/reports/textures.md",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short01_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short02_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short03_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short04_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short05_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short06_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short07_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short08_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short09_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short10_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short11_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short12_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short13_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short14_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short15_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short16_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short17_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short18_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short19_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "references/sheets/short20_sheet.jpg",
+      "match": "exact",
+      "activeExists": true
+    },
+    {
+      "source": "templates/SCRIPT_example.md",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/audio/cues.md",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/audio/dsp.py",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/audio/instruments.py",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/audio/mix.py",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/audio/music.py",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/audio/sfx.py",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/audio/sfx_gen.py",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/audio/timeline.py",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/bridge/Bridge.tsx",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/bridge/build.ts",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/bridge/cardshade.ts",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/bridge/cast.ts",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/bridge/grade.ts",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/bridge/ink.ts",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/bridge/lensblur.ts",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/bridge/lights.ts",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/bridge/paint.ts",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/bridge/shade.ts",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/bridge/story.ts",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/bridge/toon.ts",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/bridge/world.ts",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/sandbox_index_example.tsx",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/scripts/bridge-stills.mjs",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/scripts/bridge_merge.py",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/scripts/bridge_shots.py",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/scripts/sbs_sheet.py",
+      "match": "LF-normalized",
+      "activeExists": true
+    },
+    {
+      "source": "templates/scripts/short_qa.py",
+      "match": "LF-normalized",
+      "activeExists": true
+    }
+  ]
+}

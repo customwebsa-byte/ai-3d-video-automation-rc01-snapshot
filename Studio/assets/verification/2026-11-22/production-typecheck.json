@@ -1,0 +1,18 @@
+{
+  "files": [
+    "projects/direction-regression/ocean/index.tsx",
+    "projects/character-proportion-proof/index.tsx",
+    "scripts/action-camera.ts",
+    "scripts/bright-look.ts",
+    "scripts/episode-world.ts",
+    "scripts/direction-animatic.tsx",
+    "projects/action-world-proof/index.tsx",
+    "projects/character-locomotion-proof/index.tsx",
+    "projects/character-strike-proof/index.tsx",
+    "projects/direction-regression/history/index.tsx",
+    "projects/direction-regression/mechanism/index.tsx",
+    "projects/direction-regression/unusual/index.tsx",
+    "projects/direction-regression/scale/index.tsx"
+  ],
+  "diagnostics": []
+}

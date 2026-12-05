@@ -1,0 +1,1482 @@
+{
+  "topic": "Why a reciprocating hand pump can deliver air in one direction",
+  "status": "text-only provisional source plan; not compiled",
+  "fps": 30,
+  "format": {
+    "width": 1080,
+    "frames": "zero-based half-open ranges",
+    "height": 1920,
+    "estimatedDurationSeconds": 60
+  },
+  "timing": {
+    "endpoint": "Replace end event frame 1800 with actual narration endpoint after alignment",
+    "cameraCaveat": "Estimated handoff arrival is beat onset; reconcile incoming travelFrames/delayFrames adapter semantics before lock",
+    "anchors": "Exact contiguous narration phrases; whole-sentence beat anchors resolve at sentence onset",
+    "basis": "Scratch allocation only; no voice recorded or aligned",
+    "provisional": true
+  },
+  "look": {
+    "illustrationNotice": "ILLUSTRATIVE MODEL: enlarged valves, symbolic particles and spacing, slowed motion",
+    "labels": [
+      "INLET",
+      "OUTLET",
+      "CHAMBER",
+      "DOWNSTREAM"
+    ],
+    "lighting": "A bright neutral",
+    "world": "painted ink-outlined 3D tabletop cutaway",
+    "humans": [],
+    "pressureBars": "Relative comparisons only, no numerical pressure or density"
+  },
+  "world": {
+    "axes": "x follows flow left to right; y up; z depth; camera on +z",
+    "topology": "outside -> inlet -> variable-volume chamber -> outlet -> receiver",
+    "particleRule": "Color distinguishes illustrative tracked parcels, not gases; no literal molecular spacing or density claim",
+    "continuity": "same downstream receiver and tracer identities in every beat",
+    "valves": "pressure-operated left-to-right flaps, no mechanical linkage to handle",
+    "piston": "vertical piston below integrated handle, continuously connected"
+  },
+  "sources": [
+    {
+      "supports": "Volume-pressure relation, pressure-permitted check-valve flow, retention downstream on refill",
+      "id": "E1",
+      "kind": "supplied factual brief"
+    },
+    {
+      "status": "retained prior primary reference; not opened",
+      "id": "R1",
+      "limit": "electromagnetic drive differs from hand schematic",
+      "url": "https://www.nitto-kohki.eu/en/operating-principles-en/linear-piston-pumps.html"
+    }
+  ],
+  "events": {
+    "hook": {
+      "phrase": "A handle moves both ways. So why does the air go only one way?",
+      "occurrence": 1
+    },
+    "scope": {
+      "phrase": "This is an illustrative chamber with two check valves: one inlet, one outlet.",
+      "occurrence": 1
+    },
+    "expand": {
+      "phrase": "Pull the piston back, and the space inside grows.",
+      "occurrence": 1
+    },
+    "refill": {
+      "phrase": "The pressure inside drops. When the pressure difference permits, outside air pushes the inlet open and flows in.",
+      "occurrence": 1
+    },
+    "guard": {
+      "phrase": "The outlet stays shut, keeping delivered air on the other side.",
+      "occurrence": 1
+    },
+    "compress": {
+      "phrase": "Now push down. The space shrinks, and chamber pressure rises.",
+      "occurrence": 1
+    },
+    "inlet_close": {
+      "phrase": "The inlet closes as the pressure difference reverses. Air cannot escape through that entrance.",
+      "occurrence": 1
+    },
+    "threshold": {
+      "phrase": "But pushing is not enough: the outlet opens only when chamber pressure beats the pressure downstream.",
+      "occurrence": 1
+    },
+    "delivery": {
+      "phrase": "Then air moves through the outlet into the receiver.",
+      "occurrence": 1
+    },
+    "reverse": {
+      "phrase": "Reverse the handle again. The chamber expands, and its pressure falls.",
+      "occurrence": 1
+    },
+    "outlet_close": {
+      "phrase": "The outlet closes against return flow. Watch: that delivered air stays downstream.",
+      "occurrence": 1
+    },
+    "repeat": {
+      "phrase": "When inlet conditions permit again, fresh air enters for another stroke.",
+      "occurrence": 1
+    },
+    "payoff": {
+      "phrase": "Think of two one-way doors, moved by pressure differences. The piston changes the pressure; the valves select the path.",
+      "occurrence": 1
+    },
+    "end": {
+      "frame": 1800
+    },
+    "outlet_opens": {
+      "phrase": "the outlet opens only when chamber pressure beats the pressure downstream",
+      "occurrence": 1
+    },
+    "inlet_opens": {
+      "phrase": "outside air pushes the inlet open",
+      "occurrence": 1
+    },
+    "outlet_seats": {
+      "phrase": "The outlet closes against return flow",
+      "occurrence": 1
+    }
+  },
+  "beats": [
+    {
+      "worldBoxes": [
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            1.2,
+            0
+          ],
+          "size": [
+            2.4,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "receiver",
+          "center": [
+            2.8,
+            1.1,
+            0
+          ],
+          "size": [
+            1.2,
+            1.4,
+            1
+          ]
+        }
+      ],
+      "focus": "hook",
+      "estimatedRangeFrames": [
+        0,
+        90
+      ],
+      "narration": "A handle moves both ways. So why does the air go only one way?",
+      "purpose": "Pose the paradox through handle reversal and retained air.",
+      "anchor": "hook",
+      "camera": {
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "world": {
+          "look": [
+            0.5,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "pos": [
+            0.0,
+            2.0,
+            7.0
+          ],
+          "roll": 0
+        },
+        "handoff": {
+          "actionCue": "hook",
+          "estimatedArrivalFrame": 0,
+          "cutReason": null,
+          "worldSpacePath": "Unobstructed straight dolly between authored poses; preserve left-to-right valve geography.",
+          "estimatedTravelStartFrame": 0,
+          "currentSubject": "opening whole model",
+          "nextSubject": "hook",
+          "readableLanding": "Whole recognizable cutaway; piston reverses while delivered orange tracer remains downstream. Show inlet flow on refill, outlet flow on compression; never simultaneous flow."
+        }
+      },
+      "staging": "Whole recognizable cutaway; piston reverses while delivered orange tracer remains downstream. Show inlet flow on refill, outlet flow on compression; never simultaneous flow.",
+      "id": "hook"
+    },
+    {
+      "worldBoxes": [
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            1.2,
+            0
+          ],
+          "size": [
+            2.4,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "receiver",
+          "center": [
+            2.8,
+            1.1,
+            0
+          ],
+          "size": [
+            1.2,
+            1.4,
+            1
+          ]
+        }
+      ],
+      "focus": "scope",
+      "estimatedRangeFrames": [
+        90,
+        210
+      ],
+      "narration": "This is an illustrative chamber with two check valves: one inlet, one outlet.",
+      "purpose": "Establish the fixed geography and the two independent gates.",
+      "anchor": "scope",
+      "camera": {
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "world": {
+          "look": [
+            0.5,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "pos": [
+            0.0,
+            2.0,
+            6.0
+          ],
+          "roll": 0
+        },
+        "handoff": {
+          "actionCue": "scope",
+          "estimatedArrivalFrame": 90,
+          "cutReason": null,
+          "worldSpacePath": "Unobstructed straight dolly between authored poses; preserve left-to-right valve geography.",
+          "estimatedTravelStartFrame": 68,
+          "currentSubject": "hook",
+          "nextSubject": "scope",
+          "readableLanding": "Keep whole pump visible; identify left inlet, middle chamber, right outlet and receiver sequentially."
+        }
+      },
+      "staging": "Keep whole pump visible; identify left inlet, middle chamber, right outlet and receiver sequentially.",
+      "id": "scope"
+    },
+    {
+      "worldBoxes": [
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            1.2,
+            0
+          ],
+          "size": [
+            2.4,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "receiver",
+          "center": [
+            2.8,
+            1.1,
+            0
+          ],
+          "size": [
+            1.2,
+            1.4,
+            1
+          ]
+        }
+      ],
+      "focus": "expand",
+      "estimatedRangeFrames": [
+        210,
+        330
+      ],
+      "narration": "Pull the piston back, and the space inside grows.",
+      "purpose": "Volume change comes before pressure response.",
+      "anchor": "expand",
+      "camera": {
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "world": {
+          "look": [
+            0.5,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "pos": [
+            0.0,
+            2.8,
+            5.5
+          ],
+          "roll": 0
+        },
+        "handoff": {
+          "actionCue": "expand",
+          "estimatedArrivalFrame": 210,
+          "cutReason": null,
+          "worldSpacePath": "Unobstructed straight dolly between authored poses; preserve left-to-right valve geography.",
+          "estimatedTravelStartFrame": 188,
+          "currentSubject": "scope",
+          "nextSubject": "expand",
+          "readableLanding": "Piston rises; track its lower face as the volume below it expands."
+        }
+      },
+      "staging": "Piston rises; track its lower face as the volume below it expands.",
+      "id": "expand"
+    },
+    {
+      "worldBoxes": [
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            1.2,
+            0
+          ],
+          "size": [
+            2.4,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "receiver",
+          "center": [
+            2.8,
+            1.1,
+            0
+          ],
+          "size": [
+            1.2,
+            1.4,
+            1
+          ]
+        }
+      ],
+      "focus": "refill",
+      "estimatedRangeFrames": [
+        330,
+        450
+      ],
+      "narration": "The pressure inside drops. When the pressure difference permits, outside air pushes the inlet open and flows in.",
+      "purpose": "Pressure difference drives valve response, then flow.",
+      "anchor": "refill",
+      "camera": {
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "world": {
+          "look": [
+            0.5,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "pos": [
+            -1.5,
+            1.5,
+            4.5
+          ],
+          "roll": 0
+        },
+        "handoff": {
+          "actionCue": "refill",
+          "estimatedArrivalFrame": 330,
+          "cutReason": null,
+          "worldSpacePath": "Unobstructed straight dolly between authored poses; preserve left-to-right valve geography.",
+          "estimatedTravelStartFrame": 308,
+          "currentSubject": "expand",
+          "nextSubject": "refill",
+          "readableLanding": "Relative pressure bars show outside above chamber; inlet then opens inward and cyan tracer enters."
+        }
+      },
+      "staging": "Relative pressure bars show outside above chamber; inlet then opens inward and cyan tracer enters.",
+      "id": "refill"
+    },
+    {
+      "worldBoxes": [
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            1.2,
+            0
+          ],
+          "size": [
+            2.4,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "receiver",
+          "center": [
+            2.8,
+            1.1,
+            0
+          ],
+          "size": [
+            1.2,
+            1.4,
+            1
+          ]
+        }
+      ],
+      "focus": "guard",
+      "estimatedRangeFrames": [
+        450,
+        570
+      ],
+      "narration": "The outlet stays shut, keeping delivered air on the other side.",
+      "purpose": "Answer why refill does not draw delivered air back.",
+      "anchor": "guard",
+      "camera": {
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "world": {
+          "look": [
+            0.5,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "pos": [
+            1.5,
+            1.5,
+            4.5
+          ],
+          "roll": 0
+        },
+        "handoff": {
+          "actionCue": "guard",
+          "estimatedArrivalFrame": 450,
+          "cutReason": null,
+          "worldSpacePath": "Unobstructed straight dolly between authored poses; preserve left-to-right valve geography.",
+          "estimatedTravelStartFrame": 428,
+          "currentSubject": "refill",
+          "nextSubject": "guard",
+          "readableLanding": "Track to seated outlet with orange tracer still in receiver. Compare both sides of closed flap."
+        }
+      },
+      "staging": "Track to seated outlet with orange tracer still in receiver. Compare both sides of closed flap.",
+      "id": "guard"
+    },
+    {
+      "worldBoxes": [
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            1.2,
+            0
+          ],
+          "size": [
+            2.4,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "receiver",
+          "center": [
+            2.8,
+            1.1,
+            0
+          ],
+          "size": [
+            1.2,
+            1.4,
+            1
+          ]
+        }
+      ],
+      "focus": "compress",
+      "estimatedRangeFrames": [
+        570,
+        690
+      ],
+      "narration": "Now push down. The space shrinks, and chamber pressure rises.",
+      "purpose": "Compression begins before delivery.",
+      "anchor": "compress",
+      "camera": {
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "world": {
+          "look": [
+            0.5,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "pos": [
+            0.0,
+            2.0,
+            6.0
+          ],
+          "roll": 0
+        },
+        "handoff": {
+          "actionCue": "compress",
+          "estimatedArrivalFrame": 570,
+          "cutReason": null,
+          "worldSpacePath": "Unobstructed straight dolly between authored poses; preserve left-to-right valve geography.",
+          "estimatedTravelStartFrame": 548,
+          "currentSubject": "guard",
+          "nextSubject": "compress",
+          "readableLanding": "Piston descends, chamber contracts; relative chamber pressure rises. No outlet flow yet."
+        }
+      },
+      "staging": "Piston descends, chamber contracts; relative chamber pressure rises. No outlet flow yet.",
+      "id": "compress"
+    },
+    {
+      "worldBoxes": [
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            1.2,
+            0
+          ],
+          "size": [
+            2.4,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "receiver",
+          "center": [
+            2.8,
+            1.1,
+            0
+          ],
+          "size": [
+            1.2,
+            1.4,
+            1
+          ]
+        }
+      ],
+      "focus": "inlet_close",
+      "estimatedRangeFrames": [
+        690,
+        840
+      ],
+      "narration": "The inlet closes as the pressure difference reverses. Air cannot escape through that entrance.",
+      "purpose": "Show the blocked entrance and anticipate outlet threshold.",
+      "anchor": "inlet_close",
+      "camera": {
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "world": {
+          "look": [
+            0.5,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "pos": [
+            -1.5,
+            1.5,
+            4.5
+          ],
+          "roll": 0
+        },
+        "handoff": {
+          "actionCue": "inlet_close",
+          "estimatedArrivalFrame": 690,
+          "cutReason": null,
+          "worldSpacePath": "Unobstructed straight dolly between authored poses; preserve left-to-right valve geography.",
+          "estimatedTravelStartFrame": 668,
+          "currentSubject": "compress",
+          "nextSubject": "inlet_close",
+          "readableLanding": "Chamber pressure exceeds outside; inlet seats and inward arrow ends; piston continues down."
+        }
+      },
+      "staging": "Chamber pressure exceeds outside; inlet seats and inward arrow ends; piston continues down.",
+      "id": "inlet_close"
+    },
+    {
+      "worldBoxes": [
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            1.2,
+            0
+          ],
+          "size": [
+            2.4,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "receiver",
+          "center": [
+            2.8,
+            1.1,
+            0
+          ],
+          "size": [
+            1.2,
+            1.4,
+            1
+          ]
+        }
+      ],
+      "focus": "threshold",
+      "estimatedRangeFrames": [
+        840,
+        990
+      ],
+      "narration": "But pushing is not enough: the outlet opens only when chamber pressure beats the pressure downstream.",
+      "purpose": "Compare pressures before delivery; no numerical rating.",
+      "anchor": "threshold",
+      "camera": {
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "world": {
+          "look": [
+            0.5,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "pos": [
+            1.6,
+            1.7,
+            5.0
+          ],
+          "roll": 0
+        },
+        "handoff": {
+          "actionCue": "threshold",
+          "estimatedArrivalFrame": 840,
+          "cutReason": null,
+          "worldSpacePath": "Unobstructed straight dolly between authored poses; preserve left-to-right valve geography.",
+          "estimatedTravelStartFrame": 818,
+          "currentSubject": "inlet_close",
+          "nextSubject": "threshold",
+          "readableLanding": "Outlet stays seated while CHAMBER bar is below DOWNSTREAM; only after it exceeds downstream does outlet open outward."
+        }
+      },
+      "staging": "Outlet stays seated while CHAMBER bar is below DOWNSTREAM; only after it exceeds downstream does outlet open outward.",
+      "id": "threshold"
+    },
+    {
+      "worldBoxes": [
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            1.2,
+            0
+          ],
+          "size": [
+            2.4,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "receiver",
+          "center": [
+            2.8,
+            1.1,
+            0
+          ],
+          "size": [
+            1.2,
+            1.4,
+            1
+          ]
+        }
+      ],
+      "focus": "delivery",
+      "estimatedRangeFrames": [
+        990,
+        1140
+      ],
+      "narration": "Then air moves through the outlet into the receiver.",
+      "purpose": "Visible consequence of exceeding downstream pressure.",
+      "anchor": "delivery",
+      "camera": {
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "world": {
+          "look": [
+            0.5,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "pos": [
+            2.6,
+            1.7,
+            5.5
+          ],
+          "roll": 0
+        },
+        "handoff": {
+          "actionCue": "delivery",
+          "estimatedArrivalFrame": 990,
+          "cutReason": null,
+          "worldSpacePath": "Unobstructed straight dolly between authored poses; preserve left-to-right valve geography.",
+          "estimatedTravelStartFrame": 968,
+          "currentSubject": "threshold",
+          "nextSubject": "delivery",
+          "readableLanding": "Orange tracer travels through open outlet; inlet remains closed. Camera tracks tracer toward receiver."
+        }
+      },
+      "staging": "Orange tracer travels through open outlet; inlet remains closed. Camera tracks tracer toward receiver.",
+      "id": "delivery"
+    },
+    {
+      "worldBoxes": [
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            1.2,
+            0
+          ],
+          "size": [
+            2.4,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "receiver",
+          "center": [
+            2.8,
+            1.1,
+            0
+          ],
+          "size": [
+            1.2,
+            1.4,
+            1
+          ]
+        }
+      ],
+      "focus": "reverse",
+      "estimatedRangeFrames": [
+        1140,
+        1290
+      ],
+      "narration": "Reverse the handle again. The chamber expands, and its pressure falls.",
+      "purpose": "Return to the opening question with cause now visible.",
+      "anchor": "reverse",
+      "camera": {
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "world": {
+          "look": [
+            0.5,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "pos": [
+            0.5,
+            2.0,
+            7.0
+          ],
+          "roll": 0
+        },
+        "handoff": {
+          "actionCue": "reverse",
+          "estimatedArrivalFrame": 1140,
+          "cutReason": null,
+          "worldSpacePath": "Unobstructed straight dolly between authored poses; preserve left-to-right valve geography.",
+          "estimatedTravelStartFrame": 1118,
+          "currentSubject": "delivery",
+          "nextSubject": "reverse",
+          "readableLanding": "Widen to entire model; piston rises, relative chamber pressure drops and delivery arrow ends."
+        }
+      },
+      "staging": "Widen to entire model; piston rises, relative chamber pressure drops and delivery arrow ends.",
+      "id": "reverse"
+    },
+    {
+      "worldBoxes": [
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            1.2,
+            0
+          ],
+          "size": [
+            2.4,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "receiver",
+          "center": [
+            2.8,
+            1.1,
+            0
+          ],
+          "size": [
+            1.2,
+            1.4,
+            1
+          ]
+        }
+      ],
+      "focus": "outlet_close",
+      "estimatedRangeFrames": [
+        1290,
+        1440
+      ],
+      "narration": "The outlet closes against return flow. Watch: that delivered air stays downstream.",
+      "purpose": "Demonstrate retention rather than merely label it.",
+      "anchor": "outlet_close",
+      "camera": {
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "world": {
+          "look": [
+            0.5,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "pos": [
+            1.5,
+            1.5,
+            5.0
+          ],
+          "roll": 0
+        },
+        "handoff": {
+          "actionCue": "outlet_close",
+          "estimatedArrivalFrame": 1290,
+          "cutReason": null,
+          "worldSpacePath": "Unobstructed straight dolly between authored poses; preserve left-to-right valve geography.",
+          "estimatedTravelStartFrame": 1268,
+          "currentSubject": "reverse",
+          "nextSubject": "outlet_close",
+          "readableLanding": "Outlet seats before any return crossing; orange tracer stays in receiver as chamber expands. Hold both sides in frame."
+        }
+      },
+      "staging": "Outlet seats before any return crossing; orange tracer stays in receiver as chamber expands. Hold both sides in frame.",
+      "id": "outlet_close"
+    },
+    {
+      "worldBoxes": [
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            1.2,
+            0
+          ],
+          "size": [
+            2.4,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "receiver",
+          "center": [
+            2.8,
+            1.1,
+            0
+          ],
+          "size": [
+            1.2,
+            1.4,
+            1
+          ]
+        }
+      ],
+      "focus": "repeat",
+      "estimatedRangeFrames": [
+        1440,
+        1620
+      ],
+      "narration": "When inlet conditions permit again, fresh air enters for another stroke.",
+      "purpose": "Complete the cycle while preserving conditional valve operation.",
+      "anchor": "repeat",
+      "camera": {
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "world": {
+          "look": [
+            0.5,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "pos": [
+            0.0,
+            2.0,
+            6.0
+          ],
+          "roll": 0
+        },
+        "handoff": {
+          "actionCue": "repeat",
+          "estimatedArrivalFrame": 1440,
+          "cutReason": null,
+          "worldSpacePath": "Unobstructed straight dolly between authored poses; preserve left-to-right valve geography.",
+          "estimatedTravelStartFrame": 1418,
+          "currentSubject": "outlet_close",
+          "nextSubject": "repeat",
+          "readableLanding": "Outside exceeds chamber sufficiently; inlet reopens and new cyan tracer enters. Orange tracer remains downstream."
+        }
+      },
+      "staging": "Outside exceeds chamber sufficiently; inlet reopens and new cyan tracer enters. Orange tracer remains downstream.",
+      "id": "repeat"
+    },
+    {
+      "worldBoxes": [
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            1.2,
+            0
+          ],
+          "size": [
+            2.4,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            1.6,
+            1.1,
+            0
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "label": "receiver",
+          "center": [
+            2.8,
+            1.1,
+            0
+          ],
+          "size": [
+            1.2,
+            1.4,
+            1
+          ]
+        }
+      ],
+      "focus": "payoff",
+      "estimatedRangeFrames": [
+        1620,
+        1800
+      ],
+      "narration": "Think of two one-way doors, moved by pressure differences. The piston changes the pressure; the valves select the path.",
+      "purpose": "Resolve handle reversal versus one-way delivery.",
+      "anchor": "payoff",
+      "camera": {
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "world": {
+          "look": [
+            0.5,
+            1.2,
+            0
+          ],
+          "fov": 42,
+          "pos": [
+            0.0,
+            2.0,
+            7.0
+          ],
+          "roll": 0
+        },
+        "handoff": {
+          "actionCue": "payoff",
+          "estimatedArrivalFrame": 1620,
+          "cutReason": null,
+          "worldSpacePath": "Unobstructed straight dolly between authored poses; preserve left-to-right valve geography.",
+          "estimatedTravelStartFrame": 1598,
+          "currentSubject": "repeat",
+          "nextSubject": "payoff",
+          "readableLanding": "Show refill then compression in the same model; preserve downstream tracer and left-to-right orientation. End on the complete forward route."
+        }
+      },
+      "staging": "Show refill then compression in the same model; preserve downstream tracer and left-to-right orientation. End on the complete forward route.",
+      "id": "payoff"
+    }
+  ],
+  "actions": [
+    {
+      "purpose": "Increase volume before permitted inlet flow",
+      "contact": "expand",
+      "actor": "piston",
+      "end": "guard",
+      "note": "Already connected piston; contact is continued mechanical connection, not human grip. Confirm mechanism actor schema.",
+      "target": "chamber",
+      "effect": "refill",
+      "start": "expand",
+      "id": "refill_piston"
+    },
+    {
+      "purpose": "Decrease volume and raise pressure before permitted outlet flow",
+      "contact": "compress",
+      "actor": "piston",
+      "end": "delivery",
+      "note": "Valve response is pressure-dependent, not mechanically commanded by handle.",
+      "target": "chamber",
+      "effect": "threshold",
+      "start": "compress",
+      "id": "compress_piston"
+    }
+  ],
+  "mechanismStates": [
+    {
+      "flow": "outside to chamber",
+      "inlet": "open",
+      "event": "refill",
+      "outlet": "closed under downstream-to-chamber pressure difference",
+      "condition": "outside pressure exceeds chamber enough to permit inlet flow"
+    },
+    {
+      "flow": "no delivery yet",
+      "inlet": "closed",
+      "event": "inlet_close",
+      "outlet": "closed until downstream threshold is exceeded",
+      "condition": "chamber pressure exceeds outside"
+    },
+    {
+      "flow": "chamber to downstream",
+      "inlet": "closed",
+      "event": "outlet_opens",
+      "outlet": "open",
+      "condition": "chamber pressure exceeds downstream enough to permit outlet flow"
+    },
+    {
+      "flow": "no return crossing",
+      "inlet": "opens only when its own condition permits",
+      "event": "outlet_seats",
+      "outlet": "closed",
+      "condition": "falling chamber pressure permits downstream-to-chamber closing difference"
+    }
+  ],
+  "audio": {
+    "status": "Unauditioned recipe candidates only; no audio generated or approved",
+    "fps": 30,
+    "music": [
+      {
+        "purpose": "Curious light pulse, sparse threshold comparison, resolved final answer",
+        "endFrame": 1800,
+        "identity": "one soft pluck and pad palette",
+        "recipe": {
+          "seed": 21,
+          "peakDBFS": -29,
+          "tonicMidi": 60,
+          "kind": "score",
+          "tempo": 108,
+          "intensity": [
+            {
+              "event": "hook",
+              "value": 0.25
+            },
+            {
+              "event": "threshold",
+              "value": 0.1
+            },
+            {
+              "event": "delivery",
+              "value": 0.4
+            },
+            {
+              "event": "outlet_close",
+              "value": 0.15
+            },
+            {
+              "event": "payoff",
+              "value": 0.3
+            },
+            {
+              "event": "end",
+              "value": 0
+            }
+          ],
+          "mode": "major"
+        },
+        "startFrame": 0
+      }
+    ],
+    "cues": [
+      {
+        "purpose": "Omit literal door slams and handle-linked clicks; preserve pressure explanation",
+        "priority": 0,
+        "id": "flap_clack"
+      },
+      {
+        "purpose": "Omit incidental camera sound",
+        "priority": 0,
+        "id": "camera_whoosh"
+      },
+      {
+        "realism": "synthetic",
+        "event": "delivery",
+        "musicDuckDB": -3,
+        "purpose": "Quiet explicitly synthetic accent for successful delivery, no claim of realistic pump audio",
+        "duration": 0.18,
+        "priority": 2,
+        "peakDBFS": -24,
+        "recipe": {
+          "decay": 0.12,
+          "brightness": 0.2,
+          "kind": "ding",
+          "seed": 14,
+          "frequency": 520
+        },
+        "id": "delivery_accent"
+      }
+    ],
+    "targetLUFS": -16
+  },
+  "verificationPending": [
+    "Compare both opening treatments with the same scratch read and cycle state.",
+    "Verify volume then pressure then valve response then flow; no tracer returns through outlet.",
+    "Read pressure comparisons and labels at phone size; inspect consecutive motion frames and full camera route.",
+    "Align voice, replace provisional endpoint, reconcile camera handoff semantics and validate compiler schema.",
+    "No visual, acoustic, audience or physical-model acceptance is claimed."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "revision": "5569fe70ca98",
+  "prior": "9d87528e3bbb",
+  "changes": [
+    "SKILL.md",
+    "references/story-direction.md"
+  ],
+  "bundle": "recovery/5569fe70ca98-from-bac9d1e42ab6.zip",
+  "bundleMembersVerified": 41,
+  "bundleSHA256": "e62596aa1b7d7ddffd15b52921b054236b4ee301ad241e968cb3b01041094112",
+  "filesVerified": 950,
+  "releaseHashesMatch": true,
+  "directionRegressionPassed": true
+}

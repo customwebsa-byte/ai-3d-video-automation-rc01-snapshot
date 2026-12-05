@@ -1,0 +1,956 @@
+[
+  {
+    "pacing": {
+      "clickCandidatesForListening": [],
+      "quietThresholdDbfs": -49,
+      "reviewGapMs": 280,
+      "longestInternalQuietMs": 75,
+      "leadingQuietMs": 35,
+      "trailingQuietMs": 50,
+      "editorialEndHoldMs": null,
+      "joins": [],
+      "quietGapsForReview": [],
+      "voicedPulsesForReview": []
+    },
+    "id": "passage",
+    "seed": 1004,
+    "decoder": "native",
+    "file": "passage-1004-native.wav",
+    "sha256": "007bb25f7ed8ea784ab6581923a89fdc6771898acfd0a8261109c3e9fe7019d5",
+    "expected": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+    "recognized": "The light swings as she crosses the platform, then her shadow climbs the wall even though her feet stay on the ground.",
+    "normalizedWordsMatch": true,
+    "words": [
+      {
+        "w": "The",
+        "s": 0.0,
+        "e": 0.14,
+        "probability": 0.9144393801689148
+      },
+      {
+        "w": "light",
+        "s": 0.14,
+        "e": 0.34,
+        "probability": 0.980324923992157
+      },
+      {
+        "w": "swings",
+        "s": 0.34,
+        "e": 0.74,
+        "probability": 0.9936176538467407
+      },
+      {
+        "w": "as",
+        "s": 0.74,
+        "e": 1.02,
+        "probability": 0.9884610176086426
+      },
+      {
+        "w": "she",
+        "s": 1.02,
+        "e": 1.16,
+        "probability": 0.997686505317688
+      },
+      {
+        "w": "crosses",
+        "s": 1.16,
+        "e": 1.42,
+        "probability": 0.9957758784294128
+      },
+      {
+        "w": "the",
+        "s": 1.42,
+        "e": 1.68,
+        "probability": 0.996807873249054
+      },
+      {
+        "w": "platform,",
+        "s": 1.68,
+        "e": 2.08,
+        "probability": 0.993898868560791
+      },
+      {
+        "w": "then",
+        "s": 2.3,
+        "e": 2.4,
+        "probability": 0.9786316156387329
+      },
+      {
+        "w": "her",
+        "s": 2.4,
+        "e": 2.56,
+        "probability": 0.993184506893158
+      },
+      {
+        "w": "shadow",
+        "s": 2.56,
+        "e": 2.9,
+        "probability": 0.9958221912384033
+      },
+      {
+        "w": "climbs",
+        "s": 2.9,
+        "e": 3.26,
+        "probability": 0.9875681400299072
+      },
+      {
+        "w": "the",
+        "s": 3.26,
+        "e": 3.46,
+        "probability": 0.9966937303543091
+      },
+      {
+        "w": "wall",
+        "s": 3.46,
+        "e": 3.7,
+        "probability": 0.9947940707206726
+      },
+      {
+        "w": "even",
+        "s": 3.7,
+        "e": 4.04,
+        "probability": 0.7285441756248474
+      },
+      {
+        "w": "though",
+        "s": 4.04,
+        "e": 4.18,
+        "probability": 0.9947795867919922
+      },
+      {
+        "w": "her",
+        "s": 4.18,
+        "e": 4.34,
+        "probability": 0.9968984127044678
+      },
+      {
+        "w": "feet",
+        "s": 4.34,
+        "e": 4.54,
+        "probability": 0.9988142251968384
+      },
+      {
+        "w": "stay",
+        "s": 4.54,
+        "e": 4.78,
+        "probability": 0.9960575103759766
+      },
+      {
+        "w": "on",
+        "s": 4.78,
+        "e": 4.9,
+        "probability": 0.9935156106948853
+      },
+      {
+        "w": "the",
+        "s": 4.9,
+        "e": 5.0,
+        "probability": 0.9982789754867554
+      },
+      {
+        "w": "ground.",
+        "s": 5.0,
+        "e": 5.24,
+        "probability": 0.9996339082717896
+      }
+    ],
+    "wordGapsOverHalfSecond": [],
+    "duration": 5.44,
+    "peak": 0.5128282904624939
+  },
+  {
+    "pacing": {
+      "clickCandidatesForListening": [],
+      "quietThresholdDbfs": -49,
+      "reviewGapMs": 280,
+      "longestInternalQuietMs": 75,
+      "leadingQuietMs": 30,
+      "trailingQuietMs": 55,
+      "editorialEndHoldMs": null,
+      "joins": [],
+      "quietGapsForReview": [],
+      "voicedPulsesForReview": []
+    },
+    "id": "passage",
+    "seed": 1004,
+    "decoder": "community",
+    "file": "passage-1004-community.wav",
+    "sha256": "277bfda056df472ca89e286a8fb3c7e449e02840a17770fcb14c177e433e323c",
+    "expected": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+    "recognized": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+    "normalizedWordsMatch": true,
+    "words": [
+      {
+        "w": "The",
+        "s": 0.0,
+        "e": 0.14,
+        "probability": 0.8771034479141235
+      },
+      {
+        "w": "light",
+        "s": 0.14,
+        "e": 0.36,
+        "probability": 0.9800722599029541
+      },
+      {
+        "w": "swings",
+        "s": 0.36,
+        "e": 0.74,
+        "probability": 0.993291974067688
+      },
+      {
+        "w": "as",
+        "s": 0.74,
+        "e": 1.02,
+        "probability": 0.9887214303016663
+      },
+      {
+        "w": "she",
+        "s": 1.02,
+        "e": 1.16,
+        "probability": 0.9976398944854736
+      },
+      {
+        "w": "crosses",
+        "s": 1.16,
+        "e": 1.42,
+        "probability": 0.9959607720375061
+      },
+      {
+        "w": "the",
+        "s": 1.42,
+        "e": 1.68,
+        "probability": 0.9970610737800598
+      },
+      {
+        "w": "platform.",
+        "s": 1.68,
+        "e": 2.08,
+        "probability": 0.9949281215667725
+      },
+      {
+        "w": "Then",
+        "s": 2.32,
+        "e": 2.4,
+        "probability": 0.99021977186203
+      },
+      {
+        "w": "her",
+        "s": 2.4,
+        "e": 2.56,
+        "probability": 0.93632572889328
+      },
+      {
+        "w": "shadow",
+        "s": 2.56,
+        "e": 2.9,
+        "probability": 0.9973509311676025
+      },
+      {
+        "w": "climbs",
+        "s": 2.9,
+        "e": 3.26,
+        "probability": 0.9927933216094971
+      },
+      {
+        "w": "the",
+        "s": 3.26,
+        "e": 3.46,
+        "probability": 0.997266411781311
+      },
+      {
+        "w": "wall,",
+        "s": 3.46,
+        "e": 3.72,
+        "probability": 0.9969967603683472
+      },
+      {
+        "w": "even",
+        "s": 3.94,
+        "e": 4.02,
+        "probability": 0.9962863922119141
+      },
+      {
+        "w": "though",
+        "s": 4.02,
+        "e": 4.18,
+        "probability": 0.9981641173362732
+      },
+      {
+        "w": "her",
+        "s": 4.18,
+        "e": 4.34,
+        "probability": 0.9979411959648132
+      },
+      {
+        "w": "feet",
+        "s": 4.34,
+        "e": 4.54,
+        "probability": 0.9989134073257446
+      },
+      {
+        "w": "stay",
+        "s": 4.54,
+        "e": 4.78,
+        "probability": 0.9967150688171387
+      },
+      {
+        "w": "on",
+        "s": 4.78,
+        "e": 4.9,
+        "probability": 0.99574214220047
+      },
+      {
+        "w": "the",
+        "s": 4.9,
+        "e": 5.0,
+        "probability": 0.9988847374916077
+      },
+      {
+        "w": "ground.",
+        "s": 5.0,
+        "e": 5.24,
+        "probability": 0.9997237324714661
+      }
+    ],
+    "wordGapsOverHalfSecond": [],
+    "duration": 5.44,
+    "peak": 0.5262652039527893
+  },
+  {
+    "pacing": {
+      "clickCandidatesForListening": [],
+      "quietThresholdDbfs": -49,
+      "reviewGapMs": 280,
+      "longestInternalQuietMs": 135,
+      "leadingQuietMs": 25,
+      "trailingQuietMs": 25,
+      "editorialEndHoldMs": null,
+      "joins": [],
+      "quietGapsForReview": [],
+      "voicedPulsesForReview": []
+    },
+    "id": "passage",
+    "seed": 1005,
+    "decoder": "native",
+    "file": "passage-1005-native.wav",
+    "sha256": "bf8f7e24e6c02763846cb35695c1045673d2ffaa1f8d8bf46fbfe9521329ff5d",
+    "expected": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+    "recognized": "The light swings as she crosses the platform, then her shadow climbs the wall, even though her feet stay on the ground.",
+    "normalizedWordsMatch": true,
+    "words": [
+      {
+        "w": "The",
+        "s": 0.0,
+        "e": 0.14,
+        "probability": 0.884931743144989
+      },
+      {
+        "w": "light",
+        "s": 0.14,
+        "e": 0.32,
+        "probability": 0.9812049865722656
+      },
+      {
+        "w": "swings",
+        "s": 0.32,
+        "e": 0.68,
+        "probability": 0.9944512248039246
+      },
+      {
+        "w": "as",
+        "s": 0.68,
+        "e": 0.9,
+        "probability": 0.9916326403617859
+      },
+      {
+        "w": "she",
+        "s": 0.9,
+        "e": 1.04,
+        "probability": 0.9976975321769714
+      },
+      {
+        "w": "crosses",
+        "s": 1.04,
+        "e": 1.26,
+        "probability": 0.9965822100639343
+      },
+      {
+        "w": "the",
+        "s": 1.26,
+        "e": 1.52,
+        "probability": 0.995521068572998
+      },
+      {
+        "w": "platform,",
+        "s": 1.52,
+        "e": 1.92,
+        "probability": 0.9950324296951294
+      },
+      {
+        "w": "then",
+        "s": 2.16,
+        "e": 2.28,
+        "probability": 0.9826953411102295
+      },
+      {
+        "w": "her",
+        "s": 2.28,
+        "e": 2.44,
+        "probability": 0.9951164722442627
+      },
+      {
+        "w": "shadow",
+        "s": 2.44,
+        "e": 2.76,
+        "probability": 0.9904968738555908
+      },
+      {
+        "w": "climbs",
+        "s": 2.76,
+        "e": 3.08,
+        "probability": 0.9892868995666504
+      },
+      {
+        "w": "the",
+        "s": 3.08,
+        "e": 3.28,
+        "probability": 0.996658205986023
+      },
+      {
+        "w": "wall,",
+        "s": 3.28,
+        "e": 3.52,
+        "probability": 0.996218740940094
+      },
+      {
+        "w": "even",
+        "s": 3.74,
+        "e": 3.9,
+        "probability": 0.9928111433982849
+      },
+      {
+        "w": "though",
+        "s": 3.9,
+        "e": 4.06,
+        "probability": 0.9953556060791016
+      },
+      {
+        "w": "her",
+        "s": 4.06,
+        "e": 4.18,
+        "probability": 0.9971606731414795
+      },
+      {
+        "w": "feet",
+        "s": 4.18,
+        "e": 4.38,
+        "probability": 0.9979405999183655
+      },
+      {
+        "w": "stay",
+        "s": 4.38,
+        "e": 4.64,
+        "probability": 0.9963175058364868
+      },
+      {
+        "w": "on",
+        "s": 4.64,
+        "e": 4.76,
+        "probability": 0.991987943649292
+      },
+      {
+        "w": "the",
+        "s": 4.76,
+        "e": 4.86,
+        "probability": 0.9976800084114075
+      },
+      {
+        "w": "ground.",
+        "s": 4.86,
+        "e": 5.1,
+        "probability": 0.9994251728057861
+      }
+    ],
+    "wordGapsOverHalfSecond": [],
+    "duration": 5.28,
+    "peak": 0.5675123929977417
+  },
+  {
+    "pacing": {
+      "clickCandidatesForListening": [],
+      "quietThresholdDbfs": -49,
+      "reviewGapMs": 280,
+      "longestInternalQuietMs": 140,
+      "leadingQuietMs": 25,
+      "trailingQuietMs": 25,
+      "editorialEndHoldMs": null,
+      "joins": [],
+      "quietGapsForReview": [],
+      "voicedPulsesForReview": []
+    },
+    "id": "passage",
+    "seed": 1005,
+    "decoder": "community",
+    "file": "passage-1005-community.wav",
+    "sha256": "77abda7c7aad209fab7b60375ebe3d0d7c8dd24b90ce7c1cab4ec297fed3a646",
+    "expected": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+    "recognized": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+    "normalizedWordsMatch": true,
+    "words": [
+      {
+        "w": "The",
+        "s": 0.0,
+        "e": 0.12,
+        "probability": 0.8488136529922485
+      },
+      {
+        "w": "light",
+        "s": 0.12,
+        "e": 0.32,
+        "probability": 0.9769977331161499
+      },
+      {
+        "w": "swings",
+        "s": 0.32,
+        "e": 0.68,
+        "probability": 0.9940419793128967
+      },
+      {
+        "w": "as",
+        "s": 0.68,
+        "e": 0.9,
+        "probability": 0.9920321702957153
+      },
+      {
+        "w": "she",
+        "s": 0.9,
+        "e": 1.04,
+        "probability": 0.9979107975959778
+      },
+      {
+        "w": "crosses",
+        "s": 1.04,
+        "e": 1.28,
+        "probability": 0.9963699579238892
+      },
+      {
+        "w": "the",
+        "s": 1.28,
+        "e": 1.52,
+        "probability": 0.9954094290733337
+      },
+      {
+        "w": "platform.",
+        "s": 1.52,
+        "e": 1.92,
+        "probability": 0.9948847889900208
+      },
+      {
+        "w": "Then",
+        "s": 2.18,
+        "e": 2.28,
+        "probability": 0.9890899062156677
+      },
+      {
+        "w": "her",
+        "s": 2.28,
+        "e": 2.44,
+        "probability": 0.9598607420921326
+      },
+      {
+        "w": "shadow",
+        "s": 2.44,
+        "e": 2.78,
+        "probability": 0.9939215183258057
+      },
+      {
+        "w": "climbs",
+        "s": 2.78,
+        "e": 3.1,
+        "probability": 0.9930106997489929
+      },
+      {
+        "w": "the",
+        "s": 3.1,
+        "e": 3.28,
+        "probability": 0.9967883825302124
+      },
+      {
+        "w": "wall,",
+        "s": 3.28,
+        "e": 3.52,
+        "probability": 0.9967114925384521
+      },
+      {
+        "w": "even",
+        "s": 3.74,
+        "e": 3.9,
+        "probability": 0.9931650757789612
+      },
+      {
+        "w": "though",
+        "s": 3.9,
+        "e": 4.06,
+        "probability": 0.9962967038154602
+      },
+      {
+        "w": "her",
+        "s": 4.06,
+        "e": 4.18,
+        "probability": 0.9967779517173767
+      },
+      {
+        "w": "feet",
+        "s": 4.18,
+        "e": 4.38,
+        "probability": 0.9983941912651062
+      },
+      {
+        "w": "stay",
+        "s": 4.38,
+        "e": 4.64,
+        "probability": 0.9966723918914795
+      },
+      {
+        "w": "on",
+        "s": 4.64,
+        "e": 4.76,
+        "probability": 0.9933007955551147
+      },
+      {
+        "w": "the",
+        "s": 4.76,
+        "e": 4.86,
+        "probability": 0.9981060028076172
+      },
+      {
+        "w": "ground.",
+        "s": 4.86,
+        "e": 5.1,
+        "probability": 0.9994033575057983
+      }
+    ],
+    "wordGapsOverHalfSecond": [],
+    "duration": 5.28,
+    "peak": 0.5534793138504028
+  },
+  {
+    "pacing": {
+      "clickCandidatesForListening": [],
+      "quietThresholdDbfs": -49,
+      "reviewGapMs": 280,
+      "longestInternalQuietMs": 40,
+      "leadingQuietMs": 35,
+      "trailingQuietMs": 75,
+      "editorialEndHoldMs": null,
+      "joins": [],
+      "quietGapsForReview": [],
+      "voicedPulsesForReview": []
+    },
+    "id": "passage",
+    "seed": 1006,
+    "decoder": "native",
+    "file": "passage-1006-native.wav",
+    "sha256": "e008e831bf99723a466be0d62069ba04d45197577b247e04927b970ad7557f0e",
+    "expected": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+    "recognized": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+    "normalizedWordsMatch": true,
+    "words": [
+      {
+        "w": "The",
+        "s": 0.0,
+        "e": 0.16,
+        "probability": 0.7869647741317749
+      },
+      {
+        "w": "light",
+        "s": 0.16,
+        "e": 0.34,
+        "probability": 0.9885424375534058
+      },
+      {
+        "w": "swings",
+        "s": 0.34,
+        "e": 0.7,
+        "probability": 0.9954765439033508
+      },
+      {
+        "w": "as",
+        "s": 0.7,
+        "e": 0.94,
+        "probability": 0.9802497625350952
+      },
+      {
+        "w": "she",
+        "s": 0.94,
+        "e": 1.1,
+        "probability": 0.9981271624565125
+      },
+      {
+        "w": "crosses",
+        "s": 1.1,
+        "e": 1.38,
+        "probability": 0.9971460700035095
+      },
+      {
+        "w": "the",
+        "s": 1.38,
+        "e": 1.64,
+        "probability": 0.9975669384002686
+      },
+      {
+        "w": "platform.",
+        "s": 1.64,
+        "e": 2.02,
+        "probability": 0.9963016510009766
+      },
+      {
+        "w": "Then",
+        "s": 2.22,
+        "e": 2.32,
+        "probability": 0.9941726326942444
+      },
+      {
+        "w": "her",
+        "s": 2.32,
+        "e": 2.46,
+        "probability": 0.964428186416626
+      },
+      {
+        "w": "shadow",
+        "s": 2.46,
+        "e": 2.74,
+        "probability": 0.9945778846740723
+      },
+      {
+        "w": "climbs",
+        "s": 2.74,
+        "e": 3.06,
+        "probability": 0.9928717017173767
+      },
+      {
+        "w": "the",
+        "s": 3.06,
+        "e": 3.24,
+        "probability": 0.9977834820747375
+      },
+      {
+        "w": "wall,",
+        "s": 3.24,
+        "e": 3.44,
+        "probability": 0.995978593826294
+      },
+      {
+        "w": "even",
+        "s": 3.56,
+        "e": 3.72,
+        "probability": 0.9938440322875977
+      },
+      {
+        "w": "though",
+        "s": 3.72,
+        "e": 3.86,
+        "probability": 0.9968043565750122
+      },
+      {
+        "w": "her",
+        "s": 3.86,
+        "e": 3.96,
+        "probability": 0.9975305199623108
+      },
+      {
+        "w": "feet",
+        "s": 3.96,
+        "e": 4.16,
+        "probability": 0.9952682852745056
+      },
+      {
+        "w": "stay",
+        "s": 4.16,
+        "e": 4.34,
+        "probability": 0.9972724318504333
+      },
+      {
+        "w": "on",
+        "s": 4.34,
+        "e": 4.48,
+        "probability": 0.9938062429428101
+      },
+      {
+        "w": "the",
+        "s": 4.48,
+        "e": 4.58,
+        "probability": 0.9979842901229858
+      },
+      {
+        "w": "ground.",
+        "s": 4.58,
+        "e": 4.78,
+        "probability": 0.9997300505638123
+      }
+    ],
+    "wordGapsOverHalfSecond": [],
+    "duration": 4.96,
+    "peak": 0.5496717691421509
+  },
+  {
+    "pacing": {
+      "clickCandidatesForListening": [],
+      "quietThresholdDbfs": -49,
+      "reviewGapMs": 280,
+      "longestInternalQuietMs": 75,
+      "leadingQuietMs": 15,
+      "trailingQuietMs": 80,
+      "editorialEndHoldMs": null,
+      "joins": [],
+      "quietGapsForReview": [],
+      "voicedPulsesForReview": []
+    },
+    "id": "passage",
+    "seed": 1006,
+    "decoder": "community",
+    "file": "passage-1006-community.wav",
+    "sha256": "81093d9a1532ba4d2036545ce79fd7700816797a690b8fdda858cda057d92b16",
+    "expected": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+    "recognized": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+    "normalizedWordsMatch": true,
+    "words": [
+      {
+        "w": "The",
+        "s": 0.0,
+        "e": 0.16,
+        "probability": 0.6655115485191345
+      },
+      {
+        "w": "light",
+        "s": 0.16,
+        "e": 0.34,
+        "probability": 0.9862005710601807
+      },
+      {
+        "w": "swings",
+        "s": 0.34,
+        "e": 0.7,
+        "probability": 0.995116114616394
+      },
+      {
+        "w": "as",
+        "s": 0.7,
+        "e": 0.94,
+        "probability": 0.9810799956321716
+      },
+      {
+        "w": "she",
+        "s": 0.94,
+        "e": 1.08,
+        "probability": 0.9981468915939331
+      },
+      {
+        "w": "crosses",
+        "s": 1.08,
+        "e": 1.38,
+        "probability": 0.9972559809684753
+      },
+      {
+        "w": "the",
+        "s": 1.38,
+        "e": 1.62,
+        "probability": 0.9974092841148376
+      },
+      {
+        "w": "platform.",
+        "s": 1.62,
+        "e": 2.02,
+        "probability": 0.9957113265991211
+      },
+      {
+        "w": "Then",
+        "s": 2.24,
+        "e": 2.32,
+        "probability": 0.9934564232826233
+      },
+      {
+        "w": "her",
+        "s": 2.32,
+        "e": 2.46,
+        "probability": 0.9602659940719604
+      },
+      {
+        "w": "shadow",
+        "s": 2.46,
+        "e": 2.74,
+        "probability": 0.9946643114089966
+      },
+      {
+        "w": "climbs",
+        "s": 2.74,
+        "e": 3.06,
+        "probability": 0.9939631819725037
+      },
+      {
+        "w": "the",
+        "s": 3.06,
+        "e": 3.24,
+        "probability": 0.9976746439933777
+      },
+      {
+        "w": "wall,",
+        "s": 3.24,
+        "e": 3.44,
+        "probability": 0.9955899715423584
+      },
+      {
+        "w": "even",
+        "s": 3.56,
+        "e": 3.72,
+        "probability": 0.9921200275421143
+      },
+      {
+        "w": "though",
+        "s": 3.72,
+        "e": 3.86,
+        "probability": 0.9974736571311951
+      },
+      {
+        "w": "her",
+        "s": 3.86,
+        "e": 3.98,
+        "probability": 0.9976152181625366
+      },
+      {
+        "w": "feet",
+        "s": 3.98,
+        "e": 4.16,
+        "probability": 0.9963451027870178
+      },
+      {
+        "w": "stay",
+        "s": 4.16,
+        "e": 4.34,
+        "probability": 0.9974492192268372
+      },
+      {
+        "w": "on",
+        "s": 4.34,
+        "e": 4.48,
+        "probability": 0.9948646426200867
+      },
+      {
+        "w": "the",
+        "s": 4.48,
+        "e": 4.58,
+        "probability": 0.9981581568717957
+      },
+      {
+        "w": "ground.",
+        "s": 4.58,
+        "e": 4.78,
+        "probability": 0.9997209906578064
+      }
+    ],
+    "wordGapsOverHalfSecond": [],
+    "duration": 4.96,
+    "peak": 0.5671179294586182
+  }
+]

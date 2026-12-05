@@ -1,0 +1,85 @@
+{
+  "returncode": 0,
+  "wallSeconds": 12.05,
+  "samples": [
+    [
+      0.06,
+      14397,
+      1078,
+      0
+    ],
+    [
+      1.12,
+      14514,
+      1078,
+      1
+    ],
+    [
+      2.42,
+      15123,
+      1090,
+      1
+    ],
+    [
+      3.47,
+      15245,
+      1094,
+      1
+    ],
+    [
+      4.55,
+      15391,
+      1188,
+      1
+    ],
+    [
+      5.61,
+      15416,
+      1370,
+      3
+    ],
+    [
+      6.69,
+      15042,
+      1656,
+      5
+    ],
+    [
+      7.75,
+      15022,
+      1657,
+      11
+    ],
+    [
+      8.81,
+      15095,
+      1660,
+      12
+    ],
+    [
+      9.88,
+      15339,
+      1660,
+      11
+    ],
+    [
+      10.97,
+      15450,
+      1784,
+      10
+    ],
+    [
+      12.03,
+      14771,
+      1078,
+      1
+    ]
+  ],
+  "columns": [
+    "elapsedSeconds",
+    "systemUsedMiB",
+    "deviceUsedMiB",
+    "deviceUtilizationPercent"
+  ],
+  "scope": "System and device wide, includes other processes. Total time includes startup and bundling."
+}

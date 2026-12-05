@@ -1,0 +1,35 @@
+{
+  "record": {
+    "revision": "a621c140522f",
+    "files": 950,
+    "manifest": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json"
+  },
+  "verify": {
+    "revision": "a621c140522f",
+    "scope": "all",
+    "filesChecked": 950,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "state": "candidate pending evidence and owner review",
+      "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+    }
+  },
+  "previousCandidate": "890745a77272",
+  "changes": [
+    "assets/remotion-starter/src/studio/EpisodeScene.tsx",
+    "assets/remotion-starter/src/studio/character-action.ts",
+    "assets/remotion-starter/src/studio/direction-animatic.tsx",
+    "references/character-actions.md",
+    "references/production.md",
+    "scripts/lock-direction.py",
+    "scripts/test-direction-handoff.py",
+    "scripts/test-production-handoff.cjs"
+  ],
+  "membersVerified": 39,
+  "firstHop": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6-delta.zip",
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\a621c140522f-from-bac9d1e42ab6.zip",
+  "bundleSha256": "3f937be85b0cc3ced17444db7292cf58e16aa8807b279426743c4e1dae3d66dc"
+}

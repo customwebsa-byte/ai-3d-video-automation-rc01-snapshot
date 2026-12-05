@@ -1,0 +1,24 @@
+{
+  "id": "sampleaudio-fast-short",
+  "voiceProfile": "sample-audio-narrator-v1",
+  "engine": "base",
+  "decoder": "community",
+  "master": {
+    "highPassHz": 75,
+    "mudCutDb": 1.8,
+    "presenceDb": 1.5
+  },
+  "joinPauseMs": 0,
+  "pacing": {
+    "quietThresholdDbfs": -49,
+    "reviewGapMs": 280
+  },
+  "approvedExample": {
+    "path": "assets/voice/approved-pacing-A.wav",
+    "sha256": "63f73132a4b2e5838aaeb27d228bdafff80c3c639b1496ea96ca289d072b34e3",
+    "selectionDate": "2026-11-29",
+    "overallWpmOnThisPassage": 266.13,
+    "seconds": 4.96,
+    "interpretation": "Fast connected delivery. Adapt timing to clarity and dramatic intent."
+  }
+}

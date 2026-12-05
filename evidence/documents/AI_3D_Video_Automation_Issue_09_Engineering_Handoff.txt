@@ -1,0 +1,459 @@
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+27 November 2026  |  Planning specification - not an implementation receipt
+1
+ISSUE 09 / 01 / DECISION RECORD
+File Structure and Dependency Management
+Issue 09 | Revision 01 | Reconstruction specification
+Purpose: establish a reliable, independently operable Studio with a simple production route, a
+disposable episode queue, approved reusable resources and no unnecessary storage or dependency
+overhead. Preserve production quality before reducing size or agent usage.
+Owner decision: the 3D Studio must not depend on the separate 2D Studio. The
+owner intends to delete that installation. Migrate and verify the necessary
+resources before any deletion.
+Approved policy
+Required implementation
+Manual episode removal
+The owner can select all contents of projects/ and delete them without a
+chat request and without damaging permanent Studio resources or
+completed exports.
+Completed video
+Retain the verified MP4 outside the disposable queue. Retain editable
+episode files in the queue until the owner removes them; automatically
+clean only disposable intermediates.
+Reusable assets
+Human approval is mandatory before promoting any candidate from a
+production to permanent reusable storage. The agent proposes useful
+candidates, not automatic additions.
+Independent Studio
+Own all required code, voice inputs, model weights, runtimes, setup and
+configuration. No 2D installation path or fallback in the active route.
+Technical discretion
+The reconstructing agent selects the best verified infrastructure. No further
+owner decisions on folder names, package managers or routine cleanup are
+required.
+Authority and scope
+Mandatory owner decisions override conflicting historical guidance. Preserve Issue 02 narration
+quality and approved narrator identity, Issue 03 timing, Issue 05 caption removal, and all other
+approved visual requirements. Issue 09 supersedes the shared 2D narrator routing in Issue 02 (p.
+17), not the acoustic profile or its acceptance criteria. Do not edit or delete the actual 2D Studio
+under this specification.
+Status: planning complete; no new live installation, migration, deletion or benchmark has been performed. The final
+reconstruction must prove these requirements.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+27 November 2026  |  Planning specification - not an implementation receipt
+2
+ISSUE 09 / 02 / EVIDENCE
+Historical findings and current uncertainty
+ Source evidence
+Implication
+H1 p. 39: projects/ contained
+93 source and 71 artifact
+records (164 total), including
+shared config and regression
+material.
+The historical queue was not fully disposable. Move durable dependencies
+out and verify current state.
+H1 p. 39:
+projects/node_modules was a
+Windows junction to assets/re
+motion-starter/node_modules
+.
+Do not traverse or follow reparse points during cleanup. Avoid shared links
+inside the disposable queue where feasible.
+H1 p. 78: Tonga revision lost
+its shared-renderer
+dependency.
+Historical episode content is not a dependable shared capability.
+H1 pp. 1, 9: release
+3a60cf89903c verified 840
+reusable files; historical
+495-file archive passed. Two
+fresh copies installed 269
+locked npm packages.
+Preserve verified baseline and lockfiles. This does not prove all files
+necessary, full recovery, or independent full production.
+H1 p. 55: 98 upstream files
+checked against pinned Git
+blobs.
+Retain provenance and license; integration effectiveness belongs to Issue
+10.
+H1 pp. 38, 76: voice adapter
+and bootstrap use sibling 2D
+profile, reference, decoder,
+worker and Python files.
+Confirmed historical dependency must be removed from the normal 3D
+installation and recovery route.
+Do not infer current disk consumption
+The archive is a dated record, not a live disk inventory. The original GitHub source repository and the
+installed Studio are not equivalent size measurements. File counts do not measure bytes, token
+usage, or quality. Inspect the live installation before any changes.
+Baseline before reconstruction
+Record installation root, release identity, current manifests and hashes; identify actual file ownership
+and all active routes. Retain the old release and original historical manifests or a verified relocation
+map. Keep the baseline available until the new release is accepted.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+27 November 2026  |  Planning specification - not an implementation receipt
+3
+ISSUE 09 / 03 / COVERAGE
+Investigation areas and ownership
+ ID / area
+Required investigation
+09-A Archive management
+Separate historical evidence from live requirements. Preserve provenance
+and relevant hashes.
+09-B Asset lifecycle
+Separate disposable, episode-owned, candidate and approved assets.
+09-C Cache management
+Locate caches, assess actual use and configure containment.
+09-D Cleanup safety
+Prove safe removal with active jobs, path boundaries and reparse points
+considered.
+09-E Configuration
+Resolve paths from one supported installation configuration.
+09-F Compatibility
+Verify required software, GPU, browser, audio and rendering interfaces.
+09-G Dependency isolation
+Protect episodes and shared resources from cross-project changes.
+09-H Dependency inventory
+Trace direct, transitive, dynamic, optional and subprocess dependencies.
+09-I Dependency locking
+Pin compatible resolved packages, tools and model revisions.
+09-J Duplication control
+Measure physical and logical storage; avoid unnecessary duplicate files.
+09-K File organization
+Organize by responsibility and lifecycle; preserve equivalent existing
+routes.
+09-L Installation and recovery
+Prove restore and fresh installation independent of 2D Studio.
+09-M Project isolation
+Make the entire episode queue disposable without breaking the Studio.
+09-N Resource consumption
+Measure actual disk, memory, rendering, setup and agent costs.
+09-O Temporary storage
+Keep production temp files under the Studio where supported.
+09-P Verification
+One accountable reviewer verifies changes and integrated operation.
+These are audit categories, not a mandate to create sixteen new modules. Modify existing components at the root
+cause; do not add competing maintenance systems.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+27 November 2026  |  Planning specification - not an implementation receipt
+4
+ISSUE 09 / 04 / STORAGE
+Disposable production queue and final exports
+ Logical location (example)
+Ownership and lifecycle
+SKILL.md / AGENTS.md;
+references/
+Active entry and specialist guidance; historical records separate.
+assets/; scripts/
+Reusable starter, code, construction capabilities and production tools.
+Dependencies/
+Owned runtimes, models and installed dependencies; outside queue.
+fixtures/; archive/
+Durable regression resources and historical evidence; outside queue.
+Saved Assets/
+Approved reusable resources only; outside queue.
+projects/
+Independent episode source, voice, working assets and local dependencies.
+Entire contents disposable by owner.
+exports/ (proposed)
+Verified final MP4s; outside queue. Use unique stable episode IDs or names.
+temp/ (or existing equivalent)
+Disposable working files under Studio root; separate per-job ownership.
+Final delivery and manual removal
+After the normal encoded-video review succeeds, publish the verified MP4 to a durable export
+location outside projects/. Confirm the copied bytes or verified final encoding and record its identity;
+do not overwrite an unrelated export. Deliver its location to the owner. A technical preview must be
+identified as such and not treated as an accepted final.
+Remove only job-owned disposable intermediates after they are no longer needed. Leave editable
+sources, checked voice and necessary working assets in the episode until the owner manually clears
+it. No extra approval chat or completion signal is needed to clear the queue. The owner may choose
+to retain or delete exports separately.
+The manual clear operation must be safe by construction: no permanent source,
+approved asset, shared dependency, required fixture or only copy of a final MP4
+may reside solely inside projects/.
+The example folder names are not prescribed. Reuse existing equivalent locations, document the actual path and
+prove the behavior. Clearing projects/ intentionally removes editable episode state; it is not a promise of future
+editability after deletion.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+27 November 2026  |  Planning specification - not an implementation receipt
+5
+ISSUE 09 / 05 / INDEPENDENCE
+Remove the 2D Studio dependency
+This is the highest-priority new requirement in Issue 09. Do not wait until the separate installation is
+deleted to discover missing reference audio, decoder files, cached weights or executable
+dependencies.
+Historical route to inspect
+Migration target / evidence
+AI_2D_STUDIO_ROOT and
+sibling discovery;
+scripts/voice.mjs;
+scripts/setup-voice.ps1
+Replace external discovery with the owned 3D configuration. Preserve the
+normal voice command interface where feasible.
+02_Source_Code/Audio_Engin
+e/reference-narration.mjs,
+reference_voice.py, voice.mjs
+Audit required worker behavior, subprocesses and imports; migrate or
+implement equivalent licensed functionality.
+03_Configuration/Voice/defau
+lt-narrator.json;
+SampleAudio_Narrator_v1
+assets
+Preserve approved reference WAV, conditioning transcript, relevant profile,
+approved identity, checksums and necessary source provenance.
+assets/voice/model-lock.json
+and sample-audio-narrator-v1
+.json
+Record exact model, decoder and artifact revisions and hashes. Migrate
+only necessary files; update active paths and model inventory.
+2D Python bootstrap,
+Qwen/CUDA worker,
+recognition and decoder
+Install independently owned compatible runtimes, weights,
+tokenizer/decoder and required packages. Preserve approved quality; do
+not replace model just for migration.
+Shared cached narration and
+2D-specific approval records
+Remove runtime dependency on external cache; preserve relevant
+evidence locally. Reuse a take only under the existing identity/hash checks.
+Migration sequence (before deletion)
+1. Inventory the live route and rights. 2. Stage independently owned resources, hash and validate
+copies. 3. Change active path resolution, setup, recovery, guide and model manifests. 4. Make 2D
+paths unavailable in an isolated test (including environment variables, junctions and caches). 5.
+Install, generate fresh narration, align, lock direction, render, mix and review. 6. Compare narration
+identity and quality with the approved baseline. 7. Report independence proof and any remaining
+blockers.
+Do not delete, move, or modify the 2D Studio itself. If required resources are
+missing, stop the affected migration and report the recovery requirement. Do not
+silently substitute a new voice.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+27 November 2026  |  Planning specification - not an implementation receipt
+6
+ISSUE 09 / 06 / DEPENDENCIES
+Versioning, package isolation and recovery
+Dependency closure
+Inventory Node/npm, React, Remotion, Three.js and related passes, Chromium/WebGL, Python,
+PyTorch/CUDA, Qwen3-TTS, Faster-Whisper, NumPy/SciPy/Pillow, FFmpeg/ffprobe, and actual
+supporting packages. Include executable subprocesses, dynamic imports, model/tokenizer/decoder
+files, optional useful capabilities and transitive dependencies. Do not infer unused status from
+absence of direct imports.
+Decision
+Implementation requirement
+Core / conditional /
+development
+Retain required and useful capabilities; use existing package management
+for transitives. Identify historical-only components separately.
+Superseded / unused
+Remove only after dependency tracing, isolated verification and applicable
+regression checks. Issue 05 removes captions, not checked word
+alignment.
+JavaScript
+Preserve tested package lock; existing npm ci route is the baseline.
+Compare independent local installs, shared versioned installs or
+content-addressed package storage only if overhead is material.
+Python and AI
+Record exact resolved versions, executable paths, CUDA compatibility,
+pinned model revisions, hashes and decoder identity. Preserve separate
+analysis and narrator runtimes if useful.
+Tools and installation
+Record required capabilities, executable and browser versions; verify actual
+behavior, not merely presence. Restore from documented sources without
+2D Studio.
+Upgrade policy
+Test in isolation, compare affected outputs and retain recovery information
+before promotion. Normal production cannot change shared code or
+dependencies.
+Package sharing decision
+Prefer the simplest reliable solution supported by measured evidence. A shared store may save disk
+space while retaining independent lockfiles; a mutable single installation may introduce version
+conflicts. Retain the verified npm route if alternatives are not convincingly better. Verify actual
+physical savings, install speed, Windows compatibility and cleanup behavior.
+Recovery requirements
+Record install prerequisites, source origins, expected hashes, lockfiles and recovery commands.
+Demonstrate a clean install without hidden fallback to the live tree. Where a network download is
+necessary, document it; verify offline operation after all required files are installed. Keep recovery
+material outside the disposable queue.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+27 November 2026  |  Planning specification - not an implementation receipt
+7
+ISSUE 09 / 07 / ASSETS
+Human approval, temporary files and cleanup
+Promotion workflow
+Production agents may create or obtain suitable episode assets under the approved rights policy. A
+promising reusable asset remains an episode-local or pending candidate until the owner explicitly
+approves it. Present its purpose, visual/audio evidence, reuse potential, source/license and any
+relevant dependencies. No automatic permanent promotion. Use existing audio candidate/approval
+procedures for sound; coordinate Issue 17. If the owner does not approve, do not add it to the
+permanent library.
+Resource
+Retention rule
+AI-created visual candidate
+Propose to owner. Promote only after approval, with provenance and
+necessary dependencies.
+Externally downloaded asset
+Use only with suitable rights; remove unused downloads/extraction files
+after production. Retain required episode-local derivative or source only
+while needed for editability, with license records.
+Approved reusable assets
+Protect from cleanup; identify with stable ID, source, rights and hashes. Do
+not modify existing approved resources without appropriate authorization.
+Failed renders, unused takes,
+temporary previews
+Remove after review/recovery needs end. Retain only useful diagnostic
+evidence.
+Historical reference resources
+Retain necessary evidence and source notices; do not use study frames as
+production assets.
+Safe cleanup and storage containment
+Configure temporary and cache paths under the Studio where tools permit; document unavoidable
+OS/tool-managed exceptions. Inventory before deleting. Resolve canonical paths, reject traversal
+outside owned roots, inspect Windows junctions/reparse points without traversing them, and ensure
+no active job or retained artifact needs the resource. A cleanup operation should be repeatable and
+interruption-safe; do not delete shared models, permanent assets or files owned by another episode.
+Use exact hashes for byte-identical duplicates; only investigate perceptual duplicates where
+evidence warrants it. Keep metadata sufficient for recovery without building an unnecessarily
+elaborate registry. The owner can clear projects/ manually without needing to invoke the cleanup
+utility.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+27 November 2026  |  Planning specification - not an implementation receipt
+8
+ISSUE 09 / 08 / RESEARCH
+Research plan and conditional decisions
+ Experiment
+Required evidence and response
+E01 Inventory / E02 storage
+Measure physical and logical bytes by category, links and caches; record
+real paths and ownership. If a large component is useful, retain it.
+E03 dependency graph / E04
+duplicate analysis
+Trace closure, installed models and repeated packages. Remove verified
+obsolete components; test deduplication only when useful.
+E05 episode isolation
+Clear isolated queue; verify fixtures, imports and durable exports. Correct
+any hidden dependency.
+E06 package architecture
+Compare baseline with safe alternatives; retain existing route if
+improvements are unproven or regressions occur.
+E07 independent narration
+Make 2D path inaccessible; fresh install/generation/alignment and matched
+voice review. If resources missing, recover legitimate originals before
+proceeding.
+E08 obsolete components
+Implement Issue 05 removal without breaking audio timing or world-space
+annotation. Remove stale active paths.
+E09 cleanup / E10 recovery
+Test ownership, links, concurrent jobs and interrupted cleanup; restore
+isolated installation. Correct failure at source.
+E11 resource benchmark
+Record setup, audio and render time; peak RAM/VRAM, disk, correction
+attempts and AI usage where accessible. Distinguish usage from wall-clock
+time.
+E12 generalization
+Produce a new story through normal workflow without historical episode
+dependency; verify final export and queue clearance.
+Resource efficiency
+Do not target arbitrary GB, package count, token or runtime limits. The owner has stated 32 GB RAM
+and a concern about five-hour usage consumption; hardware status and exact allowance cost need
+live verification. Use measurable bottlenecks to prioritize improvements. Source size, installed disk
+space, instruction context and agent reasoning costs are different metrics. If usage telemetry is
+unavailable, report it explicitly.
+If evidence is inconclusive, retain the working baseline and report the limitation. A useful larger model or
+dependency may be justified. A required independence defect is not optional: resolve it or report a blocker before
+release.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+27 November 2026  |  Planning specification - not an implementation receipt
+9
+ISSUE 09 / 09 / ACCEPTANCE
+Implementation sequence and release proof
+Order: establish baseline and dependency closure; protect final exports and durable fixtures; migrate
+2D dependencies while originals are accessible; apply other issue changes in technical dependency
+order; remove obsolete active routes; verify empty queue, independent setup and recovery; conduct
+final integrated production and guidance audit.
+Acceptance test
+Pass evidence
+A01 Inventory
+Account for active dependency closure, ownership and storage categories.
+A02 Isolation / A03 Empty
+queue
+Clear all contents in isolated projects/. Shared files and exports unchanged;
+no live fallback; new production succeeds.
+A04 Install / A11 Recovery
+Clean independently owned install resolves pinned dependencies;
+documented recovery repeats. 2D unavailable throughout test.
+A05 Cleanup
+Job-scoped cleanup leaves retained and shared resources intact; link and
+interruption tests pass.
+A06 Asset governance
+Candidate remains unapproved until explicit owner decision. Approved
+assets survive queue removal.
+A07 History
+Historical hashes verified or mapped to retained exact bytes; active guides
+do not require archived episode files.
+A08 Reproducibility
+Retained editable episode can reopen while its queue entry exists. Verified
+MP4 independently survives queue clearance.
+A09 Efficiency
+Measured unnecessary overhead reduced where proven, without quality or
+compatibility loss.
+A10 Normal production
+Fresh episode uses owned narration, checked words, authoritative lock,
+picture, mix and final encoded review; no captions or 2D route.
+One accountable reviewer
+Use existing release verifier and relevant issue tests. Record actual commands, configuration, paths,
+hashes, before/after metrics, outputs and limitations. Correct root causes; do not add duplicate
+check layers. Final integrated review must prove normal operation, not merely typecheck or fixture
+success. Report unresolved blockers and do not claim release readiness prematurely.
+AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF
+REVISION 01
+27 November 2026  |  Planning specification - not an implementation receipt
+10
+ISSUE 09 / 10 / TRACEABILITY
+Sources, supersession and handoff boundaries
+ Source
+Relevant evidence
+H1: Shorts_Knowledge_Base_
+Production_Handoff.pdf
+Physical pp. 1, 9-10 (release, fresh copies, commands); pp. 38-40
+(voice/storage/empty queue); p. 55 (upstream inventory); pp. 72-76 (audio
+registry, voice dependencies); pp. 78-79 (missing Tonga dependency, QA
+runtime).
+Issue 01 Rev03
+Guidance, capability routing, preservation, final project-wide audit.
+Issue 02 Rev01 pp. 8, 17
+Model inventory, consumer protection and historical shared 2D route. This
+Issue 09 overrides 2D dependency, not voice quality or model tests.
+Issue 03 Rev03
+Checked word alignment, timing lock and audio assembly preserved.
+Issues 04-08
+Camera, caption removal, character, focus and environment requirements
+remain active.
+Owner decisions, Issue 09
+discussion
+Manual clear without chat; final MP4 retention; explicit asset approval;
+complete 3D independence.
+Cross-issue responsibilities
+01 guidance and final audit; 02 narration quality and model selection; 03 timing integrity; 05 caption
+removal; 08 licensed model use and visual adaptation; 09 ownership, storage and dependency
+stability; 10 upstream utilization; 11 authority conflicts; 15 production interface; 16 integrated
+verification; 17 audio asset approval. The master reconstruction specification must include this
+supersession and order migration before any possible loss of 2D resources.
+Limitations and decisions
+The archived records establish historical paths and tests, not the current live directory contents or
+storage size. No new live inventory, dependency removal, installation, migration, model audition or
+full production has been performed. The separate final-export folder is an engineering choice to
+make the owner's clear-all requirement safe; its actual name is delegated. No historical PDF is
+rewritten: the narrow supersession is explicit here and must be reflected in active instructions during
+reconstruction.
+Release condition: a fully independent 3D Studio, a genuinely disposable projects/
+queue, surviving final exports, and no permanent asset promotion without human
+approval.

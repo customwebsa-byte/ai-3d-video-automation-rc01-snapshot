@@ -1,0 +1,13 @@
+{
+  "revision": "fa295338803e",
+  "prior": "1fa8f048abc7",
+  "filesVerified": 950,
+  "bundleMembersVerified": 41,
+  "bundleSHA256": "e6233fc056e4caf52286d44422b4973dd17e94840908f0daa46eb2b3256f6737",
+  "bundle": "recovery\\fa295338803e-from-bac9d1e42ab6.zip",
+  "changes": [
+    "references/audio-direction.md",
+    "scripts/lock-direction.py",
+    "scripts/test-direction-handoff.py"
+  ]
+}

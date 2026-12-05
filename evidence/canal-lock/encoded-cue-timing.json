@@ -1,0 +1,73 @@
+{
+  "exportSha256": "1cf0120312c29a7d13ee44a0685ea91bb1bcd4cad258582f82eed69628df870f",
+  "runId": "cc643e1386a651ac165b672ea326978d5c6153c124e454464b5784cf47218185",
+  "referenceSampleRate": 48000,
+  "videoFrames": 290,
+  "encodedSamplesPerChannel": 463968,
+  "mixIdentity": "912400cd2a11a2e8149d4da5564b2a4feb420ff477344c658b49a439aa16da2a",
+  "documentedQwenMixCommandReuse": "documented-mix-command.log",
+  "mixLagSamples": 0,
+  "stemRecombinationMaxSampleError": 1.1920928955078125e-07,
+  "cues": [
+    {
+      "id": "opening-water",
+      "upstreamGenerator": "splash_big",
+      "lockedFrame": 64,
+      "lockedSeconds": 2.1333333333333333,
+      "firstHalfMillisecondAbove10PercentPeakAfterCueMs": 2.0208333333333335,
+      "largestSampleAfterCueMs": 4.1875,
+      "stemLastAboveOne16bitStepAfterCueMs": 698.0833333333334,
+      "effectRmsDbfs": -46.392,
+      "voiceRmsDbfs": -19.816,
+      "encodedMinusDryVoiceRmsDbfs": -46.395,
+      "encodedMinusDryVoiceCorrelationWithEffect": 0.9957332009640204,
+      "regionMixToEncodeCorrelation": 0.9999908605712199
+    },
+    {
+      "id": "gate-click",
+      "upstreamGenerator": "bolt_snap",
+      "lockedFrame": 204,
+      "lockedSeconds": 6.8,
+      "firstHalfMillisecondAbove10PercentPeakAfterCueMs": 32.458333333333336,
+      "largestSampleAfterCueMs": 0.5208333333333334,
+      "stemLastAboveOne16bitStepAfterCueMs": 268.9583333333333,
+      "effectRmsDbfs": -41.254,
+      "voiceRmsDbfs": -19.834,
+      "encodedMinusDryVoiceRmsDbfs": -41.294,
+      "encodedMinusDryVoiceCorrelationWithEffect": 0.9981603604284299,
+      "regionMixToEncodeCorrelation": 0.9999868598104865
+    }
+  ],
+  "scope": "Technical comparison of locked event, effect stem and actual encoded soundtrack. The stated signal onset threshold is descriptive. The encoded residual includes codec error. Audibility, materials, sound quality, intended auditory onset and narration masking remain listening decisions. The gate cue identifies leaf motion rather than a visible latch contact.",
+  "upstreamWaveformComparisons": {
+    "revision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+    "license": "MIT",
+    "confirmedGitSource": {
+      "dsp.py": {
+        "pinnedGitBlob": "dda3e1679e55add078a4a83683da6cdc7d950459",
+        "localSha256": "25784142a093af19fea1a0f72d7018ae85e88eb7803cd9a257a5edd3636a8f0f",
+        "normalizedTextMatches": true
+      },
+      "sfx_gen.py": {
+        "pinnedGitBlob": "298c878787d891aa9c7aa39328eba731117b4b73",
+        "localSha256": "c300d89d1716525e625c566b55703f186f84acaea49cbcc5fb1ee9eddabef179",
+        "normalizedTextMatches": true
+      }
+    },
+    "seed": 1,
+    "pinnedToLocalExactFloat64": {
+      "splash_big": {
+        "samples": 124800,
+        "sha256": "e667ffea87a6024baf97149bb6b94adfbdc791e365623efe26b0ae5a167d8f30",
+        "sampleRate": 48000
+      },
+      "bolt_snap": {
+        "samples": 76800,
+        "sha256": "093efb079f8e539c50b8c860565312d552f0dfc515b6b47c8ede30243532b963",
+        "sampleRate": 48000
+      }
+    },
+    "normalExportAdapterSha256": "0c320e4c2039b6bf62116c74cc08a23477db080697cf7f101d0949036a638f0e",
+    "scope": "Exact waveform equality for the selected generators at seed 1. Canal-lock uses episode-specific timing, gain and duration. Historical preset artwork and approval are a separate use context."
+  }
+}

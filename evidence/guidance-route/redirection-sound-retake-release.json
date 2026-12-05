@@ -1,0 +1,72 @@
+{
+  "revision": "63677ed04fd0",
+  "prior": "4d7554f68f8b",
+  "modifiedPaths": [
+    "assets/remotion-starter/scripts/render-episode.mjs",
+    "references/audio-direction.md",
+    "references/story-direction.md",
+    "scripts/directed-audio.py"
+  ],
+  "addedPaths": [
+    "assets/remotion-starter/remotion.config.ts"
+  ],
+  "filesVerified": 951,
+  "bundle": "recovery/63677ed04fd0-from-bac9d1e42ab6.zip",
+  "bundleMembersVerified": 49,
+  "bundleSHA256": "72b904f6c0124da419f6e9df079919110aa20d74ae3331a25a0efd31c50e2d19",
+  "guideLinksVerified": [
+    {
+      "file": "references/story-direction.md",
+      "link": "#inspection-camera-contract"
+    },
+    {
+      "file": "references/story-direction.md",
+      "link": "production.md#render-and-keep-the-ending-intact"
+    },
+    {
+      "file": "references/story-direction.md",
+      "link": "#revise-the-episode"
+    },
+    {
+      "file": "references/story-direction.md",
+      "link": "production.md#put-useful-lettering-on-the-object"
+    },
+    {
+      "file": "references/story-direction.md",
+      "link": "audio-direction.md"
+    },
+    {
+      "file": "references/story-direction.md",
+      "link": "audio-direction.md#encode-and-review"
+    },
+    {
+      "file": "references/story-direction.md",
+      "link": "audio-direction.md#encode-and-review"
+    },
+    {
+      "file": "references/story-direction.md",
+      "link": "../assets/remotion-starter/direction.example.json"
+    },
+    {
+      "file": "references/story-direction.md",
+      "link": "research/shorts-direction-research-2026-11-19.md#earlier-camera-and-directing-studies"
+    }
+  ],
+  "compilerCheck": "redirection-sound-retake-compiler.json",
+  "productionCheck": "redirection-sound-retake-runtime.json",
+  "evidence": [
+    "redirection-sound-retake-before.json",
+    "redirection-sound-retake-after.json",
+    "redirection-sound-retake-dependent.json",
+    "redirection-sound-retake-legacy.json",
+    "redirection-sound-retake-software-timeout.json"
+  ],
+  "renderConfigTypecheckPassed": true,
+  "scope": "Actual ordinary sound-only retake reuses the pictured 290 packets and preserves full checking for retimed, source-dependent and provisional pictures. No artistic, fresh independent or release acceptance.",
+  "register": {
+    "updatedRows": 14,
+    "rows": 689,
+    "rowsWithLinks": 302,
+    "localReferencesResolved": 1125
+  }
+}

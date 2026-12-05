@@ -1,0 +1,2013 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "from": "projects/tsconfig.shorts.json",
+      "to": "fixtures/tsconfig.shorts.json",
+      "sha256": "71bee71b677790cff184cabf441330f0c240cf0687bc37d67b911ed36b61a1b8"
+    },
+    {
+      "from": "projects/action-world-proof/index.tsx",
+      "to": "fixtures/action-world-proof/index.tsx",
+      "sha256": "1f9a44f099a1a499dd33d8288735947d96438f47d5e524c421b8b025559dce59"
+    },
+    {
+      "from": "projects/action-world-proof/interaction.ts",
+      "to": "fixtures/action-world-proof/interaction.ts",
+      "sha256": "84bb6a46999d5f2aa5a3f6621047d6566297fb7f2ceed90cda77774c6f43f0c3"
+    },
+    {
+      "from": "projects/action-world-proof/README.md",
+      "to": "fixtures/action-world-proof/README.md",
+      "sha256": "d128ecc5cf9737a12dc7fd8f8c0cd23b635df941173af561a4e75ae0187eb5fa"
+    },
+    {
+      "from": "projects/character-locomotion-proof/index.tsx",
+      "to": "fixtures/character-locomotion-proof/index.tsx",
+      "sha256": "ecea91560dc6efd43a978fe98feaa412bef556ff787fb891a3dc12ab46b84541"
+    },
+    {
+      "from": "projects/character-locomotion-proof/interaction.ts",
+      "to": "fixtures/character-locomotion-proof/interaction.ts",
+      "sha256": "0bdf10699f5a3c66f2503352e63a1b4368596f8982de9df36a52c2df67ae60bc"
+    },
+    {
+      "from": "projects/character-locomotion-proof/REVIEW.json",
+      "to": "fixtures/character-locomotion-proof/REVIEW.json",
+      "sha256": "e11a51949c9591b7c75dfd7012c4359710f349184f833460319b9ca086146ebd"
+    },
+    {
+      "from": "projects/character-previews/fisherman-debug.tsx",
+      "to": "fixtures/character-previews/fisherman-debug.tsx",
+      "sha256": "c1b678e444e0146ffee29b521976cf3d39f9bd564b4d376c8d8c9c2963fdc12f"
+    },
+    {
+      "from": "projects/character-previews/fisherman-stick-preview.png",
+      "to": "fixtures/character-previews/fisherman-stick-preview.png",
+      "sha256": "4f7eade74add962693c8de0f6cd88ae52fed62668f1803f0228b5e174bf36220"
+    },
+    {
+      "from": "projects/character-previews/fisherman.png",
+      "to": "fixtures/character-previews/fisherman.png",
+      "sha256": "0b63564408f1ef807a1cd6517c2502f60865e747497ba17eb3a6b8478c04081d"
+    },
+    {
+      "from": "projects/character-previews/index.tsx",
+      "to": "fixtures/character-previews/index.tsx",
+      "sha256": "a757e199b7368c273ae6474bfb782744d5620d286a2434ca91459e05783fc1ce"
+    },
+    {
+      "from": "projects/character-previews/operator.png",
+      "to": "fixtures/character-previews/operator.png",
+      "sha256": "b17e5949e890bd59c0d658a8483a3d42103d25efc601a8a20b87ee169388c8a7"
+    },
+    {
+      "from": "projects/character-previews/people.ts",
+      "to": "fixtures/character-previews/people.ts",
+      "sha256": "9eb63f746ad4cb0ae8a83ceca55eb1e441807339b1f17c9a327de897cb81d781"
+    },
+    {
+      "from": "projects/character-previews/stick-fisherman.ts",
+      "to": "fixtures/character-previews/stick-fisherman.ts",
+      "sha256": "7aad70537689fd0725f0a1d65489c69c7cd300e87b6ac8b00937ea767581d6c9"
+    },
+    {
+      "from": "projects/character-previews/worker.png",
+      "to": "fixtures/character-previews/worker.png",
+      "sha256": "8396a1fdf4b6159662b35b18d4d7dab2c0ce1ffe2b9e0d537cbb80c135375117"
+    },
+    {
+      "from": "projects/character-proportion-proof/index.tsx",
+      "to": "fixtures/character-proportion-proof/index.tsx",
+      "sha256": "2804289cdebe56ed03319d07719a3de1cbb7b2cc77b56dbde9f2625046a0f664"
+    },
+    {
+      "from": "projects/character-strike-proof/index.tsx",
+      "to": "fixtures/character-strike-proof/index.tsx",
+      "sha256": "08410ad78ed78cfd18a5692602585465a5fbb4c4cf9c5251fa4f79a6b037eaca"
+    },
+    {
+      "from": "projects/character-strike-proof/interaction.ts",
+      "to": "fixtures/character-strike-proof/interaction.ts",
+      "sha256": "7421dc7118fe5f74737c6501bc813f13bccaeedb88f36887da94e17e14710549"
+    },
+    {
+      "from": "projects/direction-regression/history/bridge.tsx",
+      "to": "fixtures/direction-regression/history/bridge.tsx",
+      "sha256": "c8afcdf0230f9738fdf50e81f9a60abcf67f50e3635b299ea6e4ad06fccfbd2c"
+    },
+    {
+      "from": "projects/direction-regression/history/direction.json",
+      "to": "fixtures/direction-regression/history/direction.json",
+      "sha256": "7993797bdfdc845df8cb27e78733b093c3ccb1244d00fc3f545fd456d01ef334"
+    },
+    {
+      "from": "projects/direction-regression/history/index.tsx",
+      "to": "fixtures/direction-regression/history/index.tsx",
+      "sha256": "aed303ad50b3a8a065610baec487adef7594595f6b5d4ebac9a3182b83e16f6b"
+    },
+    {
+      "from": "projects/direction-regression/history/SCRIPT.md",
+      "to": "fixtures/direction-regression/history/SCRIPT.md",
+      "sha256": "5ddda02bf9962f11cae2b79e8e6528177de7912d9e3917972fa664ff57ac5aa2"
+    },
+    {
+      "from": "projects/direction-regression/history/timeline.ts",
+      "to": "fixtures/direction-regression/history/timeline.ts",
+      "sha256": "f323ca92154996eaaa63da13879c54d4c28231b7feb5e3c63f97679de12c5a44"
+    },
+    {
+      "from": "projects/direction-regression/history/voice-request.json",
+      "to": "fixtures/direction-regression/history/voice-request.json",
+      "sha256": "ea359ba2d3e8ab7b23a45dbebb8f576873e911559e871926ae42915b77320dbf"
+    },
+    {
+      "from": "projects/direction-regression/history/out/audio-animatic-review-067b13313728/animatic-with-audio.export-qa.json",
+      "to": "fixtures/direction-regression/history/out/audio-animatic-review-067b13313728/animatic-with-audio.export-qa.json",
+      "sha256": "85140473ec9fcd7c166ba100faca9e9082d2c8c957eecb927423a3c25a99dd6b"
+    },
+    {
+      "from": "projects/direction-regression/history/out/audio-animatic-review-067b13313728/animatic-with-audio.mp4",
+      "to": "fixtures/direction-regression/history/out/audio-animatic-review-067b13313728/animatic-with-audio.mp4",
+      "sha256": "c54508056b913213e043dddec649b029c23ac71e6f50df7675c068a77503987d"
+    },
+    {
+      "from": "projects/direction-regression/history/out/audio-animatic-review-067b13313728/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/history/out/audio-animatic-review-067b13313728/captioned-preview.export-qa.json",
+      "sha256": "add66de18e859219bfdeeb96950870d3221c9285b4a772ec152449a91aeab7c2"
+    },
+    {
+      "from": "projects/direction-regression/history/out/audio-animatic-review-067b13313728/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/history/out/audio-animatic-review-067b13313728/captioned-preview.mp4",
+      "sha256": "4c90961e7ed1401c222a641bee1e2083a79b15be3510eb43c912ea9413e11538"
+    },
+    {
+      "from": "projects/direction-regression/history/out/audio-animatic-review-067b13313728/perspective-animatic.mp4",
+      "to": "fixtures/direction-regression/history/out/audio-animatic-review-067b13313728/perspective-animatic.mp4",
+      "sha256": "d9e73348f48ed04acd9d351e325128da529d055b2bceab5a694cad8849185b77"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/current.json",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/current.json",
+      "sha256": "f343250cbd523aebc50fa5d1d206cfabbae15d2452397bc307abd904d98d9f14"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/runs/2986531e101ae4dc894afcab400ea702c2e48531ed6247fdda6af83a85e701cb/effects.wav",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/runs/2986531e101ae4dc894afcab400ea702c2e48531ed6247fdda6af83a85e701cb/effects.wav",
+      "sha256": "94f80bba8b462584f81b81222a9e6a2a0d267cb07205623360ef09c059550cf4"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/runs/2986531e101ae4dc894afcab400ea702c2e48531ed6247fdda6af83a85e701cb/mix.wav",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/runs/2986531e101ae4dc894afcab400ea702c2e48531ed6247fdda6af83a85e701cb/mix.wav",
+      "sha256": "b8996234fe119eb82cf55b60700e4a0ae554a3ee5f73d03bba10b2ee0dbd9fb3"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/runs/2986531e101ae4dc894afcab400ea702c2e48531ed6247fdda6af83a85e701cb/music.wav",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/runs/2986531e101ae4dc894afcab400ea702c2e48531ed6247fdda6af83a85e701cb/music.wav",
+      "sha256": "986c2b91bbb3388bbc36f9cf0188e277cd93a1a206b1e0de51adaed751dc6fe5"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/runs/2986531e101ae4dc894afcab400ea702c2e48531ed6247fdda6af83a85e701cb/report.json",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/runs/2986531e101ae4dc894afcab400ea702c2e48531ed6247fdda6af83a85e701cb/report.json",
+      "sha256": "a624fc849523308104ca7ebba25f7e1f55e4a5c9aa65df26def7a3202a7fd4c2"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/runs/2986531e101ae4dc894afcab400ea702c2e48531ed6247fdda6af83a85e701cb/voice.wav",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/runs/2986531e101ae4dc894afcab400ea702c2e48531ed6247fdda6af83a85e701cb/voice.wav",
+      "sha256": "88e7c750906827e718a6e90128c0b0ddb351b450915aee7107f12d0c92e478a3"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/runs/43ffd6a89a95b9ac0127b931fbb948034261fbdb2f2363911898d55a8111a1a2/effects.wav",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/runs/43ffd6a89a95b9ac0127b931fbb948034261fbdb2f2363911898d55a8111a1a2/effects.wav",
+      "sha256": "94f80bba8b462584f81b81222a9e6a2a0d267cb07205623360ef09c059550cf4"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/runs/43ffd6a89a95b9ac0127b931fbb948034261fbdb2f2363911898d55a8111a1a2/mix.wav",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/runs/43ffd6a89a95b9ac0127b931fbb948034261fbdb2f2363911898d55a8111a1a2/mix.wav",
+      "sha256": "b8996234fe119eb82cf55b60700e4a0ae554a3ee5f73d03bba10b2ee0dbd9fb3"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/runs/43ffd6a89a95b9ac0127b931fbb948034261fbdb2f2363911898d55a8111a1a2/music.wav",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/runs/43ffd6a89a95b9ac0127b931fbb948034261fbdb2f2363911898d55a8111a1a2/music.wav",
+      "sha256": "986c2b91bbb3388bbc36f9cf0188e277cd93a1a206b1e0de51adaed751dc6fe5"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/runs/43ffd6a89a95b9ac0127b931fbb948034261fbdb2f2363911898d55a8111a1a2/report.json",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/runs/43ffd6a89a95b9ac0127b931fbb948034261fbdb2f2363911898d55a8111a1a2/report.json",
+      "sha256": "f2d7aa614290ec9956083fd0408bd2a6a0d76ccd52d1a47ce390ea60ec7571ab"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/runs/43ffd6a89a95b9ac0127b931fbb948034261fbdb2f2363911898d55a8111a1a2/voice.wav",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/runs/43ffd6a89a95b9ac0127b931fbb948034261fbdb2f2363911898d55a8111a1a2/voice.wav",
+      "sha256": "88e7c750906827e718a6e90128c0b0ddb351b450915aee7107f12d0c92e478a3"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/runs/7bbdd9e1d482a56ba449e7510d4ce38ecfd7029975d92e968fe19fd186884838/effects.wav",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/runs/7bbdd9e1d482a56ba449e7510d4ce38ecfd7029975d92e968fe19fd186884838/effects.wav",
+      "sha256": "4b3b41336aa199008c3c28af8ee5b7c63295ed88df3bd8677c5e5fa504f865e8"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/runs/7bbdd9e1d482a56ba449e7510d4ce38ecfd7029975d92e968fe19fd186884838/mix.wav",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/runs/7bbdd9e1d482a56ba449e7510d4ce38ecfd7029975d92e968fe19fd186884838/mix.wav",
+      "sha256": "c14686ac1c03bea90de6dc1aad5e1a9d7400c2774242b60673519fd92473c897"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/runs/7bbdd9e1d482a56ba449e7510d4ce38ecfd7029975d92e968fe19fd186884838/music.wav",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/runs/7bbdd9e1d482a56ba449e7510d4ce38ecfd7029975d92e968fe19fd186884838/music.wav",
+      "sha256": "49bf899b568ebece8118a70abb0bdeacc3d4cfec29f1922ad399aae9c07512cb"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/runs/7bbdd9e1d482a56ba449e7510d4ce38ecfd7029975d92e968fe19fd186884838/report.json",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/runs/7bbdd9e1d482a56ba449e7510d4ce38ecfd7029975d92e968fe19fd186884838/report.json",
+      "sha256": "0346d596e113ef47731603a539f1f72ea11a418e46de46b4f4957636c8cfd61e"
+    },
+    {
+      "from": "projects/direction-regression/history/out/directed-audio-preview/runs/7bbdd9e1d482a56ba449e7510d4ce38ecfd7029975d92e968fe19fd186884838/voice.wav",
+      "to": "fixtures/direction-regression/history/out/directed-audio-preview/runs/7bbdd9e1d482a56ba449e7510d4ce38ecfd7029975d92e968fe19fd186884838/voice.wav",
+      "sha256": "efec21e81dc4ebeccea4f3ef9254e22f3d83ca31add6da409a646da08e8f4f2d"
+    },
+    {
+      "from": "projects/direction-regression/history/out/final-review-0b37ecb64e5e/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/history/out/final-review-0b37ecb64e5e/captioned-preview.export-qa.json",
+      "sha256": "e2fdc08ae5ddcda8e71450ed65f9686c26b947a4b1ae330469e0cd9c292c4e1a"
+    },
+    {
+      "from": "projects/direction-regression/history/out/final-review-0b37ecb64e5e/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/history/out/final-review-0b37ecb64e5e/captioned-preview.mp4",
+      "sha256": "4c90961e7ed1401c222a641bee1e2083a79b15be3510eb43c912ea9413e11538"
+    },
+    {
+      "from": "projects/direction-regression/history/out/final-review-0b37ecb64e5e/perspective-animatic.mp4",
+      "to": "fixtures/direction-regression/history/out/final-review-0b37ecb64e5e/perspective-animatic.mp4",
+      "sha256": "4d6655f9a39705ce7dae6085b7c8d4a0eba5f172f33b8c35db00a1d2d9107102"
+    },
+    {
+      "from": "projects/direction-regression/history/out/final-review-0b37ecb64e5e/picture.mp4",
+      "to": "fixtures/direction-regression/history/out/final-review-0b37ecb64e5e/picture.mp4",
+      "sha256": "ef96dbd3501b0834cb8044324e0530f7523b1e791ba082f731438ac04d034f07"
+    },
+    {
+      "from": "projects/direction-regression/history/out/review-0777243c15cc/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/history/out/review-0777243c15cc/captioned-preview.export-qa.json",
+      "sha256": "d465f3c29c9c69c2df340e84cea4003943aa46990473b7deea87aa68f320a4f8"
+    },
+    {
+      "from": "projects/direction-regression/history/out/review-0777243c15cc/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/history/out/review-0777243c15cc/captioned-preview.mp4",
+      "sha256": "58fa050ecae76eca805cda6d13b8914a9e7301fbe41246b4e961540007da78cc"
+    },
+    {
+      "from": "projects/direction-regression/history/out/review-0777243c15cc/perspective-animatic.mp4",
+      "to": "fixtures/direction-regression/history/out/review-0777243c15cc/perspective-animatic.mp4",
+      "sha256": "a91b69f70e49856102bf9279ae196dc2beb15c53a40204ae0109f1b57ffc5457"
+    },
+    {
+      "from": "projects/direction-regression/history/out/review-0777243c15cc/picture.mp4",
+      "to": "fixtures/direction-regression/history/out/review-0777243c15cc/picture.mp4",
+      "sha256": "c6f84eaa9d3d1636e1c6cea027d73481cb7f2eb8a63acb1968311c94e8a947f1"
+    },
+    {
+      "from": "projects/direction-regression/history/src/direction-preview.json",
+      "to": "fixtures/direction-regression/history/src/direction-preview.json",
+      "sha256": "c2454829955ddd0b92630946b139f864b5f5173eae19ef3daeec7d9322b344bb"
+    },
+    {
+      "from": "projects/direction-regression/history/src/direction-world-animatic.json",
+      "to": "fixtures/direction-regression/history/src/direction-world-animatic.json",
+      "sha256": "4ff804eb8e34c1de89064196dcd623e339664ee8ee0042a1d648015554ae20be"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/alignment.log",
+      "to": "fixtures/direction-regression/history/voice/alignment.log",
+      "sha256": "aedffc60d502aff5f5cfd6b0d042d5e5d8cc177affefdd196b991262bf43273c"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/narration.json",
+      "to": "fixtures/direction-regression/history/voice/narration.json",
+      "sha256": "57520f45a34001fc3566ba2ab264d47564427a81cf0a46756d815836d9843fc6"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/pacing-audit.json",
+      "to": "fixtures/direction-regression/history/voice/pacing-audit.json",
+      "sha256": "ec344d9aeea015cba04093311035488beabac200f7df672b16d2b847a3456e01"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/premaster.wav",
+      "to": "fixtures/direction-regression/history/voice/premaster.wav",
+      "sha256": "300529506e0f01dc3d0520584ef85fcb255c59e4155e68ac0c135b65edcd9038"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/speech-audit.json",
+      "to": "fixtures/direction-regression/history/voice/speech-audit.json",
+      "sha256": "19310989ef4e510503cb98eee4dbf4ed87a80f45a98ab1e2b52cbbc2807b5b6b"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/voice.wav",
+      "to": "fixtures/direction-regression/history/voice/voice.wav",
+      "sha256": "341fb9cdf4bff9eff632e00faf65e78c24339d5519b2d09c098e2dfc6c7e9730"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/edit-5hXWMY/job.json",
+      "to": "fixtures/direction-regression/history/voice/edit-5hXWMY/job.json",
+      "sha256": "792d9ef756809fb462942472efcad50426fd5533132bf6687ae898c7d2abb70d"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/edit-5hXWMY/synthesis.log",
+      "to": "fixtures/direction-regression/history/voice/edit-5hXWMY/synthesis.log",
+      "sha256": "61e2b1b5356af45bb0dc19c62de1e823e844341c3cc57f51d11668b6957ff853"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/edit-lElhZd/job.json",
+      "to": "fixtures/direction-regression/history/voice/edit-lElhZd/job.json",
+      "sha256": "792d9ef756809fb462942472efcad50426fd5533132bf6687ae898c7d2abb70d"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/edit-pvmtd9/edit-job.json",
+      "to": "fixtures/direction-regression/history/voice/edit-pvmtd9/edit-job.json",
+      "sha256": "071cc7d0f1435fa37cc84ea450105dea582e44c63d3371a4df7973cb70df1bc1"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/edit-pvmtd9/edit.json",
+      "to": "fixtures/direction-regression/history/voice/edit-pvmtd9/edit.json",
+      "sha256": "8a925d239fcbdee40de5126d7b1bdae7b03f1279698cfeb87158610c7026f90b"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/edit-pvmtd9/edit.log",
+      "to": "fixtures/direction-regression/history/voice/edit-pvmtd9/edit.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/edit-pvmtd9/identity.json",
+      "to": "fixtures/direction-regression/history/voice/edit-pvmtd9/identity.json",
+      "sha256": "45a0593df1f7fbc60d496c14a9bcf578544624a4e251876d6e0156df0083b0b9"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/edit-pvmtd9/job.json",
+      "to": "fixtures/direction-regression/history/voice/edit-pvmtd9/job.json",
+      "sha256": "792d9ef756809fb462942472efcad50426fd5533132bf6687ae898c7d2abb70d"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/edit-pvmtd9/narration-1004-community.wav",
+      "to": "fixtures/direction-regression/history/voice/edit-pvmtd9/narration-1004-community.wav",
+      "sha256": "39d151ebcfc4cef706a627d696a815eccf41696ba66f45aa514123d7df1608c0"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/edit-pvmtd9/narration-1004.npy",
+      "to": "fixtures/direction-regression/history/voice/edit-pvmtd9/narration-1004.npy",
+      "sha256": "706bb9e3517aa84c43432626776585eadb755b9c0c148a00cb09f5866cb49fb8"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/edit-pvmtd9/narration.json",
+      "to": "fixtures/direction-regression/history/voice/edit-pvmtd9/narration.json",
+      "sha256": "57520f45a34001fc3566ba2ab264d47564427a81cf0a46756d815836d9843fc6"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/edit-pvmtd9/premaster.wav",
+      "to": "fixtures/direction-regression/history/voice/edit-pvmtd9/premaster.wav",
+      "sha256": "300529506e0f01dc3d0520584ef85fcb255c59e4155e68ac0c135b65edcd9038"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/edit-pvmtd9/synthesis.log",
+      "to": "fixtures/direction-regression/history/voice/edit-pvmtd9/synthesis.log",
+      "sha256": "1fb9098266ca18d0fb62e9a828ebd3f1d42dad9de6c37d667181301280c96c55"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/edit-pvmtd9/takes.json",
+      "to": "fixtures/direction-regression/history/voice/edit-pvmtd9/takes.json",
+      "sha256": "c7f5d6cec5056ffaba7017573faf5c466233811695ddb55e71951b30df0d4f90"
+    },
+    {
+      "from": "projects/direction-regression/history/voice/edit-pvmtd9/voice.wav",
+      "to": "fixtures/direction-regression/history/voice/edit-pvmtd9/voice.wav",
+      "sha256": "341fb9cdf4bff9eff632e00faf65e78c24339d5519b2d09c098e2dfc6c7e9730"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/direction.json",
+      "to": "fixtures/direction-regression/mechanism/direction.json",
+      "sha256": "6e95c495b0e812578f7d33759fa26bc6547f552ed37e708361f0f0b0d78df9c4"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/index.tsx",
+      "to": "fixtures/direction-regression/mechanism/index.tsx",
+      "sha256": "c77a27afb739d4529bf41f70d8d3cfea633538a8bf3caebc94f60eb3cb3d523e"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/interaction.ts",
+      "to": "fixtures/direction-regression/mechanism/interaction.ts",
+      "sha256": "55391fa959bc17c7b8917baaa891210cfed468b455b84e4c9e75253205ede9e0"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/SCRIPT.md",
+      "to": "fixtures/direction-regression/mechanism/SCRIPT.md",
+      "sha256": "18871356ba3aab028201d67d810f6e491b7914ebfeba9ce14439705aab95eda2"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/timeline.ts",
+      "to": "fixtures/direction-regression/mechanism/timeline.ts",
+      "sha256": "3755468d8b9203e00214eeec585b8da9bf761ee24add004bf9b09754cb3c9b26"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice-request.json",
+      "to": "fixtures/direction-regression/mechanism/voice-request.json",
+      "sha256": "aae02829ff1cc3aa6691ac738294e20da84bafafcb74fdd0dbaedde86b0fc4ab"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/captioned-picture-preview.mp4",
+      "to": "fixtures/direction-regression/mechanism/out/captioned-picture-preview.mp4",
+      "sha256": "3c6aba0b5b3f45492dce4dc4197d398e53567b1e08b115b1967023ecc40e4e4f"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/decoded-preview.wav",
+      "to": "fixtures/direction-regression/mechanism/out/decoded-preview.wav",
+      "sha256": "397cd0ff5e9db57b65701b58817548a6f41ad3b3eefe92a0133566e6c6284242"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/encoded-headroom-check.export-qa.json",
+      "to": "fixtures/direction-regression/mechanism/out/encoded-headroom-check.export-qa.json",
+      "sha256": "25af986638293f8b37bbcc21c3a337d371fdf2267ea2c2bec1fcb1e7aad78533"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/encoded-headroom-check.mp4",
+      "to": "fixtures/direction-regression/mechanism/out/encoded-headroom-check.mp4",
+      "sha256": "0abf6806ace94f49af9c262dbd33045551bb9c035ef5c8e642146997430e5d32"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/encoded-preview-qa.json",
+      "to": "fixtures/direction-regression/mechanism/out/encoded-preview-qa.json",
+      "sha256": "006b1084e8d8ffa0b44c370387f6f33f742e36a45eb54c6220f4b7c8c91545f6"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/mechanism-captioned-preview.mp4",
+      "to": "fixtures/direction-regression/mechanism/out/mechanism-captioned-preview.mp4",
+      "sha256": "081ac102b9f868c1f2293c072b97e86e53a23515c8ef7aaaceba094f2b52bcd2"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/picture-preview.mp4",
+      "to": "fixtures/direction-regression/mechanism/out/picture-preview.mp4",
+      "sha256": "5c641e0cfca7e5081daea7b3e7847becc8b5914468df2c53fcf7a45852c77d36"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/selected-captioned-picture-preview.mp4",
+      "to": "fixtures/direction-regression/mechanism/out/selected-captioned-picture-preview.mp4",
+      "sha256": "a5514427e2daf63cb331a1cb5d091ea255fbe7e6895bd1b6563d784149495c5d"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/selected-captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/mechanism/out/selected-captioned-preview.export-qa.json",
+      "sha256": "6998341c971f584ef2e376abe87568984de934c83bdf529db02509f24b083f68"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/selected-captioned-preview.mp4",
+      "to": "fixtures/direction-regression/mechanism/out/selected-captioned-preview.mp4",
+      "sha256": "387033613e0ce6bd993aaddf40fec68598ae66aef938de4ad73d0e9a744b9f8f"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/audio-animatic-review-067b13313728/animatic-with-audio.export-qa.json",
+      "to": "fixtures/direction-regression/mechanism/out/audio-animatic-review-067b13313728/animatic-with-audio.export-qa.json",
+      "sha256": "956ee27e437a05d500459d7186c1ea33dec1a38b78064fd24b3c4280abde4714"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/audio-animatic-review-067b13313728/animatic-with-audio.mp4",
+      "to": "fixtures/direction-regression/mechanism/out/audio-animatic-review-067b13313728/animatic-with-audio.mp4",
+      "sha256": "0ba8091f7106ac31d2f98c0351219dd195d5cb668ace09cd65b4706e2d4bf473"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/audio-animatic-review-067b13313728/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/mechanism/out/audio-animatic-review-067b13313728/captioned-preview.export-qa.json",
+      "sha256": "7f1b2ae3b63861d7fc5e0206872be259b8597656db0bf41f05c9693459ab06e6"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/audio-animatic-review-067b13313728/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/mechanism/out/audio-animatic-review-067b13313728/captioned-preview.mp4",
+      "sha256": "0df4961acdcf080326cbab5629b15a04e2f1961e443f19c7d683887b572342cb"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/audio-animatic-review-067b13313728/perspective-animatic.mp4",
+      "to": "fixtures/direction-regression/mechanism/out/audio-animatic-review-067b13313728/perspective-animatic.mp4",
+      "sha256": "042aa0671ead6161672537ca51b46bfc4616acc2647ed8e3b58a1b0b28847e13"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/current.json",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/current.json",
+      "sha256": "deea1b3f1ea724d3aa2be6b756374871e20b016961d16f9800f84ab1d043b9d8"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/18a171b0dbe5e0b86913d4b17f1727068672a5fe4ecef4753fe5a4fb13c66ecb/effects.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/18a171b0dbe5e0b86913d4b17f1727068672a5fe4ecef4753fe5a4fb13c66ecb/effects.wav",
+      "sha256": "13242dd0c4019929d4e4e1f88d3d02f09ff05d80a837bedec0d693a1644ee4ce"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/18a171b0dbe5e0b86913d4b17f1727068672a5fe4ecef4753fe5a4fb13c66ecb/mix.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/18a171b0dbe5e0b86913d4b17f1727068672a5fe4ecef4753fe5a4fb13c66ecb/mix.wav",
+      "sha256": "521a5d8c5b4d2b26200d7068e4f7f79426d69740425a79339ddf4d44b5a7c547"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/18a171b0dbe5e0b86913d4b17f1727068672a5fe4ecef4753fe5a4fb13c66ecb/music.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/18a171b0dbe5e0b86913d4b17f1727068672a5fe4ecef4753fe5a4fb13c66ecb/music.wav",
+      "sha256": "c52230c1833f828712846539c92722e646cacdf98cb3e2dc8c7544cd05ea780d"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/18a171b0dbe5e0b86913d4b17f1727068672a5fe4ecef4753fe5a4fb13c66ecb/report.json",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/18a171b0dbe5e0b86913d4b17f1727068672a5fe4ecef4753fe5a4fb13c66ecb/report.json",
+      "sha256": "6cea84c8884158fd407171619b862cc0a46083bfbe27f78f889f2016dd7696b9"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/18a171b0dbe5e0b86913d4b17f1727068672a5fe4ecef4753fe5a4fb13c66ecb/voice.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/18a171b0dbe5e0b86913d4b17f1727068672a5fe4ecef4753fe5a4fb13c66ecb/voice.wav",
+      "sha256": "2492799143aecf28a8d08cd6047bbf4ce33af5754ed511ee577730d9ed68de98"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/2832942f18d0941c5e8c9bd997f13204362f418e021aab712619c0b256395aba/effects.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/2832942f18d0941c5e8c9bd997f13204362f418e021aab712619c0b256395aba/effects.wav",
+      "sha256": "13242dd0c4019929d4e4e1f88d3d02f09ff05d80a837bedec0d693a1644ee4ce"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/2832942f18d0941c5e8c9bd997f13204362f418e021aab712619c0b256395aba/mix.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/2832942f18d0941c5e8c9bd997f13204362f418e021aab712619c0b256395aba/mix.wav",
+      "sha256": "521a5d8c5b4d2b26200d7068e4f7f79426d69740425a79339ddf4d44b5a7c547"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/2832942f18d0941c5e8c9bd997f13204362f418e021aab712619c0b256395aba/music.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/2832942f18d0941c5e8c9bd997f13204362f418e021aab712619c0b256395aba/music.wav",
+      "sha256": "c52230c1833f828712846539c92722e646cacdf98cb3e2dc8c7544cd05ea780d"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/2832942f18d0941c5e8c9bd997f13204362f418e021aab712619c0b256395aba/report.json",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/2832942f18d0941c5e8c9bd997f13204362f418e021aab712619c0b256395aba/report.json",
+      "sha256": "fe250776645648ab88d35216e4d1011cb9d6125b4b0e569b28efb6bc0cc5598a"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/2832942f18d0941c5e8c9bd997f13204362f418e021aab712619c0b256395aba/voice.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/2832942f18d0941c5e8c9bd997f13204362f418e021aab712619c0b256395aba/voice.wav",
+      "sha256": "2492799143aecf28a8d08cd6047bbf4ce33af5754ed511ee577730d9ed68de98"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/515c459da33d5a378251304bfe27ac584d1757e419e0aedb37389f9025b96f38/effects.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/515c459da33d5a378251304bfe27ac584d1757e419e0aedb37389f9025b96f38/effects.wav",
+      "sha256": "13242dd0c4019929d4e4e1f88d3d02f09ff05d80a837bedec0d693a1644ee4ce"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/515c459da33d5a378251304bfe27ac584d1757e419e0aedb37389f9025b96f38/mix.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/515c459da33d5a378251304bfe27ac584d1757e419e0aedb37389f9025b96f38/mix.wav",
+      "sha256": "521a5d8c5b4d2b26200d7068e4f7f79426d69740425a79339ddf4d44b5a7c547"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/515c459da33d5a378251304bfe27ac584d1757e419e0aedb37389f9025b96f38/music.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/515c459da33d5a378251304bfe27ac584d1757e419e0aedb37389f9025b96f38/music.wav",
+      "sha256": "c52230c1833f828712846539c92722e646cacdf98cb3e2dc8c7544cd05ea780d"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/515c459da33d5a378251304bfe27ac584d1757e419e0aedb37389f9025b96f38/report.json",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/515c459da33d5a378251304bfe27ac584d1757e419e0aedb37389f9025b96f38/report.json",
+      "sha256": "4b89de608a574f563bb245f194b6e7bd3bde9b88825fd700ff99cb774276d3ab"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/515c459da33d5a378251304bfe27ac584d1757e419e0aedb37389f9025b96f38/voice.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/515c459da33d5a378251304bfe27ac584d1757e419e0aedb37389f9025b96f38/voice.wav",
+      "sha256": "2492799143aecf28a8d08cd6047bbf4ce33af5754ed511ee577730d9ed68de98"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/9a1197a9207beb29ae1c7a4111441581e863729c1d2a024c4b34b73a8c73e65c/effects.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/9a1197a9207beb29ae1c7a4111441581e863729c1d2a024c4b34b73a8c73e65c/effects.wav",
+      "sha256": "13242dd0c4019929d4e4e1f88d3d02f09ff05d80a837bedec0d693a1644ee4ce"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/9a1197a9207beb29ae1c7a4111441581e863729c1d2a024c4b34b73a8c73e65c/mix.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/9a1197a9207beb29ae1c7a4111441581e863729c1d2a024c4b34b73a8c73e65c/mix.wav",
+      "sha256": "521a5d8c5b4d2b26200d7068e4f7f79426d69740425a79339ddf4d44b5a7c547"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/9a1197a9207beb29ae1c7a4111441581e863729c1d2a024c4b34b73a8c73e65c/music.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/9a1197a9207beb29ae1c7a4111441581e863729c1d2a024c4b34b73a8c73e65c/music.wav",
+      "sha256": "c52230c1833f828712846539c92722e646cacdf98cb3e2dc8c7544cd05ea780d"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/9a1197a9207beb29ae1c7a4111441581e863729c1d2a024c4b34b73a8c73e65c/report.json",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/9a1197a9207beb29ae1c7a4111441581e863729c1d2a024c4b34b73a8c73e65c/report.json",
+      "sha256": "d827fd593d25e6e09506868729c7ffca1abe3da375512eef13b81527169c79ee"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/9a1197a9207beb29ae1c7a4111441581e863729c1d2a024c4b34b73a8c73e65c/voice.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/9a1197a9207beb29ae1c7a4111441581e863729c1d2a024c4b34b73a8c73e65c/voice.wav",
+      "sha256": "2492799143aecf28a8d08cd6047bbf4ce33af5754ed511ee577730d9ed68de98"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/cba13dcf8dc9f983ab4924327ad2c90f8f601e370e17e7daaaf888c05b1f6641/effects.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/cba13dcf8dc9f983ab4924327ad2c90f8f601e370e17e7daaaf888c05b1f6641/effects.wav",
+      "sha256": "13242dd0c4019929d4e4e1f88d3d02f09ff05d80a837bedec0d693a1644ee4ce"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/cba13dcf8dc9f983ab4924327ad2c90f8f601e370e17e7daaaf888c05b1f6641/mix.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/cba13dcf8dc9f983ab4924327ad2c90f8f601e370e17e7daaaf888c05b1f6641/mix.wav",
+      "sha256": "521a5d8c5b4d2b26200d7068e4f7f79426d69740425a79339ddf4d44b5a7c547"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/cba13dcf8dc9f983ab4924327ad2c90f8f601e370e17e7daaaf888c05b1f6641/music.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/cba13dcf8dc9f983ab4924327ad2c90f8f601e370e17e7daaaf888c05b1f6641/music.wav",
+      "sha256": "c52230c1833f828712846539c92722e646cacdf98cb3e2dc8c7544cd05ea780d"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/cba13dcf8dc9f983ab4924327ad2c90f8f601e370e17e7daaaf888c05b1f6641/report.json",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/cba13dcf8dc9f983ab4924327ad2c90f8f601e370e17e7daaaf888c05b1f6641/report.json",
+      "sha256": "740d22bf41dce87de0b5839ca1150944578cfbd29278a3aa72f9376c6e72ef9a"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/cba13dcf8dc9f983ab4924327ad2c90f8f601e370e17e7daaaf888c05b1f6641/voice.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/cba13dcf8dc9f983ab4924327ad2c90f8f601e370e17e7daaaf888c05b1f6641/voice.wav",
+      "sha256": "2492799143aecf28a8d08cd6047bbf4ce33af5754ed511ee577730d9ed68de98"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/edcf7ada43d033d42cf6955bfce21c2867fcb3a1a0d85a15ed3f5457114cbbc1/effects.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/edcf7ada43d033d42cf6955bfce21c2867fcb3a1a0d85a15ed3f5457114cbbc1/effects.wav",
+      "sha256": "13242dd0c4019929d4e4e1f88d3d02f09ff05d80a837bedec0d693a1644ee4ce"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/edcf7ada43d033d42cf6955bfce21c2867fcb3a1a0d85a15ed3f5457114cbbc1/mix.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/edcf7ada43d033d42cf6955bfce21c2867fcb3a1a0d85a15ed3f5457114cbbc1/mix.wav",
+      "sha256": "521a5d8c5b4d2b26200d7068e4f7f79426d69740425a79339ddf4d44b5a7c547"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/edcf7ada43d033d42cf6955bfce21c2867fcb3a1a0d85a15ed3f5457114cbbc1/music.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/edcf7ada43d033d42cf6955bfce21c2867fcb3a1a0d85a15ed3f5457114cbbc1/music.wav",
+      "sha256": "c52230c1833f828712846539c92722e646cacdf98cb3e2dc8c7544cd05ea780d"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/edcf7ada43d033d42cf6955bfce21c2867fcb3a1a0d85a15ed3f5457114cbbc1/report.json",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/edcf7ada43d033d42cf6955bfce21c2867fcb3a1a0d85a15ed3f5457114cbbc1/report.json",
+      "sha256": "8a850b61dbb6b1446a8ea4f3861bd22be49c0651331c3701aa33b7f03772a997"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/edcf7ada43d033d42cf6955bfce21c2867fcb3a1a0d85a15ed3f5457114cbbc1/voice.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/edcf7ada43d033d42cf6955bfce21c2867fcb3a1a0d85a15ed3f5457114cbbc1/voice.wav",
+      "sha256": "2492799143aecf28a8d08cd6047bbf4ce33af5754ed511ee577730d9ed68de98"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/f2776ba213d58748b7ec162f72b8245ff446f80c693348bd9f636d0dc55d44b3/effects.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/f2776ba213d58748b7ec162f72b8245ff446f80c693348bd9f636d0dc55d44b3/effects.wav",
+      "sha256": "13242dd0c4019929d4e4e1f88d3d02f09ff05d80a837bedec0d693a1644ee4ce"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/f2776ba213d58748b7ec162f72b8245ff446f80c693348bd9f636d0dc55d44b3/mix.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/f2776ba213d58748b7ec162f72b8245ff446f80c693348bd9f636d0dc55d44b3/mix.wav",
+      "sha256": "521a5d8c5b4d2b26200d7068e4f7f79426d69740425a79339ddf4d44b5a7c547"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/f2776ba213d58748b7ec162f72b8245ff446f80c693348bd9f636d0dc55d44b3/music.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/f2776ba213d58748b7ec162f72b8245ff446f80c693348bd9f636d0dc55d44b3/music.wav",
+      "sha256": "c52230c1833f828712846539c92722e646cacdf98cb3e2dc8c7544cd05ea780d"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/f2776ba213d58748b7ec162f72b8245ff446f80c693348bd9f636d0dc55d44b3/report.json",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/f2776ba213d58748b7ec162f72b8245ff446f80c693348bd9f636d0dc55d44b3/report.json",
+      "sha256": "8febd4e0b1d50b1b0e0456097138fb2aafb542d190dab16dea3d2f3e1fde4b49"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/directed-audio-preview/runs/f2776ba213d58748b7ec162f72b8245ff446f80c693348bd9f636d0dc55d44b3/voice.wav",
+      "to": "fixtures/direction-regression/mechanism/out/directed-audio-preview/runs/f2776ba213d58748b7ec162f72b8245ff446f80c693348bd9f636d0dc55d44b3/voice.wav",
+      "sha256": "2492799143aecf28a8d08cd6047bbf4ce33af5754ed511ee577730d9ed68de98"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/final-review-0b37ecb64e5e/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/mechanism/out/final-review-0b37ecb64e5e/captioned-preview.export-qa.json",
+      "sha256": "a3709646dbd0513499d5e4498adee5f81f5e6c189ef3312d3f6696ddab80ba68"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/final-review-0b37ecb64e5e/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/mechanism/out/final-review-0b37ecb64e5e/captioned-preview.mp4",
+      "sha256": "0df4961acdcf080326cbab5629b15a04e2f1961e443f19c7d683887b572342cb"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/review-0777243c15cc/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/mechanism/out/review-0777243c15cc/captioned-preview.export-qa.json",
+      "sha256": "d5df0f127f67e2a7e0946d89d5f3e5d7cd3e4e7cbc3ecbd0ca0749fae6d218db"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/review-0777243c15cc/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/mechanism/out/review-0777243c15cc/captioned-preview.mp4",
+      "sha256": "0df4961acdcf080326cbab5629b15a04e2f1961e443f19c7d683887b572342cb"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/review-0777243c15cc/perspective-animatic.mp4",
+      "to": "fixtures/direction-regression/mechanism/out/review-0777243c15cc/perspective-animatic.mp4",
+      "sha256": "ffd067707dba326a4ea521d11909c6b9264086ce2c16cf697ab5865814d4cf5d"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/out/review-0777243c15cc/picture.mp4",
+      "to": "fixtures/direction-regression/mechanism/out/review-0777243c15cc/picture.mp4",
+      "sha256": "4a6d41ed2f88e3d5d72a39f6a5e71a6046a10ace9d95f50700a621709e80e73c"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/src/direction-preview.json",
+      "to": "fixtures/direction-regression/mechanism/src/direction-preview.json",
+      "sha256": "13671274a293fd3fd9c3ac4ece85adab8ea1e5da8c445629d902989b1ec94212"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/src/direction-world-animatic.json",
+      "to": "fixtures/direction-regression/mechanism/src/direction-world-animatic.json",
+      "sha256": "457e3c35181df14303373d3e07c9748f84ba411796bb3a5e0987eede115c007c"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/alignment.log",
+      "to": "fixtures/direction-regression/mechanism/voice/alignment.log",
+      "sha256": "62b16914c473403d2ac01b067d16cb6ef939571abe0156d9adcc4661e03c9855"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/narration.json",
+      "to": "fixtures/direction-regression/mechanism/voice/narration.json",
+      "sha256": "0db502a6a5a72b90f85625dce6ee03685c98357fdc8ada438dc6905cb4520349"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/pacing-audit.json",
+      "to": "fixtures/direction-regression/mechanism/voice/pacing-audit.json",
+      "sha256": "0b255bb83a9083bbb472477502da96df4ad720f1646cbc8c20a6c7cbf9bdf5cd"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/premaster.wav",
+      "to": "fixtures/direction-regression/mechanism/voice/premaster.wav",
+      "sha256": "5a7acd7147f7099061f6bf57247889ba1aacf4290015b696f7d55ffb3ed03bcc"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/speech-audit.json",
+      "to": "fixtures/direction-regression/mechanism/voice/speech-audit.json",
+      "sha256": "2df1b5cbc3af09140fccee0c24b11e2098248a560f1f9c2ec08302acb096cd6c"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/voice.wav",
+      "to": "fixtures/direction-regression/mechanism/voice/voice.wav",
+      "sha256": "b646afc6bae246993b5989e75373311f58fafa488c609fc265eaaf296c707406"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/edit-uBcl7a/edit-job.json",
+      "to": "fixtures/direction-regression/mechanism/voice/edit-uBcl7a/edit-job.json",
+      "sha256": "09dbbb6b387e65ff992daf9556d57b1ccade16f4945b9cfd2d5801c6bd37d058"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/edit-uBcl7a/edit.json",
+      "to": "fixtures/direction-regression/mechanism/voice/edit-uBcl7a/edit.json",
+      "sha256": "ae2cf85aae94aae786f9d529893acd8c6ff58a44d121db78882e27cb61ddf2ea"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/edit-uBcl7a/edit.log",
+      "to": "fixtures/direction-regression/mechanism/voice/edit-uBcl7a/edit.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/edit-uBcl7a/identity.json",
+      "to": "fixtures/direction-regression/mechanism/voice/edit-uBcl7a/identity.json",
+      "sha256": "34a962cb471a4c7cba1e8ca3b2b84ade7a6a33bcc9e68710cf25bb1af268d1b8"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/edit-uBcl7a/job.json",
+      "to": "fixtures/direction-regression/mechanism/voice/edit-uBcl7a/job.json",
+      "sha256": "afefd641972a706f452ecddd43bbb58453a635ca722f69cd634cb67891369cb4"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/edit-uBcl7a/narration-1004-community.wav",
+      "to": "fixtures/direction-regression/mechanism/voice/edit-uBcl7a/narration-1004-community.wav",
+      "sha256": "2610f3e5989db84ffbaff1754f0920b218002909f47842b528f759c0ec2ac9d3"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/edit-uBcl7a/narration-1004.npy",
+      "to": "fixtures/direction-regression/mechanism/voice/edit-uBcl7a/narration-1004.npy",
+      "sha256": "aae506eebc4553e1f9d76baa1aefa2ddfd4fc672c50d48deaac8acab1aa55f28"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/edit-uBcl7a/narration.json",
+      "to": "fixtures/direction-regression/mechanism/voice/edit-uBcl7a/narration.json",
+      "sha256": "0db502a6a5a72b90f85625dce6ee03685c98357fdc8ada438dc6905cb4520349"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/edit-uBcl7a/premaster.wav",
+      "to": "fixtures/direction-regression/mechanism/voice/edit-uBcl7a/premaster.wav",
+      "sha256": "5a7acd7147f7099061f6bf57247889ba1aacf4290015b696f7d55ffb3ed03bcc"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/edit-uBcl7a/synthesis.log",
+      "to": "fixtures/direction-regression/mechanism/voice/edit-uBcl7a/synthesis.log",
+      "sha256": "74e8e0ff00564022920e2e56613e0e7a179008c0d8213ccd89bcc84bc147eadf"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/edit-uBcl7a/takes.json",
+      "to": "fixtures/direction-regression/mechanism/voice/edit-uBcl7a/takes.json",
+      "sha256": "0e74a80adae03e35055ff471c3a26c602b72cea82679594c208b18c7ee5784c8"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/edit-uBcl7a/voice.wav",
+      "to": "fixtures/direction-regression/mechanism/voice/edit-uBcl7a/voice.wav",
+      "sha256": "b646afc6bae246993b5989e75373311f58fafa488c609fc265eaaf296c707406"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/edit-z50TTm/job.json",
+      "to": "fixtures/direction-regression/mechanism/voice/edit-z50TTm/job.json",
+      "sha256": "afefd641972a706f452ecddd43bbb58453a635ca722f69cd634cb67891369cb4"
+    },
+    {
+      "from": "projects/direction-regression/mechanism/voice/edit-z50TTm/synthesis.log",
+      "to": "fixtures/direction-regression/mechanism/voice/edit-z50TTm/synthesis.log",
+      "sha256": "a94828d7e65b6e28879019d8d482c38b83b0b5270f28a9bdbdd94492069f768c"
+    },
+    {
+      "from": "projects/direction-regression/ocean/direction.json",
+      "to": "fixtures/direction-regression/ocean/direction.json",
+      "sha256": "8f83ac23d5f2444be3f909229b75b0b0499f98275730e11ffa720e7ce6350e6a"
+    },
+    {
+      "from": "projects/direction-regression/ocean/index.tsx",
+      "to": "fixtures/direction-regression/ocean/index.tsx",
+      "sha256": "ca1ce490c9a08455ff36c584474ff9c4545f2de238d23b316504f0b5a269b4dd"
+    },
+    {
+      "from": "projects/direction-regression/ocean/interaction.ts",
+      "to": "fixtures/direction-regression/ocean/interaction.ts",
+      "sha256": "a089277467d59bdaac041deb213e57211bf03f2ee69ab58c860a497952ad9349"
+    },
+    {
+      "from": "projects/direction-regression/ocean/SCRIPT.md",
+      "to": "fixtures/direction-regression/ocean/SCRIPT.md",
+      "sha256": "e2291b63326adbf37f9910ac79e9325e446d01d897d0948b122013c2df0c4164"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice-request.json",
+      "to": "fixtures/direction-regression/ocean/voice-request.json",
+      "sha256": "89e78e7c448084ff626691648de90259db844595e6fb88e649dac1d63ad11956"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/shared-plan-captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/ocean/out/shared-plan-captioned-preview.export-qa.json",
+      "sha256": "0a60115e98016bb12e14d3613b9b30f10ee129dc1cf7e0e3da06c73db837de90"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/shared-plan-captioned-preview.mp4",
+      "to": "fixtures/direction-regression/ocean/out/shared-plan-captioned-preview.mp4",
+      "sha256": "20196974981e9d78e4c7250dab898cbc265ad5dc8b6883e2c7c1301016b701af"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/shared-plan-picture-preview.mp4",
+      "to": "fixtures/direction-regression/ocean/out/shared-plan-picture-preview.mp4",
+      "sha256": "7e19214fd672f6fa666b11b7aa9ffdcc95343d137542549cf5de1b9e8be46a85"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/audio-animatic-review-067b13313728/animatic-with-audio.export-qa.json",
+      "to": "fixtures/direction-regression/ocean/out/audio-animatic-review-067b13313728/animatic-with-audio.export-qa.json",
+      "sha256": "37c19324b10c533abde726ff6be8b01c28cb286c434ae92c516f7803d19466f5"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/audio-animatic-review-067b13313728/animatic-with-audio.mp4",
+      "to": "fixtures/direction-regression/ocean/out/audio-animatic-review-067b13313728/animatic-with-audio.mp4",
+      "sha256": "8bd95065334f2d753e6cf8d2d7c5e3fa84d718ab9cc46426c393f37cfff6ec3e"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/audio-animatic-review-067b13313728/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/ocean/out/audio-animatic-review-067b13313728/captioned-preview.export-qa.json",
+      "sha256": "6c95129e13d2892afcf2d52972c6851b7235d212982ef6887f97057ad7f0d7d4"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/audio-animatic-review-067b13313728/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/ocean/out/audio-animatic-review-067b13313728/captioned-preview.mp4",
+      "sha256": "464d273ab98e3e6a5186c4dea29e07a4c3f71d1f3c89ac0655912475ea59e9e0"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/audio-animatic-review-067b13313728/perspective-animatic.mp4",
+      "to": "fixtures/direction-regression/ocean/out/audio-animatic-review-067b13313728/perspective-animatic.mp4",
+      "sha256": "9a904b2577e00855c873cea921ddd174461bce7376f33c23ccb93addc83cacc0"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/current.json",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/current.json",
+      "sha256": "e6e00430f4c28db46b15e1f5b3153c07e21ca3a567f0fe39812b1f7a405b1981"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/056e2059f1f9e500ab8397d4b19c67fe28ca98c741c1a87c24f86040eaf4394a/effects.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/056e2059f1f9e500ab8397d4b19c67fe28ca98c741c1a87c24f86040eaf4394a/effects.wav",
+      "sha256": "b09d434ce421312766f623991225b6454ee4c3c36d283c21869cf6d7d0bdb57d"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/056e2059f1f9e500ab8397d4b19c67fe28ca98c741c1a87c24f86040eaf4394a/mix.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/056e2059f1f9e500ab8397d4b19c67fe28ca98c741c1a87c24f86040eaf4394a/mix.wav",
+      "sha256": "46167862609dd8a2fbe69093b10137324ebfd6e79ae7ee2e9f91ca0ab4c38cd3"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/056e2059f1f9e500ab8397d4b19c67fe28ca98c741c1a87c24f86040eaf4394a/music.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/056e2059f1f9e500ab8397d4b19c67fe28ca98c741c1a87c24f86040eaf4394a/music.wav",
+      "sha256": "38fd17f0b89a420e1b4874c32385433dd71f2f1ac6931246c800f7c6a412250f"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/056e2059f1f9e500ab8397d4b19c67fe28ca98c741c1a87c24f86040eaf4394a/report.json",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/056e2059f1f9e500ab8397d4b19c67fe28ca98c741c1a87c24f86040eaf4394a/report.json",
+      "sha256": "8ef1662bedfe33fbbfc229d334f5b9a327e14de7d293bf47b0f7bbe32363552a"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/056e2059f1f9e500ab8397d4b19c67fe28ca98c741c1a87c24f86040eaf4394a/voice.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/056e2059f1f9e500ab8397d4b19c67fe28ca98c741c1a87c24f86040eaf4394a/voice.wav",
+      "sha256": "79b8ca22055cddaabdd903f4b4b40ee636f18f816817f0b33523019f312b69a4"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/3997c6b0ef0918638bd37e19662b7a613a07a549bd98527cc0d0579710ff3928/effects.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/3997c6b0ef0918638bd37e19662b7a613a07a549bd98527cc0d0579710ff3928/effects.wav",
+      "sha256": "75685e8ef7853b1994e1aaeca30a6c9a9141563c8493b76e3a980477d7a0e095"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/3997c6b0ef0918638bd37e19662b7a613a07a549bd98527cc0d0579710ff3928/mix.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/3997c6b0ef0918638bd37e19662b7a613a07a549bd98527cc0d0579710ff3928/mix.wav",
+      "sha256": "86708729b6da090acbd43011c5929d58284734ecdc4d24069426a1a7ad047d54"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/3997c6b0ef0918638bd37e19662b7a613a07a549bd98527cc0d0579710ff3928/music.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/3997c6b0ef0918638bd37e19662b7a613a07a549bd98527cc0d0579710ff3928/music.wav",
+      "sha256": "1202aa3a6067f67d65e1abe25972cb3e018bdbf80262c0733dd75ec4e9f386a0"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/3997c6b0ef0918638bd37e19662b7a613a07a549bd98527cc0d0579710ff3928/report.json",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/3997c6b0ef0918638bd37e19662b7a613a07a549bd98527cc0d0579710ff3928/report.json",
+      "sha256": "11c0235c6086922d45f07dfa4e8fd3efb880303d6d29e7214a03574ee16a49f6"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/3997c6b0ef0918638bd37e19662b7a613a07a549bd98527cc0d0579710ff3928/voice.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/3997c6b0ef0918638bd37e19662b7a613a07a549bd98527cc0d0579710ff3928/voice.wav",
+      "sha256": "b5dc172d1a01849126bb4a337971e3bc57764b9613e320bd22f42ee84d8c17f1"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/43e83e90cce029d6965fd761ab9b5d3677c6493eac3f36c172e8325e44089e60/effects.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/43e83e90cce029d6965fd761ab9b5d3677c6493eac3f36c172e8325e44089e60/effects.wav",
+      "sha256": "b09d434ce421312766f623991225b6454ee4c3c36d283c21869cf6d7d0bdb57d"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/43e83e90cce029d6965fd761ab9b5d3677c6493eac3f36c172e8325e44089e60/mix.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/43e83e90cce029d6965fd761ab9b5d3677c6493eac3f36c172e8325e44089e60/mix.wav",
+      "sha256": "46167862609dd8a2fbe69093b10137324ebfd6e79ae7ee2e9f91ca0ab4c38cd3"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/43e83e90cce029d6965fd761ab9b5d3677c6493eac3f36c172e8325e44089e60/music.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/43e83e90cce029d6965fd761ab9b5d3677c6493eac3f36c172e8325e44089e60/music.wav",
+      "sha256": "38fd17f0b89a420e1b4874c32385433dd71f2f1ac6931246c800f7c6a412250f"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/43e83e90cce029d6965fd761ab9b5d3677c6493eac3f36c172e8325e44089e60/report.json",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/43e83e90cce029d6965fd761ab9b5d3677c6493eac3f36c172e8325e44089e60/report.json",
+      "sha256": "d3c0930595a09099f610470620a2a73bf66aff891f5744dd402cee7124ac3e50"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/43e83e90cce029d6965fd761ab9b5d3677c6493eac3f36c172e8325e44089e60/voice.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/43e83e90cce029d6965fd761ab9b5d3677c6493eac3f36c172e8325e44089e60/voice.wav",
+      "sha256": "79b8ca22055cddaabdd903f4b4b40ee636f18f816817f0b33523019f312b69a4"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/477f8267c54531279839403379b0371bcd23941ff93a4b4c4a265a5218ff0ec9/effects.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/477f8267c54531279839403379b0371bcd23941ff93a4b4c4a265a5218ff0ec9/effects.wav",
+      "sha256": "b09d434ce421312766f623991225b6454ee4c3c36d283c21869cf6d7d0bdb57d"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/477f8267c54531279839403379b0371bcd23941ff93a4b4c4a265a5218ff0ec9/mix.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/477f8267c54531279839403379b0371bcd23941ff93a4b4c4a265a5218ff0ec9/mix.wav",
+      "sha256": "46167862609dd8a2fbe69093b10137324ebfd6e79ae7ee2e9f91ca0ab4c38cd3"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/477f8267c54531279839403379b0371bcd23941ff93a4b4c4a265a5218ff0ec9/music.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/477f8267c54531279839403379b0371bcd23941ff93a4b4c4a265a5218ff0ec9/music.wav",
+      "sha256": "38fd17f0b89a420e1b4874c32385433dd71f2f1ac6931246c800f7c6a412250f"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/477f8267c54531279839403379b0371bcd23941ff93a4b4c4a265a5218ff0ec9/report.json",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/477f8267c54531279839403379b0371bcd23941ff93a4b4c4a265a5218ff0ec9/report.json",
+      "sha256": "989609c7e29a0c2b150af9b4abed445c640c23d19ebe280660e1533d8f3b762a"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/directed-audio-preview/runs/477f8267c54531279839403379b0371bcd23941ff93a4b4c4a265a5218ff0ec9/voice.wav",
+      "to": "fixtures/direction-regression/ocean/out/directed-audio-preview/runs/477f8267c54531279839403379b0371bcd23941ff93a4b4c4a265a5218ff0ec9/voice.wav",
+      "sha256": "79b8ca22055cddaabdd903f4b4b40ee636f18f816817f0b33523019f312b69a4"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/final-review-0b37ecb64e5e/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/ocean/out/final-review-0b37ecb64e5e/captioned-preview.export-qa.json",
+      "sha256": "99e206a508c7c9e02a20ec209558113fca6417ceefa96d8ece631e87c1511240"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/final-review-0b37ecb64e5e/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/ocean/out/final-review-0b37ecb64e5e/captioned-preview.mp4",
+      "sha256": "464d273ab98e3e6a5186c4dea29e07a4c3f71d1f3c89ac0655912475ea59e9e0"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/review-0777243c15cc/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/ocean/out/review-0777243c15cc/captioned-preview.export-qa.json",
+      "sha256": "7679d89acd2fd329ce61858eb9951d923f243c9c4a2fa9c6943d82622298f026"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/review-0777243c15cc/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/ocean/out/review-0777243c15cc/captioned-preview.mp4",
+      "sha256": "464d273ab98e3e6a5186c4dea29e07a4c3f71d1f3c89ac0655912475ea59e9e0"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/review-0777243c15cc/perspective-animatic.mp4",
+      "to": "fixtures/direction-regression/ocean/out/review-0777243c15cc/perspective-animatic.mp4",
+      "sha256": "81c97332fe5b1d5b888aa200b137cda71c3ae0eb32b14539b61ebdd5768c7899"
+    },
+    {
+      "from": "projects/direction-regression/ocean/out/review-0777243c15cc/picture.mp4",
+      "to": "fixtures/direction-regression/ocean/out/review-0777243c15cc/picture.mp4",
+      "sha256": "290bfda839e22a564d6871032ca9430709b0799f6fdf3bb38d3b161b06b419f9"
+    },
+    {
+      "from": "projects/direction-regression/ocean/src/direction-preview.json",
+      "to": "fixtures/direction-regression/ocean/src/direction-preview.json",
+      "sha256": "00ea191d96fad359b3800f25553cd35ea4baafafff164bb16e3b635e6b7ac4c2"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/alignment.log",
+      "to": "fixtures/direction-regression/ocean/voice/alignment.log",
+      "sha256": "aedffc60d502aff5f5cfd6b0d042d5e5d8cc177affefdd196b991262bf43273c"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/narration.json",
+      "to": "fixtures/direction-regression/ocean/voice/narration.json",
+      "sha256": "abb9a4ced1778876ebc557bfd1d5e05c03fec769768e1cb9e0809d04ee5c2405"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/pacing-audit.json",
+      "to": "fixtures/direction-regression/ocean/voice/pacing-audit.json",
+      "sha256": "4776084174cac9d2ff39c0e69b480095b59ab0e998ff6002219ac4b45f521628"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/premaster.wav",
+      "to": "fixtures/direction-regression/ocean/voice/premaster.wav",
+      "sha256": "d901d71c7edddb84b50818c63b5d4c30969de9b457546732c368ad8b162c6717"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/speech-audit.json",
+      "to": "fixtures/direction-regression/ocean/voice/speech-audit.json",
+      "sha256": "0cf319ac231dbc3dcca58977dcac37e2858a16e8f71984e0b9b0e56cff098c4c"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/voice.wav",
+      "to": "fixtures/direction-regression/ocean/voice/voice.wav",
+      "sha256": "780c3d6254e18821df5535f86187e9366a7c0d95bec4a83d73b4a66487e19bd5"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/edit-HE4vR5/edit-job.json",
+      "to": "fixtures/direction-regression/ocean/voice/edit-HE4vR5/edit-job.json",
+      "sha256": "89d39dcc9fe14276515cb391d4d11dfe79ca0f8f5a2ffb06227ae908d59cea65"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/edit-HE4vR5/edit.json",
+      "to": "fixtures/direction-regression/ocean/voice/edit-HE4vR5/edit.json",
+      "sha256": "9907e4d7a9295c365c203a65e9919b44e5c350a7d7bd31a176ed0d94aecebde0"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/edit-HE4vR5/edit.log",
+      "to": "fixtures/direction-regression/ocean/voice/edit-HE4vR5/edit.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/edit-HE4vR5/identity.json",
+      "to": "fixtures/direction-regression/ocean/voice/edit-HE4vR5/identity.json",
+      "sha256": "60b866c1a54b8a0519eba4ee6ea344ca9255fcd876948c8fd06e1b16cb12c31c"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/edit-HE4vR5/job.json",
+      "to": "fixtures/direction-regression/ocean/voice/edit-HE4vR5/job.json",
+      "sha256": "b826e97030cfba5317a0a0100897c713c572368ff8166ed9d71a526c609ba8cb"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/edit-HE4vR5/narration-1004-community.wav",
+      "to": "fixtures/direction-regression/ocean/voice/edit-HE4vR5/narration-1004-community.wav",
+      "sha256": "a2144e2fa0d81dd478601115cf1861d66823efe6251b62ddf9c3bb951d2cfc7e"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/edit-HE4vR5/narration-1004.npy",
+      "to": "fixtures/direction-regression/ocean/voice/edit-HE4vR5/narration-1004.npy",
+      "sha256": "5dc36702578843b16f25ff18eadd0a8b1af48e23ac19287cbaffa302b84c07d6"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/edit-HE4vR5/narration.json",
+      "to": "fixtures/direction-regression/ocean/voice/edit-HE4vR5/narration.json",
+      "sha256": "abb9a4ced1778876ebc557bfd1d5e05c03fec769768e1cb9e0809d04ee5c2405"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/edit-HE4vR5/premaster.wav",
+      "to": "fixtures/direction-regression/ocean/voice/edit-HE4vR5/premaster.wav",
+      "sha256": "d901d71c7edddb84b50818c63b5d4c30969de9b457546732c368ad8b162c6717"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/edit-HE4vR5/synthesis.log",
+      "to": "fixtures/direction-regression/ocean/voice/edit-HE4vR5/synthesis.log",
+      "sha256": "455a34fb84c8ba5e2b64dec08acfbcd9ce8965a650b1b8031e0549cd07e9fc65"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/edit-HE4vR5/takes.json",
+      "to": "fixtures/direction-regression/ocean/voice/edit-HE4vR5/takes.json",
+      "sha256": "6a90fa9f096f2afea43932cee5a1b13efb4057afbc8811e13c9ff0aceee3bfb3"
+    },
+    {
+      "from": "projects/direction-regression/ocean/voice/edit-HE4vR5/voice.wav",
+      "to": "fixtures/direction-regression/ocean/voice/edit-HE4vR5/voice.wav",
+      "sha256": "780c3d6254e18821df5535f86187e9366a7c0d95bec4a83d73b4a66487e19bd5"
+    },
+    {
+      "from": "projects/direction-regression/scale/direction.json",
+      "to": "fixtures/direction-regression/scale/direction.json",
+      "sha256": "27f8dc986d8c583123bfae8990f5ac27ec3e0bc21ca5790a1a9c714440d40582"
+    },
+    {
+      "from": "projects/direction-regression/scale/index.tsx",
+      "to": "fixtures/direction-regression/scale/index.tsx",
+      "sha256": "a468fc138eedd0840449d2388aed55f42ca1a17026107f27240314c2c20c7626"
+    },
+    {
+      "from": "projects/direction-regression/scale/interaction.ts",
+      "to": "fixtures/direction-regression/scale/interaction.ts",
+      "sha256": "9e0dd53aea8c22fa8c9fb1b84627540531ddb8587732ad64b4490b150011e12b"
+    },
+    {
+      "from": "projects/direction-regression/scale/SCRIPT.md",
+      "to": "fixtures/direction-regression/scale/SCRIPT.md",
+      "sha256": "c9bec6a434e9226da7fe01fc75b8aa5940e4e9ffd7ccc29a4b878f22fae220ef"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice-request.json",
+      "to": "fixtures/direction-regression/scale/voice-request.json",
+      "sha256": "a8fe40fbb5e905a6d48b7219cc93c32c35dfb842aa95c6f0e03e8eb6a9c3284e"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/shared-plan-captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/scale/out/shared-plan-captioned-preview.export-qa.json",
+      "sha256": "3f3204fcefc190133180d8e92a7be9ad671ce90d30ea59c9e895ffaebf7c342d"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/shared-plan-captioned-preview.mp4",
+      "to": "fixtures/direction-regression/scale/out/shared-plan-captioned-preview.mp4",
+      "sha256": "f7166610ea93de76de9bbfea1ce049026bb6413e52e336b61bb80f7cd73868b0"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/shared-plan-picture-test.mp4",
+      "to": "fixtures/direction-regression/scale/out/shared-plan-picture-test.mp4",
+      "sha256": "2843ec0e336d31afeec0e0f42eaf579fb7fa1a09eca11a6f60aa3535de87c4d9"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/audio-animatic-review-067b13313728/animatic-with-audio.export-qa.json",
+      "to": "fixtures/direction-regression/scale/out/audio-animatic-review-067b13313728/animatic-with-audio.export-qa.json",
+      "sha256": "7dc648dd2b45262628f082f54ad75a3dfed13b059eaf6cb465119083cabc46ff"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/audio-animatic-review-067b13313728/animatic-with-audio.mp4",
+      "to": "fixtures/direction-regression/scale/out/audio-animatic-review-067b13313728/animatic-with-audio.mp4",
+      "sha256": "f88f2316daa1ba6104ee0159f0617b9923384b62edd0e466c347d76a49e36fff"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/audio-animatic-review-067b13313728/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/scale/out/audio-animatic-review-067b13313728/captioned-preview.export-qa.json",
+      "sha256": "c189ef1550a63acf342b38fa56832126cf1b051c1f1480430fd0bb193274301e"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/audio-animatic-review-067b13313728/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/scale/out/audio-animatic-review-067b13313728/captioned-preview.mp4",
+      "sha256": "486b8f69a264b69cc48a63e76062a4c9c29ee1e58dbae38b59c709ecc5762160"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/audio-animatic-review-067b13313728/perspective-animatic.mp4",
+      "to": "fixtures/direction-regression/scale/out/audio-animatic-review-067b13313728/perspective-animatic.mp4",
+      "sha256": "043ce6812119a2317d14f0b12931229c320e4e8a79ebc30e823b4f5ae3eb7d1c"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/caption-review-c7c9ca5eb670/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/scale/out/caption-review-c7c9ca5eb670/captioned-preview.export-qa.json",
+      "sha256": "00d94a8e18364e18647db0ac655e9e353e824a2dca0a48d464b4c17b885b333d"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/caption-review-c7c9ca5eb670/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/scale/out/caption-review-c7c9ca5eb670/captioned-preview.mp4",
+      "sha256": "bf30671c1c6d6df457075db11649dfbdedb6b54f36dba4f64eaa62f7df71f3e3"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/caption-review-c7c9ca5eb670/picture.mp4",
+      "to": "fixtures/direction-regression/scale/out/caption-review-c7c9ca5eb670/picture.mp4",
+      "sha256": "9c1d933c4c8f0df79b0afc3abf119288c225582ba954d2309f77dde43e437233"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/current.json",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/current.json",
+      "sha256": "621e90c0ddf747693840d2038dc3f2d3fbd3589114782d4391163fe36be9af17"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/1ffe8c233f09c9b2931e856a80c1c60fb2ae8a4587206149d5112afd5cf30441/effects.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/1ffe8c233f09c9b2931e856a80c1c60fb2ae8a4587206149d5112afd5cf30441/effects.wav",
+      "sha256": "2c4f6018af04d9ce450ca9b39d0349c8b3aae8c0ee928ac219f73f27706b7167"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/1ffe8c233f09c9b2931e856a80c1c60fb2ae8a4587206149d5112afd5cf30441/mix.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/1ffe8c233f09c9b2931e856a80c1c60fb2ae8a4587206149d5112afd5cf30441/mix.wav",
+      "sha256": "8f106bedc0487e9f85881fabca323e31b5f0b24c1e70d8444039dc248d4778cc"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/1ffe8c233f09c9b2931e856a80c1c60fb2ae8a4587206149d5112afd5cf30441/music.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/1ffe8c233f09c9b2931e856a80c1c60fb2ae8a4587206149d5112afd5cf30441/music.wav",
+      "sha256": "42b2bbec082e4aad868cf513d7d1f1d5eaa3bdb191ace80ae3ae9133bbbac6f8"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/1ffe8c233f09c9b2931e856a80c1c60fb2ae8a4587206149d5112afd5cf30441/report.json",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/1ffe8c233f09c9b2931e856a80c1c60fb2ae8a4587206149d5112afd5cf30441/report.json",
+      "sha256": "d4013f76febc6927ca7605aae95b4c07a5dbe6a5668b1fde816fb426bea2fcc0"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/1ffe8c233f09c9b2931e856a80c1c60fb2ae8a4587206149d5112afd5cf30441/voice.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/1ffe8c233f09c9b2931e856a80c1c60fb2ae8a4587206149d5112afd5cf30441/voice.wav",
+      "sha256": "07701327e669a4dedf2ae3433d4981f4eba7846425ee954d059b230d451d0408"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/6ce1d80755baf492bab33f7a12595ff2afcfd16043e19385aa383307c981e498/effects.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/6ce1d80755baf492bab33f7a12595ff2afcfd16043e19385aa383307c981e498/effects.wav",
+      "sha256": "2c4f6018af04d9ce450ca9b39d0349c8b3aae8c0ee928ac219f73f27706b7167"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/6ce1d80755baf492bab33f7a12595ff2afcfd16043e19385aa383307c981e498/mix.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/6ce1d80755baf492bab33f7a12595ff2afcfd16043e19385aa383307c981e498/mix.wav",
+      "sha256": "8f106bedc0487e9f85881fabca323e31b5f0b24c1e70d8444039dc248d4778cc"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/6ce1d80755baf492bab33f7a12595ff2afcfd16043e19385aa383307c981e498/music.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/6ce1d80755baf492bab33f7a12595ff2afcfd16043e19385aa383307c981e498/music.wav",
+      "sha256": "42b2bbec082e4aad868cf513d7d1f1d5eaa3bdb191ace80ae3ae9133bbbac6f8"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/6ce1d80755baf492bab33f7a12595ff2afcfd16043e19385aa383307c981e498/report.json",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/6ce1d80755baf492bab33f7a12595ff2afcfd16043e19385aa383307c981e498/report.json",
+      "sha256": "8527975d5d86f1e227f625dc943f49840d34c06ea551446fe8da307fc41d43c1"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/6ce1d80755baf492bab33f7a12595ff2afcfd16043e19385aa383307c981e498/voice.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/6ce1d80755baf492bab33f7a12595ff2afcfd16043e19385aa383307c981e498/voice.wav",
+      "sha256": "07701327e669a4dedf2ae3433d4981f4eba7846425ee954d059b230d451d0408"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/86e10197fb3b1fffcdf5865ebdfa327c1bbf98a4280c11df7b43478f000b4b3f/effects.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/86e10197fb3b1fffcdf5865ebdfa327c1bbf98a4280c11df7b43478f000b4b3f/effects.wav",
+      "sha256": "dede8724e3437a9ea0ffb1ab4efe048a755d14223a2818859358f8a186c3f8e2"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/86e10197fb3b1fffcdf5865ebdfa327c1bbf98a4280c11df7b43478f000b4b3f/mix.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/86e10197fb3b1fffcdf5865ebdfa327c1bbf98a4280c11df7b43478f000b4b3f/mix.wav",
+      "sha256": "2c7cafbddf4ec0efd3579ffb355cb34ed4ce30a2f5b56167e9151982b6255449"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/86e10197fb3b1fffcdf5865ebdfa327c1bbf98a4280c11df7b43478f000b4b3f/music.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/86e10197fb3b1fffcdf5865ebdfa327c1bbf98a4280c11df7b43478f000b4b3f/music.wav",
+      "sha256": "93f0e516407d4e7427bc04c49db39d4715328b82e22e6d4b4291025563510fce"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/86e10197fb3b1fffcdf5865ebdfa327c1bbf98a4280c11df7b43478f000b4b3f/report.json",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/86e10197fb3b1fffcdf5865ebdfa327c1bbf98a4280c11df7b43478f000b4b3f/report.json",
+      "sha256": "01fe2a3e0744fd8124cfa0121954165a61768d53f4846af1ce1337fc59d501c9"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/86e10197fb3b1fffcdf5865ebdfa327c1bbf98a4280c11df7b43478f000b4b3f/voice.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/86e10197fb3b1fffcdf5865ebdfa327c1bbf98a4280c11df7b43478f000b4b3f/voice.wav",
+      "sha256": "1a82fb2de6b8936caff6ac904358e801bb3ac2bd92893be5f8932b89658b35d3"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/9d0c28db4a05f828e442494723fb81397e1f26bc1beb1247b133fa931d976c13/effects.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/9d0c28db4a05f828e442494723fb81397e1f26bc1beb1247b133fa931d976c13/effects.wav",
+      "sha256": "2c4f6018af04d9ce450ca9b39d0349c8b3aae8c0ee928ac219f73f27706b7167"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/9d0c28db4a05f828e442494723fb81397e1f26bc1beb1247b133fa931d976c13/mix.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/9d0c28db4a05f828e442494723fb81397e1f26bc1beb1247b133fa931d976c13/mix.wav",
+      "sha256": "8f106bedc0487e9f85881fabca323e31b5f0b24c1e70d8444039dc248d4778cc"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/9d0c28db4a05f828e442494723fb81397e1f26bc1beb1247b133fa931d976c13/music.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/9d0c28db4a05f828e442494723fb81397e1f26bc1beb1247b133fa931d976c13/music.wav",
+      "sha256": "42b2bbec082e4aad868cf513d7d1f1d5eaa3bdb191ace80ae3ae9133bbbac6f8"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/9d0c28db4a05f828e442494723fb81397e1f26bc1beb1247b133fa931d976c13/report.json",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/9d0c28db4a05f828e442494723fb81397e1f26bc1beb1247b133fa931d976c13/report.json",
+      "sha256": "6ec43300f501b7bb5af236fbc9dcfe4400e87a34f6c0d4a216ba9120c6d9aef5"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/9d0c28db4a05f828e442494723fb81397e1f26bc1beb1247b133fa931d976c13/voice.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/9d0c28db4a05f828e442494723fb81397e1f26bc1beb1247b133fa931d976c13/voice.wav",
+      "sha256": "07701327e669a4dedf2ae3433d4981f4eba7846425ee954d059b230d451d0408"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/e017d224f506b3f0d669b3ef2c842b4a1a2490727dc9162452858ba2f60e30da/effects.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/e017d224f506b3f0d669b3ef2c842b4a1a2490727dc9162452858ba2f60e30da/effects.wav",
+      "sha256": "2c4f6018af04d9ce450ca9b39d0349c8b3aae8c0ee928ac219f73f27706b7167"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/e017d224f506b3f0d669b3ef2c842b4a1a2490727dc9162452858ba2f60e30da/mix.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/e017d224f506b3f0d669b3ef2c842b4a1a2490727dc9162452858ba2f60e30da/mix.wav",
+      "sha256": "8f106bedc0487e9f85881fabca323e31b5f0b24c1e70d8444039dc248d4778cc"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/e017d224f506b3f0d669b3ef2c842b4a1a2490727dc9162452858ba2f60e30da/music.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/e017d224f506b3f0d669b3ef2c842b4a1a2490727dc9162452858ba2f60e30da/music.wav",
+      "sha256": "42b2bbec082e4aad868cf513d7d1f1d5eaa3bdb191ace80ae3ae9133bbbac6f8"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/e017d224f506b3f0d669b3ef2c842b4a1a2490727dc9162452858ba2f60e30da/report.json",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/e017d224f506b3f0d669b3ef2c842b4a1a2490727dc9162452858ba2f60e30da/report.json",
+      "sha256": "e730b863fa4694505ac8c78fa32085a3510e8b27a20a2dbe24bac8c0436a19b3"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/directed-audio-preview/runs/e017d224f506b3f0d669b3ef2c842b4a1a2490727dc9162452858ba2f60e30da/voice.wav",
+      "to": "fixtures/direction-regression/scale/out/directed-audio-preview/runs/e017d224f506b3f0d669b3ef2c842b4a1a2490727dc9162452858ba2f60e30da/voice.wav",
+      "sha256": "07701327e669a4dedf2ae3433d4981f4eba7846425ee954d059b230d451d0408"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/final-review-0b37ecb64e5e/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/scale/out/final-review-0b37ecb64e5e/captioned-preview.export-qa.json",
+      "sha256": "f5a6f9829aa07c46ac8fc77a1dd921ccb8feae2d7573f7f5f549ec8c9c3e7fd3"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/final-review-0b37ecb64e5e/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/scale/out/final-review-0b37ecb64e5e/captioned-preview.mp4",
+      "sha256": "486b8f69a264b69cc48a63e76062a4c9c29ee1e58dbae38b59c709ecc5762160"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/review-0777243c15cc/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/scale/out/review-0777243c15cc/captioned-preview.export-qa.json",
+      "sha256": "84c8ab1b166e99a85fb946a1a3a10def2d8fabbcd35e90b270f16a4db82860f8"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/review-0777243c15cc/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/scale/out/review-0777243c15cc/captioned-preview.mp4",
+      "sha256": "486b8f69a264b69cc48a63e76062a4c9c29ee1e58dbae38b59c709ecc5762160"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/review-0777243c15cc/perspective-animatic.mp4",
+      "to": "fixtures/direction-regression/scale/out/review-0777243c15cc/perspective-animatic.mp4",
+      "sha256": "7140c4d633a21b757a7bc5b4cfb3047671e857fd365a9d6c4509894b31b806bc"
+    },
+    {
+      "from": "projects/direction-regression/scale/out/review-0777243c15cc/picture.mp4",
+      "to": "fixtures/direction-regression/scale/out/review-0777243c15cc/picture.mp4",
+      "sha256": "f146397c083470a5ebb1e3d75835de6bf80cf1aa44baabd75912ce9d8b91f6f2"
+    },
+    {
+      "from": "projects/direction-regression/scale/src/direction-preview.json",
+      "to": "fixtures/direction-regression/scale/src/direction-preview.json",
+      "sha256": "d1c78774d8d0f8480b549bfd2f2fb2697fa7bab8392fed5b6978c935d7094a2d"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/alignment.log",
+      "to": "fixtures/direction-regression/scale/voice/alignment.log",
+      "sha256": "aedffc60d502aff5f5cfd6b0d042d5e5d8cc177affefdd196b991262bf43273c"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/narration.json",
+      "to": "fixtures/direction-regression/scale/voice/narration.json",
+      "sha256": "8601c41c0637d936d0b13bba8b13513090aaafed39627590f6e50f7ae8266fb7"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/pacing-audit.json",
+      "to": "fixtures/direction-regression/scale/voice/pacing-audit.json",
+      "sha256": "312f2d34afa85579cb282bd8c4c93fa3d6a7d923accbb531a76d7189ba5b4312"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/premaster.wav",
+      "to": "fixtures/direction-regression/scale/voice/premaster.wav",
+      "sha256": "a08988d9f7fe816d45d20807190a2a386e4ba474d21df22fe0354908678f4a50"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/speech-audit.json",
+      "to": "fixtures/direction-regression/scale/voice/speech-audit.json",
+      "sha256": "0c1ee0893a90d85a6fa32b91f0d1f01ee81154856d88329a37e2576d47762256"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/speech-audit.raw.json",
+      "to": "fixtures/direction-regression/scale/voice/speech-audit.raw.json",
+      "sha256": "28f3a6f198491d9012fc3e28cbcdd41274fabb7860cf75cb89b28d2551d276b3"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/voice.wav",
+      "to": "fixtures/direction-regression/scale/voice/voice.wav",
+      "sha256": "c8f67bd705346baede1071773b7fdcf86170dbf2c6ab179357c852010b266940"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/edit-NWNah5/edit-job.json",
+      "to": "fixtures/direction-regression/scale/voice/edit-NWNah5/edit-job.json",
+      "sha256": "d7d8d7b459841e3b73fe31ad7602a3cad100b9a8fb4026de64647821be258135"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/edit-NWNah5/edit.json",
+      "to": "fixtures/direction-regression/scale/voice/edit-NWNah5/edit.json",
+      "sha256": "fa5df2d6f6909aa99a756a2cd3811382d315e829f504ce96aeac5f538e866346"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/edit-NWNah5/edit.log",
+      "to": "fixtures/direction-regression/scale/voice/edit-NWNah5/edit.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/edit-NWNah5/identity.json",
+      "to": "fixtures/direction-regression/scale/voice/edit-NWNah5/identity.json",
+      "sha256": "226e37114d9fba6210c84e8f1ada53f8b2f7ee8173948cd31f061a6864f5e933"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/edit-NWNah5/job.json",
+      "to": "fixtures/direction-regression/scale/voice/edit-NWNah5/job.json",
+      "sha256": "66bdfda78fa3c0c9eb8c65bc43ef708700a81a4b2b0ff912927754df22a25677"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/edit-NWNah5/narration-1004-community.wav",
+      "to": "fixtures/direction-regression/scale/voice/edit-NWNah5/narration-1004-community.wav",
+      "sha256": "cec173c12bc6dff19079aa73afa63ff49e1610595da8dad0a148ee60fb1a0cd8"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/edit-NWNah5/narration-1004.npy",
+      "to": "fixtures/direction-regression/scale/voice/edit-NWNah5/narration-1004.npy",
+      "sha256": "c68a8ccae06640b93852f7046ddff5411026f150766ea5e24e3c21e198d2d364"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/edit-NWNah5/narration.json",
+      "to": "fixtures/direction-regression/scale/voice/edit-NWNah5/narration.json",
+      "sha256": "8601c41c0637d936d0b13bba8b13513090aaafed39627590f6e50f7ae8266fb7"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/edit-NWNah5/premaster.wav",
+      "to": "fixtures/direction-regression/scale/voice/edit-NWNah5/premaster.wav",
+      "sha256": "a08988d9f7fe816d45d20807190a2a386e4ba474d21df22fe0354908678f4a50"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/edit-NWNah5/synthesis.log",
+      "to": "fixtures/direction-regression/scale/voice/edit-NWNah5/synthesis.log",
+      "sha256": "2467168f28d050afe6fb88f4b11bb29cd70c48d32fb93d830af5fa3b586feb61"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/edit-NWNah5/takes.json",
+      "to": "fixtures/direction-regression/scale/voice/edit-NWNah5/takes.json",
+      "sha256": "eaca1fc1cf83444ae101e15e26a0553b95d6abadfd7c4538d2d17870ee103e9d"
+    },
+    {
+      "from": "projects/direction-regression/scale/voice/edit-NWNah5/voice.wav",
+      "to": "fixtures/direction-regression/scale/voice/edit-NWNah5/voice.wav",
+      "sha256": "c8f67bd705346baede1071773b7fdcf86170dbf2c6ab179357c852010b266940"
+    },
+    {
+      "from": "projects/direction-regression/unusual/direction.json",
+      "to": "fixtures/direction-regression/unusual/direction.json",
+      "sha256": "c3eed4e91c1bcc5c2133484aeece4fd1e6d71bd1398afe9f3d1ed72052c87972"
+    },
+    {
+      "from": "projects/direction-regression/unusual/index.tsx",
+      "to": "fixtures/direction-regression/unusual/index.tsx",
+      "sha256": "c87c388548ef90f5f3ab0f9b821bfa8ab42a1f9ea02888373369cd3a861ee7c1"
+    },
+    {
+      "from": "projects/direction-regression/unusual/interaction.ts",
+      "to": "fixtures/direction-regression/unusual/interaction.ts",
+      "sha256": "0f015df172ed1dcdad2180febd30bac442563e7f05ab653dfa86907ae42626b9"
+    },
+    {
+      "from": "projects/direction-regression/unusual/SCRIPT.md",
+      "to": "fixtures/direction-regression/unusual/SCRIPT.md",
+      "sha256": "c34e16b72ca593333e76f096939841c052daac708c766fc9de659bc316aca13b"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice-request.json",
+      "to": "fixtures/direction-regression/unusual/voice-request.json",
+      "sha256": "17809ebd771b12cd22533208989b30c715b2513874401f5851f3061af4f65177"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/shared-plan-captioned-test.export-qa.json",
+      "to": "fixtures/direction-regression/unusual/out/shared-plan-captioned-test.export-qa.json",
+      "sha256": "5d50560d7a650102871f8f69c1c194180139db7584d6e8e2d7a9d85888c59663"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/shared-plan-captioned-test.mp4",
+      "to": "fixtures/direction-regression/unusual/out/shared-plan-captioned-test.mp4",
+      "sha256": "8d211ffc46fb54126d78effc4c58bd4b499929b624957c287bbc6f93882973d5"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/shared-plan-picture-test.mp4",
+      "to": "fixtures/direction-regression/unusual/out/shared-plan-picture-test.mp4",
+      "sha256": "58ac67c1814154619f406120defeed6e2af51ec7b29e76da189f7a61f626760f"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/unusual-captioned-picture-test.mp4",
+      "to": "fixtures/direction-regression/unusual/out/unusual-captioned-picture-test.mp4",
+      "sha256": "9f899dbc50bc1695238df2008f6d888279b1a670597309f24c6f6529b9233ce8"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/unusual-captioned-test.export-qa.json",
+      "to": "fixtures/direction-regression/unusual/out/unusual-captioned-test.export-qa.json",
+      "sha256": "b4eaba852f58b46e9d4c6cb4c9e8090e67eccc422e2e172b6a0860b8849d41db"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/unusual-captioned-test.mp4",
+      "to": "fixtures/direction-regression/unusual/out/unusual-captioned-test.mp4",
+      "sha256": "011ae644a189a218eeb714f03a6425366168f3c3d2cd246ab4bb4452618155ef"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/audio-animatic-review-067b13313728/animatic-with-audio.export-qa.json",
+      "to": "fixtures/direction-regression/unusual/out/audio-animatic-review-067b13313728/animatic-with-audio.export-qa.json",
+      "sha256": "56b6a6b7f02a619742177847e6343a1cce91d0ab6986e23d911e95f302e48e90"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/audio-animatic-review-067b13313728/animatic-with-audio.mp4",
+      "to": "fixtures/direction-regression/unusual/out/audio-animatic-review-067b13313728/animatic-with-audio.mp4",
+      "sha256": "4a452fbd5d74957cb7252838f097640613a0e470a4905b8f315ed442d7e15453"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/audio-animatic-review-067b13313728/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/unusual/out/audio-animatic-review-067b13313728/captioned-preview.export-qa.json",
+      "sha256": "7176d3ecdfdb6b0bc70b27a368125c068804bd0ba64b4601d16925f5b8a79d09"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/audio-animatic-review-067b13313728/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/unusual/out/audio-animatic-review-067b13313728/captioned-preview.mp4",
+      "sha256": "1b157330885c5f2e5c7c21138c00b7d1a2ee6d85ba4949b05a4b66ed1e0ee4e2"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/audio-animatic-review-067b13313728/perspective-animatic.mp4",
+      "to": "fixtures/direction-regression/unusual/out/audio-animatic-review-067b13313728/perspective-animatic.mp4",
+      "sha256": "412d1cb77c4ce66937b3db40eab549347ca7387dc49585322fd2eb4f9a61b144"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/current.json",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/current.json",
+      "sha256": "4af8c4b1ca54b8ec42b7489efdeee5716623e0488be2ab5572a01b5b4cabfd57"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/0ef88ef8ccee8b4a351c9f18d0f25ae97846caec8cc3211a8afaead76975dc14/effects.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/0ef88ef8ccee8b4a351c9f18d0f25ae97846caec8cc3211a8afaead76975dc14/effects.wav",
+      "sha256": "3c75bb169bdd77dd02656328aadb1678e05f84b2764340c5108e79cc8cd1b76b"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/0ef88ef8ccee8b4a351c9f18d0f25ae97846caec8cc3211a8afaead76975dc14/mix.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/0ef88ef8ccee8b4a351c9f18d0f25ae97846caec8cc3211a8afaead76975dc14/mix.wav",
+      "sha256": "a401cf6da2a1b62d840fa3b85098c6a746cdae09c2650cbd32e1a8aefa93c1f6"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/0ef88ef8ccee8b4a351c9f18d0f25ae97846caec8cc3211a8afaead76975dc14/music.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/0ef88ef8ccee8b4a351c9f18d0f25ae97846caec8cc3211a8afaead76975dc14/music.wav",
+      "sha256": "4b703479f62906d342deee8a12ef3234609c8c10aa48f8fc87e3037a8fa6863d"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/0ef88ef8ccee8b4a351c9f18d0f25ae97846caec8cc3211a8afaead76975dc14/report.json",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/0ef88ef8ccee8b4a351c9f18d0f25ae97846caec8cc3211a8afaead76975dc14/report.json",
+      "sha256": "c71748c3b192244e306b0df59b7b407734322325b5921c9e3f1729148f786c4d"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/0ef88ef8ccee8b4a351c9f18d0f25ae97846caec8cc3211a8afaead76975dc14/voice.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/0ef88ef8ccee8b4a351c9f18d0f25ae97846caec8cc3211a8afaead76975dc14/voice.wav",
+      "sha256": "43b54fdddcfb76eb5e9439f0a80b3d4785e2babb7d5541f31a8a617e29ebbb01"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/176b527f4968d76123a3f046a1db7413ca96b6764ca75f654dc78c5bc3025702/effects.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/176b527f4968d76123a3f046a1db7413ca96b6764ca75f654dc78c5bc3025702/effects.wav",
+      "sha256": "3c75bb169bdd77dd02656328aadb1678e05f84b2764340c5108e79cc8cd1b76b"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/176b527f4968d76123a3f046a1db7413ca96b6764ca75f654dc78c5bc3025702/mix.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/176b527f4968d76123a3f046a1db7413ca96b6764ca75f654dc78c5bc3025702/mix.wav",
+      "sha256": "a401cf6da2a1b62d840fa3b85098c6a746cdae09c2650cbd32e1a8aefa93c1f6"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/176b527f4968d76123a3f046a1db7413ca96b6764ca75f654dc78c5bc3025702/music.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/176b527f4968d76123a3f046a1db7413ca96b6764ca75f654dc78c5bc3025702/music.wav",
+      "sha256": "4b703479f62906d342deee8a12ef3234609c8c10aa48f8fc87e3037a8fa6863d"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/176b527f4968d76123a3f046a1db7413ca96b6764ca75f654dc78c5bc3025702/report.json",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/176b527f4968d76123a3f046a1db7413ca96b6764ca75f654dc78c5bc3025702/report.json",
+      "sha256": "fe200fd20dbc43c91a8e81915205a275779e85792ad8d5390fdbf55de4b95cff"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/176b527f4968d76123a3f046a1db7413ca96b6764ca75f654dc78c5bc3025702/voice.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/176b527f4968d76123a3f046a1db7413ca96b6764ca75f654dc78c5bc3025702/voice.wav",
+      "sha256": "43b54fdddcfb76eb5e9439f0a80b3d4785e2babb7d5541f31a8a617e29ebbb01"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/ac169a2e20e0e873e48d21cbcb0414b4e3848475acc5112c5c997be4ce2cc75f/effects.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/ac169a2e20e0e873e48d21cbcb0414b4e3848475acc5112c5c997be4ce2cc75f/effects.wav",
+      "sha256": "3c75bb169bdd77dd02656328aadb1678e05f84b2764340c5108e79cc8cd1b76b"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/ac169a2e20e0e873e48d21cbcb0414b4e3848475acc5112c5c997be4ce2cc75f/mix.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/ac169a2e20e0e873e48d21cbcb0414b4e3848475acc5112c5c997be4ce2cc75f/mix.wav",
+      "sha256": "a401cf6da2a1b62d840fa3b85098c6a746cdae09c2650cbd32e1a8aefa93c1f6"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/ac169a2e20e0e873e48d21cbcb0414b4e3848475acc5112c5c997be4ce2cc75f/music.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/ac169a2e20e0e873e48d21cbcb0414b4e3848475acc5112c5c997be4ce2cc75f/music.wav",
+      "sha256": "4b703479f62906d342deee8a12ef3234609c8c10aa48f8fc87e3037a8fa6863d"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/ac169a2e20e0e873e48d21cbcb0414b4e3848475acc5112c5c997be4ce2cc75f/report.json",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/ac169a2e20e0e873e48d21cbcb0414b4e3848475acc5112c5c997be4ce2cc75f/report.json",
+      "sha256": "e96285b4f1e29254e3a73dc1ed5f5afd1099d4f0f621c285a54aa20ff55240da"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/ac169a2e20e0e873e48d21cbcb0414b4e3848475acc5112c5c997be4ce2cc75f/voice.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/ac169a2e20e0e873e48d21cbcb0414b4e3848475acc5112c5c997be4ce2cc75f/voice.wav",
+      "sha256": "43b54fdddcfb76eb5e9439f0a80b3d4785e2babb7d5541f31a8a617e29ebbb01"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/ce14e33846cbb0ec9420885f68a40fdc24d4871998aea000b6de9011d5e4575b/effects.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/ce14e33846cbb0ec9420885f68a40fdc24d4871998aea000b6de9011d5e4575b/effects.wav",
+      "sha256": "3c75bb169bdd77dd02656328aadb1678e05f84b2764340c5108e79cc8cd1b76b"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/ce14e33846cbb0ec9420885f68a40fdc24d4871998aea000b6de9011d5e4575b/mix.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/ce14e33846cbb0ec9420885f68a40fdc24d4871998aea000b6de9011d5e4575b/mix.wav",
+      "sha256": "a401cf6da2a1b62d840fa3b85098c6a746cdae09c2650cbd32e1a8aefa93c1f6"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/ce14e33846cbb0ec9420885f68a40fdc24d4871998aea000b6de9011d5e4575b/music.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/ce14e33846cbb0ec9420885f68a40fdc24d4871998aea000b6de9011d5e4575b/music.wav",
+      "sha256": "4b703479f62906d342deee8a12ef3234609c8c10aa48f8fc87e3037a8fa6863d"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/ce14e33846cbb0ec9420885f68a40fdc24d4871998aea000b6de9011d5e4575b/report.json",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/ce14e33846cbb0ec9420885f68a40fdc24d4871998aea000b6de9011d5e4575b/report.json",
+      "sha256": "62ae50818c81eb910b6ba01c250f94ae8a7367074bdf6d1937ad510a5718d77a"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/directed-audio/runs/ce14e33846cbb0ec9420885f68a40fdc24d4871998aea000b6de9011d5e4575b/voice.wav",
+      "to": "fixtures/direction-regression/unusual/out/directed-audio/runs/ce14e33846cbb0ec9420885f68a40fdc24d4871998aea000b6de9011d5e4575b/voice.wav",
+      "sha256": "43b54fdddcfb76eb5e9439f0a80b3d4785e2babb7d5541f31a8a617e29ebbb01"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/final-review-0b37ecb64e5e/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/unusual/out/final-review-0b37ecb64e5e/captioned-preview.export-qa.json",
+      "sha256": "a3aca0a0943b903c511a92f4598e97d334b5bb871b864470b6bc1b2430b5a2c8"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/final-review-0b37ecb64e5e/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/unusual/out/final-review-0b37ecb64e5e/captioned-preview.mp4",
+      "sha256": "1b157330885c5f2e5c7c21138c00b7d1a2ee6d85ba4949b05a4b66ed1e0ee4e2"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/final-review-0b37ecb64e5e/perspective-animatic.mp4",
+      "to": "fixtures/direction-regression/unusual/out/final-review-0b37ecb64e5e/perspective-animatic.mp4",
+      "sha256": "a0228e1e602919d99068568965db5d92e1673eb52c4ff1537c8b989b12444a35"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/final-review-0b37ecb64e5e/picture.mp4",
+      "to": "fixtures/direction-regression/unusual/out/final-review-0b37ecb64e5e/picture.mp4",
+      "sha256": "43fba505bacbfcf6cafc1683a7ebdc9ba0e7fefd93fbfe8cccbb699816f828c9"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/review-0777243c15cc/captioned-preview.export-qa.json",
+      "to": "fixtures/direction-regression/unusual/out/review-0777243c15cc/captioned-preview.export-qa.json",
+      "sha256": "184c8c4110e527753789a07d4b3c7cba7ccd268c9590952843a7197b3d6c10bf"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/review-0777243c15cc/captioned-preview.mp4",
+      "to": "fixtures/direction-regression/unusual/out/review-0777243c15cc/captioned-preview.mp4",
+      "sha256": "455660fce58967d60a2a372294f9568793f771bf2cfaf318bd590ff6f8888e82"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/review-0777243c15cc/perspective-animatic.mp4",
+      "to": "fixtures/direction-regression/unusual/out/review-0777243c15cc/perspective-animatic.mp4",
+      "sha256": "7649f3d56dc9c03024376b1e44cf2dccc447f74639b8363f6ccc141790ae2e26"
+    },
+    {
+      "from": "projects/direction-regression/unusual/out/review-0777243c15cc/picture.mp4",
+      "to": "fixtures/direction-regression/unusual/out/review-0777243c15cc/picture.mp4",
+      "sha256": "0499ee3b66fae1f4f151e6457401720a60fa7e3633eb80efc07f1a42ecffce56"
+    },
+    {
+      "from": "projects/direction-regression/unusual/src/direction.json",
+      "to": "fixtures/direction-regression/unusual/src/direction.json",
+      "sha256": "236eadaf7146ca58f59018078d71b9d4c0062bc72defd7cd3d442f5098aa5b79"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/alignment.log",
+      "to": "fixtures/direction-regression/unusual/voice/alignment.log",
+      "sha256": "7d4b5328ac935869cdd9801ce422b4007889603f9807a14e7a93c06c2f1aa120"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/narration.json",
+      "to": "fixtures/direction-regression/unusual/voice/narration.json",
+      "sha256": "74cc9dc92f6610c3bba14fef7d93a06d7f12fbcdec7fb2462d98b11119dfb518"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/pacing-audit.json",
+      "to": "fixtures/direction-regression/unusual/voice/pacing-audit.json",
+      "sha256": "a2d4bedbf89faf975921a9f732821618612de658fec1e4af854943cbec47d054"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/premaster.wav",
+      "to": "fixtures/direction-regression/unusual/voice/premaster.wav",
+      "sha256": "1a2c89680f46db4a3dd66f13e3477d9efe46d249f05e04e1cddceb2001f5941f"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/speech-audit.json",
+      "to": "fixtures/direction-regression/unusual/voice/speech-audit.json",
+      "sha256": "e969128253575eb467813032c233a72fb9c955339a156e96106480f252558006"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/voice.wav",
+      "to": "fixtures/direction-regression/unusual/voice/voice.wav",
+      "sha256": "6e004e2694738470e0b0ed637f4f5b167fb6935faadda0060e970d31752ead12"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/words.json",
+      "to": "fixtures/direction-regression/unusual/voice/words.json",
+      "sha256": "ca24203651d27d86ca2eca4c00862b35428971220334fbab6243f0995ce808ae"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/edit-Ta0Fym/edit-job.json",
+      "to": "fixtures/direction-regression/unusual/voice/edit-Ta0Fym/edit-job.json",
+      "sha256": "54461d31c99663467459d96689a7225c58a11c57f3bbd5e88880adf30028354b"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/edit-Ta0Fym/edit.json",
+      "to": "fixtures/direction-regression/unusual/voice/edit-Ta0Fym/edit.json",
+      "sha256": "49efe80cc67ab5e0a431b2509362f285658a2acc59ced9b0a0d50472a4362d92"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/edit-Ta0Fym/edit.log",
+      "to": "fixtures/direction-regression/unusual/voice/edit-Ta0Fym/edit.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/edit-Ta0Fym/identity.json",
+      "to": "fixtures/direction-regression/unusual/voice/edit-Ta0Fym/identity.json",
+      "sha256": "e8fd4c990e31d9b6e6f42d6b0da1008c54cf44c681862c004301f408497df6c9"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/edit-Ta0Fym/job.json",
+      "to": "fixtures/direction-regression/unusual/voice/edit-Ta0Fym/job.json",
+      "sha256": "cc3266bb2072f4ef50e3328a23672c28a2fff5217c3335b71c7973868f26c3f3"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/edit-Ta0Fym/narration-1004-community.wav",
+      "to": "fixtures/direction-regression/unusual/voice/edit-Ta0Fym/narration-1004-community.wav",
+      "sha256": "66e3e0e29ef7239d6ddec22698f64ef3b14052d50557fc0587ee1c554c99162c"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/edit-Ta0Fym/narration-1004.npy",
+      "to": "fixtures/direction-regression/unusual/voice/edit-Ta0Fym/narration-1004.npy",
+      "sha256": "26c263c01656879011a8e8304545991d9a835f0a6167fc0095fbf0bc53cc025d"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/edit-Ta0Fym/narration.json",
+      "to": "fixtures/direction-regression/unusual/voice/edit-Ta0Fym/narration.json",
+      "sha256": "74cc9dc92f6610c3bba14fef7d93a06d7f12fbcdec7fb2462d98b11119dfb518"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/edit-Ta0Fym/premaster.wav",
+      "to": "fixtures/direction-regression/unusual/voice/edit-Ta0Fym/premaster.wav",
+      "sha256": "1a2c89680f46db4a3dd66f13e3477d9efe46d249f05e04e1cddceb2001f5941f"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/edit-Ta0Fym/synthesis.log",
+      "to": "fixtures/direction-regression/unusual/voice/edit-Ta0Fym/synthesis.log",
+      "sha256": "5d8c560b072ba121c374a49afe290726ec296871ecc01fba048361d8e49658b6"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/edit-Ta0Fym/takes.json",
+      "to": "fixtures/direction-regression/unusual/voice/edit-Ta0Fym/takes.json",
+      "sha256": "cf74aaad85278a958c6c3255e9fe23b9ea9c4ec821f8baddac4be736d67f9fcb"
+    },
+    {
+      "from": "projects/direction-regression/unusual/voice/edit-Ta0Fym/voice.wav",
+      "to": "fixtures/direction-regression/unusual/voice/edit-Ta0Fym/voice.wav",
+      "sha256": "6e004e2694738470e0b0ed637f4f5b167fb6935faadda0060e970d31752ead12"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/beats.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/beats.json",
+      "sha256": "c768f52ef584cc5b307d9996472a5920bec052998e12e9dde8539080df439dc9"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/cues.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/cues.json",
+      "sha256": "39f67443404e491190503dc2d14bd53d118d5430fcf8e4828a72a2da682f3bc3"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/README.md",
+      "to": "fixtures/revisions/tonga-pressure-wave/README.md",
+      "sha256": "bb3f29cd37ae7b64338363637b5fa8caa893f08b4d4e8882dbd8580ac13dcd5a"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/SCRIPT.md",
+      "to": "fixtures/revisions/tonga-pressure-wave/SCRIPT.md",
+      "sha256": "d9525ce5077c3eeea16ca26a671578fa68db19b66abacbc718a2aef256db64b4"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/subtitles.ass",
+      "to": "fixtures/revisions/tonga-pressure-wave/subtitles.ass",
+      "sha256": "4948b72579df446597fc860b4145fe3f6c56cdf75b8ef2ea81598bb52a3b4f3e"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice-request.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice-request.json",
+      "sha256": "1b30c78e8b0ff492cf5f4bc7b5fd3c762750dc6238060e007696122221785b52"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/out/ambience.wav",
+      "to": "fixtures/revisions/tonga-pressure-wave/out/ambience.wav",
+      "sha256": "ec9429ea89544e4add8ab95add95f5548f97b89cfa3e5f9d72d297293b2df68a"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/out/effects.wav",
+      "to": "fixtures/revisions/tonga-pressure-wave/out/effects.wav",
+      "sha256": "d6fbb7260c6a08311570812142dc1f2ea5b72859273b91de1707e8809b5932c0"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/out/eruption-comparison.jpg",
+      "to": "fixtures/revisions/tonga-pressure-wave/out/eruption-comparison.jpg",
+      "sha256": "183cc33945661ca9479e5c7afb01f6e181e748285c706601a7e2a9e171ec0945"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/out/export-receipt.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/out/export-receipt.json",
+      "sha256": "00b7a61ac0a01690be4878b5eace22ac080ee51abcbe1d02552af2b3dca9653d"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/out/mix.wav",
+      "to": "fixtures/revisions/tonga-pressure-wave/out/mix.wav",
+      "sha256": "7f3c86206583c28a0cb19724958cef5dbccdf5b3f28389b349aa0d52f4101d65"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/out/narration.wav",
+      "to": "fixtures/revisions/tonga-pressure-wave/out/narration.wav",
+      "sha256": "31108c6413bf400cb882c549f224d1717031d8ca446d143afcc81ebee2802409"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/out/picture.mp4",
+      "to": "fixtures/revisions/tonga-pressure-wave/out/picture.mp4",
+      "sha256": "835ea6ec49505c646bf9138b16f404535e959bdda05e300a256527f2e0968dad"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/out/premix.wav",
+      "to": "fixtures/revisions/tonga-pressure-wave/out/premix.wav",
+      "sha256": "9bec2d09587b2c4860a593144e065627d2a13acfec4ebcd7c96cc31df15e3b86"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/out/render.log",
+      "to": "fixtures/revisions/tonga-pressure-wave/out/render.log",
+      "sha256": "169715d583f5dc1bf8cc12bf787d657946843f795e6d231ee2d944e5de27346a"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/out/revision-verification.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/out/revision-verification.json",
+      "sha256": "0004fcdf5108b2a93dfce9e25df93c9c16a7ebc3f60e1b12240f573eb55636d0"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/out/shots.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/out/shots.json",
+      "sha256": "49b500f6dcdff3c98b2af8ffc98b58807fabf18ae85e525001887df00c662013"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/out/timing-receipt.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/out/timing-receipt.json",
+      "sha256": "201c55d6c71e46dcf8822e5f4fc1b223b1889ab611a980d7a25f4a64c3aeaa87"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/out/tonga-pressure-wave-revised.mp4",
+      "to": "fixtures/revisions/tonga-pressure-wave/out/tonga-pressure-wave-revised.mp4",
+      "sha256": "387ff87c8867f1eef0b58d739208080470c4f1c5687af23f201b66e99e0c4c77"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/out/tonga-pressure-wave.mp4",
+      "to": "fixtures/revisions/tonga-pressure-wave/out/tonga-pressure-wave.mp4",
+      "sha256": "6cf1ce72aff2e090d57abb73c48fcccdbff8449a38d11ebb6f374fb07fdeb6b4"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/src/eruption.ts",
+      "to": "fixtures/revisions/tonga-pressure-wave/src/eruption.ts",
+      "sha256": "ad3c515b7103c676b23488348b9319bec5b8d28547752eceac25f6a99cf70b9b"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/src/index.tsx",
+      "to": "fixtures/revisions/tonga-pressure-wave/src/index.tsx",
+      "sha256": "b3eea52e9db524e85ac38dbf4c01763fb330d11d626b1eab02929cc63acedddc"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/src/land.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/src/land.json",
+      "sha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/src/timing.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/src/timing.json",
+      "sha256": "ecf6fd6af6d6394104ca6ad1fbe9359a39c572abe1343d72b6a54d5442e72576"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/src/world.ts",
+      "to": "fixtures/revisions/tonga-pressure-wave/src/world.ts",
+      "sha256": "9b428eb126804cc2b9ae6fbd8982d307f4712f7fe3cb77caf15cab8027b64296"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/alignment.log",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/alignment.log",
+      "sha256": "4ffd99f5242dca421272d6133a412b80c573a84a4e77973d3102edb9e02a84b2"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/narration.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/narration.json",
+      "sha256": "208b1e13d0fd6c376634af40b7e917d432eb14e08613d864fc01b217f3a41e2b"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/pacing-audit.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/pacing-audit.json",
+      "sha256": "3b55e5e6b726017ae4196f79b8441b2a9ec4f82ea520cb0ea9fd166c1689853a"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/placed-words.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/placed-words.json",
+      "sha256": "a09468fb7c92e3d9f8c1089fc0b3f0ce45984828d4264b08d340bd1c8b6b36d6"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/premaster.wav",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/premaster.wav",
+      "sha256": "9fbb498f747c0edaa5ff6bb1510678b8842c47ccbf51f6fb54b3b14a09d018b5"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/speech-audit.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/speech-audit.json",
+      "sha256": "17fda1a7aa97fac6532ca6138650f1789a4cdd1ac65b4a3f6e734c4c6903824e"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/speech-audit.raw.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/speech-audit.raw.json",
+      "sha256": "6965ae222b97f31918f7074c31803f75e7af1093898a1615359f390732e639e4"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/voice.wav",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/voice.wav",
+      "sha256": "a4d9b2b0fe77be9c8723e6dd31eea8f6485bf67026101df9822835ab1adf5456"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/words.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/words.json",
+      "sha256": "a09468fb7c92e3d9f8c1089fc0b3f0ce45984828d4264b08d340bd1c8b6b36d6"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/edit-pSecD1/edit-job.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/edit-pSecD1/edit-job.json",
+      "sha256": "169ae125957424d1b9f867c5089d02fa3e081bd0a6d832ed101c018932ce6837"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/edit-pSecD1/edit.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/edit-pSecD1/edit.json",
+      "sha256": "b13834a5f1e83a5f0c1cb511bdb94499c6d69dd0b9f378b4c5da156eeb51d744"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/edit-pSecD1/edit.log",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/edit-pSecD1/edit.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/edit-pSecD1/identity.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/edit-pSecD1/identity.json",
+      "sha256": "f527258d03b22edef2d5a98551561a97800ae5f939b5ae45bf297b6e1f346663"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/edit-pSecD1/job.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/edit-pSecD1/job.json",
+      "sha256": "50d8fa84065df6b9e0481551621f275e064d2a67b24b143f6e8296a215d74069"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/edit-pSecD1/narration-1004-community.wav",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/edit-pSecD1/narration-1004-community.wav",
+      "sha256": "63e8695808cf70984e484fc577e27bca5768868abe77aded301ab6d3993054a7"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/edit-pSecD1/narration-1004.npy",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/edit-pSecD1/narration-1004.npy",
+      "sha256": "147abb5e972e239d1de3361283e593b1c7b5fceac8ee4937551f8297ad2c1875"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/edit-pSecD1/narration.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/edit-pSecD1/narration.json",
+      "sha256": "208b1e13d0fd6c376634af40b7e917d432eb14e08613d864fc01b217f3a41e2b"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/edit-pSecD1/premaster.wav",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/edit-pSecD1/premaster.wav",
+      "sha256": "9fbb498f747c0edaa5ff6bb1510678b8842c47ccbf51f6fb54b3b14a09d018b5"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/edit-pSecD1/synthesis.log",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/edit-pSecD1/synthesis.log",
+      "sha256": "5bec4c99ecb90ff048f9d0f6a736af25e1ac0ebf9895e37c228433183685a9b4"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/edit-pSecD1/takes.json",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/edit-pSecD1/takes.json",
+      "sha256": "3af5dd5c80d15a98aa334a746b62e5cb31d689cdd58ec6bafaeff3d10077edf7"
+    },
+    {
+      "from": "projects/revisions/tonga-pressure-wave/voice/edit-pSecD1/voice.wav",
+      "to": "fixtures/revisions/tonga-pressure-wave/voice/edit-pSecD1/voice.wav",
+      "sha256": "a4d9b2b0fe77be9c8723e6dd31eea8f6485bf67026101df9822835ab1adf5456"
+    }
+  ],
+  "reparsePoints": [
+    {
+      "path": "projects/node_modules",
+      "target": "F:\\ToolResources\\AI-3D-Video-Automation\\assets\\remotion-starter\\node_modules"
+    }
+  ],
+  "excluded": [
+    "render-temp",
+    "node_modules",
+    ".cache",
+    "__pycache__"
+  ],
+  "liveProjectsPreserved": true
+}

@@ -1,0 +1,36 @@
+{
+  "exports": [
+    {
+      "path": "Studio\\exports\\platform-turn-control.mp4",
+      "sha256": "f29928f3357b1d6d74d920dfeb811036d9ae347f33f2f7222bfc457b7a4448c5"
+    },
+    {
+      "path": "Studio\\exports\\platform-turn-study.mp4",
+      "sha256": "36f3f7556d80615bea7f5b9427687b7ac3aae257937fb83765371b6ac877044f"
+    }
+  ],
+  "matchedDirectionPacket": "c60ac8184e12cfc5541333b8ba528656b890c332e609206acde734635654278e",
+  "commonSetSha256": "ad3463cff24f8b574f98b250e785a750cfceef10c7029d542a309f225d8d670d",
+  "decodedFramesPerExport": 164,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "allTurnFramesDifferent": true,
+  "exactPictureFramesBeforeSettling": 5,
+  "identicalDecodedSoundtrack": true,
+  "audioSamplesPerChannel": 262368,
+  "selectedVisualSamples": [
+    67,
+    77,
+    86,
+    92,
+    97,
+    104,
+    113,
+    139
+  ],
+  "scope": "Matched ordinary-entry render and mux. Full-resolution technical animation study with the existing approved narration.",
+  "pictureReview": "In the control the grounded foot follows the rotating body. In the candidate the foot holds while the other lifts and replants. The first step is partially hidden by overlapping boot silhouettes at the side-on camera angle. The final stance and rear costume are readable. Engineering evidence from an encoded comparison with frame samples and deterministic pose analysis."
+}

@@ -1,0 +1,141 @@
+{
+  "sourceSha256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a",
+  "expected": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+  "recognized": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+  "normalizedWordsMatch": true,
+  "validTimes": true,
+  "words": [
+    {
+      "w": "The",
+      "s": 0.0,
+      "e": 0.14,
+      "probability": 0.86630779504776
+    },
+    {
+      "w": "light",
+      "s": 0.14,
+      "e": 0.36,
+      "probability": 0.9776541590690613
+    },
+    {
+      "w": "swings",
+      "s": 0.36,
+      "e": 0.76,
+      "probability": 0.9924607872962952
+    },
+    {
+      "w": "as",
+      "s": 0.76,
+      "e": 1.02,
+      "probability": 0.9860338568687439
+    },
+    {
+      "w": "she",
+      "s": 1.02,
+      "e": 1.16,
+      "probability": 0.9978135824203491
+    },
+    {
+      "w": "crosses",
+      "s": 1.16,
+      "e": 1.42,
+      "probability": 0.9960960745811462
+    },
+    {
+      "w": "the",
+      "s": 1.42,
+      "e": 1.68,
+      "probability": 0.9967978596687317
+    },
+    {
+      "w": "platform.",
+      "s": 1.68,
+      "e": 2.08,
+      "probability": 0.9957450032234192
+    },
+    {
+      "w": "Then",
+      "s": 2.32,
+      "e": 2.4,
+      "probability": 0.9904367327690125
+    },
+    {
+      "w": "her",
+      "s": 2.4,
+      "e": 2.56,
+      "probability": 0.943399965763092
+    },
+    {
+      "w": "shadow",
+      "s": 2.56,
+      "e": 2.9,
+      "probability": 0.9973562955856323
+    },
+    {
+      "w": "climbs",
+      "s": 2.9,
+      "e": 3.26,
+      "probability": 0.9935950636863708
+    },
+    {
+      "w": "the",
+      "s": 3.26,
+      "e": 3.46,
+      "probability": 0.9974616765975952
+    },
+    {
+      "w": "wall,",
+      "s": 3.46,
+      "e": 3.72,
+      "probability": 0.9971882700920105
+    },
+    {
+      "w": "even",
+      "s": 3.98,
+      "e": 4.02,
+      "probability": 0.9958015084266663
+    },
+    {
+      "w": "though",
+      "s": 4.02,
+      "e": 4.18,
+      "probability": 0.9982439279556274
+    },
+    {
+      "w": "her",
+      "s": 4.18,
+      "e": 4.34,
+      "probability": 0.997780978679657
+    },
+    {
+      "w": "feet",
+      "s": 4.34,
+      "e": 4.54,
+      "probability": 0.9989461302757263
+    },
+    {
+      "w": "stay",
+      "s": 4.54,
+      "e": 4.78,
+      "probability": 0.9964080452919006
+    },
+    {
+      "w": "on",
+      "s": 4.78,
+      "e": 4.9,
+      "probability": 0.9964381456375122
+    },
+    {
+      "w": "the",
+      "s": 4.9,
+      "e": 5.0,
+      "probability": 0.9989363551139832
+    },
+    {
+      "w": "ground.",
+      "s": 5.0,
+      "e": 5.24,
+      "probability": 0.9997037053108215
+    }
+  ]
+}

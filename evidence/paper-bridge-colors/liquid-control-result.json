@@ -1,0 +1,41 @@
+{
+  "referenceCandidate": "22209e7c1010",
+  "frames": [
+    294,
+    301
+  ],
+  "comparedFrame": 296,
+  "centerJarCropXYXY": [
+    284,
+    1080,
+    330,
+    1115
+  ],
+  "renderer": "Three.js 0.182.0 WebGLRenderer",
+  "isolatedChange": "inner liquid transmission .2",
+  "sourceAndReleasedVideoHashesUnchanged": true,
+  "variants": {
+    "opaque": {
+      "file": "Studio/projects/paper-bridge-colors/out/inspection-opaque-water.mp4",
+      "sha256": "ea6424e467d89a09768146aedcb6fa9f5031714782380d0818a715cf852bebe5",
+      "decodedFrames": 8,
+      "centerJarMeanRGB": [
+        10.9,
+        115.3,
+        41.5
+      ]
+    },
+    "transmissive": {
+      "file": "Studio/projects/paper-bridge-colors/out/inspection-transmissive-water.mp4",
+      "sha256": "c74816089692ccfea2ba6229effd3cb63f90326abce82b1ae9e82feb1f70016b",
+      "decodedFrames": 8,
+      "centerJarMeanRGB": [
+        150.1,
+        125.0,
+        60.6
+      ]
+    }
+  },
+  "contactSheet": "liquid-control-contact.jpg",
+  "scope": "In this nested glass setup the opaque fill preserves the dyed water and waterline while transmission 0.2 loses them. Other nested-refraction approaches and broader material acceptance were outside this comparison."
+}

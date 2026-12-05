@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "profile": "sampleaudio-fast-short",
+  "maxAudioSeconds": 70,
+  "segments": [
+    {
+      "id": "narration",
+      "text": "You vanish from the sunshine and appear at the bottom of the ocean. The camera can race downward to show the distance, but you have already arrived. At almost eleven kilometers deep, the surroundings are dark and the water pressure is enormous. Here is what changes as the camera leaves the surface. More water sits above us, and its weight raises the pressure. Near sea level, we already live under atmospheric pressure. Go down another ten meters and the water adds roughly another atmosphere. Keep descending and the increase continues. At the deepest ocean floor, the pressure is more than a thousand times the surface value. Now look at the air spaces in our simplified diagram. Gas compresses when the pressure around it increases. That makes an unprotected person very different from an animal adapted to the deep sea. This fictional teleport does not give us a reliable survival stopwatch, so the animation shows the pressure problem instead of inventing a countdown. Change one thing. Put the same person inside a properly designed deep sea vehicle. The outside water still pushes on the hull. The structure carries that load while the cabin can maintain a breathable environment at a much lower pressure. The location has barely changed, but the boundary around the person has. Darkness tells us where we went. The pressure demonstration explains why the trip requires protection.",
+      "delivery": "Continuous clear and brisk narration. Preserve consonants and connected clauses. Stress the meaningful contrast and payoff without dramatic gaps.",
+      "seeds": [
+        1004
+      ],
+      "takeSeed": 1004
+    }
+  ]
+}

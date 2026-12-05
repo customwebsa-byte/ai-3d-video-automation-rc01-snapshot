@@ -1,0 +1,79 @@
+{
+  "targetLUFS": -20.0,
+  "waveformTreatment": "Resampled to 48 kHz mono PCM24 and applied only constant gain. Complete input duration retained. No limiting, denoising, dynamic compression, trimming or retiming.",
+  "speechScript": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+  "ownerReview": {
+    "date": "2026-12-02T15:34:03.009315+03:00",
+    "label": "Take-2",
+    "role": "drama-disk-short-01",
+    "scope": "Owner preferred the audio in the preliminary short blind audition. The final model, longer performance, release and production license are separate.",
+    "recordingSHA256": "2e948fdaaac181e79da6390e187e87fa4ffc85372ebc4c91e6d48c52e9eebfcc",
+    "auditionSHA256": "451aa7aa254b807205c5195a6c612bf0413da9fd561cd99821bc9a05969ca21e"
+  },
+  "samples": [
+    {
+      "source": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\auditions\\A.wav",
+      "sha256": "63f73132a4b2e5838aaeb27d228bdafff80c3c639b1496ea96ca289d072b34e3",
+      "role": "Owner-approved Sample A",
+      "provenance": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\benchmark.json",
+      "verifiedDuration": 4.96,
+      "inputLUFS": -22.91,
+      "inputTruePeakDbTP": -8.95,
+      "label": "Take-1",
+      "audition": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\audition-short-01\\Take-1.wav",
+      "auditionSHA256": "978de99e18bcd1b92a23bb3b309f1891ee30ef80723651d2086c3d5ae6365984",
+      "gainDb": 2.91,
+      "outputLUFS": -20.01,
+      "outputTruePeakDbTP": -6.04,
+      "outputSeconds": 4.96
+    },
+    {
+      "source": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\drama-disk-short-01\\native.wav",
+      "sha256": "2e948fdaaac181e79da6390e187e87fa4ffc85372ebc4c91e6d48c52e9eebfcc",
+      "role": "drama-disk-short-01",
+      "provenance": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\drama-disk-short-01\\run.json",
+      "verifiedDuration": 6.548041666666666,
+      "inputLUFS": -18.9,
+      "inputTruePeakDbTP": -3.13,
+      "label": "Take-2",
+      "audition": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\audition-short-01\\Take-2.wav",
+      "auditionSHA256": "451aa7aa254b807205c5195a6c612bf0413da9fd561cd99821bc9a05969ca21e",
+      "gainDb": -1.1,
+      "outputLUFS": -20.0,
+      "outputTruePeakDbTP": -4.23,
+      "outputSeconds": 6.548041666666666
+    },
+    {
+      "source": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\s2-q8-vulkan-01\\native.wav",
+      "sha256": "ba442dfe148eb58219cc1835782764dadd84a96a9b1212e770cb7d9c061bb0d3",
+      "role": "s2-q8-vulkan-01",
+      "provenance": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\s2-q8-vulkan-01\\run.json",
+      "verifiedDuration": 6.037208333333333,
+      "inputLUFS": -18.11,
+      "inputTruePeakDbTP": -6.48,
+      "label": "Take-3",
+      "audition": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\audition-short-01\\Take-3.wav",
+      "auditionSHA256": "b1da977b9e3f9e407d5ebad9cf993b481c17e0b93c5e697554cd516d30241539",
+      "gainDb": -1.89,
+      "outputLUFS": -20.01,
+      "outputTruePeakDbTP": -8.37,
+      "outputSeconds": 6.037208333333333
+    },
+    {
+      "source": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\qwen-control\\passage-1006-native.wav",
+      "sha256": "e008e831bf99723a466be0d62069ba04d45197577b247e04927b970ad7557f0e",
+      "role": "Qwen baseline with its native decoder",
+      "provenance": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\qwen-control\\job.json",
+      "verifiedDuration": 4.96,
+      "inputLUFS": -19.18,
+      "inputTruePeakDbTP": -5.18,
+      "label": "Take-4",
+      "audition": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\audition-short-01\\Take-4.wav",
+      "auditionSHA256": "9609d54b2cf81c488e00006ab0b314ac7cc3d10686dbc39dd1b066093ad4ec12",
+      "gainDb": -0.82,
+      "outputLUFS": -19.99,
+      "outputTruePeakDbTP": -6.0,
+      "outputSeconds": 4.96
+    }
+  ]
+}

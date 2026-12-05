@@ -1,0 +1,13 @@
+{
+  "positiveOrdinaryChecks": {
+    "unchangedRebuiltLock": true,
+    "verifiedFinalExportFrames": 290,
+    "encodedReviewPrepared": true,
+    "listeningPerformed": false
+  },
+  "outsideFixtureUnchanged": true,
+  "protectedHashesUnchanged": true,
+  "scope": "Ordinary entry-point path validation using disposable directories. Does not enforce a process-wide filesystem policy. No narration generation or new picture.",
+  "scratchCleared": true,
+  "rejectedBoundaryCases": 9
+}

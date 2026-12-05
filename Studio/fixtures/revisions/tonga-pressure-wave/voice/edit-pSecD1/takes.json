@@ -1,0 +1,17 @@
+[
+  {
+    "id": "narration",
+    "seed": 1004,
+    "codes": "narration-1004.npy",
+    "codesSha256": "147abb5e972e239d1de3361283e593b1c7b5fceac8ee4937551f8297ad2c1875",
+    "name": "narration-1004",
+    "audio": {
+      "community": {
+        "file": "narration-1004-community.wav",
+        "sha256": "63e8695808cf70984e484fc577e27bca5768868abe77aded301ab6d3993054a7",
+        "sampleRate": 48000,
+        "frames": 2365440
+      }
+    }
+  }
+]

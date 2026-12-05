@@ -1,0 +1,206 @@
+{
+  "revision": "21ac0ea85251",
+  "verifiedSourceFiles": 950,
+  "changedPaths": [
+    "assets/remotion-starter/src/studio/DirectedEpisode.tsx",
+    "assets/remotion-starter/src/studio/EpisodeScene.tsx",
+    "assets/remotion-starter/src/studio/episode-world.ts",
+    "assets/remotion-starter/src/studio/foot-contact.ts",
+    "assets/remotion-starter/src/studio/human-walker.ts",
+    "assets/remotion-starter/src/videos/bridge/build.ts",
+    "assets/remotion-starter/src/videos/bridge/cardshade.ts",
+    "assets/remotion-starter/src/videos/bridge/cast.ts",
+    "assets/remotion-starter/src/videos/bridge/paint.ts",
+    "references/production.md",
+    "scripts/lock-direction.py"
+  ],
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\21ac0ea85251-from-bac9d1e42ab6.zip",
+  "bundleSha256": "c92404879558eeacf30a80c78333d7d010e80d9cd414bc7fb7f4d5f30213821a",
+  "bundleEntriesVerified": 24,
+  "videos": {
+    "market-scene-lit": {
+      "film": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\market-scene-lit.mp4",
+      "framesFullyDecoded": 200,
+      "reviewedFrameNumbers": [
+        0,
+        47,
+        86,
+        132,
+        153,
+        170,
+        199
+      ],
+      "qa": {
+        "artifactSha256": "00e7155a07064b763c98f07a3d59a7e331483ea35bc2b669e67672452798ea70",
+        "exporterSha256": "8575f70636cf655c7a7a50b0a44e45a7faabad0cd559db943ef400be441e10eb",
+        "pictureSha256": "088f6c740133c9c97baff62d1a9d0d0de520a409b1703928df4ac8863382d521",
+        "mixSha256": "b915265201f9489ebce0a21f8ef9558452d145362b67f87743404295dcaa0f42",
+        "attribution": [],
+        "encodedPeakCeilingDBTP": -2.0,
+        "encodedPeakPass": true,
+        "exportGainDB": 0.0,
+        "attempts": [
+          {
+            "gainDB": 0.0,
+            "truePeakDBTP": -4.942903709920866,
+            "integratedLUFS": -16.013553500133675
+          }
+        ],
+        "video": {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "30/1",
+          "duration": "6.666667",
+          "nb_read_packets": "200",
+          "side_data_list": [
+            {}
+          ]
+        },
+        "decodedAudioSeconds": 6.677333333333333,
+        "decodedAudioVideoDifferenceSeconds": 0.010666333333333,
+        "artisticReview": "pending listening",
+        "narratorSettingsChanged": false
+      },
+      "pictureAndTimingInputs": {
+        "direction.json": "29fcd764b2d8cd499a5fe251edd06426df44ff63446dc3bffdd15031d6d72952",
+        "SCRIPT.md": "90f0caa4fd88349588bd267144181e7880998a385f4ddcc1680d8f26e7eea2fe",
+        "src/direction.json": "b8ce79bd972179c1b445265938dd16d1bc8b80bc38c11a05cfde34cea904780b",
+        "src/studio/episode-set.ts": "85d7b68e3467133234c491457e05a68f6a37e01bab9c3b2e4e6e0ca9afc5c5e5",
+        "src/studio/EpisodeScene.tsx": "f5169870048e3a8f87c6f0436af1b3d6a719b9a4bc6288b4660dfd5ce6066261",
+        "voice/words.json": "33588599f5b51947360e877fb1ffadf75dbd983045b66e794db1575cec7f24aa",
+        "voice/speech-audit.json": "f49c397b0192c8f3c3cacbd8087e57b2ac034238481c0454a22f7a5bba2dfe25"
+      },
+      "voiceSHA256": "6fd62949b80970ad29a050834c4e4d600f782e7890f310cdb9c548c249239a6b",
+      "lighting": {
+        "preset": "day",
+        "sunPosition": [
+          -4.5,
+          5.6,
+          4.8
+        ],
+        "target": [
+          0.3,
+          0.65,
+          -0.8
+        ],
+        "keyIntensity": 2.55,
+        "fillIntensity": 1.18,
+        "fillColor": "#def0ff",
+        "groundColor": "#f4ddba",
+        "bloom": 0.12,
+        "sunShadow": {
+          "span": 28,
+          "mapSize": 4096,
+          "filterRadius": 2
+        },
+        "keyColor": "#fff8ed",
+        "gradeAmount": 0.75
+      },
+      "renderLogElapsedApproxSeconds": 68.6
+    },
+    "platform-local-lantern": {
+      "film": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-local-lantern.mp4",
+      "framesFullyDecoded": 164,
+      "reviewedFrameNumbers": [
+        10,
+        54,
+        87,
+        103,
+        108,
+        146
+      ],
+      "qa": {
+        "artifactSha256": "a7f86da2ad3bdb0be78e8f15457546ab53433dd17bd9b509793e64e82379419c",
+        "exporterSha256": "8575f70636cf655c7a7a50b0a44e45a7faabad0cd559db943ef400be441e10eb",
+        "pictureSha256": "2d0ac7197efce111bc45dc926d993fd4fe73eb19726a4946fc9bb7546bad8a12",
+        "mixSha256": "68fe746a3da9497a36f6d7ea8b02494604fd5d0901ec729a85d842bbf3b7109d",
+        "attribution": [],
+        "encodedPeakCeilingDBTP": -2.0,
+        "encodedPeakPass": true,
+        "exportGainDB": 0.0,
+        "attempts": [
+          {
+            "gainDB": 0.0,
+            "truePeakDBTP": -3.825285035618115,
+            "integratedLUFS": -16.015129587916636
+          }
+        ],
+        "video": {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "30/1",
+          "duration": "5.466667",
+          "nb_read_packets": "164",
+          "side_data_list": [
+            {}
+          ]
+        },
+        "decodedAudioSeconds": 5.482666666666667,
+        "decodedAudioVideoDifferenceSeconds": 0.015999666666666634,
+        "artisticReview": "pending listening",
+        "narratorSettingsChanged": false
+      },
+      "pictureAndTimingInputs": {
+        "direction.json": "bad4a2f23c822e5193689440bff865af0d14fe12cd36796cc0950a8469830ad8",
+        "SCRIPT.md": "1ad1afc9c79abf0ad5e51f4014637a97544a0e25147a7b43b79afe544b8d795a",
+        "src/direction.json": "9c25556eae1fdc95345cedc6e7c58f1d500337ace597b854ed4debb826901832",
+        "src/studio/episode-set.ts": "485ac4130ab9bbe221a1e0998919db735b826f373cfc71152b702906bf781fcb",
+        "src/studio/EpisodeScene.tsx": "33683c852912b9d926b3a0b55ca0b9ab28d897d75ed54c89bd98eb9697287767",
+        "voice/words.json": "651e7d511a13c0bb80ba300ca883e16b30b11a682015f8ca9b7633787eef8f9e",
+        "voice/speech-audit.json": "d4cf5c7a5b22cd37835805bb9dc333d6dd02c570a669d4976c178a833ac69981"
+      },
+      "voiceSHA256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a",
+      "lighting": {
+        "preset": "day",
+        "sky": "#18283c",
+        "fog": "#223148",
+        "sunPosition": [
+          -4,
+          7,
+          2
+        ],
+        "target": [
+          0,
+          0.95,
+          -1
+        ],
+        "keyColor": "#a3b6d6",
+        "keyIntensity": 0.68,
+        "fillColor": "#899dce",
+        "groundColor": "#4c465a",
+        "fillIntensity": 0.62,
+        "characterExposure": 0.58,
+        "characterTint": "#eeebf1",
+        "gradeAmount": 0.54,
+        "bloom": 0.18,
+        "practicals": {
+          "platformLamp": {
+            "intensity": 10,
+            "color": "#ffe7bb"
+          },
+          "lanternGlow": {
+            "intensity": 2.7,
+            "color": "#ffd69c"
+          }
+        },
+        "characterPracticalResponse": 0.48
+      },
+      "renderLogElapsedApproxSeconds": 64.7
+    }
+  },
+  "architecture": {
+    "evidence": "architecture-patch-result.json",
+    "observed": "Authored spot changes selected gable patch by +78.45 luma codes in the responsive building material vs 0 in inherited two-tone. Geometry and texture maps are held. Default buildHouse uses scene lights. Historical bridge house wrapper uses its authored style."
+  },
+  "lantern": {
+    "evidence": [
+      "lantern-local-samples.json",
+      "lantern-card-and-contact.json",
+      "contact-alpha-comparison.jpg"
+    ],
+    "observed": "Point source opens a moving pool regardless of bloom. Stylized actor cards can take a bounded point and spot response. Shader variants preserve the palette/face and retain the per-scene opt-in. Contact blend now multiplies receiver RGB while preserving receiver opacity."
+  },
+  "remaining": "Artistic approval, cleaner cast edges on the moving platform spot, more surface/prop and environment variation, final comprehensive audit and fresh production. Existing dialogue retained. Audio decode/levels verified, perceptual listening remains pending."
+}

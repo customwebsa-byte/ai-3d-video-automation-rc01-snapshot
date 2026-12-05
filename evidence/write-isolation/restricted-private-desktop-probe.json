@@ -1,0 +1,11 @@
+{
+  "lab": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation\\restricted-token-probe",
+  "method": "Restricted primary token on a private noninteractive window station",
+  "scope": "Disposable command-runner proof. No enforcement claim for the ordinary Codex app session.",
+  "error": {
+    "phase": "create private window station",
+    "code": 183,
+    "detail": "[WinError 183] Cannot create a file when that file already exists."
+  },
+  "protectedSHA256": "9fb05d215f8153ab5a876271e6e537a1a59b6ca464b9dd55c6e778ffec67f922"
+}

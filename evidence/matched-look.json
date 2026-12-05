@@ -1,0 +1,82 @@
+{
+  "lockedFrameRange": [
+    96,
+    129
+  ],
+  "areas": {
+    "rear window and frame": [
+      0.69,
+      0.22,
+      0.92,
+      0.38
+    ],
+    "subject and immediate surround": [
+      0.31,
+      0.37,
+      0.55,
+      0.68
+    ]
+  },
+  "measurements": [
+    "Laplacian variance, 8-bit Rec.709 luma",
+    "red",
+    "green",
+    "blue"
+  ],
+  "results": {
+    "control": {
+      "file": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-contact-settled.mp4",
+      "frames": 34,
+      "areaMeans": {
+        "rear window and frame": [
+          469.46059911391313,
+          194.43264815386604,
+          213.07781354118796,
+          191.39244079589844
+        ],
+        "subject and immediate surround": [
+          1086.4750725241267,
+          155.81284915699678,
+          144.37118664909812,
+          125.37380240945255
+        ]
+      }
+    },
+    "focus": {
+      "file": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\projects\\lantern-walk-study\\out\\compare-focus.mp4",
+      "frames": 34,
+      "areaMeans": {
+        "rear window and frame": [
+          134.1827605752384,
+          195.2047711540671,
+          213.9436663459329,
+          191.99679430793313
+        ],
+        "subject and immediate surround": [
+          191.03344277774588,
+          158.8010810403263,
+          146.49553141874426,
+          126.51457820219152
+        ]
+      }
+    },
+    "golden": {
+      "file": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\projects\\lantern-walk-study\\out\\compare-golden.mp4",
+      "frames": 34,
+      "areaMeans": {
+        "rear window and frame": [
+          236.4871664608226,
+          219.31968285055723,
+          215.5823516845703,
+          161.0868287927964
+        ],
+        "subject and immediate surround": [
+          893.8929766486673,
+          164.01798607321348,
+          135.4518773696002,
+          104.9445224088781
+        ]
+      }
+    }
+  }
+}

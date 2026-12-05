@@ -1,0 +1,19 @@
+{
+  "blast": 0,
+  "globe": 189,
+  "pulse": 381,
+  "speed": 647,
+  "satellite": 835,
+  "barometers": 1023,
+  "returns": 1227,
+  "end": 1369,
+  "events": {
+    "blast": 43,
+    "globe": 300,
+    "wave": 477,
+    "track": 849,
+    "pulse": 1079,
+    "returns": 1264
+  },
+  "total": 1484
+}

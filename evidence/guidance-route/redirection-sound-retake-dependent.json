@@ -1,0 +1,13 @@
+{
+  "renderWithExplicitPacketImportKeepsFullCheck": true,
+  "sameCameraAndClockWithCueRevisionRequiresDependentRetake": true,
+  "ordinaryPreviewAndMixPassed": true,
+  "oldPreviewRejectedAfterCueChange": true,
+  "dependentPictureReceipt": {
+    "pictureSha256": "3b5e56b7971d5bca558151a617d2679c4b861ee44ff669495a97bf4da8a0853e",
+    "packetSha256": "a0ab6676b64c4cb2d1c38719e82b3c8975fc487400b4d30cce9f5b9a8fec21b4",
+    "visualSourceSha256": "c9b1eb6bde492791453813b6ed1602bec88ab435039bd1bd4acc09b932a82810"
+  },
+  "scope": "Synthetic tone and a cone whose color depends on the cue. Checks dependency handling only.",
+  "scratchRemoved": true
+}

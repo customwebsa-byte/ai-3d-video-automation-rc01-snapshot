@@ -1,0 +1,51 @@
+{
+  "ordinarySceneByteIdentical": true,
+  "backend": "swangle",
+  "gpuBefore": "4, 1300, 4656",
+  "renderSeconds": 421.45,
+  "args": [
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\Dependencies\\Node\\node.exe",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\remotion-starter\\scripts\\render-episode.mjs",
+    "PickupPlacement",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\pickup-and-placement\\pickup-and-placement.mp4",
+    "--props=src/direction.json",
+    "--frames=0-149",
+    "--scale=0.5",
+    "--image-format=png",
+    "--concurrency=1",
+    "--gl=swangle",
+    "--log=verbose"
+  ],
+  "queueScratchRemoved": true,
+  "size": [
+    540,
+    960
+  ],
+  "fps": "30/1",
+  "codec": "h264",
+  "decodedFrames": 150,
+  "frameRange": [
+    0,
+    149
+  ],
+  "sampledFrames": [
+    4,
+    21,
+    27,
+    34,
+    72,
+    109,
+    123,
+    130,
+    134,
+    148
+  ],
+  "contactErrorMetres": {
+    "21": 0.0,
+    "134": 0.0
+  },
+  "intersectionCheck": "Lantern base against two fixed upper surfaces in the rendered set. Zero penetrations above the 2 mm tolerance in 150 sampled frames.",
+  "sha256": "974cdeab3699ebe8e354f1ca05d6fa145e6881fad71e9f1447f4b41e71efc8fd",
+  "visualReview": "Inspected 10 decoded frames spanning rest, initial contact, raised/clearance positions, alternating walk, approach, lowering, seating and hand release. Compared against the first encoded attempt, where the lantern crossed the stand top. This sample exercised one actor, two fixed supports and two camera cuts.",
+  "scope": "Engineering motion study using the ordinary starter, lock and picture renderer with existing narration timing. Independent production, complete soundtrack review, unreachable targets and two-actor handoff stay open."
+}

@@ -1,0 +1,412 @@
+AI 3D VIDEO AUTOMATION  /  ISSUE 16
+REVISION 01
+Engineering handoff  |  28 November 2026  |  Planning specification
+1
+ISSUE 16 / 01 / RECONSTRUCTION SPECIFICATION
+Quality assurance and verification
+efficiency
+Purpose: establish reliable, evidence-based verification that detects material technical and
+artistic defects, corrects their root causes, and eliminates demonstrated unnecessary work.
+Production quality takes precedence over token savings. This is an authorized reconstruction
+specification, not an implementation or acceptance receipt.
+Mandatory operating decisions
+ID
+Requirement
+D01
+One accountable reviewer coordinates the evidence for each issue and the integrated acceptance. No
+parallel reviewers repeating the same responsibility.
+D02
+Retain at least one meaningful consistency check; reuse existing proven tools, valid evidence and
+shared tests. Do not remove useful checks solely to save tokens.
+D03
+Correct root causes in guidance, planning, configuration, implementation or application. Guardrails
+may remain as protection, not as the sole correction.
+D04
+Verify actual perceptual and technical outcomes, including the final encoded video. Never claim
+listening, playback, phone review or audience results not obtained.
+D05
+Use Issue 01 Rev03 initial and final full-Studio audits; Issue 11 continuous conflict resolution. Correct
+new findings and retest affected routes. No third duplicate audit.
+D06
+Use risk-based previews and focused retests. Preserve unaffected outputs only when dependency
+identity and validity are established.
+D07
+Protect the shared Studio during routine production; permit episode-local recovery, report shared
+defects and request authority before permanent changes.
+D08
+Prove generalization with independently completed fresh topics through the normal entry route. No
+hidden test-only assistance or proof geometry as final output.
+Authority: current owner decisions and applicable issue specifications. Issue 16 coordinates
+verification; it does not introduce new artistic defaults or override approved requirements. The
+master specification will set dependency-led implementation order and precise supersession.
+AI 3D VIDEO AUTOMATION  /  ISSUE 16
+REVISION 01
+Engineering handoff  |  28 November 2026  |  Planning specification
+2
+ISSUE 16 / 02 / RECONSTRUCTION SPECIFICATION
+Historical findings and evidence gaps
+ Evidence in H1 (physical pages)
+Interpretation and action
+p. 17: identical adjacent camera poses:
+mechanism 82.6%, ocean 83.7%, history
+45.0%, frog 79.3%, scale 87.8%.
+Technical camera tests passed but did not prove visual
+progression. Pose identity is not identical to a frozen image.
+p. 2: ant 1,513 frames; two near-static
+intervals 24.57–24.97 and 38.20–38.77 s; 542
+frames below low-difference threshold;
+schematic 25.40–38.93 s.
+Small pans, captions and pulsing geometry conceal a stagnant
+composition. Test meaningful changes of attention and visible
+consequences, not pixel movement alone.
+p. 3: extra episode-authored screen text and
+old lens.cInf forced to zero.
+Trace actual production consumers. A rejection check or an
+exposed parameter does not establish correct creative
+application.
+p. 4: matched recognized words; -16.05 LUFS,
+-2.67 dBTP; 13 ms dry trailing quiet; four click
+candidates.
+Acoustic quality remains unconfirmed. Compare same passages
+across source, premaster, dry master and encoded mix.
+Candidate clicks may be consonants.
+p. 22: frog tree penetration 153 flagged
+frames to 0, minimum clearance 0.793 m.
+Correct actual path/obstruction; do not hide ink artifacts. Check
+moving footage as well as clearance.
+p. 23: scale final unchanged camera pose
+12.83 s.
+Correct scale and visibility do not prove satisfying story closure.
+pp. 1, 9–10: 840 reusable files, 495 historical
+files; two fresh installs of 269 packages;
+21-frame test and injected-failure tests.
+Strong historical component evidence. No independent model
+completed a fresh topic in the Nov 23 release; no listener
+confirmed the four click candidates.
+Do not treat these recorded historical outcomes as a fresh live audit. Use them as regression
+cases where relevant, and re-establish the current baseline before reconstruction.
+AI 3D VIDEO AUTOMATION  /  ISSUE 16
+REVISION 01
+Engineering handoff  |  28 November 2026  |  Planning specification
+3
+ISSUE 16 / 03 / RECONSTRUCTION SPECIFICATION
+Investigation coverage and
+ownership
+ ID
+Investigation
+Responsibility
+16-A
+Acceptance criteria
+Use approved requirement-level outcomes.
+16-B
+Automated verification
+Executable checks for measurable requirements.
+16-C
+Defect classification
+Identify severity, symptom, cause and affected scope.
+16-D
+Evidence management
+Identify reviewed revisions and outputs.
+16-E
+False negatives
+Find missed material defects.
+16-F
+False positives
+Avoid rejection of correct intentional behavior.
+16-G
+Integrated verification
+Prove module cooperation.
+16-H
+Perceptual review
+Inspect actual motion and sound.
+16-I
+Production efficiency
+Remove measured unnecessary work.
+16-J
+Reference comparison
+Use suitable approved references.
+16-K
+Regression testing
+Protect working behavior.
+16-L
+Root-cause analysis
+Correct causal layer.
+16-M
+Verification coverage
+Map requirements to sufficient evidence.
+16-N
+Verification ownership
+One accountable reviewer; no duplicate responsibility.
+16-O
+Verification timing
+Check when relevant, before expensive work if useful.
+16-P
+Verification reliability
+No unsupported completion claims.
+These are investigation areas, not sixteen independently proven defects. Reuse evidence from
+other issues instead of creating a separate test for every row. The reconstructing agent selects
+the least redundant adequate proof.
+AI 3D VIDEO AUTOMATION  /  ISSUE 16
+REVISION 01
+Engineering handoff  |  28 November 2026  |  Planning specification
+4
+ISSUE 16 / 04 / RECONSTRUCTION SPECIFICATION
+Verification methods and detector
+calibration
+ Evidence level
+Required method and limits
+Deterministic
+Check hashes, imports, dependencies, lock freshness, frame/sample counts, PTS,
+dimensions, peaks, collision/clearance, contact, support and attachment. A passing
+test proves only its stated condition.
+Perceptual
+Inspect motion, camera framing, readability, acting, materials, lighting, narrator
+delivery, timing and mix in context. Still frames or ASR alone are insufficient.
+Integrated acceptance
+Review the final encoded MP4 in motion and with audio; compare with approved story
+and relevant reference. Use muted review when useful for isolating visual progression.
+Mathematical checks and interpretation
+Contact error: e(t) = ||P_hand(t) - P_object(t)||. Small error proves contact-point proximity, not
+natural reach. Inspect posture, support, whole-body micro-motion, clipping and prop behavior.
+Use tolerances justified by scene scale and visible results, not arbitrary universal numbers.
+Detector precision = TP / (TP + FP); recall = TP / (TP + FN). Use independently reviewed or
+deliberately injected known defects and correct controls when a detector has demonstrated
+problems. Report undefined denominators and sample sizes. Do not mandate a metric for every
+check.
+Risk
+Example and response
+False negative
+Pixel change passes while composition repeats; inspect narrative/visual progression.
+False positive
+Intentional darkness, flash, hold or physical contact is flagged; evaluate scope and
+intent.
+Audio screening
+A consonant may trigger a click detector; a missed flag is not proof of cleanliness. Listen
+to candidates in context.
+Sampling
+Two-second stills may miss a three-frame clipping defect; use relevant consecutive
+frames and playback.
+No universal weighted quality score. A serious defect cannot be averaged away by good results
+elsewhere. Use passed, failed, pending or not applicable, with evidence and scope.
+AI 3D VIDEO AUTOMATION  /  ISSUE 16
+REVISION 01
+Engineering handoff  |  28 November 2026  |  Planning specification
+5
+ISSUE 16 / 05 / RECONSTRUCTION SPECIFICATION
+Verification timing and corrective
+procedure
+ Stage
+Action
+Before costly work
+Resolve consequential plan, feasibility and capability risks. Do not impose a
+separate approval gate for each stage.
+During implementation
+Run relevant deterministic checks once inputs exist. Use targeted moving previews
+for risky interactions, transitions and effects.
+Final encoded result
+Inspect actual moving picture and sound, including opening, meaningful
+progression and ending. Use representative phone-size output; physical-device
+claims require actual device evidence.
+Focused repair
+Identify exact interval/frame and expected behavior; locate causal layer; repair;
+retest affected output and relevant regressions. Reassess failed diagnoses rather
+than repeat ineffective fixes.
+Revision and evidence validity
+Change
+Candidate affected outputs (verify actual dependencies)
+Sound effect
+Rebuild affected mix and export; retain unchanged picture and narration.
+Lighting
+Rerender affected picture/sequence and export; retain valid audio if timing and sound
+intent unchanged.
+Narration timing
+Re-align; relock authoritative direction; update phrase-anchored events, affected
+picture/mix/export; preserve fixed anchors if valid.
+Shared module
+Test affected consumers and regression cases; normal producing agent may not
+modify protected shared implementation.
+Identify reviewed outputs by source revision/hash, final MP4 hash, relevant time ranges, test
+procedure and result. Reuse receipts only when inputs and dependencies match. Record
+listening/playback actually performed and remaining limits. Use existing review records rather
+than build a second reporting framework.
+When an essential inspection cannot be performed, mark acceptance pending and report the
+blocker. A technical preview may be delivered as such. Do not mislabel an incomplete review as
+a passed production.
+AI 3D VIDEO AUTOMATION  /  ISSUE 16
+REVISION 01
+Engineering handoff  |  28 November 2026  |  Planning specification
+6
+ISSUE 16 / 06 / RECONSTRUCTION SPECIFICATION
+Research and experimental work
+ ID
+Investigation and required evidence
+E01
+Audit existing checks and actual consumers; identify duplicated responsibilities.
+E02
+Map approved requirements to sufficient deterministic/perceptual evidence and gaps.
+E03
+Reproduce representative historical failures with known correct controls.
+E04
+Evaluate relevant detectors for missed defects and incorrect warnings; calibrate applicability.
+E05
+Compare still samples, consecutive frames and moving footage; establish useful preview coverage.
+E06
+Compare source narration, premaster, dry voice, stereo mix and encoded audio; review joins, clicks
+and ending.
+E07
+Determine risk-based checks for ordinary reuse, new assets, contacts, camera paths and unusual
+effects.
+E08
+Demonstrate causal correction; avoid symptom masking and repeated ineffective attempts.
+E09
+Verify affected regressions and preservation of approved behavior.
+E10
+Test dependency invalidation, reuse of valid outputs, and focused regeneration.
+E11
+Establish a single accountable reviewer and consolidate overlapping reviews.
+E12
+Measure execution time, repeats, correction attempts, unnecessary renders, material defects
+detected/missed and tokens if accessible.
+E13
+Reuse Issue 01/11 final full-Studio audit and correct new conflicts.
+E14
+Independently produce representative fresh topics through normal route.
+E15
+Audit acceptance claims against actual reviewed evidence; pending where unavailable.
+Measure quality and resource costs together. No arbitrary token budget, number of checks,
+preview resolution or sampling interval should compromise the result. Record unavailable
+telemetry explicitly.
+AI 3D VIDEO AUTOMATION  /  ISSUE 16
+REVISION 01
+Engineering handoff  |  28 November 2026  |  Planning specification
+7
+ISSUE 16 / 07 / RECONSTRUCTION SPECIFICATION
+Conditional engineering decisions
+ Finding
+Required response
+Existing check is useful
+Preserve it. Integrate with normal route at appropriate stage.
+Two checks duplicate responsibility
+Consolidate only after demonstrating equivalent or improved coverage.
+Missed material defect
+Diagnose why; correct detector, workflow, capability or review coverage
+as appropriate.
+Correct behavior incorrectly rejected
+Clarify scope and intentional exceptions; adjust the detector without
+weakening mandatory requirements.
+Numerical success but poor
+visual/audio result
+Investigate actual footage, sound, guidance and implementation; correct
+root cause.
+Repeated correction fails
+Reassess diagnosis. Stop repeating ineffective variations. Report blockers
+and continue unaffected work where feasible.
+Excessive overhead
+Measure actual bottleneck; remove demonstrated unnecessary work, not
+meaningful quality checks.
+New technique improves quality or
+efficiency
+Compare against baseline and integrate only when benefit and
+compatibility are demonstrated.
+Agent cannot inspect required
+evidence
+Mark pending, specify missing evidence; deliver preview only if
+appropriate.
+Fresh production fails
+Trace normal entry, stage routing, interface, capability and application;
+repair actual cause and retest.
+Evidence inconclusive
+Keep verified baseline, record alternative findings, limitations and
+necessary follow-up research.
+Existing verification tools
+Inspect archived review-episode.py, short_qa.py, voice-review.py, lock-direction.py,
+verify-kb-release.py and existing camera/character regressions before changing the system.
+Review receipts and actual execution routes; names and historical presence are not proof of
+active use. Preserve useful checks. Adapt screen-text checks to Issue 05/14 without restoring
+captions.
+AI 3D VIDEO AUTOMATION  /  ISSUE 16
+REVISION 01
+Engineering handoff  |  28 November 2026  |  Planning specification
+8
+ISSUE 16 / 08 / RECONSTRUCTION SPECIFICATION
+Integrated acceptance and final
+closure
+ Gate
+Required proof
+A01–A02 Coverage and
+automation
+Material requirements mapped to sufficient evidence; measurable checks
+execute reliably.
+A03–A04 Perception and cause
+Actual visual/acoustic evidence examined; root causes corrected and
+affected results retested.
+A05–A06 Regression and
+ownership
+Unaffected capabilities preserved; one accountable reviewer, no
+unnecessary overlap.
+A07–A08 Evidence and efficiency
+Reviewed output identity recorded; valid unaffected outputs and evidence
+reused.
+A09–A10 Honesty and flexibility
+No unsupported claims; intentional permissible creative choices not rejected.
+A11–A12 Integrated acceptance
+Fresh independent videos through normal route meet approved identity;
+newly discovered material conflicts and defects corrected before final
+acceptance.
+Reconstruction sequence
+1. Initial full-Studio audit (Issue 01). 2. Dependency-led implementation and focused regression
+checks, resolving new conflicts as found (Issue 11). 3. Final comprehensive audit after all
+authorized changes. 4. Correct findings and retest affected routes. 5. Independent fresh
+production validation. 6. Present evidence and limitations for owner approval. No third
+independent audit or eighteen separate final reviews.
+Choose the minimum representative set that covers real engineering risks: e.g., city acting and
+props, scientific curiosity with scale changes, nighttime adventure with dynamic lighting. These
+are candidate coverage cases, not mandatory topics. Reuse suitable other issue productions. A
+failed fresh production must trigger diagnosis and correction, not a hidden test-only workaround.
+Ordinary production uses verified shared functions and relevant episode checks; do not repeat
+full reconstruction stress tests for unchanged capabilities. Preserve final MP4 outside disposable
+projects, no unapproved shared asset promotion and no dependency on 2D Studio (Issue 09).
+AI 3D VIDEO AUTOMATION  /  ISSUE 16
+REVISION 01
+Engineering handoff  |  28 November 2026  |  Planning specification
+9
+ISSUE 16 / 09 / RECONSTRUCTION SPECIFICATION
+Sources, scope and limitations
+ Source
+Relevant evidence
+H1: Shorts_Knowledge_Base_Produ
+ction_Handoff.pdf
+Physical pp. 1–10 current Nov 23 guide; pp. 17, 22–25 historical
+camera/geometry/character tests; pp. 71–73 audio review and export.
+Embedded shorts-evidence.zip and fresh-chat-evidence.zip.
+Issue 01 Rev03
+D04/D05/D11 and D12–D19, initial/final audits, guidance, quality first and
+uncertainty protocol; final p. 24.
+Issue 03 Rev03
+Authoritative timing, invalidation, locked source identity, actual encoded
+checks.
+Issues 09, 10, 11, 15
+Storage and independence; upstream behavior; continuous conflict closure;
+production architecture.
+Issues 02, 04–08, 12–14
+Approved voice, camera, caption removal, character, focus, environment,
+rendering, ending and text requirements.
+Owner decisions and Issue 16 brief
+Single accountable reviewer, meaningful consistency check, root-cause
+correction, production quality before token savings.
+Research limitations and delegated decisions
+No live Studio inspection, new execution, audio listening, frame measurement, detector
+calibration, audience analysis or resource benchmarking performed for this PDF. Historical
+evidence is not proof of current behavior. The reconstructing agent must obtain the missing
+evidence, document conditional actions, preserve verified baseline behavior when inconclusive,
+and report unresolved limitations.
+The three evidence categories, risk-based review method and requirement-level outcomes are
+proposed engineering choices. Exact tools, thresholds, preview method and test topic count are
+delegated to the reconstructing agent based on evidence. No prior PDF revision is required at
+this stage; the master specification coordinates their exact versions and integration. No live
+changes authorized by this planning artifact alone.
+Module boundaries
+Issue 01 owns routing and audits; 10 upstream behavior; 11 authority; 15 execution and
+recovery; 16 verification method and acceptance; 17 sound/music; 18 storytelling and retention.
+Do not introduce competing requirements. Producing agents receive resolved stage guidance,
+not all reconstruction PDFs.

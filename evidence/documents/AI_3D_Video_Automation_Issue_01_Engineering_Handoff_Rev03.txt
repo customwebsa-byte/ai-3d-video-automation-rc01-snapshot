@@ -1,0 +1,991 @@
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+1
+ENGINEERING HANDOFF / MODULE 01 OF 18
+AI-3D-Video-Automation
+Agent Guidance and Token Efficiency
+Approved requirements, source evidence, proposed architecture and implementation
+acceptance plan.
+Document control
+Value
+Prepared
+24 November 2026
+Status
+Requirements agreed; engineering implementation pending
+Baseline
+23 November 2026 release 3a60cf89903c (840 reusable files verified)
+Historical baseline
+22 November 2026 release c7c9ca5eb670 (495 files verified)
+Intended operator
+AI agent in ChatGPT desktop / YouTube workspace, with access to the
+Studio files and executable tools
+Authority
+Owner approves changes to the shared Studio; engineering agent selects
+implementation details within agreed boundaries
+Primary objective: consistently produce high-quality, retention-oriented, code-rendered Shorts
+across varying topics. Preserve the approved production system, style and methods. Optimize
+tokens only where doing so does not impair quality.
+This document is the first of a coordinated issue series. It is a specification, not an implementation receipt. No live
+Studio files were changed during this planning discussion.
+REVISION 02 | SUPERSEDES THE ORIGINAL ISSUE 01 HANDOFF
+24 November 2026. All original requirements remain in force. This revision adds a mandatory final
+project-wide guidance and instruction audit after all authorized module improvements are
+complete, in addition to the initial audit and Issue 01 validation. See pages 12–13 and 18–19.
+REVISION 03 | CURRENT AUTHORITY (26 November 2026)
+Supersedes Revision 02. Original requirements retained. Read pp. 20?24 for approved specialization,
+benchmarking, research protocol and final integration gates.AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+2
+ISSUE 01 / 02
+Reader guide and scope
+ Section
+Contents
+03–04
+Decision baseline and evidence: what failed, what changed, what remains unknown
+05–06
+Original GitHub foundation, software and existing routing
+07–09
+Requirements, instruction architecture and execution contracts
+10–11
+Production planning interface, recovery and ownership
+12–13
+Implementation sequence and acceptance evidence
+14–16
+Owner statements and engineering interpretations
+17
+Issue register, exclusions and source index
+Use this document correctly
+Read the current live root entry and release status before changing anything. Compare it with
+the 23 November handoff, then resolve any differences with the owner. Do not apply historical
+November 22 instructions as if they were current. Treat the original repository as a technical
+reference, not as authority to reverse the owner’s later artistic decisions.
+This document authorizes no production-time changes to shared files. The owner has agreed to
+the direction of future improvements; the implementing agent must work under an explicit
+Studio engineering assignment. A proposal for a later discovered improvement is not permission
+to integrate it.
+Issue boundary
+Issue 01 addresses specification, coverage, application, routing, context efficiency and authority.
+It sets interfaces for later work on camera, environments, audio, planning and verification; it
+does not settle their detailed algorithms. Retain the approved current behavior until the
+respective issue is resolved. Do not treat all 18 modules as an instruction to implement
+simultaneously. During planning, identify the exact statement that introduces an out-of-scope
+issue, cite its issue number, preserve the requirement and return to the current issue.
+Evidence labels
+Confirmed: documented in the source or directly observed in pinned code. Owner decision:
+explicitly established in discussion. Engineering proposal: implementation choice to be
+validated. Open: hypothesis or unverified production outcome. A successful technical test does
+not establish artistic acceptance.
+Additional mandatory section | Pages 18–19
+Reconstruction sequencing, final guidance continuity audit, quality criteria and closure evidence. Apply
+these requirements together with the original implementation sequence and acceptance criteria.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+3
+ISSUE 01 / 03
+Decision baseline
+ ID
+Owner-approved policy / requirement
+D01
+Production quality first: composition, animation, storytelling and presentation must not be
+reduced to save tokens. Token reduction is a bonus, not an independent quality target.
+D02
+Standardize methodology, visual identity, composition principles, scripting structure,
+presentation and pacing. Vary the subject and its necessary content, not the core architecture.
+D03
+Use executable code for the video: preserve Three.js / Remotion production. Do not substitute
+AI-generated video.
+D04
+Use precise, actionable and structured guidance. Classify rules as mandatory, default,
+conditional or discretionary. Technical organization is an engineering decision.
+D05
+Interpret owner requirements into structured production specifications. Do not turn raw
+conversation statements into competing active instructions.
+D06
+Provide applicable guidance progressively. Keep specialist material accessible, and use
+established capabilities instead of repeatedly reconstructing them.
+D07
+Correct production causes, not symptoms. Keep at least one consistency check per material
+issue; avoid redundant reviewing agents.
+D08
+Normal production may adapt the episode and change techniques. It must not modify the
+shared Studio.
+D09
+Recover and continue; report the failure, actions and result. Do not present unresolved quality
+failures as successful final acceptance.
+D10
+Pitch improvements with evidence; owner has final say on modifying Studio files. No automatic
+promotion, even if tests pass.
+What is constant?
+Same production system and identity: rendering stack, approved style, storytelling and scripting
+methodology, camera and composition principles, narration identity, audio and verification
+methods. Different subject: verified facts, exact words, objects, environments, actor roles, event
+timings, paths and necessary sounds. Consistency does not mean repeating the same shot or
+story regardless of topic.
+D11 | Final guidance continuity
+Retain the initial audit and Issue 01 checks. Update affected guidance during reconstruction. After all
+authorized changes, perform a final full-Studio guidance audit and integrated production validation. See
+pp.18–19.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+4
+ISSUE 01 / 04
+Documented incidents and
+root-cause hypotheses
+ Evidence
+Interpretation / status
+Ant production: 1,513 frames, 8 beats; schematic
+25.40–38.93 s. [H1 pp.2–3]
+Earlier thought-to-beat mapping and weak visual
+planning. Later guide separates beats and thoughts;
+independent episode not tested.
+Generic renderer forced lens.cInf = 0; upstream
+sets shot-specific blur. [H1 p.3; G1]
+Confirmed capability bypass, not evidence of a token
+limit. Latest farBlurPx route introduced; verify actual
+integration.
+Five historical fixtures: 4.37–12.83 s longest
+unchanged poses. [H1 pp.15–17]
+Previous cameraFromPlan and separate pump adapter
+held identical poses. New arrival/departure route
+documented; preserve legacy reproduction.
+Frog camera entered tree; initially suppressed
+ground ink. [H1 p.22]
+Wrong-layer correction; original sightline principle not
+applied. Relocating tree fixed tested collision.
+Static actor / independent prop motion bypassed
+available action controls. [H2 pp.5,18–19]
+Confirmed integration issue; shared action and contact
+route introduced.
+Generic world initialized light/camera but not a
+developed topic set. [H1 p.15]
+More agent-authored scene work; stronger reusable
+foundations warranted.
+Starter registered BridgeShort only on 22 Nov; 23
+Nov copies listed BridgeShort and FreshPilot. [H1
+pp.9,15]
+Historical registration restriction; corrected in tested
+installation.
+Historical ASS guidance vs installed FFmpeg
+filters; bridge-specific sound schedule. [H1
+pp.27–28; H2 p.5]
+Mismatch / incomplete generalization; working Remotion
+captions and directed-audio routes exist.
+The reported separate scene with a visible building missing roofs was not located in the
+searchable PDFs. Treat it as owner-reported evidence, not an independently confirmed artifact.
+Use it as a test case for visual completeness, not as proof of a particular code failure.
+Open: exact model context, file access trace, reasoning budget and causal explanation for low quality. No
+execution telemetry or controlled quality/token comparison establishes a ChatGPT limiter as the cause.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+5
+ISSUE 01 / 05
+Original repository and reusable
+foundation
+Pinned public repository: mromidev/claude-animated-shorts, commit
+e3b817b6afc6cd413466d43f11ba31209e034bbf. The main branch matched this revision when
+queried in the preceding discussion. Its demonstrated bridge production is a 67-second
+animated historical story, rendered locally with Three.js and Remotion. External assets, narration
+and installed dependencies may still be required. [G1]
+Source / capability
+Engineering relevance
+templates/bridge/Bridge.tsx
+Integrates world, per-frame story and post chain: separate ink pass,
+lens blur, bloom, tone mapping, grading.
+story.ts
+Authored camera keys, moving inspections, events, shot-specific
+focus/blur, transitions.
+build.ts / paint.ts
+Procedural sets, reusable detailed houses, materials and texture
+generation. house() constructs walls, roof, chimney, relief details; it
+uses sightline filtering.
+world.ts
+World posing, camera application, lighting and visibility; scene state
+tied to story clock.
+toon.ts / cast.ts / cardshade.ts
+Drawn characters, placement, acting, effects and scene lighting.
+templates/audio/ and scripts/
+Synthesis, score, event cues, mix, stills and QA tools. Bridge-specific
+schedules require adaptation.
+SKILL.md / references/
+Workflow, measurable style parameters and examples. Later motion
+report supersedes early hold estimate.
+Why this matters
+The original asks the agent to copy a working bridge implementation and adapt it. The Studio
+retains the source and fixtures, but its generic route relies more heavily on newly authored
+scene code. Copying/importing/executing a file is not the same as reading its contents into
+model context. Reusable executable capabilities encode many decisions once and reduce
+repeated agent reasoning.
+Do not clone the bridge setting into every topic. Extract and expose reusable functions through
+the standard route, retain complete runnable examples and preserve story-specific code as
+examples. The original used specialist agents and several review rounds; superiority in quality
+per token has not been demonstrated in a controlled comparison.
+H1 p.15: 98 originals mapped (58 direct blob matches, 40 newline-normalized); 70 original-present, 20
+equivalent, 7 example-specific, 1 superseded. Presence is not utilization.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+6
+ISSUE 01 / 06
+Current infrastructure and route
+Live root documented: F:/ToolResources/AI-3D-Video-Automation. Workspace AGENTS.md
+locates SKILL.md; Studio AGENTS.md points to the route, projects/<episode>, fixtures/ and
+archives/c7c9ca5eb670. The current root SKILL.md already links specialist guidance at decisions
+and asks fresh chats to read assets/remotion-starter/DIRECTING.md. [H1 p.1; Z1]
+Subsystem
+Existing software / data
+Visual
+Three.js, React, React Three Fiber, @remotion/three, Remotion, TypeScript,
+Canvas2D, WebGL/Chromium, postprocessing.
+Audio
+Qwen3-TTS 12Hz 1.7B Base, SampleAudio Narrator reference, pinned decoder,
+CUDA where available, Whisper alignment, Python/NumPy/SciPy,
+FFmpeg/ffprobe. Voice worker and reference resources reused from separate 2D
+studio.
+Orchestration
+Node.js/npm, Python, Markdown guides, JSON source/locked direction, episode
+starter and local modules.
+Verification
+Perspective box animatic, image comparisons, frame/signal analysis, hashes
+and scoped receipts.
+Current normal path (retain and refine)
+AGENTS.md → SKILL.md → production-decisions.md and DIRECTING.md → verify answer →
+choose opening → stage changes → audition thoughts and lock time → build episode → review
+and finish. Specialist files are linked at decisions. Current architecture already implements
+progressive disclosure in part; the total context reduction is unmeasured.
+Current starter uses create-episode.py, direction.story.example.json, episode-set.ts,
+EpisodeScene.tsx, DirectedEpisode.tsx and a locked direction packet. The lever proof and
+baggage plan supply demonstration data, not a finished topic world. The archived bridge and
+five full-length QA fixtures remain reference material. [H1 pp.6–10]
+Operating model
+Owner uses ChatGPT desktop with a referenced Studio, e.g. a named model such as 6.1 Sol. Do
+not require API keys, a custom router, or API billing architecture. Actual file access and execution
+depend on the available environment. Context use, tool output and repeated reasoning can
+matter even without direct API billing; no numerical limits or model-specific reasoning
+guarantees are assumed.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+7
+ISSUE 01 / 07
+Requirements: four guidance
+dimensions
+ ID / dimension
+Required engineering result
+G-A Application
+Every production stage consumes the correct existing executable capability
+through the normal path. Preserve functionality while generalizing; no silent reset,
+substitution or bypass.
+G-C Coverage
+Applicable guidance covers material decisions, including scene detail relative to
+visibility, creative direction, effects and risk handoff. Supply examples and compact
+decision rules rather than exhaustive object-specific instructions.
+G-R Routing
+One clear start, stage-specific required reads and conditional specialist access. Link
+directly to the current executable path, inputs and output; eliminate accidental
+historical routes.
+G-S Specification
+Define mandatory invariants, defaults, conditional behavior and discretionary
+choices. Use precise technical contracts and actionable guidance rather than broad
+adjectives or duplicated prohibitions.
+Rule classification
+Class
+Example / meaning
+Mandatory
+Preserve the approved core pipeline; normal production writes episode files only.
+Default
+Use the established brisk main travel as a starting point; adapt only as permitted
+by the scene.
+Conditional
+Use selective focal blur where it improves visual hierarchy; wide geography may
+remain sharp.
+Discretionary
+Choose the topic-specific camera trajectory, object demonstration and analogy
+within approved principles.
+Engineering decision: organize requirements according to purpose and dependencies. One
+authoritative definition per invariant where practical, not one physical file for every rule or one
+monolithic file for all rules. Cross-reference rather than copy competing definitions. The owner
+does not need to select folder schemas or implementation architecture.
+Translate the approved decisions into the active technical specifications. Keep exact owner
+statements in this handoff and/or archived decision evidence. Explicitly distinguish an authorized
+project engineering task from a normal episode request; do not create a permanent
+raw-user-instruction priority layer.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+8
+ISSUE 01 / 08
+Routing and information architecture
+Improve the existing hierarchy, not replace it without reason. The following is a proposed logical
+contract; file names may be adjusted to the current live tree after inspection.
+Layer
+Contents / behavior
+Entry
+Workspace locator → root SKILL.md. Establish mode, production identity, input,
+route and deliverables. No long history.
+Stable specifications
+Approved style/operational rules and shared contracts. Read once when
+necessary; record compact persistent episode state.
+Stage guidance
+Explicit required specialist reads, available capabilities, input/output contracts,
+conditional lookup triggers.
+Capability interface
+Function/API signature, parameters, dependencies, example and known limits;
+executable code holds technical mechanics.
+Episode state
+Structured plan, asset decisions, event timing, risk list and work outputs; carry
+forward instead of re-deriving.
+Reference/archive
+Original GitHub, historical incidents, rejected versions, research and completed
+examples. Retrieve when diagnosing or selecting a method; not default context.
+Proposed routing map
+Input topic → source-backed answer / script → visual and asset plan → existing capability
+selection → narration and timing lock → build/animate → render/mix → single scoped review →
+deliver. Use conditional branches for a required missing capability or recovery, not competing
+whole production workflows. Keep temporal dependencies intact; exact pipeline design remains
+Issue 15.
+Context efficiency
+Do not load all files merely because they exist. Provide the mandatory stage information when
+needed, plus relevant examples and source only when necessary. Use concise interface
+descriptions instead of repeatedly reading large implementations. Retain gigabytes of useful
+models, assets and research when they do not burden active context. Quality overrides token
+savings. No fixed per-stage budget, speculative rate-limit workaround or forced truncation.
+Engineering proposal: record stage, selected implementation and essential input/output in the episode receipt;
+avoid a new large logging system or repeated prose summaries.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+9
+ISSUE 01 / 09
+Capability integration and fixed
+production architecture
+ ID
+Implementation requirement
+C01
+Inventory existing capabilities against the pinned GitHub and current adapted source. Map
+each to a runnable entry, dependencies, example and applicability. Distinguish retained
+source, callable function and proven normal-route behavior.
+C02
+Make commonly needed capabilities part of the normal production foundation: approved
+character rendering, lighting, materials, outlines, shadows, focal control and shared timing.
+Context-dependent values remain authored.
+C03
+Retain complete working examples and a complete reusable foundation; avoid an empty world
+as the only practical starting point. Adapt topic-specific geometry and story without copying
+bridge content indiscriminately.
+C04
+Use existing parameterized components where suitable. For missing functionality, add an
+episode-local compatible extension; no shared mutation during production.
+C05
+Prevent alternative routes from silently losing functionality. Investigate exact data flow and
+defaults, not only file presence. Preserve historical fixtures and release identity.
+C06
+Use one consistent method for new episodes; avoid unnecessary per-topic renderer, camera,
+shader or mixing rewrites. Preserve protected approved artwork and audio identity.
+Concrete example: environment
+An existing house constructor provides a complete recognizable building, including roof and
+surface details. The planner selects the appropriate component, position, scale, style and level of
+detail; the function supplies its internal construction. For a novel object, specify visible essential
+components and required behavior. Do not add a separate reviewer for roofs, walls, windows,
+etc.
+Concrete example: focal control
+The upstream Bridge.tsx reads dofAt(f) and assigns fx.lens.cInf = d.cInf. The old generic
+renderer forced zero. The current guide specifies camera.farBlurPx and focus follows look. Verify
+the actual normal route consumes the planned value; zero is a legitimate intentional wide-shot
+choice, not a universal disablement. Do not introduce a new generic blur system merely to
+address a bypass.
+Detailed capability audit: Issue 10. Detailed lens design: Issue 07. This module establishes integration and routing
+requirements.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+10
+ISSUE 01 / 10
+Planning interface and risk handoff
+The current plan already uses SCRIPT.md, source direction.json, named events, camera poses,
+action timing and worldBoxes. It does not establish comprehensive object detail planning in all
+productions. Improve the existing plan as a single source of episode intent. Do not invent a
+parallel timing authority.
+Plan data
+Minimum useful information
+Purpose and evidence
+Topic, source-backed answer, opening, causal progression, ending image;
+script claims and qualifications.
+Scene and object intent
+Zones and landmarks, object inventory, recognizable essential parts,
+interactions and visible before/after states.
+Visibility and detail
+Complete camera path including close approaches, scale, silhouettes, visible
+surfaces and required detail. Simplify invisible parts only when they cannot
+affect required views, shadows, interaction or story.
+Capability selection
+Existing constructor/rig/material/effect route; parameters and exceptional
+episode-local work. No repeat implementation if a suitable function exists.
+Camera and timing
+Arrival/departure, focal object, handoff, visible event, word/event anchor; lock
+against approved narration.
+Risk handoff
+Specific likely defect, asset/event/shot identifier, expected result and what to
+inspect. Example: roof visible on crane shot; check completeness at the
+relevant frame.
+Review result
+One responsible reviewer, actual artifact/time, observed result, correction and
+retest if needed.
+Plan every material requirement, not every polygon or internal part of a proven component. A
+low-detail object must retain essential recognizable features. An object can be far at first and
+close later; use full path visibility. Preserve the existing bounding-box preview for coarse staging,
+but do not confuse boxes with final contact or perceptual proof.
+World-space measurement text, signs and useful annotations are permissible when anchored to
+the environment with perspective, rather than fixed screen-facing headings. Exclude chapter
+numbers, headings and persistent footer overlays; timed spoken captions are separate. Exact
+text rules belong to Issue 14. Camera continuity, retention and visual progression belong to
+Issues 04 and 18.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+11
+ISSUE 01 / 11
+Authority, recovery and
+improvement pitch
+Production mode — protected shared Studio
+Normal episode requests may read shared instructions, copy/use approved components, create
+and edit episode-local source/assets and generate temporary outputs in approved locations. Do
+not alter shared code, guides, templates, approved profiles, dependency configuration, fixtures,
+archive or release manifests. Do not delete retained shared material or mutate a shared target
+through a junction. Confirm write targets and use an isolated episode folder.
+Engineering mode — explicit authorization
+Only an explicit owner instruction to modify the Studio authorizes shared edits within the
+approved scope. Preserve the baseline, stage changes, demonstrate compatibility and produce a
+change receipt. Do not treat passing tests, a successful episode or a suggestion as permission to
+promote a new shared technique. Engineering choices inside the authorized scope are the
+implementing agent’s responsibility.
+Autonomous recovery
+If an episode defect occurs, identify the responsible layer. Change technique within episode
+scope, reuse working capabilities, and rerun only affected outputs. Continue with the best viable
+approach; do not stop simply because one attempt failed. Simplification must preserve the
+quality requirement. If a material defect remains, finish the feasible work, label the output as a
+technical preview or incomplete where appropriate, and report it. Do not claim impossible
+completion or run indefinite retries.
+Required failure report
+Record
+Incident
+Episode, revision, time/frame, expected vs observed result and evidence.
+Recovery
+Cause if established, attempts, changed technique, exact affected files and
+retest scope.
+Outcome
+What was completed, unresolved limitations, quality impact, whether final
+acceptance was achieved.
+Improvement pitch
+Problem, proposed shared change, evidence of improvement, cost/risks,
+compatibility, alternatives, affected paths and rollback. Explicitly request
+owner approval.
+A pitch should make a persuasive evidence-based case, including negative findings and
+uncertainty. The owner has the final say. Keep candidates separate from active shared files until
+approved.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+12
+ISSUE 01 / 12
+Implementation sequence —
+authorized engineering work
+ Step
+Action and evidence
+1. Baseline
+Open live AGENTS.md, SKILL.md, production-decisions.md, handoff status,
+DIRECTING.md. Verify current release, paths and scope; compare with 23 Nov
+baseline. Preserve existing assets and fixtures.
+2. Route audit
+Trace actual file reads / commands from topic through render. Map active guides,
+obsolete routes, cross-module inputs and outputs. Identify ambiguity, missing
+guidance and bypasses.
+3. Capability audit
+Use pinned source, references/reference-capabilities.json (verify live path), bridge
+and generic starter. Confirm actual consumers and necessary dependencies;
+prioritize high-impact lost functionality.
+4. Guidance
+refinement
+Revise active entry, specialist routes, rule classes and links. Maintain concise stage
+handoffs. Remove contradictory instructions from active routes without deleting
+evidence.
+5. Foundation
+integration
+Connect appropriate reusable executable capabilities into the default starter; provide
+complete runnable examples. Adapt rather than rewrite. Preserve existing user
+selections.
+6. Episode plan
+interface
+Extend existing plan only where needed for asset completeness, capability selection
+and risk handoff; preserve locked timing contract. Update relevant consumers
+together.
+7. Recovery and
+verification
+Protect shared files during normal production, consolidate duplicate AI reviews, keep
+deterministic checks for real invariants. Add scoped incident/pitch reporting without
+automatic promotion.
+8. Validation
+Run baseline and new-route tests in isolated copies. Compare representative fresh
+episodes or focused scenes, record results, limitations and proposed release change.
+Files to inspect, not blindly overwrite
+Root: AGENTS.md, SKILL.md. Guides: references/production-decisions.md, story-direction.md,
+production.md, fresh-chat-review.md, production-handoff-status.md, look-and-review.md,
+character-actions.md, fast-narration-tutorial.md, audio-direction.md, captions.md, fixtures.md.
+Starter: assets/remotion-starter/DIRECTING.md, package.json, direction.story.example.json,
+src/studio/EpisodeScene.tsx, DirectedEpisode.tsx, action-camera.ts, episode-set.ts,
+scripts/render-episode.mjs. Shared scripts: create-episode.py, lock-direction.py,
+review-episode.py, voice.mjs, directed-audio.py. Verify paths on live system before edits;
+embedded archive is partial.
+No exact replacement file layout is mandated. Agent chooses the smallest coherent design consistent with the
+current architecture and all agreed requirements.
+Mandatory continuation: steps 9–12 (p.18)
+Do not close Issue 01 at step 8. Update affected guides during subsequent changes, then perform the final
+project-wide audit, correction and integrated validation after all authorized module improvements.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+13
+ISSUE 01 / 13
+Acceptance and evidence
+requirements
+Use one reviewer per issue. Keep script-based validation for meaningful deterministic invariants.
+Avoid independent agents reviewing the same question. Fix the cause before adding checks; a
+retest after a correction is necessary evidence, not redundant review.
+Acceptance ID
+Evidence of completion
+A01 Route
+Fresh chat reaches correct current stage instructions and callable implementations
+from the normal entry. No stale or contradictory active route.
+A02 Guidance
+Representative plans identify material visible components, required capability and
+risks; mandatory/default/conditional/discretionary rules are distinguishable.
+A03 Integration
+Show actual rendered output and parameter flow for representative capabilities,
+including intended selective blur and complete objects. File hashes alone do not pass.
+A04 Preservation
+Legacy fixtures reproduce within documented scope; current protected style and
+capabilities preserved. Compare source/receipt and actual output.
+A05 Scope
+Normal episode run leaves shared Studio unchanged. Local recovery and
+improvement proposal do not modify active core.
+A06 Recovery
+Simulated or real episode defect handled with scoped correction, continued work,
+accurate report and no false completion claim.
+A07 Efficiency
+Compare relevant read counts, duplicate reasoning, corrections and tokens if
+available; do not reduce quality to obtain lower counts. Report unavailable telemetry.
+A08 Generalization
+Controlled fresh-topic comparison across mechanism, history and scale or equivalent
+contrasting subjects. Same model/settings/facts where possible. Independent full
+episode acceptance still needed.
+A09 Review
+One responsible reviewer compares actual picture/audio, targeted risks and overall
+quality; keep unresolved listening/visual evidence explicit.
+Diagnostic option: compare the normal route with a focused route on the same scene brief,
+model and reasoning setting. Record which files and capabilities were used and compare
+matched renders. Better results on focused route suggest a routing problem; both poor results
+require investigation of guidance, integration or capability. A single comparison cannot prove
+causality.
+Do not guarantee YouTube retention. After authorized publication, compare stayed-to-watch, average percentage
+viewed and timestamped dips against comparable topics/lengths/traffic. Retention design and evaluation remain
+Issue 18.
+Additional acceptance gates A10–A13 (p.19)
+Final acceptance requires evidence from the fully reconstructed Studio, not only from Issue 01 in
+isolation. The final guidance audit and integrated fresh-topic production tests are mandatory.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+14
+ISSUE 01 / 14
+Owner statements — priority and
+authority
+Verbatim extracts from the latest owner responses in this planning conversation (24 November 2026). Spelling
+and capitalization are preserved. The engineering interpretation follows each extract.
+Quality and intended use
+ I think that we should prioritize better composition, animation, and storytelling rather than fewer
+token usage. Fewer token usage is the lowest priority bonus that we have. I also want to clarify how I
+exactly will use this project. Say that we are on the desktop version of ChatGPT. I then use a model
+such as 6.1 Sol. I then reference the Project or let's just call it knowledge base that we are creating. It
+then follows that instructions. Now I don't quite understand fully how the token usage works but you
+might be referring to using API Keys with my own router rather than using ChatGPT in of itself but that
+is none of my business or understanding. That brings me back to the question, let's prioritize
+production quality but as much as possible that DOESN'T compromise token usage in any way.
+Interpretation: quality takes priority; avoid waste where possible. No API billing/router
+requirement. Do not interpret the last sentence as a hard prohibition on necessary tokens; the
+explicit priority is better production.
+Recovery and shared files
+ I would go with your recommendation where we allow the AI to change certain techniques and
+attempt targeted recovery independently given that this does not directly modify the Project files
+itself. Unless we are not actively modifying the Project then let's not permit or allow any modifications
+to it.
+I also want to put a mix if your "Stop and report" part but explicitly we do not want it to stop rather we
+want the agent to create a report on what happened and what did they do afterwards to complete the
+task.
+Interpretation: continue feasible production with episode-local recovery; report unresolved
+defects and outcome. Do not change shared files during ordinary production. The active
+engineering assignment is separate.
+Improvement approval
+ For that I believe the agent should report it to us in a sort of "pitch" way. It will try its best to persuade
+me to modify the Project because it made it better. Our word has the final say.
+Interpretation: no autonomous core promotion; propose evidence-backed change and obtain
+approval.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+15
+ISSUE 01 / 15
+Owner statements — guidance and
+decision ownership
+Instruction structure
+ I don't think that every production requirement should be within one location in the Studio. Again, I
+am not quite familiar with formatting everything so this may be something that you should
+understand more and choose. What we want is a structured Project that establishes proper guidance
+and proper instructions rather than broad ones like what we have stated.
+I don't think that we should include explicit user requirements. I think that you should instead
+interpret the requirements that I have into a format the creates a structured and properly guided
+Project.
+Question 03 - Yes I believe that this is the correct direction for the Project in which it would enhance
+our project.
+Interpretation: distribute guidance coherently by concern; formalize owner intent into
+operational rules. The third answer approves classification into mandatory, default, conditional
+and discretionary rules.
+Engineering decisions belong to the agent
+ I would want questions that are more preferences or critical questions, questions to answers that have
+not already been established, or things where it's broad.
+If you are to give me critical questions then give me a brief on it so that I know more and are able to
+weigh the upsides and the downsides of the project.
+Now, you are tasked to choose the option that fits in with the narrative that we have decided which is
+a structured project that properly guides and the likes. I also want you to reference our previous
+conversations.
+Interpretation: do not ask owner to decide folder structure, schema, technical routing or
+routine architecture when engineering evidence supports a choice. Ask only about unresolved
+preferences or consequential trade-offs; explain alternatives and effects.
+Verification
+ This means that instead of having multiple agents checking the same issue, we will only have one
+agent checking the same issue.
+Rather than using up token usage from multiple checks we instead attack the direct issue here rather
+than attacking it along the way.
+Interpretation: one accountable reviewer per issue, targeted retest and deterministic technical
+validation; no repeated AI reviews by default.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+16
+ISSUE 01 / 16
+Owner statements — style and
+related module interfaces
+Meaning of flexibility
+ I meant that I wanted to retain the video style, production system, composition, and everything. The
+only thing that would vary here is the subject of the video. The planning, production, scripting would
+remain constant and only the topic of the video would change. That is what i mean of varying topics or
+broad scope.
+The things such as how we display the video, what the script would be and how everything flows
+would be consistent and very optimized for youtube retention BUT the only thing that varies is what
+the topic is.
+Interpretation: fixed production methodology and identity with topic-specific content. Optimize
+for retention without claiming a measured guarantee. Preserve creative choice of exact content,
+framing and physical actions within the method.
+Planning, visual completeness and risks
+ We should have our planning module plan every single detail, specify what things should be specific
+and detailed and which things shouldn't. It should also include all the features that there are suppose
+to be there.
+Places where there might be inconsistencies with and those places where the generation might get
+something wrong it would instruct our checking or verification module to also specifically checl those
+places where it might have an issue with.
+Interpretation: specify material production needs and visibility-based detail; reuse executable
+component internals; hand likely failure points to one reviewer. Detailed plan design is Issue 15.
+Camera and world-space text
+ The entire video COULD have no direct cuts but it could have camera movement tricks or transitions.
+For example measuring the height of a character, when the camera moves the length display should
+be relative to the world and the position it is in which is in a 3D plane rather than a fixed 2D display.
+Interpretation: favor spatial continuity and meaningful movement; useful text is
+world-anchored, not screen furniture. Retain these for Issues 04 and 14.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff
+17
+ISSUE 01 / 17
+Remaining issue register and source
+index
+ ID
+Issue
+01
+Agent Guidance and Token Efficiency — specification complete; implementation pending
+02–05
+Audio Artifacts and Narration Stability; Audio Continuity and Synchronization; Camera
+Movement and Transitions; Caption Accuracy and Synchronization
+06–09
+Character Modeling and Animation; Depth of Field and Focal Control; Environment
+Composition and Modeling Detail; File Structure and Dependency Management
+10–13
+GitHub Reference Integration and Utilization; Instruction Conflicts and Hierarchy; Lighting,
+Materials and Rendering; Narration and Video Endings
+14–18
+On-Screen Text and World-Space Annotations; Production Architecture and Workflow; Quality
+Assurance and Verification Efficiency; Sound Effects and Music; Story Direction, Visual
+Progression and Retention
+Next issue: 02 — Audio Artifacts and Narration Stability
+Owner confirms audible blips, cracking and robotic instability. H1 p.4 reports four click
+candidates within thoughts, not at joins: 10.47152, 17.08852, 46.34652 and 49.03652 s. No
+confirmed cause. Compare source → premaster → mastered voice → mix → decoded output at
+matched playback level. Do not assume a decoder defect. Ending tone is Issue 13; continuity
+and mix timing Issue 03.
+Primary evidence
+H1. Shorts_Knowledge_Base_Production_Handoff.pdf, 232 pages. Current revision pp.1–10; 22
+Nov field guide pp.11–50; earlier report pp.51–232. See pp.2–4 incidents, 5–10 current
+route/tests, 15–17 integration/camera, 19–28 fixtures and audio, 34–40 implementation
+proposals.
+H2. YouTube_Shorts_Knowledge_Base_Conversation_and_System_Report_2026-11-22.pdf, 182
+pages. Historical baseline, decision record, implementation audit and conversation annex. See
+pp.1–8 audit; pp.13–19 production/acting; pp.23–27 captions/voice.
+Z1. H1 embedded fresh-chat-evidence.zip: studio/AGENTS.md, workspace/AGENTS.md,
+studio/SKILL.md, studio/assets/remotion-starter/DIRECTING.md, source/test/ant-review files.
+Earlier shorts-evidence.zip and original-system-report.pdf retained.
+G1. Pinned GitHub source: README, SKILL,
+templates/bridge/{Bridge.tsx,story.ts,build.ts,world.ts,cast.ts}, references/reports/motion.md.
+Inspected in preceding discussion. Owner statements: this conversation; extracts on
+pp.14–16.
+Limitations: no live F: access, new production, token measurements, listening diagnosis or implementation edits.
+ISSUE 01 / 18 • REVISION 02
+Reconstruction sequence and final
+guidance audit
+AI-3D-Video-Automation | Issue 01 | Planning handoff | Rev 02
+18
+Owner-approved requirement
+The final audit is mandatory after all authorized improvements from Issues 01–18 and any
+approved integration changes have been implemented. This is in addition to the original steps 1–8
+on page 12 and the existing A01–A09 checks on page 13. It does not authorize changes during
+normal episode production.
+Implementation order
+The issue numbers organize the planning discussion; they are not a required implementation
+sequence. Read the complete set of issue specifications and the eventual Master Reconstruction
+and Integration Specification. Resolve dependencies and overlaps before implementation. Where
+needed, agree on shared contracts before changing their consumers. Retain owner approval
+requirements.
+9. Maintain guidance during module changes
+For each authorized change, identify the affected instructions, entry routes, executable functions,
+interfaces and verification rules. Update these together. Record changed paths, the reason for
+each change and dependencies. Perform a focused check of the affected behavior and guidance.
+Do not perform a complete project-wide audit after every individual modification.
+10. Audit the fully reconstructed Studio
+After all authorized module changes and integration work, reopen the live entry points and trace
+the normal workflow from a new topic through final delivery. Review all active guidance, including
+conditional branches and specialist guides. Compare instructions with actual code, settings,
+dependencies and approved production requirements. Use the quality criteria on page 19. Do not
+treat historical examples as current requirements.
+11. Correct integration defects
+Correct obsolete paths, contradictory instructions, ambiguous or incomplete specifications,
+bypassed capabilities and mismatched interfaces at their source. Keep one accountable reviewer
+per issue. Recheck changed areas and dependent consumers; do not duplicate full audits unless
+material further changes invalidate the final evidence.
+12. Validate and report the integrated release
+Use fresh-topic production tests through the normal entry, not a special test-only route. Confirm
+actual capability use and review final picture and sound. Record exact release identity, evidence,
+unresolved defects and approval status. If a late modification affects prior evidence, repeat the
+affected checks before final acceptance. Present the final release for owner approval.
+ISSUE 01 / 19 • REVISION 02
+Final acceptance and revision record
+AI-3D-Video-Automation | Issue 01 | Planning handoff | Rev 02
+19
+Final audit quality criteria
+Check accuracy against the implementation; accessibility at the correct production stage;
+completeness of material requirements; specific and actionable instructions; executable capability
+integration; consistent terminology, hierarchy and rule classification; correct cross-module inputs
+and outputs; current references and paths; generalization across subjects; and maintainability
+without redundant active instructions. Preserve approved style, production methodology and
+shared-file protection.
+A10 | Guidance continuity
+Record all active instruction routes and their associated implementation or decision source.
+Identify and resolve material conflicts, obsolete links and missing guidance. Demonstrate that the
+final guidance reflects all authorized modifications, including later issues. A file inventory alone is
+insufficient.
+A11 | Cross-module integration
+Verify that producer and consumer contracts agree, including shared timing, assets, models,
+configuration and review responsibilities where applicable. Demonstrate actual normal-route
+execution and parameter flow. Preserve working capabilities and approved behavior; retain
+historical material as evidence, not competing instructions.
+A12 | Integrated production evidence
+Run representative fresh-topic production tests on the final release. Reuse valid deterministic and
+scoped evidence where appropriate; inspect real outputs, including listening and visual quality.
+Report limitations and do not claim artistic acceptance, retention gains or unavailable telemetry
+without evidence.
+A13 | Closure and change control
+Provide a concise final audit report with release ID, reviewed routes, findings, affected paths,
+corrections, retests, evidence links and remaining limitations. All original A01–A09 gates and new
+A10–A13 gates must be addressed. Obtain owner approval before permanent promotion. No
+automatic shared Studio changes are authorized.
+Revision record | 24 November 2026
+Revision 02 preserves the original 17 pages and adds revision notices plus pages 18–19. Owner
+instruction: “we want those checks that it already implements along with the check AFTER every
+other modification/improvement has already been made.” Related coordination note: Issue 03
+engineering handoff, page 9. This revision makes the final audit explicit in Issue 01 itself. No live
+Studio modification or test has been performed.
+ISSUE 01 / 20 | REVISION 03
+Content specialization and
+production identity
+Revision 03 supplements D01–D11, the original implementation sequence and A01–A13. The
+original quality-first, four-rule classification, shared Studio protection, baseline and final
+full-project audit remain mandatory.
+ID / class
+New or clarified requirement
+D12 Mandatory
+One project identity: curiosity-driven animated Shorts for a broad
+audience, with younger viewers a primary consideration. Technical
+Explainer is separate. Share suitable technical resources without mixing
+creative instructions.
+D13 Default
+Immediate narrative immersion (in medias res); avoid default
+question/introduction formulas. Simple, conversational words and natural
+connected sentences. Entertain first; explain only what the story needs.
+D14 Mandatory
+Narrator uses second or third person. No mandatory introductory
+disclaimer or category label for imaginative premises.
+D15 Conditional
+Hypothetical and fictional direction depends on the brief; use established
+science when relevant, permit internally coherent playful fantasy and
+exaggeration where desired. Humor only where appropriate, accessible.
+D16 Default
+Immediate immersion, development, escalation/discovery, explanation
+as needed, satisfying payoff. Alternative structures permitted when
+better. Single central premise for simple topics.
+D17 Mandatory
+Respect user-provided episode flow and specifications; fill gaps without
+overriding creative decisions. Support both detailed briefs and concise
+topics.
+D18 Default
+Information-driven visual direction, varied and meaningful scene/subject
+developments, immersive 3D presentation, approved style and narrator.
+Exact movement/pacing remains conditional on evidence.
+The 15 narration benchmarks broadly matched, with vocabulary/sentence corrections on 09, 12, 13;
+freezing-frog subject no longer target. Five directing benchmarks approved with refinements (Issue 04 pp.9–10).
+Retain examples as evidence, not fixed episode formulas.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff  |  REVISION 03
+20
+ISSUE 01 / 21 | REVISION 03
+Three layers and upstream
+generalization
+ Layer
+Responsibility
+01 Fixed identity
+Approved creative scope, vocabulary, audience, style and quality. Rule
+classifications govern flexibility.
+02 Reusable capabilities
+Integrated camera, scene, character, narration, audio, lighting, materials,
+timing, render and review contracts. Stable production architecture; no
+unnecessary route duplication.
+03 Variable episodes
+Independently author story, scenes, environments, characters, props,
+actions, paths, transitions and payoff. Reuse suitable components and
+assets; do not require fixed scenes.
+Upstream critique and engineering action
+The pinned GitHub snapshot (98 verified files; H1 pp.5,15) has a complete bridge production,
+concrete instructions, visual research and runnable examples. Its story, cast, world and timing
+include bridge-specific assumptions. Broader reference research exists; a single worked
+production does not prove inability to generalize. Preserve integrated methods and useful
+source, separate generic helpers from episode-specific behavior, build contrasting complete
+representative examples that use one shared production route.
+Do not infer quality from file or word count
+The previous discussion measured SKILL.md at 2,353 upstream words, 1,035 historical Studio
+words and 572 latest Studio words; current DIRECTING.md 1,394 and production-decisions.md
+873. These are historical reported whitespace counts, not measured tokens or a proof of superior
+guidance. Recount from exact current and pinned files if used in engineering. Storage includes
+assets, dependencies and local models; it is not active model context.
+Preserve the current capabilities, avoid unneeded architectural choices and make default production complete.
+Quality takes priority over smaller storage or fewer tokens. Asset sourcing, cleanup and rights: Issue 04 p.11;
+detailed treatment in Issues 08/09/15.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff  |  REVISION 03
+21
+ISSUE 01 / 22 | REVISION 03
+Controlled guidance and foundation
+benchmark
+Extend original A07/A08 and final A12. Run a controlled comparison where useful; do not
+multiply tests unnecessarily. Hold model/settings, topic facts, intended creative brief, rendering
+capabilities and comparable execution conditions fixed. Use representative distinct storytelling
+topics, not only mechanism or bridge derivatives. Record run count and limitations.
+Candidate
+Test
+A Current distributed
+Actual normal entry, specialist routing and existing starter.
+B Consolidated
+Upstream-inspired compact essential instructions with same capabilities.
+C Stage-specific + examples
+Focused stage guidance plus complete working production examples;
+same contracts.
+Optional upstream baseline
+Run pinned original route on comparable briefs if feasible; distinguish
+architecture differences from instruction-only effects.
+Compare outcomes
+Review actual final picture/audio, narrative identity, meaningful progression, scene
+completeness, capability use, corrections, completion, relevant reads and token telemetry if
+available. Prefer matched review and repeated cases if needed; no guarantee of retention or
+causal inference from one run.
+Finding
+Decision
+B better
+Consolidate critical guidance; preserve specialist access.
+A better
+Retain progressive disclosure; repair routing gaps.
+C better
+Prioritize integrated working examples and relevant stage reads.
+All weak
+Trace capability, implementation, planning and application failures, not
+just prose length.
+Mixed / no difference
+Use conditional paths or simplest quality-preserving architecture;
+document uncertainty.
+Research leads: Liu et al. Lost in the Middle (https://aclanthology.org/2024.tacl-1.9/); Gloaguen et al. Evaluating
+AGENTS.md (https://arxiv.org/abs/2602.11988). Verify original papers, methodology and applicability; coding/LM
+evidence is indirect, not proof of automated video performance.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff  |  REVISION 03
+22
+ISSUE 01 / 23 | REVISION 03
+Project-wide research and
+uncertainty protocol
+D19 Mandatory: when evidence is incomplete, record the unknown and implement a
+proportionate research plan. Do not turn an estimate into a measured result or a user preference
+into a proven optimization.
+Step
+Required record
+1 Question
+Exact unknown, affected requirement, source/release and expected
+result. Separate observations, measured facts, preferences and
+hypotheses.
+2 Evidence
+Locate appropriate primary references, actual files, footage or audio.
+Record provenance, scope and method.
+3 Test
+Use matched and reproducible practical experiments; use existing
+checks and one responsible reviewer.
+4 Branch
+List materially different plausible findings and corresponding conditional
+actions; no exhaustive speculative catalogue.
+5 Correction
+Fix root cause and retest affected behavior. If existing implementation
+passes, preserve it. If repeated failure, change technique or investigate a
+different responsible stage.
+6 Acceptance
+Inspect actual output. Report unsupported claims, missing telemetry,
+unresolved flaws and next test. Do not claim unperformed listening,
+frame analysis, retention or quality.
+7 Approval
+Normal production may recover within episode files; proposed shared
+changes require evidence and owner approval.
+Open research at this revision
+Camera reference analysis and suitability (Issue 04); local narrator pacing, emotional delivery
+and acoustic comparison (Issue 02); guidance architecture and multi-topic generalization;
+integrated scene management; actual audience outcomes. Use research from learning, curiosity,
+narrative causality and continuity as hypotheses to test, not universal cut or pacing thresholds.
+Apply all four classes of guidance to new specifications; mandatory invariants, default preferences, conditional
+techniques and discretionary episode choices must remain distinguishable. Do not convert the approved
+examples into a fixed catalogue or duplicate rules in every module.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff  |  REVISION 03
+23
+ISSUE 01 / 24 | REVISION 03
+Integration acceptance and revision
+record
+ Gate
+Additional acceptance
+A14 Content identity
+Normal route supports curiosity-driven stories, accessible language and
+approved audience, not an unrelated technical tutorial. Respect episode
+brief and flexible structure.
+A15 Generalization
+Show contrasting authored scenes and topics using shared production
+capabilities; no dependence on copying the bridge story or fixed scenes.
+A16 Guidance evidence
+Compare actual normal-route application with appropriate alternative
+guidance. Report exact method, outputs and limits; quality before token
+savings.
+A17 Research integrity
+For material unknowns, document research, conditional action, results,
+and unresolved evidence.
+A18 Final continuity
+Initial audit, affected-guide updates and final full-Studio audit after all
+authorized module changes include D12–D19; verify actual execution
+and resolve conflicts.
+Implementation authority
+The full set of engineering handoffs and eventual Master Reconstruction and Integration
+Specification govern dependency order, not alphabetical issue numbers. Preserve Issue 01
+Rev02 steps 1–12 and A01–A13. Extend the final audit to all new decisions and active routes.
+Update affected guides with each authorized change; no redundant full audit after every change.
+Revision 03 | 26 November 2026
+Supersedes Revision 02. Original 19 pages retained; pages 20–24 add the approved content
+identity, three layers, upstream generalization, controlled guidance comparison, uncertainty
+protocol and acceptance. Where an older example or authority reference differs, use this
+supplement and the latest approved module specification. No live Studio modification or
+practical benchmark performed.
+Source: owner decisions in current planning discussion; H1 (23 Nov release), H2 (22 Nov report), pinned GitHub
+e3b817b6afc6cd413466d43f11ba31209e034bbf. Issue 04 pp.5,7–11 supply approved camera preferences,
+pending references and temporary model sourcing.
+AI-3D-Video-Automation  |  Issue 01  |  Planning handoff  |  REVISION 03
+24

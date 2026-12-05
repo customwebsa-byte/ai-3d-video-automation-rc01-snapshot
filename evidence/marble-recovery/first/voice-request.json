@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "profile": "sampleaudio-fast-short",
+  "maxAudioSeconds": 14,
+  "endingRoomMs": 320,
+  "segments": [
+    {
+      "id": "chime",
+      "text": "The marble rolls down the rail. One tiny tap makes the brass chime sing.",
+      "seeds": [
+        1006
+      ],
+      "takeSeed": 1006
+    }
+  ]
+}

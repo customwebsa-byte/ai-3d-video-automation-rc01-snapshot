@@ -1,0 +1,15 @@
+{
+  "revision": "0a9adecd1f37",
+  "prior": "8624a6ada19d",
+  "filesVerified": 950,
+  "changed": [
+    "assets/remotion-starter/src/studio/EpisodeScene.tsx",
+    "assets/remotion-starter/src/studio/character-action.ts",
+    "assets/remotion-starter/src/studio/human-walker.ts",
+    "assets/remotion-starter/src/studio/walking-pose.ts",
+    "references/production.md"
+  ],
+  "bundle": "recovery\\0a9adecd1f37-from-bac9d1e42ab6.zip",
+  "bundleMembersVerified": 41,
+  "bundleSha256": "9427b8d29af3b62dfb2920d4ad376e2d11ebbe7a9b4e5afc706eced8defcb209"
+}

@@ -1,0 +1,14 @@
+{
+  "revision": "7b5982a43449",
+  "restored": 950,
+  "fromBundle": 24,
+  "fromBaseline": 926,
+  "destination": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-7b5982a43449",
+  "historical": {
+    "revision": "c7c9ca5eb670",
+    "files": 495
+  },
+  "baselineRevision": "fa8fd93c3a1b",
+  "bundleSHA256": "d7b8814e42d134ca58789449b8b0c78eecf7418f286d57793ae390bd0e0fc0f0",
+  "scope": "Recovered source and manifest-covered artifacts into a fresh E: directory. Existing installation, 2D resources, models and runtime remain separate. This check did not rerun installer or runtime."
+}

@@ -1,0 +1,17 @@
+{
+  "lowExecutable": {
+    "exitCode": 5,
+    "stdout": "Successfully processed 0 files; Failed processing 1 files\n",
+    "stderr": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation\\integrity-probe\\python\\python.exe: Access is denied.\n"
+  },
+  "lowWorkspace": {
+    "exitCode": 5,
+    "stdout": "Successfully processed 0 files; Failed processing 1 files\n",
+    "stderr": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation\\integrity-probe\\episode: Access is denied.\n"
+  },
+  "nativeProducerSandbox": {
+    "exitCode": 1,
+    "stdout": "",
+    "stderr": "windows sandbox failed: app runtime provisioning service is unavailable; refusing helper fallback\n"
+  }
+}

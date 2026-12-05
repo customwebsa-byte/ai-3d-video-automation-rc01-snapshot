@@ -1,0 +1,5 @@
+audio.cpp 0.9.6
+git: 04a37f2e 2026-11-21
+build: Release, msvc 19.44.35230.0, Windows AMD64
+backends: cpu
+{"schema_version":1,"devices":[{"backend":"cpu","registry":"CPU","index":0,"name":"CPU","description":"Intel(R) Core(TM) i5-9400F CPU @ 2.90GHz","type":"cpu","pci_bus_id":null,"memory":{"free_bytes":18354941952,"total_bytes":34294042624},"caps":{"async":false,"host_buffer":false,"buffer_from_host_ptr":true,"events":false}}]}

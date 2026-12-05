@@ -1,0 +1,25 @@
+{
+  "edited request": {
+    "editAfterEncodedPictureCheck": true,
+    "error": "The narration script changed since alignment. Review the recording and align the intended passage.",
+    "filmPublished": false,
+    "receiptPublished": false,
+    "lockCleaned": true
+  },
+  "edited word times": {
+    "editAfterEncodedPictureCheck": true,
+    "error": "Direction or word timings changed; lock the episode again",
+    "filmPublished": false,
+    "receiptPublished": false,
+    "lockCleaned": true
+  },
+  "unchanged": {
+    "editAfterEncodedPictureCheck": false,
+    "error": null,
+    "filmPublished": true,
+    "receiptPublished": true,
+    "lockCleaned": true,
+    "encodedPeakPass": true,
+    "videoPackets": "217"
+  }
+}

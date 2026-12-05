@@ -1,0 +1,785 @@
+{
+  "before": {
+    "framesChecked": 1906,
+    "trunksChecked": 13,
+    "minTrunkClearanceMetres": -0.047392526687299735,
+    "collisions": [
+      {
+        "frame": 1457,
+        "trunk": 0,
+        "lensClearanceMetres": 0.031479039101531076
+      },
+      {
+        "frame": 1458,
+        "trunk": 0,
+        "lensClearanceMetres": 0.01738899403835764
+      },
+      {
+        "frame": 1459,
+        "trunk": 0,
+        "lensClearanceMetres": 0.004609573852663695
+      },
+      {
+        "frame": 1460,
+        "trunk": 0,
+        "lensClearanceMetres": -0.006822153658781888
+      },
+      {
+        "frame": 1461,
+        "trunk": 0,
+        "lensClearanceMetres": -0.01687614764001305
+      },
+      {
+        "frame": 1462,
+        "trunk": 0,
+        "lensClearanceMetres": -0.025530156848906665
+      },
+      {
+        "frame": 1463,
+        "trunk": 0,
+        "lensClearanceMetres": -0.032769434271786135
+      },
+      {
+        "frame": 1464,
+        "trunk": 0,
+        "lensClearanceMetres": -0.03858487348277226
+      },
+      {
+        "frame": 1465,
+        "trunk": 0,
+        "lensClearanceMetres": -0.042969272004453524
+      },
+      {
+        "frame": 1466,
+        "trunk": 0,
+        "lensClearanceMetres": -0.045911937666798214
+      },
+      {
+        "frame": 1467,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1468,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1469,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1470,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1471,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1472,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1473,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1474,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1475,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1476,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1477,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1478,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1479,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1480,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1481,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1482,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1483,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1484,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1485,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1486,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1487,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1488,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1489,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1490,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1491,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1492,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1493,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1494,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1495,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1496,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1497,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1498,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1499,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1500,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1501,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1502,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1503,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1504,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1505,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1506,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1507,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1508,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1509,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1510,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1511,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1512,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1513,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1514,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1515,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1516,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1517,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1518,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1519,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1520,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1521,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1522,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1523,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1524,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1525,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1526,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1527,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1528,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1529,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1530,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1531,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1532,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1533,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1534,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1535,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1536,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1537,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1538,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1539,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1540,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1541,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1542,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1543,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1544,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1545,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1546,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1547,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1548,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1549,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1550,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1551,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1552,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1553,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1554,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1555,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1556,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1557,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1558,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1559,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1560,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1561,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1562,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1563,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1564,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1565,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1566,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1567,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1568,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1569,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1570,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1571,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1572,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1573,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1574,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1575,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1576,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1577,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1578,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1579,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1580,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1581,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1582,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1583,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1584,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1585,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1586,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1587,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1588,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1589,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1590,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1591,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1592,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1593,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1594,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1595,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1596,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1597,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1598,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1599,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1600,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1601,
+        "trunk": 0,
+        "lensClearanceMetres": -0.047392526687299735
+      },
+      {
+        "frame": 1602,
+        "trunk": 0,
+        "lensClearanceMetres": -0.04732309977434386
+      },
+      {
+        "frame": 1603,
+        "trunk": 0,
+        "lensClearanceMetres": -0.0468664912626305
+      },
+      {
+        "frame": 1604,
+        "trunk": 0,
+        "lensClearanceMetres": -0.045705231032663565
+      },
+      {
+        "frame": 1605,
+        "trunk": 0,
+        "lensClearanceMetres": -0.043574281204111845
+      },
+      {
+        "frame": 1606,
+        "trunk": 0,
+        "lensClearanceMetres": -0.040241455419587416
+      },
+      {
+        "frame": 1607,
+        "trunk": 0,
+        "lensClearanceMetres": -0.03467793712359343
+      },
+      {
+        "frame": 1608,
+        "trunk": 0,
+        "lensClearanceMetres": -0.022633573498507115
+      },
+      {
+        "frame": 1609,
+        "trunk": 0,
+        "lensClearanceMetres": 0.0009169754535298391
+      }
+    ]
+  },
+  "after": {
+    "framesChecked": 1906,
+    "trunksChecked": 13,
+    "minTrunkClearanceMetres": 0.7927609490406416,
+    "collisions": []
+  },
+  "diagnosis": "The landing camera entered the first trunk. Main materials hide backfaces while the retained ink normal pass is double-sided, producing a stray interior outline. Moving that decorative tree preserves the approved renderer and lighting.",
+  "limits": [
+    "Material/texture factories are substituted; this is an actual constructor and camera-position test, followed by a rendered comparison.",
+    "Clear lens positions alone do not prove all possible line-of-sight visibility."
+  ]
+}

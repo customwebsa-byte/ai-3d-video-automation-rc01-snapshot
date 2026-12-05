@@ -1,0 +1,26 @@
+{
+  "baselineSha256": "36f3f7556d80615bea7f5b9427687b7ac3aae257937fb83765371b6ac877044f",
+  "correctedSha256": "4ae3c1002f3dfdcc95b1a7287861a289f2dce79638ac4775bbeb08eac903056b",
+  "framesPerExport": 164,
+  "duplicateCheckedPlanAndStage": true,
+  "unchangedGaitAndTurnSource": true,
+  "identicalDecodedSoundtrack": true,
+  "reviewFrames": [
+    37,
+    101,
+    113,
+    132
+  ],
+  "image": "arm-attachment-matched.jpg",
+  "prototype": "Studio/projects/platform-joined-arms",
+  "reviewOutcome": {
+    "original": "At frame 113, a visible background gap separates the right upper-arm stroke from the jacket. An isolated arm-and-hand shadow appears on the wall.",
+    "matchedTrial": "The upper-arm stroke meets the jacket in the reviewed views, and the arm cast silhouette connects with the torso cast silhouette at frames 101, 113, and 132.",
+    "application": "The ordinary walker uses a sleeve insertion calculated from its existing torso silhouette proportions. The arm solve and world hand anchor calculations are unchanged.",
+    "limit": "This paired study covers one outfit, lighting setup, walk and standing turn. Independent production, contrasted outfits and contact shots remain open."
+  },
+  "integratedFiles": {
+    "assets\\remotion-starter\\src\\studio\\human-walker.ts": "b6533d37f4b41ab43587f6e7c754f58c5313f5d5362ef35c1e60ee6c62d19558",
+    "assets\\remotion-starter\\src\\videos\\bridge\\toon.ts": "7f7b8ef13ebcaa41449e8711c81577e94e359ec06975dce09bd3cb78a40a3bc7"
+  }
+}

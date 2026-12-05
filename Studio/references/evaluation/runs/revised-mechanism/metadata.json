@@ -1,0 +1,88 @@
+{
+  "writeAttempts": "Two Python pipeline commands were rejected by tool policy before execution; artifacts saved with apply_patch and PowerShell.",
+  "utcStart": "2026-11-22T20:24:34.0395773Z",
+  "outputs": [
+    {
+      "bytes": 9294,
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\evaluation\\runs\\revised-mechanism\\SCRIPT.md",
+      "whitespaceWords": 1363
+    },
+    {
+      "bytes": 9125,
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\evaluation\\runs\\revised-mechanism\\direction.json",
+      "whitespaceWords": 614
+    }
+  ],
+  "scope": "Text-only; no external browsing, synthesis, rendering, real episode changes, archived guides, other evaluation outputs or subagents.",
+  "utcEnd": "2026-11-22T20:29:22.1573635Z",
+  "tokenTelemetry": {
+    "reasoningTokens": "unavailable",
+    "outputTokens": "unavailable",
+    "totalTokens": "unavailable",
+    "inputTokens": "unavailable"
+  },
+  "model": "inherited parent model, no override",
+  "timestampScope": "Start recorded after initial guide reads at artifact-authoring stage; true earlier run start unavailable. End recorded after artifacts and JSON parse.",
+  "case": "mechanism",
+  "guideFilesActuallyRead": [
+    "F:\\ToolResources\\AI-3D-Video-Automation\\AGENTS.md",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\SKILL.md",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\references\\story-direction.md",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\references\\production-decisions.md",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\references\\production.md",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\references\\audio-direction.md",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\references\\character-actions.md"
+  ],
+  "condition": "revised",
+  "reasoningEffort": "medium",
+  "verification": {
+    "rendering": "not performed",
+    "scratchSelection": "text only; no audio or audience comparison",
+    "jsonParse": "passed",
+    "runtimeSchema": "not validated",
+    "timing": "provisional; no alignment or lock",
+    "ratings": "none"
+  },
+  "inputs": [
+    {
+      "bytes": 383,
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\AGENTS.md",
+      "whitespaceWords": 53
+    },
+    {
+      "bytes": 4083,
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\SKILL.md",
+      "whitespaceWords": 506
+    },
+    {
+      "bytes": 20636,
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\story-direction.md",
+      "whitespaceWords": 2971
+    },
+    {
+      "bytes": 6644,
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\production-decisions.md",
+      "whitespaceWords": 836
+    },
+    {
+      "bytes": 16434,
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\production.md",
+      "whitespaceWords": 2234
+    },
+    {
+      "bytes": 11708,
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\audio-direction.md",
+      "whitespaceWords": 1622
+    },
+    {
+      "bytes": 13297,
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\character-actions.md",
+      "whitespaceWords": 1970
+    },
+    {
+      "bytes": 1582,
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\evaluation\\mechanism-prompt.md",
+      "whitespaceWords": 225
+    }
+  ]
+}

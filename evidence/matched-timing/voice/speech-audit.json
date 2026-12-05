@@ -1,0 +1,1419 @@
+{
+  "sourceSha256": "6e004e2694738470e0b0ed637f4f5b167fb6935faadda0060e970d31752ead12",
+  "expected": "This frog has a winter strategy that looks like a terrible idea. It freezes. A wood frog can spend winter on land beneath leaves while ice forms in its body. It becomes motionless, and its heart and breathing can stop. That sounds like the ending of the story. The surprising part is what happens when it thaws. First, look inside our simplified frog. Freezing threatens its cells in more than one way. Ice can damage delicate structures, and water moving out of cells can leave them dehydrated. The frog prepares a chemical defense. Its liver releases large amounts of glucose, a sugar that helps protect its tissues during freezing. In the successful frozen state, ice forms outside the cells while the cells themselves are protected. Our close view separates those locations because a lump of ice inside a cell would tell the wrong story. Now return to the frog beneath the leaves. It is not jumping around to keep warm. Its stillness is the meaningful visual state. When conditions warm, thawing allows activity to return, and the frog can head toward a breeding pond. The transformation from motionless winter frog to active spring frog is the payoff. This is a specialized adaptation, with limits that depend on conditions and the animal. It is not a trick that makes every creature safe to freeze. For this frog, looking finished can be part of getting through winter.",
+  "recognized": "This frog has a winter strategy that looks like a terrible idea. It freezes. A wood frog can spend winter on land beneath leaves while ice forms in its body. It becomes motionless, and its heart and breathing can stop. That sounds like the ending of the story. The surprising part is what happens when it thaws. First look inside our simplified frog. Freezing threatens its cells in more than one way. Ice can damage delicate structures, and water moving out of cells can leave them dehydrated. The frog prepares a chemical defense. Its liver releases large amounts of glucose, a sugar that helps protect its tissues during freezing. In the successful frozen state, ice forms outside the cells while the cells themselves are protected. Our close view separates those locations because a lump of ice inside a cell would tell the wrong story. Now return to the frog beneath the leaves. It is not jumping around to keep warm. Its stillness is the meaningful visual state. When conditions warm, thawing allows activity to return and the frog can head toward a breeding pond. The transformation from motionless winter frog to active spring frog is the payoff. This is a specialized adaptation, with limits that depend on conditions and the animal. It is not a trick that makes every creature safe to freeze for this frog looking finished can be part of getting through winter",
+  "normalizedWordsMatch": true,
+  "validTimes": true,
+  "words": [
+    {
+      "w": "This",
+      "s": 0.0,
+      "e": 0.22,
+      "probability": 0.745089590549469
+    },
+    {
+      "w": "frog",
+      "s": 0.22,
+      "e": 0.46,
+      "probability": 0.983316957950592
+    },
+    {
+      "w": "has",
+      "s": 0.46,
+      "e": 0.64,
+      "probability": 0.9894590377807617
+    },
+    {
+      "w": "a",
+      "s": 0.64,
+      "e": 0.78,
+      "probability": 0.9942744374275208
+    },
+    {
+      "w": "winter",
+      "s": 0.78,
+      "e": 1.06,
+      "probability": 0.9766709208488464
+    },
+    {
+      "w": "strategy",
+      "s": 1.06,
+      "e": 1.52,
+      "probability": 0.9904396533966064
+    },
+    {
+      "w": "that",
+      "s": 1.52,
+      "e": 1.78,
+      "probability": 0.9843103885650635
+    },
+    {
+      "w": "looks",
+      "s": 1.78,
+      "e": 1.94,
+      "probability": 0.9944490194320679
+    },
+    {
+      "w": "like",
+      "s": 1.94,
+      "e": 2.12,
+      "probability": 0.9975033402442932
+    },
+    {
+      "w": "a",
+      "s": 2.12,
+      "e": 2.34,
+      "probability": 0.9966359734535217
+    },
+    {
+      "w": "terrible",
+      "s": 2.34,
+      "e": 2.6,
+      "probability": 0.9982739686965942
+    },
+    {
+      "w": "idea.",
+      "s": 2.6,
+      "e": 3.06,
+      "probability": 0.9985665678977966
+    },
+    {
+      "w": "It",
+      "s": 3.22,
+      "e": 3.32,
+      "probability": 0.9708005785942078
+    },
+    {
+      "w": "freezes.",
+      "s": 3.32,
+      "e": 3.72,
+      "probability": 0.9878829121589661
+    },
+    {
+      "w": "A",
+      "s": 4.1,
+      "e": 4.1,
+      "probability": 0.9667815566062927
+    },
+    {
+      "w": "wood",
+      "s": 4.1,
+      "e": 4.34,
+      "probability": 0.9528551697731018
+    },
+    {
+      "w": "frog",
+      "s": 4.34,
+      "e": 4.62,
+      "probability": 0.9502410292625427
+    },
+    {
+      "w": "can",
+      "s": 4.62,
+      "e": 4.84,
+      "probability": 0.9968693852424622
+    },
+    {
+      "w": "spend",
+      "s": 4.84,
+      "e": 5.06,
+      "probability": 0.9794570803642273
+    },
+    {
+      "w": "winter",
+      "s": 5.06,
+      "e": 5.36,
+      "probability": 0.9812490940093994
+    },
+    {
+      "w": "on",
+      "s": 5.36,
+      "e": 5.6,
+      "probability": 0.9950917959213257
+    },
+    {
+      "w": "land",
+      "s": 5.6,
+      "e": 5.9,
+      "probability": 0.9950470924377441
+    },
+    {
+      "w": "beneath",
+      "s": 5.9,
+      "e": 6.18,
+      "probability": 0.996322512626648
+    },
+    {
+      "w": "leaves",
+      "s": 6.18,
+      "e": 6.6,
+      "probability": 0.9969170093536377
+    },
+    {
+      "w": "while",
+      "s": 6.6,
+      "e": 6.84,
+      "probability": 0.8799022436141968
+    },
+    {
+      "w": "ice",
+      "s": 6.84,
+      "e": 7.1,
+      "probability": 0.9869164228439331
+    },
+    {
+      "w": "forms",
+      "s": 7.1,
+      "e": 7.4,
+      "probability": 0.9986488223075867
+    },
+    {
+      "w": "in",
+      "s": 7.4,
+      "e": 7.58,
+      "probability": 0.9921561479568481
+    },
+    {
+      "w": "its",
+      "s": 7.58,
+      "e": 7.7,
+      "probability": 0.981968343257904
+    },
+    {
+      "w": "body.",
+      "s": 7.7,
+      "e": 8.0,
+      "probability": 0.9962424039840698
+    },
+    {
+      "w": "It",
+      "s": 8.14,
+      "e": 8.22,
+      "probability": 0.9940962791442871
+    },
+    {
+      "w": "becomes",
+      "s": 8.22,
+      "e": 8.5,
+      "probability": 0.9947664737701416
+    },
+    {
+      "w": "motionless,",
+      "s": 8.5,
+      "e": 9.16,
+      "probability": 0.992904543876648
+    },
+    {
+      "w": "and",
+      "s": 9.32,
+      "e": 9.4,
+      "probability": 0.9941166639328003
+    },
+    {
+      "w": "its",
+      "s": 9.4,
+      "e": 9.5,
+      "probability": 0.9605765342712402
+    },
+    {
+      "w": "heart",
+      "s": 9.5,
+      "e": 9.74,
+      "probability": 0.9969725608825684
+    },
+    {
+      "w": "and",
+      "s": 9.74,
+      "e": 9.96,
+      "probability": 0.9960797429084778
+    },
+    {
+      "w": "breathing",
+      "s": 9.96,
+      "e": 10.22,
+      "probability": 0.9952839016914368
+    },
+    {
+      "w": "can",
+      "s": 10.22,
+      "e": 10.46,
+      "probability": 0.9974356293678284
+    },
+    {
+      "w": "stop.",
+      "s": 10.46,
+      "e": 10.76,
+      "probability": 0.9994827508926392
+    },
+    {
+      "w": "That",
+      "s": 10.94,
+      "e": 11.1,
+      "probability": 0.9866595268249512
+    },
+    {
+      "w": "sounds",
+      "s": 11.1,
+      "e": 11.38,
+      "probability": 0.9917975664138794
+    },
+    {
+      "w": "like",
+      "s": 11.38,
+      "e": 11.6,
+      "probability": 0.9982001781463623
+    },
+    {
+      "w": "the",
+      "s": 11.6,
+      "e": 11.74,
+      "probability": 0.9978671073913574
+    },
+    {
+      "w": "ending",
+      "s": 11.74,
+      "e": 11.96,
+      "probability": 0.9944607019424438
+    },
+    {
+      "w": "of",
+      "s": 11.96,
+      "e": 12.12,
+      "probability": 0.9974736571311951
+    },
+    {
+      "w": "the",
+      "s": 12.12,
+      "e": 12.24,
+      "probability": 0.9917548894882202
+    },
+    {
+      "w": "story.",
+      "s": 12.24,
+      "e": 12.54,
+      "probability": 0.999007523059845
+    },
+    {
+      "w": "The",
+      "s": 12.72,
+      "e": 12.8,
+      "probability": 0.9870441555976868
+    },
+    {
+      "w": "surprising",
+      "s": 12.8,
+      "e": 13.2,
+      "probability": 0.9929302334785461
+    },
+    {
+      "w": "part",
+      "s": 13.2,
+      "e": 13.52,
+      "probability": 0.9986734390258789
+    },
+    {
+      "w": "is",
+      "s": 13.52,
+      "e": 13.66,
+      "probability": 0.9941422343254089
+    },
+    {
+      "w": "what",
+      "s": 13.66,
+      "e": 13.8,
+      "probability": 0.9968787431716919
+    },
+    {
+      "w": "happens",
+      "s": 13.8,
+      "e": 14.1,
+      "probability": 0.9982393980026245
+    },
+    {
+      "w": "when",
+      "s": 14.1,
+      "e": 14.3,
+      "probability": 0.9965253472328186
+    },
+    {
+      "w": "it",
+      "s": 14.3,
+      "e": 14.42,
+      "probability": 0.9977752566337585
+    },
+    {
+      "w": "thaws.",
+      "s": 14.42,
+      "e": 14.68,
+      "probability": 0.9972939491271973
+    },
+    {
+      "w": "First",
+      "s": 14.96,
+      "e": 15.12,
+      "probability": 0.9929270148277283
+    },
+    {
+      "w": "look",
+      "s": 15.12,
+      "e": 15.32,
+      "probability": 0.7957066297531128
+    },
+    {
+      "w": "inside",
+      "s": 15.32,
+      "e": 15.64,
+      "probability": 0.9974683523178101
+    },
+    {
+      "w": "our",
+      "s": 15.64,
+      "e": 15.84,
+      "probability": 0.9834699034690857
+    },
+    {
+      "w": "simplified",
+      "s": 15.84,
+      "e": 16.28,
+      "probability": 0.9954742789268494
+    },
+    {
+      "w": "frog.",
+      "s": 16.28,
+      "e": 16.68,
+      "probability": 0.9986178874969482
+    },
+    {
+      "w": "Freezing",
+      "s": 17.0,
+      "e": 17.22,
+      "probability": 0.9856056869029999
+    },
+    {
+      "w": "threatens",
+      "s": 17.22,
+      "e": 17.56,
+      "probability": 0.9943933486938477
+    },
+    {
+      "w": "its",
+      "s": 17.56,
+      "e": 17.8,
+      "probability": 0.9806674718856812
+    },
+    {
+      "w": "cells",
+      "s": 17.8,
+      "e": 18.06,
+      "probability": 0.9966474175453186
+    },
+    {
+      "w": "in",
+      "s": 18.06,
+      "e": 18.24,
+      "probability": 0.9952474236488342
+    },
+    {
+      "w": "more",
+      "s": 18.24,
+      "e": 18.4,
+      "probability": 0.9989903569221497
+    },
+    {
+      "w": "than",
+      "s": 18.4,
+      "e": 18.56,
+      "probability": 0.9965283274650574
+    },
+    {
+      "w": "one",
+      "s": 18.56,
+      "e": 18.72,
+      "probability": 0.9912664294242859
+    },
+    {
+      "w": "way.",
+      "s": 18.72,
+      "e": 19.0,
+      "probability": 0.9990930557250977
+    },
+    {
+      "w": "Ice",
+      "s": 19.32,
+      "e": 19.32,
+      "probability": 0.9897081851959229
+    },
+    {
+      "w": "can",
+      "s": 19.32,
+      "e": 19.56,
+      "probability": 0.9986442923545837
+    },
+    {
+      "w": "damage",
+      "s": 19.56,
+      "e": 19.86,
+      "probability": 0.9967944025993347
+    },
+    {
+      "w": "delicate",
+      "s": 19.86,
+      "e": 20.22,
+      "probability": 0.997967541217804
+    },
+    {
+      "w": "structures,",
+      "s": 20.22,
+      "e": 20.66,
+      "probability": 0.9982311129570007
+    },
+    {
+      "w": "and",
+      "s": 20.88,
+      "e": 21.0,
+      "probability": 0.9965745210647583
+    },
+    {
+      "w": "water",
+      "s": 21.0,
+      "e": 21.26,
+      "probability": 0.9986379742622375
+    },
+    {
+      "w": "moving",
+      "s": 21.26,
+      "e": 21.52,
+      "probability": 0.9975811243057251
+    },
+    {
+      "w": "out",
+      "s": 21.52,
+      "e": 21.7,
+      "probability": 0.9984009861946106
+    },
+    {
+      "w": "of",
+      "s": 21.7,
+      "e": 21.82,
+      "probability": 0.9963812232017517
+    },
+    {
+      "w": "cells",
+      "s": 21.82,
+      "e": 22.08,
+      "probability": 0.989998996257782
+    },
+    {
+      "w": "can",
+      "s": 22.08,
+      "e": 22.3,
+      "probability": 0.9951134324073792
+    },
+    {
+      "w": "leave",
+      "s": 22.3,
+      "e": 22.48,
+      "probability": 0.9957428574562073
+    },
+    {
+      "w": "them",
+      "s": 22.48,
+      "e": 22.64,
+      "probability": 0.9977608919143677
+    },
+    {
+      "w": "dehydrated.",
+      "s": 22.64,
+      "e": 23.32,
+      "probability": 0.9982273280620575
+    },
+    {
+      "w": "The",
+      "s": 23.48,
+      "e": 23.52,
+      "probability": 0.9859839081764221
+    },
+    {
+      "w": "frog",
+      "s": 23.52,
+      "e": 23.76,
+      "probability": 0.9991452693939209
+    },
+    {
+      "w": "prepares",
+      "s": 23.76,
+      "e": 24.08,
+      "probability": 0.9987208247184753
+    },
+    {
+      "w": "a",
+      "s": 24.08,
+      "e": 24.26,
+      "probability": 0.9960405826568604
+    },
+    {
+      "w": "chemical",
+      "s": 24.26,
+      "e": 24.52,
+      "probability": 0.9991939663887024
+    },
+    {
+      "w": "defense.",
+      "s": 24.52,
+      "e": 24.9,
+      "probability": 0.9927003979682922
+    },
+    {
+      "w": "Its",
+      "s": 25.1,
+      "e": 25.22,
+      "probability": 0.9430025219917297
+    },
+    {
+      "w": "liver",
+      "s": 25.22,
+      "e": 25.56,
+      "probability": 0.9985929131507874
+    },
+    {
+      "w": "releases",
+      "s": 25.56,
+      "e": 25.96,
+      "probability": 0.9909940361976624
+    },
+    {
+      "w": "large",
+      "s": 25.96,
+      "e": 26.28,
+      "probability": 0.9964513778686523
+    },
+    {
+      "w": "amounts",
+      "s": 26.28,
+      "e": 26.5,
+      "probability": 0.9992063641548157
+    },
+    {
+      "w": "of",
+      "s": 26.5,
+      "e": 26.68,
+      "probability": 0.9985779523849487
+    },
+    {
+      "w": "glucose,",
+      "s": 26.68,
+      "e": 27.02,
+      "probability": 0.998723566532135
+    },
+    {
+      "w": "a",
+      "s": 27.26,
+      "e": 27.4,
+      "probability": 0.9968302845954895
+    },
+    {
+      "w": "sugar",
+      "s": 27.4,
+      "e": 27.64,
+      "probability": 0.9993151426315308
+    },
+    {
+      "w": "that",
+      "s": 27.64,
+      "e": 27.86,
+      "probability": 0.9867947697639465
+    },
+    {
+      "w": "helps",
+      "s": 27.86,
+      "e": 28.06,
+      "probability": 0.9919175505638123
+    },
+    {
+      "w": "protect",
+      "s": 28.06,
+      "e": 28.38,
+      "probability": 0.9944446682929993
+    },
+    {
+      "w": "its",
+      "s": 28.38,
+      "e": 28.62,
+      "probability": 0.9938144683837891
+    },
+    {
+      "w": "tissues",
+      "s": 28.62,
+      "e": 28.92,
+      "probability": 0.9940749406814575
+    },
+    {
+      "w": "during",
+      "s": 28.92,
+      "e": 29.18,
+      "probability": 0.9971724152565002
+    },
+    {
+      "w": "freezing.",
+      "s": 29.18,
+      "e": 29.54,
+      "probability": 0.007726544514298439
+    },
+    {
+      "w": "In",
+      "s": 29.68,
+      "e": 29.82,
+      "probability": 0.9458752274513245
+    },
+    {
+      "w": "the",
+      "s": 29.82,
+      "e": 29.96,
+      "probability": 0.9565058350563049
+    },
+    {
+      "w": "successful",
+      "s": 29.96,
+      "e": 30.4,
+      "probability": 0.984102725982666
+    },
+    {
+      "w": "frozen",
+      "s": 30.4,
+      "e": 30.8,
+      "probability": 0.9654634594917297
+    },
+    {
+      "w": "state,",
+      "s": 30.8,
+      "e": 31.16,
+      "probability": 0.9905201196670532
+    },
+    {
+      "w": "ice",
+      "s": 31.3,
+      "e": 31.44,
+      "probability": 0.9359942674636841
+    },
+    {
+      "w": "forms",
+      "s": 31.44,
+      "e": 31.78,
+      "probability": 0.997420072555542
+    },
+    {
+      "w": "outside",
+      "s": 31.78,
+      "e": 32.24,
+      "probability": 0.9935065507888794
+    },
+    {
+      "w": "the",
+      "s": 32.24,
+      "e": 32.44,
+      "probability": 0.950432538986206
+    },
+    {
+      "w": "cells",
+      "s": 32.44,
+      "e": 32.66,
+      "probability": 0.9936608076095581
+    },
+    {
+      "w": "while",
+      "s": 32.66,
+      "e": 32.86,
+      "probability": 0.8150307536125183
+    },
+    {
+      "w": "the",
+      "s": 32.86,
+      "e": 33.04,
+      "probability": 0.9875760078430176
+    },
+    {
+      "w": "cells",
+      "s": 33.04,
+      "e": 33.28,
+      "probability": 0.996908962726593
+    },
+    {
+      "w": "themselves",
+      "s": 33.28,
+      "e": 33.7,
+      "probability": 0.9890826940536499
+    },
+    {
+      "w": "are",
+      "s": 33.7,
+      "e": 33.96,
+      "probability": 0.9951333403587341
+    },
+    {
+      "w": "protected.",
+      "s": 33.96,
+      "e": 34.34,
+      "probability": 0.998832643032074
+    },
+    {
+      "w": "Our",
+      "s": 34.6,
+      "e": 34.74,
+      "probability": 0.9733307361602783
+    },
+    {
+      "w": "close",
+      "s": 34.74,
+      "e": 35.1,
+      "probability": 0.9776631593704224
+    },
+    {
+      "w": "view",
+      "s": 35.1,
+      "e": 35.38,
+      "probability": 0.9779618978500366
+    },
+    {
+      "w": "separates",
+      "s": 35.38,
+      "e": 35.88,
+      "probability": 0.9704146981239319
+    },
+    {
+      "w": "those",
+      "s": 35.88,
+      "e": 36.14,
+      "probability": 0.9778138399124146
+    },
+    {
+      "w": "locations",
+      "s": 36.14,
+      "e": 36.58,
+      "probability": 0.9964876174926758
+    },
+    {
+      "w": "because",
+      "s": 36.58,
+      "e": 36.94,
+      "probability": 0.8392431735992432
+    },
+    {
+      "w": "a",
+      "s": 36.94,
+      "e": 37.14,
+      "probability": 0.992100179195404
+    },
+    {
+      "w": "lump",
+      "s": 37.14,
+      "e": 37.3,
+      "probability": 0.9976546168327332
+    },
+    {
+      "w": "of",
+      "s": 37.3,
+      "e": 37.54,
+      "probability": 0.99822598695755
+    },
+    {
+      "w": "ice",
+      "s": 37.54,
+      "e": 37.72,
+      "probability": 0.9976392984390259
+    },
+    {
+      "w": "inside",
+      "s": 37.72,
+      "e": 38.1,
+      "probability": 0.9935630559921265
+    },
+    {
+      "w": "a",
+      "s": 38.1,
+      "e": 38.28,
+      "probability": 0.9667965173721313
+    },
+    {
+      "w": "cell",
+      "s": 38.28,
+      "e": 38.52,
+      "probability": 0.9974761605262756
+    },
+    {
+      "w": "would",
+      "s": 38.52,
+      "e": 38.72,
+      "probability": 0.9885568618774414
+    },
+    {
+      "w": "tell",
+      "s": 38.72,
+      "e": 38.88,
+      "probability": 0.9978722333908081
+    },
+    {
+      "w": "the",
+      "s": 38.88,
+      "e": 39.02,
+      "probability": 0.994874894618988
+    },
+    {
+      "w": "wrong",
+      "s": 39.02,
+      "e": 39.2,
+      "probability": 0.9986482262611389
+    },
+    {
+      "w": "story.",
+      "s": 39.2,
+      "e": 39.58,
+      "probability": 0.9982103109359741
+    },
+    {
+      "w": "Now",
+      "s": 39.8,
+      "e": 39.88,
+      "probability": 0.9590305685997009
+    },
+    {
+      "w": "return",
+      "s": 39.88,
+      "e": 40.26,
+      "probability": 0.874778687953949
+    },
+    {
+      "w": "to",
+      "s": 40.26,
+      "e": 40.44,
+      "probability": 0.9971588850021362
+    },
+    {
+      "w": "the",
+      "s": 40.44,
+      "e": 40.58,
+      "probability": 0.9956088662147522
+    },
+    {
+      "w": "frog",
+      "s": 40.58,
+      "e": 40.84,
+      "probability": 0.9910798668861389
+    },
+    {
+      "w": "beneath",
+      "s": 40.84,
+      "e": 41.08,
+      "probability": 0.9985530972480774
+    },
+    {
+      "w": "the",
+      "s": 41.08,
+      "e": 41.28,
+      "probability": 0.9907038807868958
+    },
+    {
+      "w": "leaves.",
+      "s": 41.28,
+      "e": 41.56,
+      "probability": 0.9987602233886719
+    },
+    {
+      "w": "It",
+      "s": 41.74,
+      "e": 41.82,
+      "probability": 0.9911572933197021
+    },
+    {
+      "w": "is",
+      "s": 41.82,
+      "e": 41.94,
+      "probability": 0.9790703058242798
+    },
+    {
+      "w": "not",
+      "s": 41.94,
+      "e": 42.2,
+      "probability": 0.9770336747169495
+    },
+    {
+      "w": "jumping",
+      "s": 42.2,
+      "e": 42.54,
+      "probability": 0.9988468885421753
+    },
+    {
+      "w": "around",
+      "s": 42.54,
+      "e": 42.78,
+      "probability": 0.9971924424171448
+    },
+    {
+      "w": "to",
+      "s": 42.78,
+      "e": 42.94,
+      "probability": 0.9958527088165283
+    },
+    {
+      "w": "keep",
+      "s": 42.94,
+      "e": 43.08,
+      "probability": 0.9982426166534424
+    },
+    {
+      "w": "warm.",
+      "s": 43.08,
+      "e": 43.42,
+      "probability": 0.9958853125572205
+    },
+    {
+      "w": "Its",
+      "s": 43.54,
+      "e": 43.66,
+      "probability": 0.7814568281173706
+    },
+    {
+      "w": "stillness",
+      "s": 43.66,
+      "e": 44.12,
+      "probability": 0.9984457790851593
+    },
+    {
+      "w": "is",
+      "s": 44.12,
+      "e": 44.26,
+      "probability": 0.9968863129615784
+    },
+    {
+      "w": "the",
+      "s": 44.26,
+      "e": 44.4,
+      "probability": 0.9882513880729675
+    },
+    {
+      "w": "meaningful",
+      "s": 44.4,
+      "e": 44.76,
+      "probability": 0.997768759727478
+    },
+    {
+      "w": "visual",
+      "s": 44.76,
+      "e": 45.06,
+      "probability": 0.98894202709198
+    },
+    {
+      "w": "state.",
+      "s": 45.06,
+      "e": 45.42,
+      "probability": 0.9985112547874451
+    },
+    {
+      "w": "When",
+      "s": 45.58,
+      "e": 45.7,
+      "probability": 0.9955627918243408
+    },
+    {
+      "w": "conditions",
+      "s": 45.7,
+      "e": 46.06,
+      "probability": 0.9285710453987122
+    },
+    {
+      "w": "warm,",
+      "s": 46.06,
+      "e": 46.44,
+      "probability": 0.9753894805908203
+    },
+    {
+      "w": "thawing",
+      "s": 46.72,
+      "e": 46.9,
+      "probability": 0.9977483550707499
+    },
+    {
+      "w": "allows",
+      "s": 46.9,
+      "e": 47.14,
+      "probability": 0.9939663410186768
+    },
+    {
+      "w": "activity",
+      "s": 47.14,
+      "e": 47.5,
+      "probability": 0.994940996170044
+    },
+    {
+      "w": "to",
+      "s": 47.5,
+      "e": 47.74,
+      "probability": 0.9987512826919556
+    },
+    {
+      "w": "return",
+      "s": 47.74,
+      "e": 48.08,
+      "probability": 0.9986642599105835
+    },
+    {
+      "w": "and",
+      "s": 48.08,
+      "e": 48.32,
+      "probability": 0.6474745869636536
+    },
+    {
+      "w": "the",
+      "s": 48.32,
+      "e": 48.46,
+      "probability": 0.9960811734199524
+    },
+    {
+      "w": "frog",
+      "s": 48.46,
+      "e": 48.72,
+      "probability": 0.9976254105567932
+    },
+    {
+      "w": "can",
+      "s": 48.72,
+      "e": 48.88,
+      "probability": 0.9976625442504883
+    },
+    {
+      "w": "head",
+      "s": 48.88,
+      "e": 49.06,
+      "probability": 0.9972844123840332
+    },
+    {
+      "w": "toward",
+      "s": 49.06,
+      "e": 49.26,
+      "probability": 0.9265189170837402
+    },
+    {
+      "w": "a",
+      "s": 49.26,
+      "e": 49.4,
+      "probability": 0.9949014186859131
+    },
+    {
+      "w": "breeding",
+      "s": 49.4,
+      "e": 49.62,
+      "probability": 0.9983581900596619
+    },
+    {
+      "w": "pond.",
+      "s": 49.62,
+      "e": 49.96,
+      "probability": 0.9992169141769409
+    },
+    {
+      "w": "The",
+      "s": 50.16,
+      "e": 50.24,
+      "probability": 0.9855028390884399
+    },
+    {
+      "w": "transformation",
+      "s": 50.24,
+      "e": 50.7,
+      "probability": 0.9977770447731018
+    },
+    {
+      "w": "from",
+      "s": 50.7,
+      "e": 51.14,
+      "probability": 0.9973087310791016
+    },
+    {
+      "w": "motionless",
+      "s": 51.14,
+      "e": 51.66,
+      "probability": 0.9771537184715271
+    },
+    {
+      "w": "winter",
+      "s": 51.66,
+      "e": 51.86,
+      "probability": 0.9863878488540649
+    },
+    {
+      "w": "frog",
+      "s": 51.86,
+      "e": 52.18,
+      "probability": 0.9907146692276001
+    },
+    {
+      "w": "to",
+      "s": 52.18,
+      "e": 52.4,
+      "probability": 0.9843171834945679
+    },
+    {
+      "w": "active",
+      "s": 52.4,
+      "e": 52.74,
+      "probability": 0.9928103685379028
+    },
+    {
+      "w": "spring",
+      "s": 52.74,
+      "e": 53.06,
+      "probability": 0.9915820956230164
+    },
+    {
+      "w": "frog",
+      "s": 53.06,
+      "e": 53.34,
+      "probability": 0.9948554039001465
+    },
+    {
+      "w": "is",
+      "s": 53.34,
+      "e": 53.62,
+      "probability": 0.9592830538749695
+    },
+    {
+      "w": "the",
+      "s": 53.62,
+      "e": 53.76,
+      "probability": 0.9966254234313965
+    },
+    {
+      "w": "payoff.",
+      "s": 53.76,
+      "e": 54.1,
+      "probability": 0.9671451449394226
+    },
+    {
+      "w": "This",
+      "s": 54.28,
+      "e": 54.4,
+      "probability": 0.9917048215866089
+    },
+    {
+      "w": "is",
+      "s": 54.4,
+      "e": 54.52,
+      "probability": 0.9983887672424316
+    },
+    {
+      "w": "a",
+      "s": 54.52,
+      "e": 54.74,
+      "probability": 0.9949615001678467
+    },
+    {
+      "w": "specialized",
+      "s": 54.74,
+      "e": 55.14,
+      "probability": 0.9900335669517517
+    },
+    {
+      "w": "adaptation,",
+      "s": 55.14,
+      "e": 55.68,
+      "probability": 0.9884218573570251
+    },
+    {
+      "w": "with",
+      "s": 55.88,
+      "e": 56.02,
+      "probability": 0.9973152279853821
+    },
+    {
+      "w": "limits",
+      "s": 56.02,
+      "e": 56.38,
+      "probability": 0.9981669187545776
+    },
+    {
+      "w": "that",
+      "s": 56.38,
+      "e": 56.56,
+      "probability": 0.9973543882369995
+    },
+    {
+      "w": "depend",
+      "s": 56.56,
+      "e": 56.82,
+      "probability": 0.9970608353614807
+    },
+    {
+      "w": "on",
+      "s": 56.82,
+      "e": 57.02,
+      "probability": 0.9980210065841675
+    },
+    {
+      "w": "conditions",
+      "s": 57.02,
+      "e": 57.36,
+      "probability": 0.9925002455711365
+    },
+    {
+      "w": "and",
+      "s": 57.36,
+      "e": 57.68,
+      "probability": 0.9825323820114136
+    },
+    {
+      "w": "the",
+      "s": 57.68,
+      "e": 57.8,
+      "probability": 0.9953975081443787
+    },
+    {
+      "w": "animal.",
+      "s": 57.8,
+      "e": 58.04,
+      "probability": 0.9950679540634155
+    },
+    {
+      "w": "It",
+      "s": 58.04,
+      "e": 58.3,
+      "probability": 0.9102201461791992
+    },
+    {
+      "w": "is",
+      "s": 58.3,
+      "e": 58.42,
+      "probability": 0.9148468971252441
+    },
+    {
+      "w": "not",
+      "s": 58.42,
+      "e": 58.64,
+      "probability": 0.9726606607437134
+    },
+    {
+      "w": "a",
+      "s": 58.64,
+      "e": 58.78,
+      "probability": 0.9934112429618835
+    },
+    {
+      "w": "trick",
+      "s": 58.78,
+      "e": 58.94,
+      "probability": 0.9986711740493774
+    },
+    {
+      "w": "that",
+      "s": 58.94,
+      "e": 59.12,
+      "probability": 0.9939244389533997
+    },
+    {
+      "w": "makes",
+      "s": 59.12,
+      "e": 59.3,
+      "probability": 0.9945120811462402
+    },
+    {
+      "w": "every",
+      "s": 59.3,
+      "e": 59.68,
+      "probability": 0.9781255125999451
+    },
+    {
+      "w": "creature",
+      "s": 59.68,
+      "e": 60.0,
+      "probability": 0.9947492480278015
+    },
+    {
+      "w": "safe",
+      "s": 60.0,
+      "e": 60.28,
+      "probability": 0.9954202175140381
+    },
+    {
+      "w": "to",
+      "s": 60.28,
+      "e": 60.46,
+      "probability": 0.995783805847168
+    },
+    {
+      "w": "freeze",
+      "s": 60.46,
+      "e": 60.7,
+      "probability": 0.9949354529380798
+    },
+    {
+      "w": "for",
+      "s": 60.7,
+      "e": 61.02,
+      "probability": 0.1333291381597519
+    },
+    {
+      "w": "this",
+      "s": 61.02,
+      "e": 61.2,
+      "probability": 0.9950860142707825
+    },
+    {
+      "w": "frog",
+      "s": 61.2,
+      "e": 61.44,
+      "probability": 0.9864098429679871
+    },
+    {
+      "w": "looking",
+      "s": 61.44,
+      "e": 61.74,
+      "probability": 0.8998875021934509
+    },
+    {
+      "w": "finished",
+      "s": 61.74,
+      "e": 62.06,
+      "probability": 0.9827567338943481
+    },
+    {
+      "w": "can",
+      "s": 62.06,
+      "e": 62.24,
+      "probability": 0.9823122620582581
+    },
+    {
+      "w": "be",
+      "s": 62.24,
+      "e": 62.4,
+      "probability": 0.9967557787895203
+    },
+    {
+      "w": "part",
+      "s": 62.4,
+      "e": 62.6,
+      "probability": 0.9970479607582092
+    },
+    {
+      "w": "of",
+      "s": 62.6,
+      "e": 62.74,
+      "probability": 0.9987162351608276
+    },
+    {
+      "w": "getting",
+      "s": 62.74,
+      "e": 62.84,
+      "probability": 0.9963918328285217
+    },
+    {
+      "w": "through",
+      "s": 62.84,
+      "e": 63.12,
+      "probability": 0.9974838495254517
+    },
+    {
+      "w": "winter",
+      "s": 63.12,
+      "e": 63.32,
+      "probability": 0.9781450629234314
+    }
+  ]
+}

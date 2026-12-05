@@ -1,0 +1,24 @@
+{
+  "revision": "37057725b2b9",
+  "prior": "5dadcf389d22",
+  "modifiedPaths": [
+    "references/audio-direction.md",
+    "references/character-actions.md",
+    "references/production.md",
+    "references/reference-capabilities.json",
+    "references/story-direction.md",
+    "scripts/create-episode.py"
+  ],
+  "bundle": "recovery/37057725b2b9-from-bac9d1e42ab6.zip",
+  "bundleMembersVerified": 48,
+  "bundleSHA256": "7b33d990a78a39bcdbf0cd7959ef03b010492676df659075d88b9c8d7ae1f5d4",
+  "filesVerified": 950,
+  "compilerRegression": "redirection-visual-compiler.json",
+  "productionRegression": "redirection-visual-runtime.json",
+  "textRoute": "redirection-text-route.json",
+  "ordinaryAudio": "redirection-ordinary-audio.json",
+  "capabilityInventory": "Studio/references/reference-capabilities.json",
+  "activeGuidesWithLinksChecked": 7,
+  "localLinksAndAnchorsChecked": 17,
+  "scope": "Cast, text, and capability guidance increment with verified ordinary audio creation. Final audit and acceptance remain open."
+}

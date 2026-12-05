@@ -1,0 +1,13 @@
+{
+  "sameEventFrame": 120,
+  "sourceTypes": [
+    "registry asset",
+    "procedural recipe"
+  ],
+  "bothLayersPreservedWithinPCMError": 1.6731667013588757e-07,
+  "productionRegistryChanged": false,
+  "fixtureOnly": true,
+  "limits": [
+    "Confirms layering and event timing, not acoustic realism or artistic suitability. The fixture asset is a calibration signal, not a field recording."
+  ]
+}

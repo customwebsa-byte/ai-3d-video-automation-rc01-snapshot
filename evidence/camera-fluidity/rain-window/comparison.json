@@ -1,0 +1,15 @@
+{
+  "encodedFrames": 217,
+  "fps": 30,
+  "comparisonSha256": "c0b18e26cdcedbdbb665131fb70654ec1c7c4c5e0e4d883e452aa9f85ee2b60c",
+  "matchedFrames": [
+    69,
+    136,
+    176,
+    199
+  ],
+  "baseline": "inspection-v1",
+  "candidate": "inspection-v2",
+  "sourceAndPictorialScope": "Same voice timing, authored pose keys, geometry and scene settings in disposable replays. This picture-only comparison carries no perceptual soundtrack approval.",
+  "visualReview": "Inspected matched encoded frames at 69, 136, 176 and 199. The merged droplet, foreground trail, lamp reveal and exterior fixture remain readable. The earlier and continuous joins have separate camera-rate evidence. The comparison does not establish aesthetic acceptance or a changed outlook."
+}

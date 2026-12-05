@@ -1,0 +1,62 @@
+{
+  "scope": "Supplemental mechanical compiler test using 65-second synthetic silence and uniformly spaced words from complete top-level narration when provided, otherwise the concatenated beat narration. This does not test actual voice duration/alignment; timing failures can require relocking. It tests each output against its assigned condition compiler without changing the output.",
+  "results": [
+    {
+      "condition": "archived",
+      "case": "history",
+      "compilerAccepted": false,
+      "error": "ValueError: Use exactly one frame or phrase anchor"
+    },
+    {
+      "condition": "archived",
+      "case": "mechanism",
+      "compilerAccepted": false,
+      "error": "ValueError: Use exactly one frame or phrase anchor"
+    },
+    {
+      "condition": "archived",
+      "case": "scale",
+      "compilerAccepted": false,
+      "error": "ValueError: Use exactly one frame or phrase anchor"
+    },
+    {
+      "condition": "revised-followup",
+      "case": "history",
+      "compilerAccepted": true,
+      "cameraMode": "inspection-v1",
+      "beats": 8
+    },
+    {
+      "condition": "revised-followup",
+      "case": "mechanism",
+      "compilerAccepted": true,
+      "cameraMode": "inspection-v1",
+      "beats": 9
+    },
+    {
+      "condition": "revised-followup",
+      "case": "scale",
+      "compilerAccepted": true,
+      "cameraMode": "inspection-v1",
+      "beats": 7
+    },
+    {
+      "condition": "revised",
+      "case": "history",
+      "compilerAccepted": false,
+      "error": "ValueError: World motion turn duration must be a positive frame count"
+    },
+    {
+      "condition": "revised",
+      "case": "mechanism",
+      "compilerAccepted": false,
+      "error": "ValueError: Character action needs identity, purpose and ordered event landmarks"
+    },
+    {
+      "condition": "revised",
+      "case": "scale",
+      "compilerAccepted": false,
+      "error": "ValueError: Character action needs identity, purpose and ordered event landmarks"
+    }
+  ]
+}

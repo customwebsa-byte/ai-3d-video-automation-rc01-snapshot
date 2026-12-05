@@ -1,0 +1,86 @@
+{
+  "targetLUFS": -20.0,
+  "referenceAndInferenceParameters": "See each model receipt. The short benchmark is separately labeled.",
+  "samples": [
+    {
+      "role": "Drama 3 connected",
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\drama-tonga-cpu-01\\speech-review-48k.wav",
+      "sha256": "d4930b5c1e414864c5f571ecd0cdecb1d13668a002f4b3c8d8b35f8bd65e97dc",
+      "sampleRateHz": 48000,
+      "durationSeconds": 68.9633,
+      "integratedLUFS": -20.0,
+      "truePeakDBTP": -8.06,
+      "gainForThisDraftTargetDb": -5.627,
+      "predictedLevelMatchedTruePeakDBTP": -8.061,
+      "label": "Connected-01.wav",
+      "seconds": 68.9633,
+      "auditionSHA256": "c887170589fd24fac7e969156079dde9674da5e5dd05cce36f0186c50bdb6a1e",
+      "inputMeasurement": {
+        "inputLUFS": -14.37347274530492,
+        "inputTruePeakDBTP": -2.4337823397138143,
+        "seconds": 68.96327083333334
+      },
+      "appliedGainDb": -5.626527,
+      "modelReceipt": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\drama-tonga-cpu-01\\run.json",
+      "nativeSHA256": "750e3999173d5c4274131a6d337f6d3911da06e01464527f49a5781fd5e2e38d"
+    },
+    {
+      "role": "S2 Pro Q8_0 Vulkan generation and CPU codec",
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\s2-q8-tonga-vulkan-02\\speech-review-48k.wav",
+      "sha256": "2ee662f6387184962935181b7c1a1b2355a2d226737415c961c8f470ec045e85",
+      "label": "Connected-02.wav",
+      "seconds": 59.536,
+      "integratedLUFS": -20.0,
+      "truePeakDBTP": -8.48,
+      "auditionSHA256": "7ac49e559318ffb14ea7cd976ecbbdbd1b74c4b2e8f53dfb2bd72957469e9832",
+      "inputMeasurement": {
+        "inputLUFS": -14.629881416216621,
+        "inputTruePeakDBTP": -3.1101663824102026,
+        "seconds": 59.535979166666664
+      },
+      "appliedGainDb": -5.370119,
+      "modelReceipt": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\s2-q8-tonga-vulkan-02\\run.json",
+      "nativeSHA256": "dee93a8beaca928b13c90f9380ae86cdcbd1ac633a8ad745eeb8da58b5b2d08e"
+    },
+    {
+      "role": "Qwen comparison",
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\revisions\\tonga-pressure-wave\\voice\\voice.wav",
+      "sha256": "a4d9b2b0fe77be9c8723e6dd31eea8f6485bf67026101df9822835ab1adf5456",
+      "sampleRateHz": 48000,
+      "durationSeconds": 49.28,
+      "integratedLUFS": -20.0,
+      "truePeakDBTP": -7.522,
+      "gainForThisDraftTargetDb": -3.182,
+      "predictedLevelMatchedTruePeakDBTP": -7.522,
+      "label": "Connected-03.wav",
+      "seconds": 49.28,
+      "auditionSHA256": "486e2d490a690053433ee0c4bff95710907aa504cb5a4adfc9db1daf3a9d3756",
+      "inputMeasurement": {
+        "inputLUFS": -16.817979677326658,
+        "inputTruePeakDBTP": -4.339738982243489,
+        "seconds": 49.28
+      },
+      "appliedGainDb": -3.18202,
+      "modelReceipt": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\revisions\\tonga-pressure-wave\\voice\\narration.json",
+      "nativeSHA256": "a4d9b2b0fe77be9c8723e6dd31eea8f6485bf67026101df9822835ab1adf5456"
+    },
+    {
+      "role": "Owner-approved Sample A short performance benchmark",
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\auditions\\A.wav",
+      "sha256": "63f73132a4b2e5838aaeb27d228bdafff80c3c639b1496ea96ca289d072b34e3",
+      "label": "Sample-A-benchmark.wav",
+      "seconds": 4.96,
+      "integratedLUFS": -20.0,
+      "truePeakDBTP": -8.951,
+      "auditionSHA256": "63f73132a4b2e5838aaeb27d228bdafff80c3c639b1496ea96ca289d072b34e3",
+      "inputMeasurement": {
+        "inputLUFS": -19.999999997608622,
+        "inputTruePeakDBTP": -8.950896257429171,
+        "seconds": 4.96
+      },
+      "appliedGainDb": -0.0,
+      "modelReceipt": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\benchmark.json",
+      "nativeSHA256": "63f73132a4b2e5838aaeb27d228bdafff80c3c639b1496ea96ca289d072b34e3"
+    }
+  ]
+}

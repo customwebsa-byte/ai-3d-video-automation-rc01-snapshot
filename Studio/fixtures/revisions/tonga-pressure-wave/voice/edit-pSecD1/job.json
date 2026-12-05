@@ -1,0 +1,36 @@
+{
+  "request": {
+    "engine": "base",
+    "segments": [
+      {
+        "id": "narration",
+        "text": "In twenty twenty two, a volcano exploded so violently that its pressure wave traveled around the entire planet. Three times. It started underwater near Tonga, in the South Pacific. The blast shoved the air outward, sending a pulse racing in every direction. Imagine the rings from a stone dropped into water. Now picture those rings moving through air, wrapped around a globe. The wave fronts spread out from Tonga and met again on the far side of the planet. Near the surface, the leading wave raced along at roughly three hundred meters per second. In less than a day it had reached the opposite side of Earth. Weather satellites saw the disturbance spread from Tonga. In the images, you can see a ripple expanding far beyond the eruption cloud. On the ground, barometers registered a brief jump in air pressure as the wave passed. The same pattern appeared at stations thousands of miles apart. The signal came back, then came back again. Researchers tracked it on at least three trips around Earth. Long after the eruption cloud was out of sight, the air was still carrying the pulse.",
+        "delivery": "Keep the first line moving, land on exploded, and put a clear emphasis on Three times. Carry that momentum through the explanation.",
+        "seeds": [
+          1004
+        ]
+      }
+    ]
+  },
+  "generation": {
+    "device": "cuda:0",
+    "dtype": "float16",
+    "threads": 6,
+    "seed": 1004,
+    "maxNewTokens": 1800
+  },
+  "reference": {
+    "path": "F:\\ToolResources\\AI-2D-Animation-Studio\\05_Assets\\Reusable_Audio\\SampleAudio_Narrator_v1\\reference.wav",
+    "sha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+    "transcript": "You see, memories are money here. There's a shop on every corner that'll pull one right out of your skull. Landlords take rent in birthdays, and a bag of groceries costs the day you learn to ride a bike.",
+    "sampleRateHz": 24000,
+    "durationSeconds": 9.66,
+    "sourceId": "00",
+    "sourceStartSeconds": 3.29,
+    "sourceEndSeconds": 12.95
+  },
+  "modelPath": "F:\\ToolResources\\AI-3D-Video-Automation\\AI_Models\\Qwen3TTS_1.7B_Base",
+  "decoders": {
+    "community": "F:\\ToolResources\\AI-2D-Animation-Studio\\00_Project_Control\\Experiments\\2026-11-08-image-first-shorts\\voice-audition-01\\Qwen-Natural\\Decoder48"
+  }
+}

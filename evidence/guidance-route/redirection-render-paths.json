@@ -1,0 +1,18 @@
+{
+  "checked": [
+    "external frame range",
+    "external full render",
+    "external separate audio",
+    "linked existing file",
+    "linked output directory",
+    "full render requires current packet"
+  ],
+  "allowedOrdinaryPreview": {
+    "width": 540,
+    "height": 960,
+    "nb_read_packets": "2"
+  },
+  "previewHasNoFinalReceipt": true,
+  "scratchRemoved": true,
+  "scope": "Managed renderer only. Process-level workspace enforcement remains separate."
+}

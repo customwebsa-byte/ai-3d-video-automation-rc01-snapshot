@@ -1,0 +1,113 @@
+{
+  "revision": "e0a6a2641f51",
+  "film": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\rain-window.mp4",
+  "filmSHA256": "02d9b79b45c07fd8986e6a2e3bc98ce98e5c9b5ceef116ce8b6fb3101af1d630",
+  "fullDecodedFrames": 217,
+  "encoding": {
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "fps": "30/1",
+    "colorRangeCode": 0,
+    "matrixCode": 2
+  },
+  "decodedAudioSeconds": 7.233,
+  "voiceSHA256": "95bfdb529ed60d1cdbc8f4566ce09ba596d733e4fd0d6e40407054ddef406c47",
+  "wordsSHA256": "2ac5edc06cec18fbec4ee6f704addffda0f0ce3531e9da8d475cad69bee261b4",
+  "checkedWords": 26,
+  "wordEndSeconds": 6.2,
+  "pictureReleaseAfterLastWordSeconds": 1.0333333333333332,
+  "lockedEvents": {
+    "start": 0,
+    "join": 28,
+    "run": 87,
+    "trail": 108,
+    "look": 136,
+    "lamp": 168,
+    "hold": 216
+  },
+  "shotRanges": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 87
+    },
+    {
+      "id": 2,
+      "a": 87,
+      "b": 136
+    },
+    {
+      "id": 3,
+      "a": 136,
+      "b": 177
+    },
+    {
+      "id": 4,
+      "a": 177,
+      "b": 217
+    }
+  ],
+  "projection": "lamp-screen-match.json",
+  "matchedOptics": "matched-glass-measurements.json",
+  "matchedClipSHA256": "0a6f480a14727f69039b33d81c8d6ff43f69e92b13a53f5e47f8c896c7b553d5",
+  "normalFilmQA": {
+    "artifactSha256": "02d9b79b45c07fd8986e6a2e3bc98ce98e5c9b5ceef116ce8b6fb3101af1d630",
+    "exporterSha256": "8575f70636cf655c7a7a50b0a44e45a7faabad0cd559db943ef400be441e10eb",
+    "pictureSha256": "ea647ed54db54673550a15bb2802b762a436e5919a93147e1719d2b2eb46233e",
+    "mixSha256": "d1549e6cb439639017af72d71c267337e9402ab826f7e1e8fe96988db4fff586",
+    "attribution": [],
+    "encodedPeakCeilingDBTP": -2.0,
+    "encodedPeakPass": true,
+    "exportGainDB": 0.0,
+    "attempts": [
+      {
+        "gainDB": 0.0,
+        "truePeakDBTP": -4.543727261791173,
+        "integratedLUFS": -16.007396766998436
+      }
+    ],
+    "video": {
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "r_frame_rate": "30/1",
+      "duration": "7.233333",
+      "nb_read_packets": "217"
+    },
+    "decodedAudioSeconds": 7.253333333333333,
+    "decodedAudioVideoDifferenceSeconds": 0.020000333333332954,
+    "artisticReview": "pending listening",
+    "narratorSettingsChanged": false
+  },
+  "sourceFiles": {
+    "SCRIPT.md": "393763337695b2b77ebb7d4dd6e7f14c0cdf4d4654ba38675f73ecde75a9317b",
+    "direction.json": "98aa871ae8c010c627512b51ff25e93c82370ec2c89d5a3b27ef689316c5c3df",
+    "src/direction.json": "b31e81e1542b72452bed1fed887937b2392b0e7ea57238f5b8ab39c168ad5a11",
+    "src/studio/EpisodeScene.tsx": "08d7f486c86e3b279ba5040150c6d703d60c17c2f83f274255a3c513c77088a8",
+    "src/studio/episode-set.ts": "e8b91bf29cc90547c55a2852ddd776895d93fce32e515b2200d2f0c27bd67d02",
+    "voice-request.json": "3f9e2b2ad4c828b6cb109bb5ffd67fe802720309ecd429af07caa7f3a7ea4b69",
+    "voice/narration.json": "f48fe54469387d4556a8cdc88e2e4eef248d3ef4b26d48ef278119e903ad19e3",
+    "voice/speech-audit.json": "4f58e1fdfd2cdb4ac1405ed310dfc86fe4c96fc7af52b49f5ba1d1e5282c5ef0",
+    "voice/pacing-audit.json": "1ecd746d1da0aac40077f3ff502887ea803d583b5af247f58577bf44f21b9ec8",
+    "voice/words.json": "2ac5edc06cec18fbec4ee6f704addffda0f0ce3531e9da8d475cad69bee261b4",
+    "voice/voice.wav": "95bfdb529ed60d1cdbc8f4566ce09ba596d733e4fd0d6e40407054ddef406c47"
+  },
+  "resourceUse": {
+    "wallSeconds": 34.36,
+    "wholeMachinePeakGPUUsedMiB": 2594,
+    "wholeMachinePeakMemoryUsedMiB": 14335,
+    "scope": "Whole system readings include other desktop applications."
+  },
+  "release": {
+    "revision": "e0a6a2641f51",
+    "files": 950,
+    "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\e0a6a2641f51-from-bac9d1e42ab6.zip",
+    "bundleHash": "8d8c5ca6fec21aabc7368edc53d483694525ab918fc2acf08a91416d0ba774ae",
+    "archiveMembersVerified": 25,
+    "sharedChanges": [
+      "references/production.md"
+    ]
+  },
+  "status": "Engineering-directed G2 generalization with fresh locally generated approved-voice narration, through the regular constructor, lock, render and mux. Perceptual listening, artistic approval, final G3 audit and independent G4 production remain open.",
+  "limitations": "Rain streaks are scene-authored illustration. The glass is an artistic approximation in the installed Three.js transmission route. Native pane contrast and projected focal anchor are narrowly scoped, without optical calibration claims."
+}

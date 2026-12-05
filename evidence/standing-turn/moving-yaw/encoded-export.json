@@ -1,0 +1,21 @@
+{
+  "export": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\moving-yaw-study.mp4",
+  "sha256": "bd6b4949473c892b5b89b71836e5d9ad801ea4009c8a11c59a60bf5b9e75c49a",
+  "decodedFrameCount": 164,
+  "videoFormat": [
+    "h264",
+    1080,
+    1920,
+    30.0
+  ],
+  "pictureMatchesCorrectedRender": true,
+  "audio": {
+    "codec": "aac",
+    "rate": 48000,
+    "channels": 2
+  },
+  "decodedSamplesPerChannel": 262368,
+  "matchesPriorCheckedStudyAAC": true,
+  "soundtrackPeakDBTP": -3.8303432549524112,
+  "soundtrackIntegratedLUFS": -16.01384242109187
+}

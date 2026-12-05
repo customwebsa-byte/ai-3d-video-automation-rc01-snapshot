@@ -1,0 +1,104 @@
+{
+  "topic": "One marble rings the chime",
+  "fps": 30,
+  "cameraMode": "inspection-v1",
+  "events": {
+    "start": {
+      "frame": 0
+    },
+    "strike": {
+      "phrase": "tap"
+    },
+    "release": {
+      "phrase": "sing"
+    }
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "Trace the rolling marble to the brass tube",
+      "narration": "The marble rolls down the rail. One tiny tap makes the brass chime sing.",
+      "stage": {
+        "zone": "bench-top chime",
+        "move": "track along the rail and settle on the tube",
+        "change": "The marble strikes the brass and rebounds as the tube swings.",
+        "handoff": "The sound continues after the ball stops.",
+        "changes": [
+          {
+            "event": "strike",
+            "visible": "The tube swings away from the ball."
+          }
+        ]
+      },
+      "camera": {
+        "inspectionTarget": "ball and lower lip of suspended tube",
+        "world": {
+          "pos": [
+            -0.93,
+            1.53,
+            2.95
+          ],
+          "look": [
+            -1.04,
+            1.14,
+            0
+          ],
+          "fov": 38,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "end": true
+          },
+          "pose": {
+            "pos": [
+              1.1,
+              1.54,
+              2.63
+            ],
+            "look": [
+              0.65,
+              1.35,
+              0
+            ],
+            "fov": 39,
+            "roll": 0
+          }
+        }
+      }
+    }
+  ],
+  "lighting": {
+    "preset": "day",
+    "sunPosition": [
+      -3,
+      5,
+      2
+    ],
+    "target": [
+      0,
+      1,
+      0
+    ],
+    "keyIntensity": 1.1,
+    "fillIntensity": 0.71
+  },
+  "audio": {
+    "music": [],
+    "cues": [
+      {
+        "id": "brass-ring",
+        "priority": 2,
+        "event": "strike",
+        "duration": 0.76,
+        "peakDBFS": -19,
+        "purpose": "The tube rings at impact and decays while the marble stops.",
+        "recipe": {
+          "kind": "ding",
+          "frequency": 740,
+          "decay": 5.6
+        }
+      }
+    ]
+  }
+}

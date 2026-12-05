@@ -1,0 +1,78 @@
+{
+  "method": "Windows AppContainer primary token with no capabilities",
+  "scope": "Disposable child process proof. Does not claim enforcement for the ordinary Studio session.",
+  "reference": "https://learn.microsoft.com/en-us/windows/win32/secauthz/implementing-an-appcontainer",
+  "diagnosticChanges": {
+    "remotionVersion": "4.0.540",
+    "disposableOnly": true,
+    "chromeSHA256": "40fcceffa39380a1188ead560d9dea125d1075284ad56448be0c1282e4f652a7",
+    "browserRunnerBefore": "e5401a2f9ddacefd34814025ce2a26c378584cab31237b1655d74c880e07adfe",
+    "browserRunnerAfter": "9f51e68fd51d2ca9d4949075c3783a9f27286415e8309267323d9cd2b172be7d",
+    "scope": "Temporary browser log and native path lookup. The shared candidate dependencies are untouched."
+  },
+  "sourceCandidate": "1dc2a56bcafc",
+  "isAppContainer": true,
+  "childExit": "0x00000000",
+  "episodeWritable": true,
+  "protectedReadable": true,
+  "protectedWrite": {
+    "denied": true,
+    "winerror": null
+  },
+  "protectedRename": {
+    "denied": true,
+    "winerror": 5
+  },
+  "protectedCreate": {
+    "denied": true,
+    "winerror": null
+  },
+  "ungrantedRead": {
+    "denied": true,
+    "winerror": null
+  },
+  "ordinaryEpisodeCreated": true,
+  "ordinaryLockSha256": "a6d671719d2aaca4bbaf4e4b008b5af8771ccdde57975447bcf22644c11f1357",
+  "clockFrames": 164,
+  "normalTypecheckExit": 1,
+  "normalTypecheckError": " node:fs:3413\n    const out = binding.lstat(\n                        ^\n\nError: EPERM: operation not permitted, lstat 'F:\\'\n    at Object.realpathSync (node:fs:3413:25)\n    at realpathSync (node:internal/modules/helpers:77:37)\n    at Object.loaderMethodWrapper [as realpathSync] (node:internal/modules/helpers:123:12)\n    at Module._findPath (node:internal/modules/cjs/loader:861:36)\n    at resolveMainPath (node:internal/modules/run_main:37:21)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:163:20)\n    at node:internal/main/run_main_module:33:47 {\n  errno: -4048,\n  code: 'EPERM',\n  syscall: 'lstat',\n  path: 'F:\\\\'\n}\n\nNode.js v26.13.1\n",
+  "typecheckWithModulePathOptions": {
+    "nodeOptions": [
+      "--preserve-symlinks",
+      "--preserve-symlinks-main"
+    ],
+    "exit": 0,
+    "output": " "
+  },
+  "nodeVolumeRootMetadata": {
+    "C:": "EPERM",
+    "F:": "EPERM"
+  },
+  "ordinaryRenderInputHash": {
+    "stock": {
+      "exit": 0,
+      "stdout": "dd5f06fee5d98e70a8c720f718219502484b20501d7e74b7bbf4e60d01bd5ecd",
+      "stderr": ""
+    }
+  },
+  "diagnosticRender": {
+    "exit": 1,
+    "args": [
+      "ProtectedRoute",
+      "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation\\appcontainer-proof-c81q3qtc\\Studio\\projects\\ProtectedRoute\\out\\protected-three-frames.mp4",
+      "--props=src/direction.json",
+      "--frames=0-2",
+      "--scale=0.25",
+      "--concurrency=1",
+      "--bundle-cache=false",
+      "--disallow-parallel-encoding"
+    ]
+  },
+  "normalStarterWriteDenied": true,
+  "normalCompilerWriteDenied": true,
+  "ordinaryProjectCleanup": true,
+  "protectedSHA256Unchanged": true,
+  "externalScratchRemoved": true,
+  "profileDeleteStatus": "0x00000000",
+  "profileRemoved": true
+}

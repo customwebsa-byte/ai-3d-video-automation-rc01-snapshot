@@ -1,0 +1,12 @@
+{
+  "sourceSha256": "a4d9b2b0fe77be9c8723e6dd31eea8f6485bf67026101df9822835ab1adf5456",
+  "quietThresholdDbfs": -49,
+  "reviewGapMs": 280,
+  "longestInternalQuietMs": 120,
+  "leadingQuietMs": 40,
+  "trailingQuietMs": 70,
+  "editorialEndHoldMs": 0,
+  "joins": [],
+  "quietGapsForReview": [],
+  "voicedPulsesForReview": []
+}

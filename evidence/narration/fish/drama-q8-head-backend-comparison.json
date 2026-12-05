@@ -1,0 +1,70 @@
+{
+  "identicalInputs": [
+    "checkpoint",
+    "reference and transcript",
+    "text",
+    "1006 seed",
+    "320 token cap"
+  ],
+  "results": {
+    "vulkan": {
+      "trial": "drama-q8-head-short-vulkan-01",
+      "nativeSHA256": "3c3a5b6aada3e49ca0a0e2fe0cb390e81b402decf33afc92dcae7dde40591de9",
+      "wallSeconds": 617.703,
+      "renderedSeconds": 6.548041666666666,
+      "recognizedWords": 8,
+      "normalizedWordsMatch": false,
+      "recognizedEnding": "The light swings as she crosses the platform.",
+      "hostMemoryAndDeviceMeasurements": {
+        "systemRamInUseBytes": 33709469696,
+        "processWorkingSetBytes": 20247093248,
+        "processPeakWorkingSetBytes": 20248252416,
+        "processPrivateBytes": 10983870464,
+        "deviceGpuUsedMiB": 5687
+      },
+      "diskExpertCache": 8,
+      "CPUExpertLayersOption": 24,
+      "codecBufferEvidence": [
+        "[TIMING ts=20261202-214457] Fish DAC codec.buffer_name CPU"
+      ],
+      "schema": [
+        {
+          "frames": 141,
+          "reached_limit": false,
+          "wall_ms": 552704.7515
+        }
+      ]
+    },
+    "cpu": {
+      "trial": "drama-q8-head-short-cpu-01",
+      "nativeSHA256": "7b4aa94006be9fd3450aeb3505b447f8e1b0ece51c6f29a6bdef46b507dfea75",
+      "wallSeconds": 486.906,
+      "renderedSeconds": 6.733791666666667,
+      "recognizedWords": 22,
+      "normalizedWordsMatch": true,
+      "recognizedEnding": "even though her feet stay on the ground.",
+      "hostMemoryAndDeviceMeasurements": {
+        "systemRamInUseBytes": 33979404288,
+        "processWorkingSetBytes": 24859836416,
+        "processPeakWorkingSetBytes": 24860106752,
+        "processPrivateBytes": 12038615040,
+        "deviceGpuUsedMiB": 984
+      },
+      "diskExpertCache": 32,
+      "CPUExpertLayersOption": 0,
+      "codecBufferEvidence": [
+        "[TIMING ts=20261203-062821] Fish DAC codec.buffer_name CPU"
+      ],
+      "schema": [
+        {
+          "frames": 145,
+          "reached_limit": false,
+          "wall_ms": 421753.8444
+        }
+      ]
+    }
+  },
+  "interpretation": "Same checkpoint can return complete recognized speech on CPU. Vulkan result still incomplete by this check. Compute backend, placement and cache settings differ. The codec used CPU, so the published Vulkan reference-encoder accumulation option is not a like-for-like remedy here.",
+  "reference": "https://github.com/0xShug0/audio.cpp/blob/main/docs/models/fish_drama3.md",
+  "scope": "Two short runs. No diagnosis of perceptual tone and no model approval."
+}

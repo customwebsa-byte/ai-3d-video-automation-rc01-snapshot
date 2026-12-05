@@ -1,0 +1,231 @@
+{
+  "topic": "A platform light makes a shadow climb a wall",
+  "fps": 30,
+  "cameraMode": "inspection-v2",
+  "events": {
+    "start": {
+      "frame": 0
+    },
+    "walk": {
+      "frame": 25
+    },
+    "arrive": {
+      "frame": 50
+    },
+    "settle": {
+      "frame": 52
+    },
+    "shadowStarts": {
+      "phrase": "then her shadow"
+    },
+    "shadowHigh": {
+      "phrase": "the wall"
+    },
+    "turnStart": {
+      "frame": 73
+    },
+    "turnPlant": {
+      "frame": 78
+    },
+    "turnFace": {
+      "frame": 113
+    },
+    "finishTurn": {
+      "frame": 116
+    },
+    "resolve": {
+      "frame": 145
+    },
+    "idleCue": {
+      "frame": 1
+    },
+    "idleContact": {
+      "frame": 8
+    },
+    "idleEffect": {
+      "frame": 17
+    },
+    "idleEnd": {
+      "frame": 21
+    },
+    "holdCue": {
+      "frame": 48
+    },
+    "holdContact": {
+      "frame": 50
+    },
+    "holdEffect": {
+      "frame": 73
+    },
+    "holdEnd": {
+      "frame": 75
+    }
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "Read both feet before and after the crossing",
+      "narration": "Hold, walk, and settle.",
+      "stage": {
+        "zone": "Platform",
+        "move": "Show the full actor",
+        "change": "The figure walks, then holds",
+        "handoff": "Stay on both feet"
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            0.05,
+            1.55,
+            4.6
+          ],
+          "look": [
+            0.06,
+            0.94,
+            0
+          ],
+          "fov": 42,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "end": true
+          },
+          "pose": {
+            "pos": [
+              0.05,
+              1.55,
+              4.6
+            ],
+            "look": [
+              0.06,
+              0.94,
+              0
+            ],
+            "fov": 42,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "Full figure and planted feet",
+        "holdReason": "Track the same world-space planting marks"
+      }
+    }
+  ],
+  "cast": {
+    "walker": {
+      "outfit": {
+        "jacket": "#177d79",
+        "pants": "#493e50",
+        "boots": "#302b32",
+        "hat": "cap",
+        "cap": "#c26943",
+        "sash": "#dbaf72",
+        "skin": "#f7eade",
+        "cloth": "ribbed",
+        "hair": "#534239"
+      },
+      "seed": 32,
+      "castShadow": true
+    }
+  },
+  "actions": [
+    {
+      "actor": "walker",
+      "target": "platform",
+      "purpose": "Begin balanced on both feet",
+      "start": "idleCue",
+      "contact": "idleContact",
+      "effect": "idleEffect",
+      "end": "idleEnd",
+      "motion": {
+        "kind": "linear",
+        "from": [
+          -0.58,
+          0,
+          0
+        ],
+        "to": [
+          -0.58,
+          0,
+          0
+        ],
+        "fromYaw": 0,
+        "toYaw": 0
+      }
+    },
+    {
+      "actor": "walker",
+      "target": "platform",
+      "purpose": "Walk to the signal wall",
+      "start": "start",
+      "contact": "walk",
+      "effect": "arrive",
+      "end": "settle",
+      "motion": {
+        "kind": "linear",
+        "from": [
+          -0.58,
+          0,
+          0
+        ],
+        "to": [
+          0.7,
+          0,
+          0
+        ],
+        "fromYaw": 0,
+        "toYaw": 0
+      }
+    },
+    {
+      "actor": "walker",
+      "target": "platform",
+      "purpose": "Finish planting and hold",
+      "start": "holdCue",
+      "contact": "holdContact",
+      "effect": "holdEffect",
+      "end": "holdEnd",
+      "motion": {
+        "kind": "linear",
+        "from": [
+          0.7,
+          0,
+          0
+        ],
+        "to": [
+          0.7,
+          0,
+          0
+        ],
+        "fromYaw": 0,
+        "toYaw": 0
+      }
+    }
+  ],
+  "lighting": {
+    "preset": "day",
+    "sunPosition": [
+      -5,
+      6,
+      2.5
+    ],
+    "target": [
+      0.2,
+      0.75,
+      -0.6
+    ],
+    "keyIntensity": 1.05,
+    "fillIntensity": 0.89,
+    "bloom": 0.03,
+    "environmentInk": "subtle",
+    "sunShadow": {
+      "span": 9,
+      "mapSize": 2048,
+      "filterRadius": 2.0
+    }
+  },
+  "audio": {
+    "cues": [],
+    "music": []
+  }
+}

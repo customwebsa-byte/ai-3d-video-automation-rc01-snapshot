@@ -1,0 +1,29 @@
+{
+  "candidate": "22209e7c1010",
+  "currentExport": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\paper-bridge-camera-retake.mp4",
+  "currentSHA256": "2cd6108b81d137a68232de57eb069806a18b1f96b1080332c344da1315f66a2c",
+  "previousExport": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\paper-bridge-colors.mp4",
+  "previousSHA256": "d15aa639aed03edc084deb53209bff9b74f656102ddab562454a82aa1368c48a",
+  "sameAudioSampleForSample": true,
+  "decodedPictureMatchesRender": true,
+  "frames": 323,
+  "reviewSampleFrames": [
+    12,
+    22,
+    31,
+    40,
+    48,
+    54,
+    125,
+    179,
+    180,
+    296
+  ],
+  "cameraEvidence": "camera-retake-route.json",
+  "scope": "One authored camera retake. Camera behavior and effect on composition are distinct from broad artistic acceptance.",
+  "sameVisualInputsExceptCameraLock": true,
+  "encodedStreams": [
+    "video",
+    "audio"
+  ]
+}

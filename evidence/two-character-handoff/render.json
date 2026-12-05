@@ -1,0 +1,61 @@
+{
+  "ordinarySceneByteIdentical": true,
+  "usesParentNodeModules": true,
+  "packetSha256": "ea70db06c6172803e171f3702021b4efed1d9e7276624a7c9df316cf690de8e3",
+  "pictureClockFrames": 164,
+  "sourceVoiceSha256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a",
+  "renderSeconds": 36.66,
+  "backend": "angle",
+  "frameRange": [
+    0,
+    129
+  ],
+  "pictureSha256": "36e5b5dcc32730238f67aaf036b13562a5a759551acd262668e0f7ca61bd07f1",
+  "queueScratchRemoved": true,
+  "codec": "h264",
+  "fps": "30/1",
+  "size": [
+    540,
+    960
+  ],
+  "audioTracks": 0,
+  "decodedFrames": 130,
+  "sampleFrames": [
+    0,
+    16,
+    33,
+    46,
+    59,
+    60,
+    66,
+    70,
+    74,
+    75,
+    81,
+    89,
+    96,
+    105,
+    128
+  ],
+  "overlapAgreementMetres": {
+    "70": 0.0,
+    "71": 0.0,
+    "72": 0.0,
+    "73": 0.0,
+    "74": 0.0,
+    "75": 0.0,
+    "76": 0.0,
+    "77": 0.0,
+    "78": 0.0,
+    "79": 0.0,
+    "80": 0.0,
+    "81": 0.0
+  },
+  "scope": "Staged Issue 06 motion engineering study using an existing checked picture clock. Picture only. No independent story, sound mix, or integrated acceptance.",
+  "review": {
+    "checkedPicture": "Decoded all 130 frames. Inspected 15 encoded samples from approach to lift, receiver contact, the support switch and withdrawal.",
+    "visibleOutcome": "The courier walks in and plants. The case lifts from the stand, overlaps both grips, stays with the keeper when the courier withdraws, and is drawn in. Costumes and the cap remain identifiable through both cuts.",
+    "openingComposition": "Entrance crops the far-left edge of the courier on frame 0. Both actors and their feet are visible before the exchange. In the near-front view the keeper\u2019s feet overlap in projection.",
+    "limits": "The fixture uses deliberately simple surroundings. Shadow softness and diverse character and camera directions require additional production evidence. The handoff verifies a reachable standing transfer and excludes subsequent placement."
+  }
+}

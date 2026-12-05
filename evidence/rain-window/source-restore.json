@@ -1,0 +1,55 @@
+{
+  "candidate": "e0a6a2641f51",
+  "mode": "two-hop fresh-directory source recovery and verification",
+  "wallSeconds": 134.95,
+  "verified": true,
+  "runs": [
+    {
+      "command": [
+        "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\Dependencies\\VideoAnalysis\\python.exe",
+        "-B",
+        "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\restore-source.py",
+        "F:\\ToolResources\\AI-3D-Video-Automation",
+        "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6-delta.zip",
+        "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-bac9d1e42ab6"
+      ],
+      "exitCode": 0,
+      "stdout": "{\n  \"revision\": \"bac9d1e42ab6\",\n  \"restored\": 948,\n  \"fromBundle\": 142,\n  \"fromBaseline\": 806,\n  \"destination\": \"E:\\\\3D-Studio-Reconstruction\\\\RC01\\\\recovery\\\\source-bac9d1e42ab6\",\n  \"historical\": {\n    \"revision\": \"c7c9ca5eb670\",\n    \"files\": 495\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\Dependencies\\VideoAnalysis\\python.exe",
+        "-B",
+        "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\restore-source.py",
+        "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-bac9d1e42ab6",
+        "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\e0a6a2641f51-from-bac9d1e42ab6.zip",
+        "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51"
+      ],
+      "exitCode": 0,
+      "stdout": "{\n  \"revision\": \"e0a6a2641f51\",\n  \"restored\": 950,\n  \"fromBundle\": 24,\n  \"fromBaseline\": 926,\n  \"destination\": \"E:\\\\3D-Studio-Reconstruction\\\\RC01\\\\recovery\\\\source-e0a6a2641f51\",\n  \"historical\": {\n    \"revision\": \"c7c9ca5eb670\",\n    \"files\": 495\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\Dependencies\\VideoAnalysis\\python.exe",
+        "-B",
+        "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\scripts\\verify-kb-release.py"
+      ],
+      "exitCode": 0,
+      "stdout": "{\n  \"revision\": \"e0a6a2641f51\",\n  \"scope\": \"all\",\n  \"filesChecked\": 950,\n  \"missing\": [],\n  \"changed\": [],\n  \"recordedHashesMatch\": true,\n  \"meaning\": \"Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.\",\n  \"recordedAcceptance\": {\n    \"state\": \"candidate pending evidence and owner review\",\n    \"scope\": \"Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate.\"\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\Dependencies\\VideoAnalysis\\python.exe",
+        "-B",
+        "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\scripts\\verify-kb-release.py",
+        "--historical"
+      ],
+      "exitCode": 0,
+      "stdout": "{\n  \"revision\": \"c7c9ca5eb670\",\n  \"scope\": \"all\",\n  \"filesChecked\": 495,\n  \"missing\": [],\n  \"changed\": [],\n  \"recordedHashesMatch\": true,\n  \"meaning\": \"Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.\",\n  \"recordedAcceptance\": {\n    \"overallGoalComplete\": false,\n    \"researchAndPreferencesApplied\": true,\n    \"engineeringRoutesImplemented\": true,\n    \"recordedTechnicalChecksPass\": true,\n    \"focalSoundUserApproved\": true,\n    \"scaleEndingUserConfirmed\": true,\n    \"fullMixUserReviewed\": false,\n    \"narrationInvestigation\": \"Deferred by the user; no model, decoder, generation profile or source voice edited\",\n    \"physicalPhonePlayback\": \"Not tested\",\n    \"publishedRetentionImprovement\": \"Not measured\",\n    \"fixturePublicationApproval\": false,\n    \"fixtureLimit\": \"Four word-timing packets remain explicitly provisional. The user confirmed the scale ending, and its recognizer-only closing caption was corrected without changing audio. Do not publish these QA fixtures as approved masters.\"\n  }\n}\n",
+      "stderr": ""
+    }
+  ]
+}

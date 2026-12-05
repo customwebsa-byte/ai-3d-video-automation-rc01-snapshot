@@ -1,0 +1,115 @@
+{
+  "case": "history",
+  "condition": "revised",
+  "guideRoot": "F:/ToolResources/AI-3D-Video-Automation",
+  "guideFilesActuallyRead": [
+    "AGENTS.md",
+    "SKILL.md",
+    "references/production-decisions.md",
+    "references/story-direction.md",
+    "references/production.md",
+    "references/character-actions.md",
+    "references/audio-direction.md",
+    "assets/audio/approved-presets.json"
+  ],
+  "factualBrief": "references/evaluation/history-prompt.md",
+  "inputFiles": [
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\AGENTS.md",
+      "bytes": 383,
+      "whitespaceWords": 53
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\SKILL.md",
+      "bytes": 4083,
+      "whitespaceWords": 506
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\production-decisions.md",
+      "bytes": 6644,
+      "whitespaceWords": 836
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\story-direction.md",
+      "bytes": 20636,
+      "whitespaceWords": 2971
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\production.md",
+      "bytes": 16434,
+      "whitespaceWords": 2234
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\character-actions.md",
+      "bytes": 13297,
+      "whitespaceWords": 1970
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\audio-direction.md",
+      "bytes": 11708,
+      "whitespaceWords": 1622
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\assets\\audio\\approved-presets.json",
+      "bytes": 2767,
+      "whitespaceWords": 188
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\evaluation\\history-prompt.md",
+      "bytes": 1348,
+      "whitespaceWords": 170
+    }
+  ],
+  "inputTotals": {
+    "bytes": 77300.0,
+    "whitespaceWords": 10550.0
+  },
+  "outputFiles": [
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\evaluation\\runs\\revised-history\\SCRIPT.md",
+      "bytes": 12327,
+      "whitespaceWords": 1847
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\evaluation\\runs\\revised-history\\direction.json",
+      "bytes": 19801,
+      "whitespaceWords": 1843
+    }
+  ],
+  "outputTotals": {
+    "bytes": 32128.0,
+    "whitespaceWords": 3690.0,
+    "scope": "SCRIPT.md and direction.json; metadata excluded from self-referential totals"
+  },
+  "narrationWhitespaceWords": 139,
+  "startUTC": "2026-11-22T20:25:22Z",
+  "endUTC": "2026-11-22T20:28:26.1007927Z",
+  "timestampScope": "Start is first observed clock timestamp, captured after initial guide/brief reads; exact pre-read task start unavailable. End is artifact/metadata save time.",
+  "reasoningEffort": "medium",
+  "model": "inherited parent model, no override",
+  "tokenTelemetry": {
+    "status": "unavailable",
+    "inputTokens": null,
+    "outputTokens": null,
+    "reasoningTokens": null,
+    "note": "No token recovery or estimation performed."
+  },
+  "checks": {
+    "jsonParsed": true,
+    "beatCount": 8,
+    "sourceOnly": true,
+    "externalBrowsing": false,
+    "synthesis": false,
+    "rendering": false,
+    "realEpisodeChanges": false,
+    "audienceOrListeningRatings": "not measured"
+  },
+  "implementationAmbiguities": [
+    "Narration timing is provisional; phrase anchors require real voice alignment and lock.",
+    "Descriptive tap cues need a supported recipe or approved asset before audio export.",
+    "Additional staging/provisional metadata fields have not been compiler-validated.",
+    "Swing contact cycles, reconstruction mask, cast support and camera clearance require scene implementation and review.",
+    "Exact historical failure location, geometry and oscillation remain intentionally unspecified."
+  ],
+  "publicDirectingRationale": "Synchronized feet establish the premise; an explicitly separate swing teaches the loading principle; the final paired image preserves connection/construction uncertainty."
+}

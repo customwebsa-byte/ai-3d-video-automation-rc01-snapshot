@@ -1,0 +1,32 @@
+{
+  "freshOrdinaryEntry": true,
+  "provisionalClockFrames": 290,
+  "encodedStreams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 540,
+      "height": 960,
+      "nb_read_frames": "290",
+      "side_data_list": [
+        {}
+      ]
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "nb_read_frames": "454"
+    }
+  ],
+  "cueCount": 2,
+  "checkedPacketByteIdentical": true,
+  "outsidePathRejected": true,
+  "missingPacketRejected": true,
+  "finalExportRejected": true,
+  "technicalPreview": "redirection-animatic-preview.mp4",
+  "previewSHA256": "43e8f787d57c821b8400f0a27dad549ce6d77fe27f4c77127835509f324c9500",
+  "scope": "Retained checked speech and timing in a fresh technical episode. No new narration or artistic review.",
+  "scratchRemoved": true
+}

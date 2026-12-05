@@ -1,0 +1,46 @@
+{
+  "narrator": "SampleAudio Narrator",
+  "profileSha256": "a0e22ea483842e4c31088180b0f3b69cd14cf6f5f0bf7eeca0ef36563afa53f5",
+  "fastShortProfile": "sampleaudio-fast-short",
+  "approvedExampleVerified": true,
+  "referenceAndDecoderVerified": true,
+  "modelFilesMissing": [],
+  "whisperFilesMissing": [],
+  "optionalModelFilesMissing": {
+    "customVoice": [
+      "AI_Models\\Qwen3TTS_1.7B_CustomVoice\\config.json",
+      "AI_Models\\Qwen3TTS_1.7B_CustomVoice\\generation_config.json",
+      "AI_Models\\Qwen3TTS_1.7B_CustomVoice\\merges.txt",
+      "AI_Models\\Qwen3TTS_1.7B_CustomVoice\\model.safetensors",
+      "AI_Models\\Qwen3TTS_1.7B_CustomVoice\\preprocessor_config.json",
+      "AI_Models\\Qwen3TTS_1.7B_CustomVoice\\speech_tokenizer\\config.json",
+      "AI_Models\\Qwen3TTS_1.7B_CustomVoice\\speech_tokenizer\\configuration.json",
+      "AI_Models\\Qwen3TTS_1.7B_CustomVoice\\speech_tokenizer\\model.safetensors",
+      "AI_Models\\Qwen3TTS_1.7B_CustomVoice\\speech_tokenizer\\preprocessor_config.json",
+      "AI_Models\\Qwen3TTS_1.7B_CustomVoice\\tokenizer_config.json",
+      "AI_Models\\Qwen3TTS_1.7B_CustomVoice\\vocab.json"
+    ],
+    "voiceDesign": [
+      "AI_Models\\Qwen3TTS_1.7B_VoiceDesign\\config.json",
+      "AI_Models\\Qwen3TTS_1.7B_VoiceDesign\\generation_config.json",
+      "AI_Models\\Qwen3TTS_1.7B_VoiceDesign\\merges.txt",
+      "AI_Models\\Qwen3TTS_1.7B_VoiceDesign\\model.safetensors",
+      "AI_Models\\Qwen3TTS_1.7B_VoiceDesign\\preprocessor_config.json",
+      "AI_Models\\Qwen3TTS_1.7B_VoiceDesign\\speech_tokenizer\\config.json",
+      "AI_Models\\Qwen3TTS_1.7B_VoiceDesign\\speech_tokenizer\\configuration.json",
+      "AI_Models\\Qwen3TTS_1.7B_VoiceDesign\\speech_tokenizer\\model.safetensors",
+      "AI_Models\\Qwen3TTS_1.7B_VoiceDesign\\speech_tokenizer\\preprocessor_config.json",
+      "AI_Models\\Qwen3TTS_1.7B_VoiceDesign\\tokenizer_config.json",
+      "AI_Models\\Qwen3TTS_1.7B_VoiceDesign\\vocab.json"
+    ]
+  },
+  "qwenRuntime": {
+    "qwen-tts": "0.1.1",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.3",
+    "soundfile": "0.14.0"
+  },
+  "auditRuntime": {
+    "faster-whisper": "1.2.1"
+  }
+}

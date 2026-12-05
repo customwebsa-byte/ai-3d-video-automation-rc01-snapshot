@@ -1,0 +1,1186 @@
+[
+  {
+    "path": "AGENTS.md",
+    "sha256": "88a4c8e1ffe2bcf1a9f7068a7b7631160d9a7d9fa01d152de112a22aac39b626",
+    "references": [
+      {
+        "link": "SKILL.md",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "SKILL.md",
+    "sha256": "f40458bd19fcbcec2c238b33a938e0a50c7d57884826da7947c4afcecaaa3320",
+    "references": [
+      {
+        "link": "references/production-decisions.md",
+        "exists": true
+      },
+      {
+        "link": "assets/remotion-starter/DIRECTING.md",
+        "exists": true
+      },
+      {
+        "link": "references/fresh-chat-review.md",
+        "exists": true
+      },
+      {
+        "link": "references/story-direction.md",
+        "exists": true
+      },
+      {
+        "link": "assets/remotion-starter/direction.story.example.json",
+        "exists": true
+      },
+      {
+        "link": "references/story-direction.md#inspection-camera-contract",
+        "exists": true
+      },
+      {
+        "link": "references/production.md#set-planning",
+        "exists": true
+      },
+      {
+        "link": "references/fast-narration-tutorial.md",
+        "exists": true
+      },
+      {
+        "link": "scripts/create-episode.py",
+        "exists": true
+      },
+      {
+        "link": "references/production.md",
+        "exists": true
+      },
+      {
+        "link": "references/character-actions.md",
+        "exists": true
+      },
+      {
+        "link": "references/look-and-review.md",
+        "exists": true
+      },
+      {
+        "link": "references/audio-direction.md",
+        "exists": true
+      },
+      {
+        "link": "scripts/review-episode.py",
+        "exists": true
+      },
+      {
+        "link": "references/captions.md",
+        "exists": true
+      },
+      {
+        "link": "references/fixtures.md",
+        "exists": true
+      },
+      {
+        "link": "references/upstream/README.md",
+        "exists": true
+      },
+      {
+        "link": "references/production-handoff-status.md",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "references/production-decisions.md",
+    "sha256": "b3c7b73e26ca2acfbd3b8b772a4d539199d9960dc58abe9e3a23ea521efb9214",
+    "references": [
+      {
+        "link": "story-direction.md",
+        "exists": true
+      },
+      {
+        "link": "motion-reference-analysis.json",
+        "exists": true
+      },
+      {
+        "link": "story-direction.md#selected-camera-reference",
+        "exists": true
+      },
+      {
+        "link": "../assets/remotion-starter/DIRECTING.md",
+        "exists": true
+      },
+      {
+        "link": "look-and-review.md",
+        "exists": true
+      },
+      {
+        "link": "../assets/character-reference/round-body-preference.jpg",
+        "exists": true
+      },
+      {
+        "link": "../assets/character-reference/compact-proportion-guide.png",
+        "exists": true
+      },
+      {
+        "link": "character-actions.md",
+        "exists": true
+      },
+      {
+        "link": "character-actions.md#choose-actions-from-the-story",
+        "exists": true
+      },
+      {
+        "link": "../assets/audio/approved-presets.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/sound-listening-review.json",
+        "exists": true
+      },
+      {
+        "link": "audio-direction.md",
+        "exists": true
+      },
+      {
+        "link": "voice.md",
+        "exists": true
+      },
+      {
+        "link": "reference-capabilities.json",
+        "exists": true
+      },
+      {
+        "link": "look-and-review.md#stabilize-and-review-one-revision",
+        "exists": true
+      },
+      {
+        "link": "implementation-verification.md",
+        "exists": true
+      },
+      {
+        "link": "requirements-verification.md",
+        "exists": true
+      },
+      {
+        "link": "research/research-provenance.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/scale-caption-ending-listening-review.json",
+        "exists": true
+      },
+      {
+        "link": "production-handoff-status.md",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "assets/remotion-starter/DIRECTING.md",
+    "sha256": "625e3d53ed632c20bb57eef42209be4a722a038cc3cd24991ed5e70995d7f630",
+    "references": []
+  },
+  {
+    "path": "references/fresh-chat-review.md",
+    "sha256": "0b6c93e2bebdf9aaf97a394c38e3659b8b3e1eea5f7ad91154a1d3a10af11eb8",
+    "references": [
+      {
+        "link": "../assets/remotion-starter/DIRECTING.md",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "references/story-direction.md",
+    "sha256": "a0cb2782d03e337bf77513f140780400b43f68b4819f1c17a3d563c3c60c1094",
+    "references": [
+      {
+        "link": "research/shorts-direction-research-2026-11-19.md",
+        "exists": true
+      },
+      {
+        "link": "production-decisions.md",
+        "exists": true
+      },
+      {
+        "link": "audio-direction.md",
+        "exists": true
+      },
+      {
+        "link": "../assets/remotion-starter/direction.example.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/remotion-starter/DIRECTING.md",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "assets/remotion-starter/direction.story.example.json",
+    "sha256": "50868c528fd4aebeb4a17cb072e9b8e4d3fcc592e603583853d922f2afe0a171",
+    "references": []
+  },
+  {
+    "path": "references/production.md",
+    "sha256": "53d7b9ec185450ea1d01e2feb220a2dd2aedefbc527f5bb290a6718dfb3235a9",
+    "references": [
+      {
+        "link": "../assets/remotion-starter/package.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/remotion-starter/src/videos/bridge/Bridge.tsx",
+        "exists": true
+      },
+      {
+        "link": "upstream/templates/SCRIPT_example.md",
+        "exists": true
+      },
+      {
+        "link": "upstream/README.md",
+        "exists": true
+      },
+      {
+        "link": "story-direction.md",
+        "exists": true
+      },
+      {
+        "link": "audio-direction.md",
+        "exists": true
+      },
+      {
+        "link": "story-direction.md#timing-route-in-the-current-installation",
+        "exists": true
+      },
+      {
+        "link": "story-direction.md#selected-camera-reference",
+        "exists": true
+      },
+      {
+        "link": "story-direction.md#shared-3d-camera-and-actor-plan",
+        "exists": true
+      },
+      {
+        "link": "fast-narration-tutorial.md",
+        "exists": true
+      },
+      {
+        "link": "voice.md",
+        "exists": true
+      },
+      {
+        "link": "character-actions.md",
+        "exists": true
+      },
+      {
+        "link": "validation.md",
+        "exists": true
+      },
+      {
+        "link": "upstream/README.md",
+        "exists": true
+      },
+      {
+        "link": "upstream/LICENSE",
+        "exists": true
+      },
+      {
+        "link": "fixtures.md",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "references/fast-narration-tutorial.md",
+    "sha256": "263ad8280096f2e9731dc5263c0c029d8fa0b26bf0b0acf9728d8d24cd8d1959",
+    "references": [
+      {
+        "link": "../SKILL.md",
+        "exists": true
+      },
+      {
+        "link": "voice.md#direct-the-performance-before-synthesis",
+        "exists": true
+      },
+      {
+        "link": "story-direction.md",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "references/character-actions.md",
+    "sha256": "f3bd7824db32d9878b87d0994e09f80c2987e6e0568f5b66c51d83677f301fb7",
+    "references": [
+      {
+        "link": "reference-capabilities.json",
+        "exists": true
+      },
+      {
+        "link": "story-direction.md#shared-3d-camera-and-actor-plan",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/action-world-proof/README.md",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "references/look-and-review.md",
+    "sha256": "45d11586da32253d07c416210e7efc952834636f459b86c7b13a0b2e439c6afb",
+    "references": [
+      {
+        "link": "upstream/references/STYLE_BIBLE.md",
+        "exists": true
+      },
+      {
+        "link": "upstream/references/reports/characters.md",
+        "exists": true
+      },
+      {
+        "link": "upstream/references/reports/lighting.md",
+        "exists": true
+      },
+      {
+        "link": "upstream/references/reports/textures.md",
+        "exists": true
+      },
+      {
+        "link": "upstream/references/reports/outlines.md",
+        "exists": true
+      },
+      {
+        "link": "upstream/references/reports/depth.md",
+        "exists": true
+      },
+      {
+        "link": "upstream/references/reports/grade.md",
+        "exists": true
+      },
+      {
+        "link": "story-direction.md#selected-camera-reference",
+        "exists": true
+      },
+      {
+        "link": "upstream/references/reports/motion.md",
+        "exists": true
+      },
+      {
+        "link": "upstream/templates/audio/cues.md",
+        "exists": true
+      },
+      {
+        "link": "../assets/remotion-starter/src/videos/bridge/toon.ts",
+        "exists": true
+      },
+      {
+        "link": "../assets/character-reference/round-body-preference.jpg",
+        "exists": true
+      },
+      {
+        "link": "../assets/character-reference/compact-proportion-guide.png",
+        "exists": true
+      },
+      {
+        "link": "../assets/character-reference/compact-fisherman-preview.png",
+        "exists": true
+      },
+      {
+        "link": "../assets/remotion-starter/src/videos/bridge/fisherman.ts",
+        "exists": true
+      },
+      {
+        "link": "upstream/references/frames/",
+        "exists": true
+      },
+      {
+        "link": "upstream/references/sheets/",
+        "exists": true
+      },
+      {
+        "link": "story-direction.md",
+        "exists": true
+      },
+      {
+        "link": "character-actions.md",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "references/audio-direction.md",
+    "sha256": "c7dfc01b20fbea84635bd4e5ed12256558d0ea5ca5e01be0ed8cbf0769b9ffdc",
+    "references": [
+      {
+        "link": "../assets/audio/approved-presets.json",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "references/captions.md",
+    "sha256": "4fd4b6d3801c6ad1da27c7ca7f2a53428e9d7018ef5901d56df2031a13e9f384",
+    "references": [
+      {
+        "link": "../assets/captions/vertical-shorts.ass",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/unusual/index.tsx",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/scale-caption-ending-listening-review.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/caption-correction-qa.json",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "references/fixtures.md",
+    "sha256": "0fe018459269b07ec35e8da3300ea3ab9bcad8165565e9efa6f76bcd9eec5650",
+    "references": [
+      {
+        "link": "../fixtures/direction-regression",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/action-world-proof",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/character-locomotion-proof",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/character-strike-proof",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/character-proportion-proof",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/character-previews",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/revisions",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/listening-review/review.html",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/production-handoff-2026-11-22/fixture-relocation.json",
+        "exists": true
+      },
+      {
+        "link": "../archives/c7c9ca5eb670/assets/verification/2026-11-22/release-manifest.json",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "references/upstream/README.md",
+    "sha256": "b731eedd203dc68251fea289fc37ccfe8cf0cb6b79d049b977917b985839ca6a",
+    "references": []
+  },
+  {
+    "path": "references/production-handoff-status.md",
+    "sha256": "f3c96970e4648ea63da65bb0bfff60b49621ba685ee50b1a56df00b74bc495fd",
+    "references": [
+      {
+        "link": "../AGENTS.md",
+        "exists": true
+      },
+      {
+        "link": "../SKILL.md",
+        "exists": true
+      },
+      {
+        "link": "story-direction.md",
+        "exists": true
+      },
+      {
+        "link": "../assets/remotion-starter/src/studio/action-camera.ts",
+        "exists": true
+      },
+      {
+        "link": "../scripts/lock-direction.py",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/mechanism/timeline.ts",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/mechanism-inspection/direction.json",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/scale-inspection/direction.json",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/mechanism/inspection-packet.json",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/scale/inspection-packet.json",
+        "exists": true
+      },
+      {
+        "link": "../scripts/create-episode.py",
+        "exists": true
+      },
+      {
+        "link": "../assets/remotion-starter/src/Root.tsx",
+        "exists": true
+      },
+      {
+        "link": "../assets/remotion-starter/src/studio/DirectedEpisode.tsx",
+        "exists": true
+      },
+      {
+        "link": "../assets/remotion-starter/src/studio/set-layout.ts",
+        "exists": true
+      },
+      {
+        "link": "../assets/remotion-starter/src/studio/episode-set.ts",
+        "exists": true
+      },
+      {
+        "link": "production.md#set-planning",
+        "exists": true
+      },
+      {
+        "link": "fast-narration-tutorial.md",
+        "exists": true
+      },
+      {
+        "link": "voice.md",
+        "exists": true
+      },
+      {
+        "link": "fixtures.md",
+        "exists": true
+      },
+      {
+        "link": "../archives/c7c9ca5eb670/assets/verification/2026-11-22/release-manifest.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/production-handoff-2026-11-22/camera-and-set-tests.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/production-handoff-2026-11-22/projected-motion.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/production-handoff-2026-11-22/compiler-tests.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/production-handoff-2026-11-22/layout-opening.png",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/production-handoff-2026-11-22/layout-contact.png",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/production-handoff-2026-11-22/layout-final.png",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/production-handoff-2026-11-22/upstream-preservation.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/production-handoff-2026-11-22/original-projects-preserved.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/remotion-starter/scripts/requirements-directed-audio.txt",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/production-handoff-2026-11-22/empty-queue-tests.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/production-handoff-2026-11-22/release-manifest.json",
+        "exists": true
+      },
+      {
+        "link": "pdf-page-audit-2026-11-23.md",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/production-handoff-2026-11-22/caption-style-check.png",
+        "exists": true
+      },
+      {
+        "link": "evaluation/README.md",
+        "exists": true
+      },
+      {
+        "link": "fresh-chat-review.md",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "references/motion-reference-analysis.json",
+    "sha256": "d795af5484a510d3d85ec3e35d50893ada7b8df4f6aec61e1b85e7b60af74a64",
+    "references": []
+  },
+  {
+    "path": "assets/audio/approved-presets.json",
+    "sha256": "275e9f86121b9e5ed7b0a7036ce98084a32a80977532133fdf09f9d6ad358a8a",
+    "references": []
+  },
+  {
+    "path": "assets/verification/2026-11-22/sound-listening-review.json",
+    "sha256": "470a562258ba238847596d93672b089567cd34f6d1a6bdd8c5824203049cd47e",
+    "references": []
+  },
+  {
+    "path": "references/voice.md",
+    "sha256": "70c02d63771a2d52496d889dd98ff7a2a183ffc45e8272ddf858b7888db9df8f",
+    "references": [
+      {
+        "link": "../assets/voice/sample-audio-narrator-v1.json",
+        "exists": true
+      },
+      {
+        "link": "fast-narration-tutorial.md",
+        "exists": true
+      },
+      {
+        "link": "../assets/voice/sampleaudio-fast-short.json",
+        "exists": true
+      },
+      {
+        "link": "fast-narration-tutorial.md",
+        "exists": true
+      },
+      {
+        "link": "../assets/voice/model-lock.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/voice/sample-audio-narrator-v1.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/final-narration-screening.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/scale-caption-ending-listening-review.json",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "references/reference-capabilities.json",
+    "sha256": "b531eb76a6ed82f59245b00eaa46a02b821583ad8387b9487143541b1a11378c",
+    "references": []
+  },
+  {
+    "path": "references/implementation-verification.md",
+    "sha256": "2ce66c9b8097e6e7655b35d407c0d19d50fc009a5c9d56273a729dabc66fd732",
+    "references": [
+      {
+        "link": "production-handoff-status.md",
+        "exists": true
+      },
+      {
+        "link": "requirements-verification.md",
+        "exists": true
+      },
+      {
+        "link": "../SKILL.md",
+        "exists": true
+      },
+      {
+        "link": "production-decisions.md",
+        "exists": true
+      },
+      {
+        "link": "research/shorts-direction-research-2026-11-19.md",
+        "exists": true
+      },
+      {
+        "link": "reference-capabilities.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/morphed-walking-review.mp4",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/source-scope-audit.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/source-inventory.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/render-receipt.json",
+        "exists": true
+      },
+      {
+        "link": "research/shorts-kb-engineering-specification-2026-11-19.md",
+        "exists": true
+      },
+      {
+        "link": "requirements-verification.md",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/mechanism/out/audio-animatic-review-067b13313728/captioned-preview.mp4",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/mechanism/out/audio-animatic-review-067b13313728/animatic-with-audio.mp4",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/ocean/out/audio-animatic-review-067b13313728/captioned-preview.mp4",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/ocean/out/audio-animatic-review-067b13313728/animatic-with-audio.mp4",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/history/out/audio-animatic-review-067b13313728/captioned-preview.mp4",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/history/out/audio-animatic-review-067b13313728/animatic-with-audio.mp4",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/unusual/out/audio-animatic-review-067b13313728/captioned-preview.mp4",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/unusual/out/audio-animatic-review-067b13313728/animatic-with-audio.mp4",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/scale/out/caption-review-c7c9ca5eb670/captioned-preview.mp4",
+        "exists": true
+      },
+      {
+        "link": "../fixtures/direction-regression/scale/out/audio-animatic-review-067b13313728/animatic-with-audio.mp4",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/visual-review.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/scale-caption-ending-listening-review.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/listening-review/review.html",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/sound-listening-review.json",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "references/requirements-verification.md",
+    "sha256": "b67138cd741c7536e4a74169c9e4e6257a7f722b4c5b000d5ad64e62af4d5e53",
+    "references": [
+      {
+        "link": "production-handoff-status.md",
+        "exists": true
+      },
+      {
+        "link": "implementation-verification.md",
+        "exists": true
+      },
+      {
+        "link": "production-decisions.md",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/requirements-audit.json",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "references/research/research-provenance.json",
+    "sha256": "bda0e0a5f63a804a5df2e35656234f27a6beea1b20fc767665f94ffbdd19809c",
+    "references": []
+  },
+  {
+    "path": "assets/verification/2026-11-22/scale-caption-ending-listening-review.json",
+    "sha256": "69f4ad588ca3b26eaab2bf9aef51695417926cc507d7dc8563fdc730183f9633",
+    "references": []
+  },
+  {
+    "path": "references/research/shorts-direction-research-2026-11-19.md",
+    "sha256": "acdb76089b9419ec85dc863f3ff08c0d31e0cc6008286495ead7d011180bbcd3",
+    "references": [
+      {
+        "link": "Ocean%20master%20frames.jpg",
+        "exists": false
+      }
+    ]
+  },
+  {
+    "path": "assets/remotion-starter/direction.example.json",
+    "sha256": "c30e6bc222090c732f6fb70edc2c1b51786097a4425f740ab064df0163e9abde",
+    "references": []
+  },
+  {
+    "path": "assets/remotion-starter/package.json",
+    "sha256": "ee520af91bc2c6bb82505ab40266d6534daf136997e3c64be32453acf1494a4f",
+    "references": []
+  },
+  {
+    "path": "references/upstream/templates/SCRIPT_example.md",
+    "sha256": "96cebdcdb3f690b882045b0d4c389b9dea885c93dbe7591f9815b00db6c09644",
+    "references": []
+  },
+  {
+    "path": "references/validation.md",
+    "sha256": "2e947bd6748526517dc5a78f52ce900f305ae701e8a2ed9d6c5c022bbbac8f7e",
+    "references": [
+      {
+        "link": "production-handoff-status.md",
+        "exists": true
+      },
+      {
+        "link": "implementation-verification.md",
+        "exists": true
+      },
+      {
+        "link": "production-decisions.md",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/render-receipt.json",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/2026-11-22/decoded-qa.json",
+        "exists": true
+      },
+      {
+        "link": "story-direction.md",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/bridge-proof.mp4",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/bridge-proof-contact.jpg",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/bridge-golden.jpg",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "fixtures/action-world-proof/README.md",
+    "sha256": "d128ecc5cf9737a12dc7fd8f8c0cd23b635df941173af561a4e75ae0187eb5fa",
+    "references": [
+      {
+        "link": "../../references/production-decisions.md",
+        "exists": true
+      },
+      {
+        "link": "../../references/validation.md",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "references/upstream/references/STYLE_BIBLE.md",
+    "sha256": "2c9a52d8cc06f6f78d7a6ee3a19b7d792303f07b5100138f781656c418f890fd",
+    "references": []
+  },
+  {
+    "path": "references/upstream/references/reports/characters.md",
+    "sha256": "731cb195bd36586fc240ed0b0aeee1bd3e989330865234ca9e0d3506e73c5bf5",
+    "references": []
+  },
+  {
+    "path": "references/upstream/references/reports/lighting.md",
+    "sha256": "3746f3ad3a61cfbe23190a32d8d335faf9b40d089e28900e8ce132c3235ea0c2",
+    "references": []
+  },
+  {
+    "path": "references/upstream/references/reports/textures.md",
+    "sha256": "84ab50a9ce005195c153ca741756ef6d8e2dc57c91707902dfdd7aeb4e7a5b99",
+    "references": []
+  },
+  {
+    "path": "references/upstream/references/reports/outlines.md",
+    "sha256": "d1579ab083a44bc6eb01bfc24f84a32f1de594aa6086072ec018c1f5c6dd87f6",
+    "references": [
+      {
+        "link": "vec2(1.0, 0.0",
+        "exists": false
+      },
+      {
+        "link": "1.0, 1.0, 1.41421, 1.41421",
+        "exists": false
+      }
+    ]
+  },
+  {
+    "path": "references/upstream/references/reports/depth.md",
+    "sha256": "9cca36b5cbd5b96c093a109a6b8175fbe241fef03c890fe28b512c7972cb50b4",
+    "references": []
+  },
+  {
+    "path": "references/upstream/references/reports/grade.md",
+    "sha256": "d3dead85ef6a995841023df41643e26dbe2b4eeec99961e1cedc91c776d06ceb",
+    "references": []
+  },
+  {
+    "path": "references/upstream/references/reports/motion.md",
+    "sha256": "2b81f2b465f79682fb4cc2086123a7c8a39263ba521c83b671de1fad4ca9891f",
+    "references": []
+  },
+  {
+    "path": "references/upstream/templates/audio/cues.md",
+    "sha256": "2f95e83ccc22dd260589d866a9daefe0322dd8642e356b76b50854c319915daf",
+    "references": []
+  },
+  {
+    "path": "assets/verification/2026-11-22/caption-correction-qa.json",
+    "sha256": "25c5211eecc4a1e25236a75b02daca6702f331c34e85d56a2848c2bdcacec929",
+    "references": []
+  },
+  {
+    "path": "assets/verification/production-handoff-2026-11-22/fixture-relocation.json",
+    "sha256": "c12aaacbb99e16a57f0ae08ef74c1d99a5bb05682ca27f24a83e7fff430c0ca8",
+    "references": []
+  },
+  {
+    "path": "archives/c7c9ca5eb670/assets/verification/2026-11-22/release-manifest.json",
+    "sha256": "52c6519716467156ed2aa254f8e63840879cb817509d9ddf7790d644d70cdd7d",
+    "references": []
+  },
+  {
+    "path": "fixtures/direction-regression/mechanism-inspection/direction.json",
+    "sha256": "d1d7ba942fd0169a429009e4fb797ec4ba5a699f1142d7dda9ffd86ab9a79b6a",
+    "references": []
+  },
+  {
+    "path": "fixtures/direction-regression/scale-inspection/direction.json",
+    "sha256": "0bcce236cc1812f852eade6fa196407fd173523bc57755a5d63c874b566f3cfc",
+    "references": []
+  },
+  {
+    "path": "fixtures/direction-regression/mechanism/inspection-packet.json",
+    "sha256": "e62047ab7d1fb7902c7232eea747af7acc0a1c66da8f1a0a93fa34ad74d2da5c",
+    "references": []
+  },
+  {
+    "path": "fixtures/direction-regression/scale/inspection-packet.json",
+    "sha256": "10a9aa2dad2e36a7b1ec389b8b3808eb4e7ba0b8ea592cd4fa377419754ea8e1",
+    "references": []
+  },
+  {
+    "path": "assets/verification/production-handoff-2026-11-22/camera-and-set-tests.json",
+    "sha256": "4d80e8e253e240dacc3d3f2cd51ffc56be1c89026c7f677fed3ff09a2db938aa",
+    "references": []
+  },
+  {
+    "path": "assets/verification/production-handoff-2026-11-22/projected-motion.json",
+    "sha256": "6c4830e6a2c06f2d0c46e3d5d1316437b177b7c0bb787eb2c691abfd3062149f",
+    "references": []
+  },
+  {
+    "path": "assets/verification/production-handoff-2026-11-22/compiler-tests.json",
+    "sha256": "a69e8611876f7725cfc336b70e15043eecc64be17a2b75aa52c451512d349eab",
+    "references": []
+  },
+  {
+    "path": "assets/verification/production-handoff-2026-11-22/upstream-preservation.json",
+    "sha256": "a059ee743f8c65693406897a48b889d928f81941dde155797b6c94c31916ce98",
+    "references": []
+  },
+  {
+    "path": "assets/verification/production-handoff-2026-11-22/original-projects-preserved.json",
+    "sha256": "2cbd3c51e9014ba479f124afa3de4a625eeb411e042b56abec00f0ab5ff6705d",
+    "references": []
+  },
+  {
+    "path": "assets/verification/production-handoff-2026-11-22/empty-queue-tests.json",
+    "sha256": "18e5255dcf2e6f5f6f68b4a560ea8e767e968a0d8092951d314b33d67d159ec5",
+    "references": []
+  },
+  {
+    "path": "assets/verification/production-handoff-2026-11-22/release-manifest.json",
+    "sha256": "697d524184a6961db181c090f7341e4ae048411ad9999cdf4ce7ce0537f93b97",
+    "references": []
+  },
+  {
+    "path": "references/pdf-page-audit-2026-11-23.md",
+    "sha256": "dda377e5428b03a014ff6ee5a1e04137b1a0c9b718606d7a00ab5c0cc96a90df",
+    "references": [
+      {
+        "link": "../assets/verification/production-handoff-2026-11-22/pdf-page-audit.json",
+        "exists": true
+      },
+      {
+        "link": "handoffs/2026-11-22/Shorts_Knowledge_Base_Production_Handoff.pdf",
+        "exists": true
+      },
+      {
+        "link": "handoffs/2026-11-22/YouTube_Shorts_Knowledge_Base_Conversation_and_System_Report_2026-11-22.pdf",
+        "exists": true
+      },
+      {
+        "link": "../assets/verification/production-handoff-2026-11-22/caption-style-check.png",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "references/evaluation/README.md",
+    "sha256": "2d764ca064cf91f7408386b70030a49940874ae606d4d076890373bb5ee96aff",
+    "references": [
+      {
+        "link": "evaluation-results.json",
+        "exists": true
+      },
+      {
+        "link": "blind-review.md",
+        "exists": true
+      },
+      {
+        "link": "synthetic-schema-check.json",
+        "exists": true
+      },
+      {
+        "link": "run-settings.json",
+        "exists": true
+      },
+      {
+        "link": "review-rubric.json",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "path": "assets/voice/sample-audio-narrator-v1.json",
+    "sha256": "a0e22ea483842e4c31088180b0f3b69cd14cf6f5f0bf7eeca0ef36563afa53f5",
+    "references": []
+  },
+  {
+    "path": "assets/voice/sampleaudio-fast-short.json",
+    "sha256": "704121a43a8b6e1e2f781a801c9f1b327577dcb0f6c4a6c0087ca22c46828fdc",
+    "references": []
+  },
+  {
+    "path": "assets/voice/model-lock.json",
+    "sha256": "33e7306774d17a899173c78e56d559cedb7d2c98b4b266ee0859ee8e00ebfc61",
+    "references": []
+  },
+  {
+    "path": "assets/verification/2026-11-22/final-narration-screening.json",
+    "sha256": "620e2e5606cbb4e1ccf30d24038b46a920a500ff6ffad71e0d3f8c79eaaf1b03",
+    "references": []
+  },
+  {
+    "path": "assets/verification/2026-11-22/source-scope-audit.json",
+    "sha256": "21f27dd7b0cb4baa5e19a9cbf12abd7526d3c867ddb03c11797375b9b669509e",
+    "references": []
+  },
+  {
+    "path": "assets/verification/2026-11-22/source-inventory.json",
+    "sha256": "8a6593c2c25cc327c2ccbe88233855477e22f96fc64201cf0c9a3e9c46e6ed7d",
+    "references": []
+  },
+  {
+    "path": "assets/verification/2026-11-22/render-receipt.json",
+    "sha256": "b2f42275970ea0e2e829b7a040ffd4b26596a25baa817d373e7607bfbc343091",
+    "references": []
+  },
+  {
+    "path": "references/research/shorts-kb-engineering-specification-2026-11-19.md",
+    "sha256": "3e131299ff8e9aa3b393db41688356e6337eb33d11c197d311e1f7ea6bb50a84",
+    "references": []
+  },
+  {
+    "path": "assets/verification/2026-11-22/visual-review.json",
+    "sha256": "398862009178d905c0c0e7aefdf0eb95e1c89d7c71d18d330173890109d1a70f",
+    "references": []
+  },
+  {
+    "path": "assets/verification/2026-11-22/requirements-audit.json",
+    "sha256": "44b62dcc4d6dd2bbff38228b20c9206b138dd6b67cfb4cbd2e3eb1fd7b83b3b9",
+    "references": []
+  },
+  {
+    "path": "assets/verification/2026-11-22/decoded-qa.json",
+    "sha256": "b8a32a2032c1d82a90967f0d2d9875e674678881eaa09dba77a563dc059ff065",
+    "references": []
+  },
+  {
+    "path": "assets/verification/production-handoff-2026-11-22/pdf-page-audit.json",
+    "sha256": "9a9bf088ee2d1da2dc3fd21cecf68e985b342ca3299d4afc36b833a19e909b52",
+    "references": [
+      {
+        "link": "../projects/direction-regression/oc\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 7,\n      \"method\": \"Exact duplicate reconciled to analyzed context page\",\n      \"interpretation\": \"Five actual encoded preview measurements and known limits are explicit. Computational review of every frame is not individual visual inspection. Missing old sources, candidate splash, specific cap outfit, provisional speech and full-mix/phone gates remain open; confirmed scale ending did not modify voice/mix.\"\n    },\n    {\n      \"document\": \"handoff\",\n      \"page\": 48,\n      \"chars\": 5328,\n      \"sha256\": \"71fa923fa9deb289dcaa15cbd6416b3dff9ba61ab16a85f731db53dd0a036b2c\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n8\\n- **publishedRetentionImprovement**: Not measured\\n- **fixturePublicationApproval**: False\\n- **fixtureLimit**\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 8,\n      \"method\": \"Exact duplicate reconciled to analyzed context page\",\n      \"interpretation\": \"Earlier 27-requirement audit starts with demonstrated topic/story/visual/camera routes but partial voice/caption acceptance, conditional real/AI sources and no unattended service. Changed hashes invalidate corresponding proof; current scoped camera repair must not inherit an obsolete global pass.\"\n    },\n    {\n      \"document\": \"handoff\",\n      \"page\": 49,\n      \"chars\": 5487,\n      \"sha256\": \"f09508bf145fe7b72a4a76870d75318427334db7cf4d35871ff989a0e81290c2\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n9\\n| 14 | Cache valuable reusable audio assets. | demonstrated | audio-library-and-score-tests.json; immutable \",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 9,\n      \"method\": \"Exact duplicate reconciled to analyzed context page\",\n      \"interpretation\": \"Requirements 14â€“27 preserve cache/provenance, source coverage, customizations and before/after evidence while mix/music/preview acceptance remains partial. Video and sound test families are distinct; overall completeness cannot be inferred from installed helpers.\"\n    },\n    {\n      \"document\": \"handoff\",\n      \"page\": 50,\n      \"chars\": 4819,\n      \"sha256\": \"ee83bfed2bcd5b8e09c5facb755f8c3084d72acab1fe2a8b29d718a615c443b2\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n10\\n| 19.1 Sound tests | Water splash | context-specific | User approved this stylized history effect. Realisti\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 10,\n      \"method\": \"Exact duplicate reconciled to analyzed context page\",\n      \"interpretation\": \"Sound, music and protected-system test matrix keeps musical quality and intelligibility partial. Scope-checked preservation permits later explicit torso/light changes. Functional-dependency and instruction-alignment gates are separate from file presence.\"\n    },\n    {\n      \"document\": \"handoff\",\n      \"page\": 51,\n      \"chars\": 5424,\n      \"sha256\": \"0cbb6836dbb67b559edf3a2a6ba914e368818b44d61533354202db004adf3ddf\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n11\\n| 4. Tests pass | Recorded technical checks pass; listening gates remain open |\\n| 5. Output demonstrates in\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 11,\n      \"method\": \"Exact duplicate reconciled to analyzed context page\",\n      \"interpretation\": \"Remaining gates and issue list prohibit treating old proofs as new sensory approval. Decision index records topic autonomy, 22-frame brisk baseline, purposeful cuts, A lighting, officer contour, curved limbs and specific accessory/sound choices.\"\n    },\n    {\n      \"document\": \"handoff\",\n      \"page\": 52,\n      \"chars\": 2136,\n      \"sha256\": \"604fc37099223b9415c6a3bb583a5477eaf1862d39dbc827fa585631fcdf1cb8\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n12\\n| Quality evidence | Check source/scope and actual output separately. A numerical pass does not establish a\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 12,\n      \"method\": \"Exact duplicate reconciled to analyzed context page\",\n      \"interpretation\": \"Evidence boundaries and scope-specific sound/scale approvals continue. Source/test passes are separated from actual output; physical-phone and audience results require observation. Research guidance is not a virality formula.\"\n    },\n    {\n      \"document\": \"handoff\",\n      \"page\": 53,\n      \"chars\": 5979,\n      \"sha256\": \"45de69217fcc8ec204a40b3a63bdb93d9bd2c0ae07ef748e745f6b70b4a0246a\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n13\\nActive production guidance and provenance\\nSKILL.md\\n---\\nname: cartoon-3d-shorts\\ndescription: Create or analy\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 13,\n      \"method\": \"Exact duplicate reconciled to analyzed context page\",\n      \"interpretation\": \"Historical entry skill includes the approved style/action set, then research, directing and voice lock. Its connected-read-first and new-episode story.ts defaults conflict with the later handoff and were intentionally replaced; user recordings, checked words and actual reveal alignment remain invariants.\"\n    },\n    {\n      \"document\": \"handoff\",\n      \"page\": 54,\n      \"chars\": 5547,\n      \"sha256\": \"f07e1561fd08733ceb208ca07ac906b17ffc78bcb2f5af9c7d33f9216af062d3\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n14\\nframe. Keep the edges clean, the feet grounded and the subject readable during the move. For a new story, b\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 14,\n      \"method\": \"Exact duplicate reconciled to analyzed context page\",\n      \"interpretation\": \"Entry requires moving proof, matched actual rendering and final encoded review. Story guide supplies causal structures, two openings, line-to-picture rows and attention handoffs. A 2â€“3-second prompt is a review question, not a compulsory cut rate.\"\n    },\n    {\n      \"document\": \"handoff\",\n      \"page\": 55,\n      \"chars\": 5548,\n      \"sha256\": \"817d10d6e3788980c95704b5c09a3afe3ea85f1f85ef470eb268bebb670d9cca\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n15\\nspeed for comparison; they are not a production timer. Author actual handoffs around the action and narrati\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 15,\n      \"method\": \"Exact duplicate reconciled to analyzed context page\",\n      \"interpretation\": \"Nine Steps observations support expressive travel and landmarks, not literal unbroken take or retention causation. Ocean early cut/descent proposals are controlled opening experiments, not completed evidence. Camera update must precede view-dependent scene decisions.\"\n    },\n    {\n      \"document\": \"handoff\",\n      \"page\": 56,\n      \"chars\": 6956,\n      \"sha256\": \"01f95a8a11e0a7ec0f94f499645249fbb9c0f7e23d6f5c288fd9290661f24a3b\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n16\\nStart on a recognizable frog beside a visible ice boundary. Raise the question of how a frozen frog survive\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 16,\n      \"method\": \"Exact duplicate reconciled to analyzed context page\",\n      \"interpretation\": \"Story evidence concerns attention/memory and conditional audience comparisons. Old guide contains competing packet and story.ts authorities and old hold-before-arrival semantics; later handoff resolves them for new episodes while retaining legacy behavior. Source hashes, ordered anchors and actual 48 kHz duration remain precise contracts.\"\n    },\n    {\n      \"document\": \"handoff\",\n      \"page\": 57,\n      \"chars\": 5696,\n      \"sha256\": \"85451a6c1b3918bb9a76c563b14ba9d4e1973cf8e538449e8de00d7fd233600d\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n17\\nThese controls supply reusable motion, not a universal library of finished actions. Stage the limbs, expres\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 17,\n      \"method\": \"Exact duplicate reconciled to analyzed context page\",\n      \"interpretation\": \"Animatic sound markers and proxies do not prove contact. Character action map covers walking, handling, mechanisms, strikes, falling, sitting, reactions and throws, but each new story supplies trajectories and results. Generic static orbit is insufficient.\"\n    },\n    {\n      \"document\": \"handoff\",\n      \"page\": 58,\n      \"chars\": 6703,\n      \"sha256\": \"a2dcb4ae7ca38d7bf9d2b025de8a8b61940963bac4f9c3e14475944b89860749\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n18\\ntravelled distance rather than only elapsed time, so changing the speed does not create skating feet. For t\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 18,\n      \"method\": \"Exact duplicate reconciled to analyzed context page\",\n      \"interpretation\": \"Distance-driven gait, continuous curved strokes, invisible guides, actual cap attachment and shared grip transforms are preserved. New accessories and substantial view changes need their own proof. Cache keys must contain pose state, and source-cadence contact/foot/release checks are required.\"\n    },\n    {\n      \"document\": \"handoff\",\n      \"page\": 59,\n      \"chars\": 6246,\n      \"sha256\": \"5d5503666b439a802d6b7f8f38c10b4e7ef8eb1270f0389a5d2ee48126cda20f\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n19\\nThe [production-world proof](../projects/action-world-proof/README.md",
+        "exists": false
+      },
+      {
+        "link": "../projects/direction-regression/oc\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 7,\n      \"method\": \"Complete text content analyzed; repeated historical automation reconciled where present\",\n      \"interpretation\": \"Five actual encoded preview measurements and known limits are explicit. Computational review of every frame is not individual visual inspection. Missing old sources, candidate splash, specific cap outfit, provisional speech and full-mix/phone gates remain open; confirmed scale ending did not modify voice/mix.\"\n    },\n    {\n      \"document\": \"context\",\n      \"page\": 8,\n      \"chars\": 5328,\n      \"sha256\": \"71fa923fa9deb289dcaa15cbd6416b3dff9ba61ab16a85f731db53dd0a036b2c\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n8\\n- **publishedRetentionImprovement**: Not measured\\n- **fixturePublicationApproval**: False\\n- **fixtureLimit**\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 8,\n      \"method\": \"Complete text content analyzed; repeated historical automation reconciled where present\",\n      \"interpretation\": \"Earlier 27-requirement audit starts with demonstrated topic/story/visual/camera routes but partial voice/caption acceptance, conditional real/AI sources and no unattended service. Changed hashes invalidate corresponding proof; current scoped camera repair must not inherit an obsolete global pass.\"\n    },\n    {\n      \"document\": \"context\",\n      \"page\": 9,\n      \"chars\": 5487,\n      \"sha256\": \"f09508bf145fe7b72a4a76870d75318427334db7cf4d35871ff989a0e81290c2\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n9\\n| 14 | Cache valuable reusable audio assets. | demonstrated | audio-library-and-score-tests.json; immutable \",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 9,\n      \"method\": \"Complete text content analyzed; repeated historical automation reconciled where present\",\n      \"interpretation\": \"Requirements 14â€“27 preserve cache/provenance, source coverage, customizations and before/after evidence while mix/music/preview acceptance remains partial. Video and sound test families are distinct; overall completeness cannot be inferred from installed helpers.\"\n    },\n    {\n      \"document\": \"context\",\n      \"page\": 10,\n      \"chars\": 4819,\n      \"sha256\": \"ee83bfed2bcd5b8e09c5facb755f8c3084d72acab1fe2a8b29d718a615c443b2\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n10\\n| 19.1 Sound tests | Water splash | context-specific | User approved this stylized history effect. Realisti\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 10,\n      \"method\": \"Complete text content analyzed; repeated historical automation reconciled where present\",\n      \"interpretation\": \"Sound, music and protected-system test matrix keeps musical quality and intelligibility partial. Scope-checked preservation permits later explicit torso/light changes. Functional-dependency and instruction-alignment gates are separate from file presence.\"\n    },\n    {\n      \"document\": \"context\",\n      \"page\": 11,\n      \"chars\": 5424,\n      \"sha256\": \"0cbb6836dbb67b559edf3a2a6ba914e368818b44d61533354202db004adf3ddf\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n11\\n| 4. Tests pass | Recorded technical checks pass; listening gates remain open |\\n| 5. Output demonstrates in\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 11,\n      \"method\": \"Complete text content analyzed; repeated historical automation reconciled where present\",\n      \"interpretation\": \"Remaining gates and issue list prohibit treating old proofs as new sensory approval. Decision index records topic autonomy, 22-frame brisk baseline, purposeful cuts, A lighting, officer contour, curved limbs and specific accessory/sound choices.\"\n    },\n    {\n      \"document\": \"context\",\n      \"page\": 12,\n      \"chars\": 2136,\n      \"sha256\": \"604fc37099223b9415c6a3bb583a5477eaf1862d39dbc827fa585631fcdf1cb8\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n12\\n| Quality evidence | Check source/scope and actual output separately. A numerical pass does not establish a\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 12,\n      \"method\": \"Complete text content analyzed; repeated historical automation reconciled where present\",\n      \"interpretation\": \"Evidence boundaries and scope-specific sound/scale approvals continue. Source/test passes are separated from actual output; physical-phone and audience results require observation. Research guidance is not a virality formula.\"\n    },\n    {\n      \"document\": \"context\",\n      \"page\": 13,\n      \"chars\": 5979,\n      \"sha256\": \"45de69217fcc8ec204a40b3a63bdb93d9bd2c0ae07ef748e745f6b70b4a0246a\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n13\\nActive production guidance and provenance\\nSKILL.md\\n---\\nname: cartoon-3d-shorts\\ndescription: Create or analy\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 13,\n      \"method\": \"Complete text content analyzed; repeated historical automation reconciled where present\",\n      \"interpretation\": \"Historical entry skill includes the approved style/action set, then research, directing and voice lock. Its connected-read-first and new-episode story.ts defaults conflict with the later handoff and were intentionally replaced; user recordings, checked words and actual reveal alignment remain invariants.\"\n    },\n    {\n      \"document\": \"context\",\n      \"page\": 14,\n      \"chars\": 5547,\n      \"sha256\": \"f07e1561fd08733ceb208ca07ac906b17ffc78bcb2f5af9c7d33f9216af062d3\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n14\\nframe. Keep the edges clean, the feet grounded and the subject readable during the move. For a new story, b\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 14,\n      \"method\": \"Complete text content analyzed; repeated historical automation reconciled where present\",\n      \"interpretation\": \"Entry requires moving proof, matched actual rendering and final encoded review. Story guide supplies causal structures, two openings, line-to-picture rows and attention handoffs. A 2â€“3-second prompt is a review question, not a compulsory cut rate.\"\n    },\n    {\n      \"document\": \"context\",\n      \"page\": 15,\n      \"chars\": 5548,\n      \"sha256\": \"817d10d6e3788980c95704b5c09a3afe3ea85f1f85ef470eb268bebb670d9cca\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n15\\nspeed for comparison; they are not a production timer. Author actual handoffs around the action and narrati\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 15,\n      \"method\": \"Complete text content analyzed; repeated historical automation reconciled where present\",\n      \"interpretation\": \"Nine Steps observations support expressive travel and landmarks, not literal unbroken take or retention causation. Ocean early cut/descent proposals are controlled opening experiments, not completed evidence. Camera update must precede view-dependent scene decisions.\"\n    },\n    {\n      \"document\": \"context\",\n      \"page\": 16,\n      \"chars\": 6956,\n      \"sha256\": \"01f95a8a11e0a7ec0f94f499645249fbb9c0f7e23d6f5c288fd9290661f24a3b\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n16\\nStart on a recognizable frog beside a visible ice boundary. Raise the question of how a frozen frog survive\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 16,\n      \"method\": \"Complete text content analyzed; repeated historical automation reconciled where present\",\n      \"interpretation\": \"Story evidence concerns attention/memory and conditional audience comparisons. Old guide contains competing packet and story.ts authorities and old hold-before-arrival semantics; later handoff resolves them for new episodes while retaining legacy behavior. Source hashes, ordered anchors and actual 48 kHz duration remain precise contracts.\"\n    },\n    {\n      \"document\": \"context\",\n      \"page\": 17,\n      \"chars\": 5696,\n      \"sha256\": \"85451a6c1b3918bb9a76c563b14ba9d4e1973cf8e538449e8de00d7fd233600d\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n17\\nThese controls supply reusable motion, not a universal library of finished actions. Stage the limbs, expres\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 17,\n      \"method\": \"Complete text content analyzed; repeated historical automation reconciled where present\",\n      \"interpretation\": \"Animatic sound markers and proxies do not prove contact. Character action map covers walking, handling, mechanisms, strikes, falling, sitting, reactions and throws, but each new story supplies trajectories and results. Generic static orbit is insufficient.\"\n    },\n    {\n      \"document\": \"context\",\n      \"page\": 18,\n      \"chars\": 6703,\n      \"sha256\": \"a2dcb4ae7ca38d7bf9d2b025de8a8b61940963bac4f9c3e14475944b89860749\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n18\\ntravelled distance rather than only elapsed time, so changing the speed does not create skating feet. For t\",\n      \"analysisDocument\": \"context\",\n      \"analysisPage\": 18,\n      \"method\": \"Complete text content analyzed; repeated historical automation reconciled where present\",\n      \"interpretation\": \"Distance-driven gait, continuous curved strokes, invisible guides, actual cap attachment and shared grip transforms are preserved. New accessories and substantial view changes need their own proof. Cache keys must contain pose state, and source-cadence contact/foot/release checks are required.\"\n    },\n    {\n      \"document\": \"context\",\n      \"page\": 19,\n      \"chars\": 6246,\n      \"sha256\": \"5d5503666b439a802d6b7f8f38c10b4e7ef8eb1270f0389a5d2ee48126cda20f\",\n      \"images\": 0,\n      \"drawings\": 0,\n      \"heading\": \"YouTube Shorts KB | Conversation and system record | 22 November 2026\\n19\\nThe [production-world proof](../projects/action-world-proof/README.md",
+        "exists": false
+      }
+    ]
+  },
+  {
+    "path": "references/evaluation/evaluation-results.json",
+    "sha256": "1c9775a5ac2866989e5bff67d196daa4d743a02ee7d371abd3755682d5d8aad0",
+    "references": []
+  },
+  {
+    "path": "references/evaluation/blind-review.md",
+    "sha256": "c5802cc1a0e13025138bfbf022a432250a14673d85dfd7721576cbe92d01f5bd",
+    "references": []
+  },
+  {
+    "path": "references/evaluation/synthetic-schema-check.json",
+    "sha256": "f227a0ea811c11ba1068fb467db48419be80f3c72d29f5bac8a48b581a4d9e5c",
+    "references": []
+  },
+  {
+    "path": "references/evaluation/run-settings.json",
+    "sha256": "aad36ac179521b6c9ada686dcc81b238482efb1fb28926988964c7ffef9f5bab",
+    "references": []
+  },
+  {
+    "path": "references/evaluation/review-rubric.json",
+    "sha256": "b93f043a0e1e41068661177de56cb340e5638fe0fcb1a20e868132488c1a7c69",
+    "references": []
+  }
+]

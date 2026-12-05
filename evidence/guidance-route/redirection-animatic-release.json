@@ -1,0 +1,23 @@
+{
+  "revision": "f387944cdc89",
+  "prior": "4dd9644d83eb",
+  "changed": [
+    "assets/remotion-starter/scripts/render-episode.mjs",
+    "references/story-direction.md"
+  ],
+  "manifestEntries": 950,
+  "rollbackBundle": "recovery/f387944cdc89-from-bac9d1e42ab6.zip",
+  "bundleMembersVerified": 48,
+  "bundleSHA256": "7c73895656f09a567b1a3f47dbca4343ce9ce9428df5dd18b95df3f64a815594",
+  "evidence": [
+    "redirection-surfaces-release.json",
+    "redirection-animatic-route.json",
+    "redirection-animatic-runtime.json"
+  ],
+  "scope": "Optional staging preview exercised through the normal entry. The final export guard rejected the preview. No final product acceptance.",
+  "registerIntegrity": {
+    "rows": 689,
+    "localReferencesResolved": 1026,
+    "rowsWithEvidence": 284
+  }
+}

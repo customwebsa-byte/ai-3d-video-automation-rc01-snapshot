@@ -1,0 +1,32 @@
+{
+  "editorialNotesPreserveVisualIdentity": true,
+  "previousSetWithIdenticalLockRejected": "ValueError: Episode visual files changed since rendering. Render the current picture before final export.",
+  "changedPublicAssetsRejected": "ValueError: Episode visual files changed since rendering. Render the current picture before final export.",
+  "oldReceiptRejectedForNewExport": "ValueError: Render a current picture with the Studio renderer before final export. From an older episode use node ../../assets/remotion-starter/scripts/render-episode.mjs <CompositionId> out/picture-current.mp4 --props=src/direction.json",
+  "currentFullPictureReceipt": {
+    "pictureSha256": "26b9446c3ce027b4ac36f25f299d7edf76821563a11415440e5714afbc492af0",
+    "packetSha256": "a821617d34587fea333fc31f1688bf892c5c269cfaf556d47958aa931e361f6e",
+    "visualSourceSha256": "18052014de34231a1bdbb550320f6dfe5390016569abb5ab0b711d8aece689f0"
+  },
+  "verifiedExport": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\awning-bell-visual-revision.mp4",
+  "encodedSha256": "5f5f151caaab2f079927cce21e70059c8b3d4dd8f629fb58076a484aab8589e9",
+  "encodedFrames": "200",
+  "checkedWords": 21,
+  "qa": [
+    {
+      "gainDB": 0.0,
+      "truePeakDBTP": -4.942903709920866,
+      "integratedLUFS": -16.013553500133675
+    }
+  ],
+  "revision": "c6c13f81b9a1",
+  "verifiedSourceFiles": 950,
+  "deltaVerified": true,
+  "bundleSHA256": "17c160fef81f5de61f2762f8bc7644ba6378b30e8c20c60df27fd74cdb279f2c",
+  "updatedPaths": [
+    "assets/remotion-starter/scripts/render-episode.mjs",
+    "references/production.md",
+    "scripts/directed-audio.py"
+  ],
+  "scope": "Ordinary episode src, public, package manifests, tsconfig and default-location Remotion config. External ad hoc render inputs and dependency installation provenance are outside this identity."
+}

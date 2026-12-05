@@ -1,0 +1,382 @@
+[
+  {
+    "path": ".gitignore",
+    "sha256": "ec42897b5fd123ef9b240c898780dcb5527fe3a79dc9a387271ba4aa8fbe003e"
+  },
+  {
+    "path": "DIRECTING.md",
+    "sha256": "afac010d2f3d52f90ff2d8411a09cccd764f7e5020aab84855edabef9f75a84b"
+  },
+  {
+    "path": "direction.example.json",
+    "sha256": "c30e6bc222090c732f6fb70edc2c1b51786097a4425f740ab064df0163e9abde"
+  },
+  {
+    "path": "direction.json",
+    "sha256": "09b239283e5a26669b2be9c6a252b50df911f15d3fa1eae0c5e803348a0dc720"
+  },
+  {
+    "path": "direction.story.example.json",
+    "sha256": "50868c528fd4aebeb4a17cb072e9b8e4d3fcc592e603583853d922f2afe0a171"
+  },
+  {
+    "path": "LICENSE",
+    "sha256": "149873c6b307af64dba0f9606b491e971a7d4d5efc6816d828ea82e9f4ce91b5"
+  },
+  {
+    "path": "package-lock.json",
+    "sha256": "9559a785727b4afdd63231ab89e4c8b913b4b208b1258f174137c1b012a3d092"
+  },
+  {
+    "path": "package.json",
+    "sha256": "6b6b695aca722514112af3471a0c7b8c2402c223f14280aa2f3853064d52acdb"
+  },
+  {
+    "path": "SCRIPT.md",
+    "sha256": "4807dbf70be1f325b73d5e0f95b14e47b7701811018be101844d1a9357894745"
+  },
+  {
+    "path": "tsconfig.json",
+    "sha256": "85ed0989c1f7bb2d3cdd7ade39d37d6b751edeaf179e0d64551ccceb2482fbfb"
+  },
+  {
+    "path": "voice-request.json",
+    "sha256": "651c7f8226491b834cc4401e761123784f947bc3d2b5c3734125388e5b7c3496"
+  },
+  {
+    "path": "audio\\cues.md",
+    "sha256": "2f95e83ccc22dd260589d866a9daefe0322dd8642e356b76b50854c319915daf"
+  },
+  {
+    "path": "audio\\dsp.py",
+    "sha256": "25784142a093af19fea1a0f72d7018ae85e88eb7803cd9a257a5edd3636a8f0f"
+  },
+  {
+    "path": "audio\\instruments.py",
+    "sha256": "13d881f66c591377caab5736d4a9120029a29de0d32db5fca81cd31308d3cca0"
+  },
+  {
+    "path": "audio\\mix.py",
+    "sha256": "25887c49f8a8e3c98d6a57abf75b71aa6586f93d40687f52d488cb457eb7391e"
+  },
+  {
+    "path": "audio\\music.py",
+    "sha256": "46b54f2996cfed0bdae327644993b43944f67bb9046a4bec18832fd4d63879ed"
+  },
+  {
+    "path": "audio\\sfx.py",
+    "sha256": "bf6ac4dccf8137014e96668f8a64275d4516cba3c3ee27a3316632465d2b50b9"
+  },
+  {
+    "path": "audio\\sfx_gen.py",
+    "sha256": "c300d89d1716525e625c566b55703f186f84acaea49cbcc5fb1ee9eddabef179"
+  },
+  {
+    "path": "audio\\timeline.py",
+    "sha256": "8c32670212ee73aa984a0f0fee9641c4c038532c68dd58d34f40890409f03c0f"
+  },
+  {
+    "path": "node_modules\\.cache\\webpack\\remotion-production-4.0.540\\9174948842c3f523e66a2b4af8bf0023\\0.pack",
+    "sha256": "45124b823b4fb652bb43060fd2e7d0ad3d43a1ad83b1efa3e516aa26806c5a47"
+  },
+  {
+    "path": "node_modules\\.cache\\webpack\\remotion-production-4.0.540\\9174948842c3f523e66a2b4af8bf0023\\1.pack",
+    "sha256": "f696f142bfb9b323b66aae9f7aab2e16c5e3a51206043fb2d1b604d2f3eb3c3c"
+  },
+  {
+    "path": "node_modules\\.cache\\webpack\\remotion-production-4.0.540\\9174948842c3f523e66a2b4af8bf0023\\2.pack",
+    "sha256": "35a540ec62748b9bc89a51979ae8f8626d1597d86b86fa6ed81a8b80c3aaa546"
+  },
+  {
+    "path": "node_modules\\.cache\\webpack\\remotion-production-4.0.540\\9174948842c3f523e66a2b4af8bf0023\\index.pack",
+    "sha256": "e1da82ad92e646bfc14f1309e662484bc21bb61e3c911e50373d05b4461f50ec"
+  },
+  {
+    "path": "node_modules\\.cache\\webpack\\remotion-production-4.0.540\\9174948842c3f523e66a2b4af8bf0023\\index.pack.old",
+    "sha256": "98454bd33a168d9c908f83d6262ccd6932e36f467f3e0a25c47a2e70b5bdcc41"
+  },
+  {
+    "path": "out\\marble-chime.mp4",
+    "sha256": "95ed03fec6e91d3c2e29c3f46d71eb49a5f1bd9ce5a31db6e4539dc510c59680"
+  },
+  {
+    "path": "out\\marble-chime.mp4.receipt.json",
+    "sha256": "3e014ef4df6b2018533fd0853fe8c31c36787dfbd0f5a9badc0e4c0337a90479"
+  },
+  {
+    "path": "out\\marble-ring.mp4",
+    "sha256": "9bcb4abbe8e5ba5765c7de537f894a28e5810183c4404a90c661f5a6deafd066"
+  },
+  {
+    "path": "out\\marble-ring.mp4.receipt.json",
+    "sha256": "57ed17101ff31f5a9386c28d68c05da161ad8ddc0f6fcd34d8e848c093a53f75"
+  },
+  {
+    "path": "out\\directed-audio\\current.json",
+    "sha256": "aacdba49aa71427a5b3a4c29437c135b87578a9e5c3ec096014bfc3169923e95"
+  },
+  {
+    "path": "out\\directed-audio\\runs\\519304219b80dba68d260778124d964296ca087782a5fe3aa750a98152c79b55\\effects.wav",
+    "sha256": "37375a33123df36817a828c10d885f4dc5aa4ec7565c901e4fac0f1167e63273"
+  },
+  {
+    "path": "out\\directed-audio\\runs\\519304219b80dba68d260778124d964296ca087782a5fe3aa750a98152c79b55\\mix.wav",
+    "sha256": "e251d2ae12afce3e113eb5f6aa7bea5cd5ebfc528e8ce0225488591116a67b73"
+  },
+  {
+    "path": "out\\directed-audio\\runs\\519304219b80dba68d260778124d964296ca087782a5fe3aa750a98152c79b55\\music.wav",
+    "sha256": "4620dc34e0ed254f9d8551a1ad62009c86a6075996b9bb5daaa50ae123d5bcb4"
+  },
+  {
+    "path": "out\\directed-audio\\runs\\519304219b80dba68d260778124d964296ca087782a5fe3aa750a98152c79b55\\report.json",
+    "sha256": "61e2960c5cbcd7862cee4a4cb476251610afa3c6033605a87b03b36e0b427fb4"
+  },
+  {
+    "path": "out\\directed-audio\\runs\\519304219b80dba68d260778124d964296ca087782a5fe3aa750a98152c79b55\\voice.wav",
+    "sha256": "d31aac73918b4dee20096d49fc31b672b9a9debb614472efd2fc50db8f407bb6"
+  },
+  {
+    "path": "out\\directed-audio\\runs\\61ed89471917a4c0533669858c63403ecefd42b359eb163fda05a4fbcc035538\\effects.wav",
+    "sha256": "8b1dfc6c7a672d0f9847ae210e0cf13162e8d09732841136b1369cea298c53c8"
+  },
+  {
+    "path": "out\\directed-audio\\runs\\61ed89471917a4c0533669858c63403ecefd42b359eb163fda05a4fbcc035538\\mix.wav",
+    "sha256": "f547bab53715bc18f5da15fe9978130f25e2a606600a872c3bf896c55e1806e0"
+  },
+  {
+    "path": "out\\directed-audio\\runs\\61ed89471917a4c0533669858c63403ecefd42b359eb163fda05a4fbcc035538\\music.wav",
+    "sha256": "83e21d9a78c0a0c233fed960b80e16b88672b194e974525e855193b3d3fdcfce"
+  },
+  {
+    "path": "out\\directed-audio\\runs\\61ed89471917a4c0533669858c63403ecefd42b359eb163fda05a4fbcc035538\\report.json",
+    "sha256": "d2ad4d22e761e0ae8004b9c4a6deda08578beb81ba99c6eb9aeaab8cb19103ef"
+  },
+  {
+    "path": "out\\directed-audio\\runs\\61ed89471917a4c0533669858c63403ecefd42b359eb163fda05a4fbcc035538\\voice.wav",
+    "sha256": "5d47d6e58ff293a9ef291873e00c7b59f077ffede8833ee2ba7fb83ef6a90881"
+  },
+  {
+    "path": "public\\.gitkeep",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "scripts\\bridge_shots.py",
+    "sha256": "2965397e1e570a36f0bc990ff291f491a54f707aad88ee2541dad91258a30eff"
+  },
+  {
+    "path": "scripts\\render-episode.mjs",
+    "sha256": "f69d99ad7c080d804058fcc096a7da2e6eef46d8f62fa54e189984cabca937e6"
+  },
+  {
+    "path": "scripts\\requirements-directed-audio.txt",
+    "sha256": "cdf9c81eb25e169a5aeb2df502fb6c80a906bf69053996b945c7f58a722e2a6e"
+  },
+  {
+    "path": "scripts\\requirements-qa.txt",
+    "sha256": "e64cf2f3f6e4560185d206eaf69d3326647e658144d3917633b5b55893efeeb8"
+  },
+  {
+    "path": "scripts\\sbs_sheet.py",
+    "sha256": "1f5f38d2cb307dee63e72384696b10f43c4b82adf50e7ffe9ddbceab22aa3d4d"
+  },
+  {
+    "path": "scripts\\short_qa.py",
+    "sha256": "aaede4386f7c7c77cbe0f614caddc2e02b8002c0b01d5e971ee79013ecafaf06"
+  },
+  {
+    "path": "src\\direction.json",
+    "sha256": "2be5b85269ed890c31a8ecbc8da9f77f44eeb6743b87e5fb2c568ede760fccb7"
+  },
+  {
+    "path": "src\\episode.json",
+    "sha256": "02d6334652112ee2f318f6f8b5d19fdcb027f327ef3de71cb5f109191f0946da"
+  },
+  {
+    "path": "src\\index.ts",
+    "sha256": "4d28b6df4ff0abf3c2d99a0e1acc318531f1915e6034c8ae06dc04263efc2c81"
+  },
+  {
+    "path": "src\\Root.tsx",
+    "sha256": "45344df59d9d4e81ed797e7f9d51c56abd5a334e79af9d0aabc21b97257968f2"
+  },
+  {
+    "path": "src\\studio\\action-camera.ts",
+    "sha256": "770311194d2cbad385693613c520fb1f58c135f9e385027226b6ebac554a9f86"
+  },
+  {
+    "path": "src\\studio\\animatic-cues.ts",
+    "sha256": "c5f6c76dfee1942bc0b684b502e0f4874a329bb1465a9aefc4055123823226c5"
+  },
+  {
+    "path": "src\\studio\\bright-look.ts",
+    "sha256": "8f9ef9f692a63e47a01cd3c64a62a85478b2e91d0a92ce65019f32fa9830b88f"
+  },
+  {
+    "path": "src\\studio\\character-action.ts",
+    "sha256": "be129b832b9e6473114a17aee043f1fe958367dda3a78c9de9a7d529bd6ebe79"
+  },
+  {
+    "path": "src\\studio\\DirectedEpisode.tsx",
+    "sha256": "8c2ddbcf786f88fc5c64c5886216e9c4ba60c3e9d6bb6937e14e0677e554af20"
+  },
+  {
+    "path": "src\\studio\\direction-animatic.tsx",
+    "sha256": "16f4c7a834a223128a52b7503afaad73ef977beafa93b396d71d454c79d716d8"
+  },
+  {
+    "path": "src\\studio\\episode-set.ts",
+    "sha256": "fd413a9b96de5861246abc69434933f4e13febdfc13ecb2597e9fd3ed880c909"
+  },
+  {
+    "path": "src\\studio\\episode-world.ts",
+    "sha256": "8ee14ffa46ba9a54c372e4894425d3e23acbd620e7d9062f7013373f58d1c628"
+  },
+  {
+    "path": "src\\studio\\EpisodeScene.tsx",
+    "sha256": "3b5444751d081cfac70504cf24d2a48c766e42cb17ee8556733d742cdeef4e33"
+  },
+  {
+    "path": "src\\studio\\human-walker.ts",
+    "sha256": "0c5dddca64e481664c662ae39bda668568712b2d3cc7e32438d1a810d008c402"
+  },
+  {
+    "path": "src\\studio\\set-layout.ts",
+    "sha256": "7ab96f5935ee8e65e2e209e2ee557f11cbd245541ddcd638992450fe77e901c1"
+  },
+  {
+    "path": "src\\studio\\walking-pose.ts",
+    "sha256": "60b578c19ba6f0dc5f9d3afbc83627dd0e53403fb4e2959c6420ec7aba86cebb"
+  },
+  {
+    "path": "src\\videos\\bridge\\Bridge.tsx",
+    "sha256": "835007abd5ad9b1ee5f76ed5ce1c64dc9a10558efa590369d70e506be8651d2f"
+  },
+  {
+    "path": "src\\videos\\bridge\\build.ts",
+    "sha256": "47d5cd4a1329c4c898929066ac5e7e2205c2184c84ab786e8449c2862a9026a8"
+  },
+  {
+    "path": "src\\videos\\bridge\\cardshade.ts",
+    "sha256": "66bc9ea4244afff6ec35f09459976c9bb3f426802a0a324dd4a20c16429ac75b"
+  },
+  {
+    "path": "src\\videos\\bridge\\cast.ts",
+    "sha256": "263810c8382b7bd5221032fdb58a0a2b3079b0d655e2c02d7eef370b192e8a9b"
+  },
+  {
+    "path": "src\\videos\\bridge\\fisherman.ts",
+    "sha256": "21b8a7d06f390062296c69496dff1e063d9aceaa026fbbebac7982c1f0fc8376"
+  },
+  {
+    "path": "src\\videos\\bridge\\grade.ts",
+    "sha256": "7990d14890fd5b3c1a9eeca025dcd182bc80b354088deb24259bd8ad665a8460"
+  },
+  {
+    "path": "src\\videos\\bridge\\ink.ts",
+    "sha256": "081e2312e270db2e155dc27f12918bf2f33c8afdc6fad2d64ac5c21a01052e90"
+  },
+  {
+    "path": "src\\videos\\bridge\\lensblur.ts",
+    "sha256": "9127af79670739c43126c603ee1afd42b25b4f79881d9a77d4656b2de50c769b"
+  },
+  {
+    "path": "src\\videos\\bridge\\lights.ts",
+    "sha256": "3680bf5d46f243e6989eb883e48d7e4d83d985e855e68a3a89dfb299f026b935"
+  },
+  {
+    "path": "src\\videos\\bridge\\paint.ts",
+    "sha256": "87fd1869dda4d535a6e3c3dd8c72cacd95c090050fbf5b65eb9a2abcea61a745"
+  },
+  {
+    "path": "src\\videos\\bridge\\shade.ts",
+    "sha256": "8ae15854315c3e365dbb181e8d85570e19fe2655069e3dc6c76c2412a51c41a5"
+  },
+  {
+    "path": "src\\videos\\bridge\\story.ts",
+    "sha256": "1f6f46068fb983856dcdde2d292e12370ee225258eca4a6e3e1e1d67b74db781"
+  },
+  {
+    "path": "src\\videos\\bridge\\toon.ts",
+    "sha256": "50b4fd385db443e7f39216c429aa2c5e509d838748c8e9b64a06cfa28f5d9010"
+  },
+  {
+    "path": "src\\videos\\bridge\\world.ts",
+    "sha256": "30e76897f04e47a6e2295b78a5a5f3caca391771549b9c32dfa55f98603fccab"
+  },
+  {
+    "path": "voice\\alignment.log",
+    "sha256": "ef62cc1dbd533605c7c2336b5376e325dc4b8e58fb71ef78676cb26d7b019cec"
+  },
+  {
+    "path": "voice\\narration.json",
+    "sha256": "bf154f54203879546986be18bfd57e15e8d92a9b2ca1b844ce1e440d88e46859"
+  },
+  {
+    "path": "voice\\pacing-audit.json",
+    "sha256": "a306a25159e7c913988c21ac04fcae72acba5735203042b109c40bc324c140db"
+  },
+  {
+    "path": "voice\\premaster.wav",
+    "sha256": "ce9170b1305ae44f64e2e610c6a13d7d428d4136c6572721f63c0500c8fad29b"
+  },
+  {
+    "path": "voice\\speech-audit.json",
+    "sha256": "6b3908ec2b012557b510d7a236444cad910258a1146a95544686d73b7bfdb1cc"
+  },
+  {
+    "path": "voice\\voice.wav",
+    "sha256": "9f6dface4084b64bb878c0ccfd94af77a0f4aa6604003776165f0b2f97febc2b"
+  },
+  {
+    "path": "voice\\words.json",
+    "sha256": "89f0e593deef826b8f64c4726db777898e29cd878493bee3843626a7fdc069fb"
+  },
+  {
+    "path": "voice\\edit-oTAX3E\\chime-1006-community.wav",
+    "sha256": "c2331ed5d7041691cf8bb1b8f3886f0259f97fd959a8fd0ef4137844ee81cf3d"
+  },
+  {
+    "path": "voice\\edit-oTAX3E\\chime-1006.npy",
+    "sha256": "42f383bce01b8a9ba9b1f17a1e1e1b99ac0fc322798bcc3e46e1ea096dc5928a"
+  },
+  {
+    "path": "voice\\edit-oTAX3E\\edit-job.json",
+    "sha256": "fe8abf4a0322d7035617aa298f37906904b1683e19b841e072ff24c248c08274"
+  },
+  {
+    "path": "voice\\edit-oTAX3E\\edit.json",
+    "sha256": "eefea13cf01f5a02758cef4723ae8cc3f51c317d5fdfe324eb7696fd61ada1d9"
+  },
+  {
+    "path": "voice\\edit-oTAX3E\\edit.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "voice\\edit-oTAX3E\\identity.json",
+    "sha256": "f7cee2c60d54385c5a9180193ce3f14f319c4171962df2ed2fb0c9506f14b0f9"
+  },
+  {
+    "path": "voice\\edit-oTAX3E\\job.json",
+    "sha256": "b45ef55442f692953701c3e8e28903230398fde258fcad8a812f2ec3edaab5e9"
+  },
+  {
+    "path": "voice\\edit-oTAX3E\\narration.json",
+    "sha256": "bf154f54203879546986be18bfd57e15e8d92a9b2ca1b844ce1e440d88e46859"
+  },
+  {
+    "path": "voice\\edit-oTAX3E\\premaster.wav",
+    "sha256": "ce9170b1305ae44f64e2e610c6a13d7d428d4136c6572721f63c0500c8fad29b"
+  },
+  {
+    "path": "voice\\edit-oTAX3E\\synthesis.log",
+    "sha256": "f2cf11757fd2408f84a9ee4604752404b0a3e7aed21cdd93e2a7d23c7065b471"
+  },
+  {
+    "path": "voice\\edit-oTAX3E\\takes.json",
+    "sha256": "2f210c304324d1ac56749efefbde56527d76ee09ae1248551068ad75bd1732da"
+  },
+  {
+    "path": "voice\\edit-oTAX3E\\voice.wav",
+    "sha256": "9f6dface4084b64bb878c0ccfd94af77a0f4aa6604003776165f0b2f97febc2b"
+  }
+]

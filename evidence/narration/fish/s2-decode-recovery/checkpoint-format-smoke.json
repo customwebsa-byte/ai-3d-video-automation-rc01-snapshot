@@ -1,0 +1,10 @@
+{
+  "syntheticFrameCount": 3,
+  "codebooks": 10,
+  "samples": 6144,
+  "sampleRate": 44100,
+  "malformedRejectedWithoutWaveform": true,
+  "decodedWithoutGenerator": true,
+  "engineSha256": "00a7b72ac648c4a164de9a0193f0be50f0275292f5a0a174e73739c036da0eb8",
+  "decodeSeconds": 361.05
+}

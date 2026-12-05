@@ -1,0 +1,10 @@
+{
+  "expected": "Reject changed recording before replacing either timing artifact",
+  "previousWav": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a",
+  "newWav": "81093d9a1532ba4d2036545ce79fd7700816797a690b8fdda858cda057d92b16",
+  "unchanged": {
+    "speech-audit.json": "d4cf5c7a5b22cd37835805bb9dc333d6dd02c570a669d4976c178a833ac69981",
+    "words.json": "651e7d511a13c0bb80ba300ca883e16b30b11a682015f8ca9b7633787eef8f9e"
+  },
+  "output": "RuntimeError: Existing word times belong to another recording or request. Archive the entire voice folder and align the new take separately."
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "profile": "sampleaudio-fast-short",
+  "maxAudioSeconds": 18,
+  "endingRoomMs": 320,
+  "segments": [
+    {
+      "id": "window",
+      "text": "Two beads of water meet on a foggy window. The bigger drop runs down and clears a trail. Look through that trail. There's a street lamp.",
+      "seeds": [
+        1006
+      ],
+      "takeSeed": 1006
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "sourceCandidate": "1dc2a56bcafc",
+  "pictureSHA256": "cd0201abc3d5e50e65a545bba31351633fc8ca6119d7fc7ac400043b3e3700a3",
+  "stream": {
+    "codec_name": "h264",
+    "width": 270,
+    "height": 480,
+    "r_frame_rate": "30/1",
+    "pix_fmt": "yuvj420p",
+    "nb_read_frames": "3"
+  },
+  "encoderSource": {
+    "version": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "archive": "E:\\3D-Studio-Reconstruction\\RC01\\ffmpeg-diagnostic\\ffmpeg-9.1-essentials_build.7z",
+    "archiveSHA256": "835b9a733445ba7a56a37a26cf7bde84e2f3ce7da2a8ec984276bb2abb1b922c",
+    "archiveURL": "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.1-essentials_build.7z",
+    "publishedChecksumURL": "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.1-essentials_build.7z.sha256",
+    "files": {
+      "ffmpeg.exe": "ed8f66cb877087a96f5bbb40a2944f0e764f2ad8870d5cb647360d912e62bc07",
+      "ffprobe.exe": "df0199f606faa88e9ad192732a7c3987acfb647663534c297772e17730611a08",
+      "LICENSE": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "readme.txt": "693a04eb542211fceb84169b073578311c0fed751d716ff90806e0818c71e780"
+    },
+    "scope": "Isolated diagnostic dependency. Studio FFmpeg installation remains untouched."
+  },
+  "matchingProtectedEncoderStdio": [
+    {
+      "exit": 0,
+      "output": "",
+      "bytes": 99758,
+      "sha256": "5d8f15c7bc6fb6c85e9bdbbc663460f9dfb80b602adc8c89bfb7d4ca6eb20a9d"
+    },
+    {
+      "exit": 0,
+      "output": "",
+      "bytes": 99758,
+      "sha256": "5d8f15c7bc6fb6c85e9bdbbc663460f9dfb80b602adc8c89bfb7d4ca6eb20a9d"
+    },
+    {
+      "witnessExit": 0,
+      "trace": "[local-subprocess] diagnostic ready with 24 local pipes\n[local-subprocess] ffmpeg.exe using 3 local streams\n",
+      "exit": 0,
+      "signal": null,
+      "output": "",
+      "bytes": 99758,
+      "sha256": "5d8f15c7bc6fb6c85e9bdbbc663460f9dfb80b602adc8c89bfb7d4ca6eb20a9d"
+    }
+  ],
+  "writesDenied": true,
+  "startupNote": "The initial static attempt stopped at the duplicate TypeScript check. The successful rerun reused the exact earlier 164-frame lock and TypeScript evidence.",
+  "scope": "Three-frame engineering proof using the ordinary render entry, an isolated encoder dependency and a temporary local-pipe adapter. Full protected picture, mixed audio and ordinary producer enforcement are separate."
+}

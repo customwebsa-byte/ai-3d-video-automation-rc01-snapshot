@@ -1,0 +1,50 @@
+{
+  "matchedExport": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\face-turn-continuity-study.mp4",
+  "matchedExportSHA256": "fc5c9053326fb573fc40287a24a7efb8c3c76131fec6745f2f77d68348cfb89e",
+  "previousExportSHA256": "d75dcc843d19d4d43feea494f5fd5fa089341209bec9e116111d21c904005f42",
+  "matchedDirectionSHA256": "82219f29ebb69e20f0b08c0981225632145e2eea28f2c48d1719bb3deb62e25c",
+  "sameDecodedAAC": true,
+  "matchingRenderFrames": 164,
+  "flaggedFramesReviewed": [
+    92,
+    93,
+    94,
+    95,
+    96
+  ],
+  "adjacentFramesReviewed": [
+    65,
+    74,
+    77,
+    80,
+    82,
+    84,
+    85,
+    89,
+    91,
+    97,
+    98
+  ],
+  "cameraRelativeBodyYawDegreesByFlaggedFrame": [
+    126.68,
+    128.67,
+    130.69,
+    132.74,
+    134.79
+  ],
+  "artworkHeadYawDegreesByFlaggedFrame": [
+    100.94,
+    103.62,
+    106.37,
+    109.18,
+    112.03
+  ],
+  "oppositeEncodedFrames": 51,
+  "oppositeSourceRangeInclusive": [
+    72,
+    122
+  ],
+  "oppositePictureSHA256": "df53d755345890730ce7d0e3b6a39d2d0b58c44c3e296c16dceae89f848db83b",
+  "appearance": "The eye travels toward the head outline in the matched angle. Frames 92 through 96 contain no eye over the hair. The opposite view shows two readable eyes from the front, one narrowing at the rim through profile and covered facial features at the rear.",
+  "scope": "Head and face projection in two cap-and-hair turns. The underlying rig and timing are held in the matched production. Other outfits and general actor-geometry overlap remain broader Issue 06 work."
+}

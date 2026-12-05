@@ -1,0 +1,1256 @@
+[
+  {
+    "pacing": {
+      "clickCandidatesForListening": [
+        {
+          "seconds": 2.08125,
+          "wordBefore": "volcano",
+          "wordAfter": "so",
+          "overlappingWords": [
+            "exploded"
+          ],
+          "nearestJoinMs": null
+        },
+        {
+          "seconds": 14.1886,
+          "wordBefore": "a",
+          "wordAfter": "racing",
+          "overlappingWords": [
+            "pulse"
+          ],
+          "nearestJoinMs": null
+        },
+        {
+          "seconds": 15.13454,
+          "wordBefore": "racing",
+          "wordAfter": "every",
+          "overlappingWords": [
+            "in"
+          ],
+          "nearestJoinMs": null
+        },
+        {
+          "seconds": 18.79129,
+          "wordBefore": "dropped",
+          "wordAfter": "water.",
+          "overlappingWords": [
+            "into"
+          ],
+          "nearestJoinMs": null
+        },
+        {
+          "seconds": 19.98454,
+          "wordBefore": "Now",
+          "wordAfter": "those",
+          "overlappingWords": [
+            "picture"
+          ],
+          "nearestJoinMs": null
+        },
+        {
+          "seconds": 25.06287,
+          "wordBefore": "wavefront",
+          "wordAfter": "out",
+          "overlappingWords": [
+            "spread"
+          ],
+          "nearestJoinMs": null
+        },
+        {
+          "seconds": 33.31492,
+          "wordBefore": "meters",
+          "wordAfter": "second.",
+          "overlappingWords": [
+            "per"
+          ],
+          "nearestJoinMs": null
+        },
+        {
+          "seconds": 36.79621,
+          "wordBefore": "the",
+          "wordAfter": "side",
+          "overlappingWords": [
+            "opposite"
+          ],
+          "nearestJoinMs": null
+        },
+        {
+          "seconds": 47.96483,
+          "wordBefore": "ground,",
+          "wordAfter": "barometers",
+          "overlappingWords": [],
+          "nearestJoinMs": null
+        },
+        {
+          "seconds": 51.60817,
+          "wordBefore": "wave",
+          "wordAfter": "The",
+          "overlappingWords": [
+            "passed."
+          ],
+          "nearestJoinMs": null
+        },
+        {
+          "seconds": 53.51781,
+          "wordBefore": "pattern",
+          "wordAfter": "at",
+          "overlappingWords": [
+            "appeared"
+          ],
+          "nearestJoinMs": null
+        },
+        {
+          "seconds": 55.71233,
+          "wordBefore": "miles",
+          "wordAfter": "The",
+          "overlappingWords": [
+            "apart."
+          ],
+          "nearestJoinMs": null
+        },
+        {
+          "seconds": 68.29421,
+          "wordBefore": "the",
+          "wordAfter": null,
+          "overlappingWords": [
+            "pulse."
+          ],
+          "nearestJoinMs": null
+        }
+      ],
+      "quietThresholdDbfs": -49,
+      "reviewGapMs": 280,
+      "longestInternalQuietMs": 250,
+      "leadingQuietMs": 40,
+      "trailingQuietMs": 63,
+      "editorialEndHoldMs": null,
+      "joins": [],
+      "quietGapsForReview": [],
+      "voicedPulsesForReview": []
+    },
+    "id": "tongaFull",
+    "seed": 1006,
+    "decoder": "resampledForASR",
+    "file": "speech-review-48k.wav",
+    "sha256": "d4930b5c1e414864c5f571ecd0cdecb1d13668a002f4b3c8d8b35f8bd65e97dc",
+    "expected": "In twenty twenty two, a volcano exploded so violently that its pressure wave traveled around the entire planet. Three times. It started underwater near Tonga, in the South Pacific. The blast shoved the air outward, sending a pulse racing in every direction. Imagine the rings from a stone dropped into water. Now picture those rings moving through air, wrapped around a globe. The wave fronts spread out from Tonga and met again on the far side of the planet. Near the surface, the leading wave raced along at roughly three hundred meters per second. In less than a day it had reached the opposite side of Earth. Weather satellites saw the disturbance spread from Tonga. In the images, you can see a ripple expanding far beyond the eruption cloud. On the ground, barometers registered a brief jump in air pressure as the wave passed. The same pattern appeared at stations thousands of miles apart. The signal came back, then came back again. Researchers tracked it on at least three trips around Earth. Long after the eruption cloud was out of sight, the air was still carrying the pulse.",
+    "recognized": "In 2022, a volcano exploded so violently that its pressure wave traveled around the entire planet three times. It started underwater near Tonga in the South Pacific. The blast shoved the air outward, sending a pulse racing in every direction. Imagine the rings from a stone dropped into water. Now picture those rings moving through air wrapped around a globe. The wavefront spread out from Tonga and met again on the far side of the planet. Near the surface, the leading wave raced along at roughly 300 meters per second. In less than a day, it had reached the opposite side of Earth. Weather satellites saw the disturbance spread from Tonga. In the images, you can see a ripple expanding far beyond the eruption cloud. On the ground, barometers registered a brief jump in air pressure as the wave passed. The same pattern appeared at stations thousands of miles apart. The signal came back, then came back again. Researchers tracked it on at least three trips around Earth. Long after the eruption cloud was out of sight, the air was still carrying the pulse.",
+    "normalizedWordsMatch": false,
+    "words": [
+      {
+        "w": "In",
+        "s": 0.0,
+        "e": 0.16,
+        "probability": 0.8476141691207886
+      },
+      {
+        "w": "2022,",
+        "s": 0.16,
+        "e": 0.78,
+        "probability": 0.9788839817047119
+      },
+      {
+        "w": "a",
+        "s": 1.26,
+        "e": 1.32,
+        "probability": 0.991111695766449
+      },
+      {
+        "w": "volcano",
+        "s": 1.32,
+        "e": 1.72,
+        "probability": 0.993353009223938
+      },
+      {
+        "w": "exploded",
+        "s": 1.72,
+        "e": 2.28,
+        "probability": 0.9964876174926758
+      },
+      {
+        "w": "so",
+        "s": 2.28,
+        "e": 2.72,
+        "probability": 0.9940605759620667
+      },
+      {
+        "w": "violently",
+        "s": 2.72,
+        "e": 3.22,
+        "probability": 0.9985610842704773
+      },
+      {
+        "w": "that",
+        "s": 3.22,
+        "e": 3.68,
+        "probability": 0.919605553150177
+      },
+      {
+        "w": "its",
+        "s": 3.68,
+        "e": 3.86,
+        "probability": 0.937442421913147
+      },
+      {
+        "w": "pressure",
+        "s": 3.86,
+        "e": 4.24,
+        "probability": 0.9975402355194092
+      },
+      {
+        "w": "wave",
+        "s": 4.24,
+        "e": 4.54,
+        "probability": 0.9926623106002808
+      },
+      {
+        "w": "traveled",
+        "s": 4.54,
+        "e": 4.9,
+        "probability": 0.9245348572731018
+      },
+      {
+        "w": "around",
+        "s": 4.9,
+        "e": 5.2,
+        "probability": 0.996589183807373
+      },
+      {
+        "w": "the",
+        "s": 5.2,
+        "e": 5.36,
+        "probability": 0.9971588850021362
+      },
+      {
+        "w": "entire",
+        "s": 5.36,
+        "e": 5.88,
+        "probability": 0.9948300719261169
+      },
+      {
+        "w": "planet",
+        "s": 5.88,
+        "e": 6.36,
+        "probability": 0.9982296824455261
+      },
+      {
+        "w": "three",
+        "s": 6.36,
+        "e": 7.1,
+        "probability": 0.3740502595901489
+      },
+      {
+        "w": "times.",
+        "s": 7.1,
+        "e": 7.62,
+        "probability": 0.9993182420730591
+      },
+      {
+        "w": "It",
+        "s": 8.1,
+        "e": 8.22,
+        "probability": 0.9940272569656372
+      },
+      {
+        "w": "started",
+        "s": 8.22,
+        "e": 8.54,
+        "probability": 0.9968319535255432
+      },
+      {
+        "w": "underwater",
+        "s": 8.54,
+        "e": 9.08,
+        "probability": 0.8713067770004272
+      },
+      {
+        "w": "near",
+        "s": 9.08,
+        "e": 9.42,
+        "probability": 0.9532911777496338
+      },
+      {
+        "w": "Tonga",
+        "s": 9.42,
+        "e": 9.94,
+        "probability": 0.9814726412296295
+      },
+      {
+        "w": "in",
+        "s": 9.94,
+        "e": 10.18,
+        "probability": 0.7201040387153625
+      },
+      {
+        "w": "the",
+        "s": 10.18,
+        "e": 10.34,
+        "probability": 0.9970667958259583
+      },
+      {
+        "w": "South",
+        "s": 10.34,
+        "e": 10.54,
+        "probability": 0.9331820607185364
+      },
+      {
+        "w": "Pacific.",
+        "s": 10.54,
+        "e": 10.94,
+        "probability": 0.9964755177497864
+      },
+      {
+        "w": "The",
+        "s": 11.54,
+        "e": 11.68,
+        "probability": 0.9968340992927551
+      },
+      {
+        "w": "blast",
+        "s": 11.68,
+        "e": 12.06,
+        "probability": 0.9976529479026794
+      },
+      {
+        "w": "shoved",
+        "s": 12.06,
+        "e": 12.46,
+        "probability": 0.9737645983695984
+      },
+      {
+        "w": "the",
+        "s": 12.46,
+        "e": 12.68,
+        "probability": 0.9987291693687439
+      },
+      {
+        "w": "air",
+        "s": 12.68,
+        "e": 12.88,
+        "probability": 0.9992400407791138
+      },
+      {
+        "w": "outward,",
+        "s": 12.88,
+        "e": 13.42,
+        "probability": 0.9757882952690125
+      },
+      {
+        "w": "sending",
+        "s": 13.62,
+        "e": 13.92,
+        "probability": 0.999007523059845
+      },
+      {
+        "w": "a",
+        "s": 13.92,
+        "e": 14.16,
+        "probability": 0.9979015588760376
+      },
+      {
+        "w": "pulse",
+        "s": 14.16,
+        "e": 14.42,
+        "probability": 0.998050332069397
+      },
+      {
+        "w": "racing",
+        "s": 14.42,
+        "e": 14.9,
+        "probability": 0.9974908828735352
+      },
+      {
+        "w": "in",
+        "s": 14.9,
+        "e": 15.16,
+        "probability": 0.9980820417404175
+      },
+      {
+        "w": "every",
+        "s": 15.16,
+        "e": 15.52,
+        "probability": 0.9987583160400391
+      },
+      {
+        "w": "direction.",
+        "s": 15.52,
+        "e": 16.08,
+        "probability": 0.999424934387207
+      },
+      {
+        "w": "Imagine",
+        "s": 16.72,
+        "e": 16.9,
+        "probability": 0.9947770833969116
+      },
+      {
+        "w": "the",
+        "s": 16.9,
+        "e": 17.18,
+        "probability": 0.9972796440124512
+      },
+      {
+        "w": "rings",
+        "s": 17.18,
+        "e": 17.46,
+        "probability": 0.9877589344978333
+      },
+      {
+        "w": "from",
+        "s": 17.46,
+        "e": 17.7,
+        "probability": 0.9988215565681458
+      },
+      {
+        "w": "a",
+        "s": 17.7,
+        "e": 17.84,
+        "probability": 0.9970935583114624
+      },
+      {
+        "w": "stone",
+        "s": 17.84,
+        "e": 18.22,
+        "probability": 0.9991282820701599
+      },
+      {
+        "w": "dropped",
+        "s": 18.22,
+        "e": 18.56,
+        "probability": 0.9900599718093872
+      },
+      {
+        "w": "into",
+        "s": 18.56,
+        "e": 18.84,
+        "probability": 0.9938055276870728
+      },
+      {
+        "w": "water.",
+        "s": 18.84,
+        "e": 19.22,
+        "probability": 0.9943898320198059
+      },
+      {
+        "w": "Now",
+        "s": 19.68,
+        "e": 19.9,
+        "probability": 0.9986082911491394
+      },
+      {
+        "w": "picture",
+        "s": 19.9,
+        "e": 20.12,
+        "probability": 0.9260702133178711
+      },
+      {
+        "w": "those",
+        "s": 20.12,
+        "e": 20.46,
+        "probability": 0.9964495897293091
+      },
+      {
+        "w": "rings",
+        "s": 20.46,
+        "e": 20.8,
+        "probability": 0.9925251007080078
+      },
+      {
+        "w": "moving",
+        "s": 20.8,
+        "e": 21.2,
+        "probability": 0.9943233728408813
+      },
+      {
+        "w": "through",
+        "s": 21.2,
+        "e": 21.56,
+        "probability": 0.9985698461532593
+      },
+      {
+        "w": "air",
+        "s": 21.56,
+        "e": 22.02,
+        "probability": 0.9966134428977966
+      },
+      {
+        "w": "wrapped",
+        "s": 22.02,
+        "e": 22.58,
+        "probability": 0.5654826164245605
+      },
+      {
+        "w": "around",
+        "s": 22.58,
+        "e": 22.9,
+        "probability": 0.9988991022109985
+      },
+      {
+        "w": "a",
+        "s": 22.9,
+        "e": 23.1,
+        "probability": 0.9954179525375366
+      },
+      {
+        "w": "globe.",
+        "s": 23.1,
+        "e": 23.5,
+        "probability": 0.999099850654602
+      },
+      {
+        "w": "The",
+        "s": 23.98,
+        "e": 24.16,
+        "probability": 0.9976931214332581
+      },
+      {
+        "w": "wavefront",
+        "s": 24.16,
+        "e": 24.72,
+        "probability": 0.8002160787582397
+      },
+      {
+        "w": "spread",
+        "s": 24.72,
+        "e": 25.2,
+        "probability": 0.8457722067832947
+      },
+      {
+        "w": "out",
+        "s": 25.2,
+        "e": 25.4,
+        "probability": 0.9987215399742126
+      },
+      {
+        "w": "from",
+        "s": 25.4,
+        "e": 25.62,
+        "probability": 0.999503493309021
+      },
+      {
+        "w": "Tonga",
+        "s": 25.62,
+        "e": 26.16,
+        "probability": 0.9986639022827148
+      },
+      {
+        "w": "and",
+        "s": 26.16,
+        "e": 26.5,
+        "probability": 0.917148232460022
+      },
+      {
+        "w": "met",
+        "s": 26.5,
+        "e": 26.74,
+        "probability": 0.9967585206031799
+      },
+      {
+        "w": "again",
+        "s": 26.74,
+        "e": 27.06,
+        "probability": 0.9990164041519165
+      },
+      {
+        "w": "on",
+        "s": 27.06,
+        "e": 27.2,
+        "probability": 0.9945191740989685
+      },
+      {
+        "w": "the",
+        "s": 27.2,
+        "e": 27.36,
+        "probability": 0.9993423819541931
+      },
+      {
+        "w": "far",
+        "s": 27.36,
+        "e": 27.62,
+        "probability": 0.9990729093551636
+      },
+      {
+        "w": "side",
+        "s": 27.62,
+        "e": 27.92,
+        "probability": 0.99922776222229
+      },
+      {
+        "w": "of",
+        "s": 27.92,
+        "e": 28.04,
+        "probability": 0.999099612236023
+      },
+      {
+        "w": "the",
+        "s": 28.04,
+        "e": 28.18,
+        "probability": 0.99943608045578
+      },
+      {
+        "w": "planet.",
+        "s": 28.18,
+        "e": 28.54,
+        "probability": 0.9996203184127808
+      },
+      {
+        "w": "Near",
+        "s": 28.54,
+        "e": 29.04,
+        "probability": 0.26072609424591064
+      },
+      {
+        "w": "the",
+        "s": 29.04,
+        "e": 29.22,
+        "probability": 0.9961804151535034
+      },
+      {
+        "w": "surface,",
+        "s": 29.22,
+        "e": 29.64,
+        "probability": 0.9933083057403564
+      },
+      {
+        "w": "the",
+        "s": 30.04,
+        "e": 30.06,
+        "probability": 0.9932847023010254
+      },
+      {
+        "w": "leading",
+        "s": 30.06,
+        "e": 30.38,
+        "probability": 0.9961447715759277
+      },
+      {
+        "w": "wave",
+        "s": 30.38,
+        "e": 30.76,
+        "probability": 0.9910351634025574
+      },
+      {
+        "w": "raced",
+        "s": 30.76,
+        "e": 31.18,
+        "probability": 0.995899498462677
+      },
+      {
+        "w": "along",
+        "s": 31.18,
+        "e": 31.52,
+        "probability": 0.9912419319152832
+      },
+      {
+        "w": "at",
+        "s": 31.52,
+        "e": 31.72,
+        "probability": 0.9733607769012451
+      },
+      {
+        "w": "roughly",
+        "s": 31.72,
+        "e": 32.08,
+        "probability": 0.9946146607398987
+      },
+      {
+        "w": "300",
+        "s": 32.08,
+        "e": 32.82,
+        "probability": 0.9545137882232666
+      },
+      {
+        "w": "meters",
+        "s": 32.82,
+        "e": 33.08,
+        "probability": 0.83931964635849
+      },
+      {
+        "w": "per",
+        "s": 33.08,
+        "e": 33.44,
+        "probability": 0.994310736656189
+      },
+      {
+        "w": "second.",
+        "s": 33.44,
+        "e": 33.88,
+        "probability": 0.9973255395889282
+      },
+      {
+        "w": "In",
+        "s": 34.38,
+        "e": 34.5,
+        "probability": 0.9884164333343506
+      },
+      {
+        "w": "less",
+        "s": 34.5,
+        "e": 34.74,
+        "probability": 0.999139666557312
+      },
+      {
+        "w": "than",
+        "s": 34.74,
+        "e": 34.96,
+        "probability": 0.9977489113807678
+      },
+      {
+        "w": "a",
+        "s": 34.96,
+        "e": 35.16,
+        "probability": 0.997870922088623
+      },
+      {
+        "w": "day,",
+        "s": 35.16,
+        "e": 35.46,
+        "probability": 0.999320387840271
+      },
+      {
+        "w": "it",
+        "s": 35.66,
+        "e": 35.86,
+        "probability": 0.9867777824401855
+      },
+      {
+        "w": "had",
+        "s": 35.86,
+        "e": 35.98,
+        "probability": 0.9819343090057373
+      },
+      {
+        "w": "reached",
+        "s": 35.98,
+        "e": 36.24,
+        "probability": 0.9968135952949524
+      },
+      {
+        "w": "the",
+        "s": 36.24,
+        "e": 36.48,
+        "probability": 0.9985405206680298
+      },
+      {
+        "w": "opposite",
+        "s": 36.48,
+        "e": 36.88,
+        "probability": 0.9990620017051697
+      },
+      {
+        "w": "side",
+        "s": 36.88,
+        "e": 37.34,
+        "probability": 0.9963657855987549
+      },
+      {
+        "w": "of",
+        "s": 37.34,
+        "e": 37.54,
+        "probability": 0.9990359544754028
+      },
+      {
+        "w": "Earth.",
+        "s": 37.54,
+        "e": 37.84,
+        "probability": 0.7870710492134094
+      },
+      {
+        "w": "Weather",
+        "s": 38.56,
+        "e": 38.64,
+        "probability": 0.9915826916694641
+      },
+      {
+        "w": "satellites",
+        "s": 38.64,
+        "e": 39.2,
+        "probability": 0.9543455839157104
+      },
+      {
+        "w": "saw",
+        "s": 39.2,
+        "e": 39.58,
+        "probability": 0.9989972710609436
+      },
+      {
+        "w": "the",
+        "s": 39.58,
+        "e": 39.72,
+        "probability": 0.9982122182846069
+      },
+      {
+        "w": "disturbance",
+        "s": 39.72,
+        "e": 40.16,
+        "probability": 0.9958435893058777
+      },
+      {
+        "w": "spread",
+        "s": 40.16,
+        "e": 40.66,
+        "probability": 0.997804582118988
+      },
+      {
+        "w": "from",
+        "s": 40.66,
+        "e": 40.94,
+        "probability": 0.9993571639060974
+      },
+      {
+        "w": "Tonga.",
+        "s": 40.94,
+        "e": 41.48,
+        "probability": 0.9738771319389343
+      },
+      {
+        "w": "In",
+        "s": 41.84,
+        "e": 42.02,
+        "probability": 0.9938448667526245
+      },
+      {
+        "w": "the",
+        "s": 42.02,
+        "e": 42.14,
+        "probability": 0.9988571405410767
+      },
+      {
+        "w": "images,",
+        "s": 42.14,
+        "e": 42.6,
+        "probability": 0.9993343949317932
+      },
+      {
+        "w": "you",
+        "s": 42.84,
+        "e": 43.04,
+        "probability": 0.9936537742614746
+      },
+      {
+        "w": "can",
+        "s": 43.04,
+        "e": 43.18,
+        "probability": 0.9968518614768982
+      },
+      {
+        "w": "see",
+        "s": 43.18,
+        "e": 43.38,
+        "probability": 0.9983990788459778
+      },
+      {
+        "w": "a",
+        "s": 43.38,
+        "e": 43.54,
+        "probability": 0.997680127620697
+      },
+      {
+        "w": "ripple",
+        "s": 43.54,
+        "e": 43.88,
+        "probability": 0.9981841444969177
+      },
+      {
+        "w": "expanding",
+        "s": 43.88,
+        "e": 44.44,
+        "probability": 0.994676947593689
+      },
+      {
+        "w": "far",
+        "s": 44.44,
+        "e": 44.96,
+        "probability": 0.9975115060806274
+      },
+      {
+        "w": "beyond",
+        "s": 44.96,
+        "e": 45.34,
+        "probability": 0.9989054203033447
+      },
+      {
+        "w": "the",
+        "s": 45.34,
+        "e": 45.5,
+        "probability": 0.9982422590255737
+      },
+      {
+        "w": "eruption",
+        "s": 45.5,
+        "e": 45.92,
+        "probability": 0.9549936652183533
+      },
+      {
+        "w": "cloud.",
+        "s": 45.92,
+        "e": 46.38,
+        "probability": 0.9941169023513794
+      },
+      {
+        "w": "On",
+        "s": 46.94,
+        "e": 47.08,
+        "probability": 0.995819091796875
+      },
+      {
+        "w": "the",
+        "s": 47.08,
+        "e": 47.2,
+        "probability": 0.9997660517692566
+      },
+      {
+        "w": "ground,",
+        "s": 47.2,
+        "e": 47.66,
+        "probability": 0.9998006224632263
+      },
+      {
+        "w": "barometers",
+        "s": 48.04,
+        "e": 48.42,
+        "probability": 0.9447887539863586
+      },
+      {
+        "w": "registered",
+        "s": 48.42,
+        "e": 49.02,
+        "probability": 0.998672604560852
+      },
+      {
+        "w": "a",
+        "s": 49.02,
+        "e": 49.22,
+        "probability": 0.9978867173194885
+      },
+      {
+        "w": "brief",
+        "s": 49.22,
+        "e": 49.52,
+        "probability": 0.998865008354187
+      },
+      {
+        "w": "jump",
+        "s": 49.52,
+        "e": 49.92,
+        "probability": 0.9989782571792603
+      },
+      {
+        "w": "in",
+        "s": 49.92,
+        "e": 50.1,
+        "probability": 0.9952207207679749
+      },
+      {
+        "w": "air",
+        "s": 50.1,
+        "e": 50.4,
+        "probability": 0.9975741505622864
+      },
+      {
+        "w": "pressure",
+        "s": 50.4,
+        "e": 50.76,
+        "probability": 0.9964829683303833
+      },
+      {
+        "w": "as",
+        "s": 50.76,
+        "e": 51.0,
+        "probability": 0.9868707656860352
+      },
+      {
+        "w": "the",
+        "s": 51.0,
+        "e": 51.18,
+        "probability": 0.9993465542793274
+      },
+      {
+        "w": "wave",
+        "s": 51.18,
+        "e": 51.48,
+        "probability": 0.9904582500457764
+      },
+      {
+        "w": "passed.",
+        "s": 51.48,
+        "e": 51.94,
+        "probability": 0.9907045960426331
+      },
+      {
+        "w": "The",
+        "s": 52.48,
+        "e": 52.62,
+        "probability": 0.9938557744026184
+      },
+      {
+        "w": "same",
+        "s": 52.62,
+        "e": 52.98,
+        "probability": 0.9998053908348083
+      },
+      {
+        "w": "pattern",
+        "s": 52.98,
+        "e": 53.34,
+        "probability": 0.9991323351860046
+      },
+      {
+        "w": "appeared",
+        "s": 53.34,
+        "e": 53.68,
+        "probability": 0.9970061182975769
+      },
+      {
+        "w": "at",
+        "s": 53.68,
+        "e": 53.86,
+        "probability": 0.9901251792907715
+      },
+      {
+        "w": "stations",
+        "s": 53.86,
+        "e": 54.34,
+        "probability": 0.9928169250488281
+      },
+      {
+        "w": "thousands",
+        "s": 54.34,
+        "e": 54.9,
+        "probability": 0.9856894016265869
+      },
+      {
+        "w": "of",
+        "s": 54.9,
+        "e": 55.22,
+        "probability": 0.9993463158607483
+      },
+      {
+        "w": "miles",
+        "s": 55.22,
+        "e": 55.5,
+        "probability": 0.9995742440223694
+      },
+      {
+        "w": "apart.",
+        "s": 55.5,
+        "e": 56.0,
+        "probability": 0.9989132881164551
+      },
+      {
+        "w": "The",
+        "s": 56.0,
+        "e": 56.54,
+        "probability": 0.7131171226501465
+      },
+      {
+        "w": "signal",
+        "s": 56.54,
+        "e": 56.92,
+        "probability": 0.9945408701896667
+      },
+      {
+        "w": "came",
+        "s": 56.92,
+        "e": 57.24,
+        "probability": 0.9985532164573669
+      },
+      {
+        "w": "back,",
+        "s": 57.24,
+        "e": 57.68,
+        "probability": 0.9982701539993286
+      },
+      {
+        "w": "then",
+        "s": 57.96,
+        "e": 58.24,
+        "probability": 0.9825243353843689
+      },
+      {
+        "w": "came",
+        "s": 58.24,
+        "e": 58.5,
+        "probability": 0.9975423812866211
+      },
+      {
+        "w": "back",
+        "s": 58.5,
+        "e": 58.82,
+        "probability": 0.9992294311523438
+      },
+      {
+        "w": "again.",
+        "s": 58.82,
+        "e": 59.34,
+        "probability": 0.981204092502594
+      },
+      {
+        "w": "Researchers",
+        "s": 59.96,
+        "e": 60.26,
+        "probability": 0.9854975938796997
+      },
+      {
+        "w": "tracked",
+        "s": 60.26,
+        "e": 60.84,
+        "probability": 0.9618100523948669
+      },
+      {
+        "w": "it",
+        "s": 60.84,
+        "e": 61.04,
+        "probability": 0.9881798028945923
+      },
+      {
+        "w": "on",
+        "s": 61.04,
+        "e": 61.16,
+        "probability": 0.9764212965965271
+      },
+      {
+        "w": "at",
+        "s": 61.16,
+        "e": 61.26,
+        "probability": 0.9928697943687439
+      },
+      {
+        "w": "least",
+        "s": 61.26,
+        "e": 61.48,
+        "probability": 0.9969112277030945
+      },
+      {
+        "w": "three",
+        "s": 61.48,
+        "e": 61.94,
+        "probability": 0.8923547267913818
+      },
+      {
+        "w": "trips",
+        "s": 61.94,
+        "e": 62.38,
+        "probability": 0.9968884587287903
+      },
+      {
+        "w": "around",
+        "s": 62.38,
+        "e": 62.7,
+        "probability": 0.997177243232727
+      },
+      {
+        "w": "Earth.",
+        "s": 62.7,
+        "e": 63.1,
+        "probability": 0.8383708000183105
+      },
+      {
+        "w": "Long",
+        "s": 63.58,
+        "e": 63.92,
+        "probability": 0.9924206137657166
+      },
+      {
+        "w": "after",
+        "s": 63.92,
+        "e": 64.26,
+        "probability": 0.9989604949951172
+      },
+      {
+        "w": "the",
+        "s": 64.26,
+        "e": 64.42,
+        "probability": 0.9963016510009766
+      },
+      {
+        "w": "eruption",
+        "s": 64.42,
+        "e": 64.78,
+        "probability": 0.9734339714050293
+      },
+      {
+        "w": "cloud",
+        "s": 64.78,
+        "e": 65.18,
+        "probability": 0.9928007125854492
+      },
+      {
+        "w": "was",
+        "s": 65.18,
+        "e": 65.4,
+        "probability": 0.998039186000824
+      },
+      {
+        "w": "out",
+        "s": 65.4,
+        "e": 65.62,
+        "probability": 0.9991674423217773
+      },
+      {
+        "w": "of",
+        "s": 65.62,
+        "e": 65.76,
+        "probability": 0.9724469184875488
+      },
+      {
+        "w": "sight,",
+        "s": 65.76,
+        "e": 66.08,
+        "probability": 0.9834643006324768
+      },
+      {
+        "w": "the",
+        "s": 66.36,
+        "e": 66.54,
+        "probability": 0.9907564520835876
+      },
+      {
+        "w": "air",
+        "s": 66.54,
+        "e": 66.86,
+        "probability": 0.996841549873352
+      },
+      {
+        "w": "was",
+        "s": 66.86,
+        "e": 67.08,
+        "probability": 0.9987900853157043
+      },
+      {
+        "w": "still",
+        "s": 67.08,
+        "e": 67.48,
+        "probability": 0.9990285634994507
+      },
+      {
+        "w": "carrying",
+        "s": 67.48,
+        "e": 68.0,
+        "probability": 0.9993233680725098
+      },
+      {
+        "w": "the",
+        "s": 68.0,
+        "e": 68.24,
+        "probability": 0.9980418682098389
+      },
+      {
+        "w": "pulse.",
+        "s": 68.24,
+        "e": 68.54,
+        "probability": 0.9979212880134583
+      }
+    ],
+    "wordGapsOverHalfSecond": [
+      0.6,
+      0.64,
+      0.72,
+      0.56,
+      0.54,
+      0.62
+    ],
+    "duration": 68.96327083333334,
+    "peak": 0.7548887729644775
+  }
+]

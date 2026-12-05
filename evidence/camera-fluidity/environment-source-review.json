@@ -1,0 +1,27 @@
+{
+  "ownerFeedbackSha256": "a3890b4a2a1b3a35b6899118b6ee94bb0f18207c8ca71f7143ab94868cfdd533",
+  "encodedFilmSha256": "02d9b79b45c07fd8986e6a2e3bc98ce98e5c9b5ceef116ce8b6fb3101af1d630",
+  "existingFrame216MeanRgbDifference": 0.0,
+  "reviewFrames": [
+    {
+      "sourceFrame": 178,
+      "preview": "original-rain-178.jpg"
+    },
+    {
+      "sourceFrame": 199,
+      "preview": "original-rain-199.jpg"
+    },
+    {
+      "sourceFrame": 216,
+      "preview": "original-rain-216.jpg"
+    }
+  ],
+  "conclusions": {
+    "architecture": "EpisodeSet uses buildHouse for distant buildings. Its facade texture renders windows, shutters, doors and fixed diagonal glints. The shell carries physical sills, lintel hoods and a plinth. The roof shape is present but the tile marks come from a map.",
+    "lamp": "The episode uses tapered cylinders, six bars and a solid emissive core for the physical lantern model, and named local lights for the illumination. The scene has no separately inset panes in that fixture.",
+    "street": "The road is a dark roughness .34 standard material on a broad slab, with simplified curb boxes and authored raining streaks. It lacks localized wet-surface definition in this episode.",
+    "mainWindow": "The foreground condensation pane and water droplets use transmissive materials and geometry. They are independent of the houses’ painted glints.",
+    "change": "Revised the existing production guide to use dimensional construction according to shot coverage. Further controlled variation of recess depth, glazing and fixture construction remains open.",
+    "scope": "Observed the encoded Rain Window picture and source code. Did not infer a rendering technique for the owner’s references."
+  }
+}

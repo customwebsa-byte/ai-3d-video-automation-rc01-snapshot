@@ -1,0 +1,28 @@
+{
+  "sampleRate": 48000,
+  "frames": 2914560,
+  "endHoldSamples": 0,
+  "placements": [
+    {
+      "file": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\ocean\\voice\\edit-HE4vR5\\narration-1004-community.wav",
+      "sha256": "a2144e2fa0d81dd478601115cf1861d66823efe6251b62ddf9c3bb951d2cfc7e",
+      "sampleRate": 48000,
+      "frames": 2914560,
+      "codesSha256": "5dc36702578843b16f25ff18eadd0a8b1af48e23ac19287cbaffa302b84c07d6",
+      "id": "narration",
+      "seed": 1004,
+      "sourceStartSampleAt48k": 0,
+      "sourceEndSampleAt48k": 2914560,
+      "startSample": 0,
+      "endSample": 2914560,
+      "activityStartSample": 0,
+      "activityEndSample": 2914560,
+      "measuredGapBeforeMs": null
+    }
+  ],
+  "masterMeasurements": {
+    "peakSafetyGainDb": 0.0
+  },
+  "premasterSha256": "d901d71c7edddb84b50818c63b5d4c30969de9b457546732c368ad8b162c6717",
+  "audioSha256": "780c3d6254e18821df5535f86187e9366a7c0d95bec4a83d73b4a66487e19bd5"
+}

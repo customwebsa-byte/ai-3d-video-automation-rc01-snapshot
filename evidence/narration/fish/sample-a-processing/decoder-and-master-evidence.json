@@ -1,0 +1,98 @@
+{
+  "benchmarkSHA256": "63f73132a4b2e5838aaeb27d228bdafff80c3c639b1496ea96ca289d072b34e3",
+  "codesSHA256": "b1bb85ae995f47c58202d16ece2211924153e17dc643374964eeccdf72c17eac",
+  "decoders": {
+    "native": {
+      "file": "passage-1006-native.wav",
+      "sha256": "e008e831bf99723a466be0d62069ba04d45197577b247e04927b970ad7557f0e",
+      "sampleRate": 24000,
+      "frames": 119040
+    },
+    "community": {
+      "file": "passage-1006-community.wav",
+      "sha256": "81093d9a1532ba4d2036545ce79fd7700816797a690b8fdda858cda057d92b16",
+      "sampleRate": 48000,
+      "frames": 238080
+    }
+  },
+  "matchesApprovedBytesAfterCurrentProfile": true,
+  "sharedDurationSeconds": 4.96,
+  "master": {
+    "highPassHz": 75,
+    "mudCutDb": 1.8,
+    "presenceDb": 1.5
+  },
+  "masterMeasurements": {
+    "peakSafetyGainDb": 0.0
+  },
+  "levelMatchedRmsCorrelation": {
+    "decoderPair": 0.8547684086524097,
+    "dryAndApproved": 0.9184487344108616
+  },
+  "bands": [
+    {
+      "rangeHz": [
+        70,
+        180
+      ],
+      "nativeVsCommunityDb": 1.67,
+      "sampleAVsDryCommunityDb": -0.159,
+      "decoderMeanCoherence": 0.9344
+    },
+    {
+      "rangeHz": [
+        180,
+        500
+      ],
+      "nativeVsCommunityDb": 0.274,
+      "sampleAVsDryCommunityDb": -0.812,
+      "decoderMeanCoherence": 0.9034
+    },
+    {
+      "rangeHz": [
+        500,
+        1500
+      ],
+      "nativeVsCommunityDb": -0.75,
+      "sampleAVsDryCommunityDb": 0.154,
+      "decoderMeanCoherence": 0.6773
+    },
+    {
+      "rangeHz": [
+        1500,
+        3000
+      ],
+      "nativeVsCommunityDb": -1.17,
+      "sampleAVsDryCommunityDb": 1.05,
+      "decoderMeanCoherence": 0.3123
+    },
+    {
+      "rangeHz": [
+        3000,
+        5000
+      ],
+      "nativeVsCommunityDb": -1.156,
+      "sampleAVsDryCommunityDb": 1.952,
+      "decoderMeanCoherence": 0.0738
+    },
+    {
+      "rangeHz": [
+        5000,
+        9000
+      ],
+      "nativeVsCommunityDb": -1.22,
+      "sampleAVsDryCommunityDb": 1.286,
+      "decoderMeanCoherence": 0.1135
+    },
+    {
+      "rangeHz": [
+        9000,
+        11500
+      ],
+      "nativeVsCommunityDb": -3.161,
+      "sampleAVsDryCommunityDb": 0.788,
+      "decoderMeanCoherence": 0.0861
+    }
+  ],
+  "responseScope": "Gain-matched energy and coherence used only to separate processing from decoding for the same generated speech. They do not establish perceived coloration or naturalness."
+}

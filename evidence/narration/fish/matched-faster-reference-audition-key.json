@@ -1,0 +1,57 @@
+{
+  "samples": [
+    {
+      "id": "Short-01.wav",
+      "trial": "drama-q8-head-short-cpu-faster-reference-01",
+      "checkpoint": {
+        "group": "drama-q8-head",
+        "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\drama\\drama-3-backbone-8bit-F32-routers-experts-Q4_K_S.gguf",
+        "url": "https://huggingface.co/Jmica/Drama-3-GGUF/resolve/060acc8e5d9e5d16baf647c775dfe1a1438f5f35/drama-3-backbone-8bit-F32-routers-experts-Q4_K_S.gguf",
+        "revision": "060acc8e5d9e5d16baf647c775dfe1a1438f5f35",
+        "size": 24665239072,
+        "sha256": "d0da72ffdbba62965c92653ed40d0851ccc80f335de02bc7d8a7c61b305c9011",
+        "gitBlob": "8c9581b9b8e9adc37f43d47d19d5f42db41f12dd"
+      },
+      "referenceSHA256": "93d7cb3307e4fa7dd9ce922768234a1da29e64a6659ffff6e7aaf72944d7af04",
+      "seed": 1006,
+      "nativeSHA256": "3c08def616ad0f57462f3daa5afe9d8391171f8739005ad9e318e7bb55b047bc",
+      "resampledSourceSHA256": "47d9259ffd146ac7d0e337dd9a6ae6ad68f4524a60a2f566707ca21133615ce2",
+      "fixedGainDb": -5.527617949004712,
+      "wallSeconds": 419.047,
+      "peaks": {
+        "systemRamInUseBytes": 33118617600,
+        "processWorkingSetBytes": 25337708544,
+        "processPeakWorkingSetBytes": 25338798080,
+        "processPrivateBytes": 11960786944,
+        "deviceGpuUsedMiB": 932
+      }
+    },
+    {
+      "id": "Short-02.wav",
+      "trial": "drama-bf16-head-short-cpu-faster-reference-01",
+      "checkpoint": {
+        "group": "drama",
+        "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\drama\\drama-3-backbone-8bit-F32-routers-BF16-embed-head-experts-Q4_K_S.gguf",
+        "url": "https://huggingface.co/Jmica/Drama-3-GGUF/resolve/060acc8e5d9e5d16baf647c775dfe1a1438f5f35/drama-3-backbone-8bit-F32-routers-BF16-embed-head-experts-Q4_K_S.gguf",
+        "revision": "060acc8e5d9e5d16baf647c775dfe1a1438f5f35",
+        "size": 25634025024,
+        "sha256": "415e20ee598f51409864517b8e8b5efd51e50c45583a37c8ffaa70952fa15bd5",
+        "gitBlob": "3407b81fe858e760f0f8c6a2c2f3df64e35c6d10"
+      },
+      "referenceSHA256": "93d7cb3307e4fa7dd9ce922768234a1da29e64a6659ffff6e7aaf72944d7af04",
+      "seed": 1006,
+      "nativeSHA256": "145dfab38ff36ce6f2d60db11c02a08c745c3c1c17ed896e4af20ddb92675fa5",
+      "resampledSourceSHA256": "b578d639b5fe74662c0f4691a32cc6873497f1e166b80eb88b82c18d8d4d0c1f",
+      "fixedGainDb": -5.453059663284993,
+      "wallSeconds": 984.359,
+      "peaks": {
+        "systemRamInUseBytes": 33507123200,
+        "processWorkingSetBytes": 26370486272,
+        "processPeakWorkingSetBytes": 26371641344,
+        "processPrivateBytes": 12982611968,
+        "deviceGpuUsedMiB": 1447
+      }
+    }
+  ],
+  "scope": "Engineering acoustic comparison. Model selection and owner approval open."
+}

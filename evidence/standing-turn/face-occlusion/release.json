@@ -1,0 +1,12 @@
+{
+  "revision": "1fa8f048abc7",
+  "prior": "8be142426111",
+  "filesVerified": 950,
+  "changes": [
+    "assets/remotion-starter/src/videos/bridge/toon.ts",
+    "references/production.md"
+  ],
+  "bundle": "recovery\\1fa8f048abc7-from-bac9d1e42ab6.zip",
+  "bundleMembersVerified": 41,
+  "bundleSHA256": "d1e25b1b04f58f69dc678bc790b07d92274de62223f9e718b1622b5b262389d2"
+}

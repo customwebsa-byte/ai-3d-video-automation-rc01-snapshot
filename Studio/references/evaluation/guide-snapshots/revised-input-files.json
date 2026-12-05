@@ -1,0 +1,82 @@
+[
+  {
+    "path": "AGENTS.md",
+    "sha256": "88a4c8e1ffe2bcf1a9f7068a7b7631160d9a7d9fa01d152de112a22aac39b626"
+  },
+  {
+    "path": "SKILL.md",
+    "sha256": "fc0818df4781cbb18cdf4491fdc58820f80443b4d94a3dd438d15d76681b8ca2"
+  },
+  {
+    "path": "references/audio-direction.md",
+    "sha256": "9a6302af12aa643a1d4ea4c6fca2a6ed3f7952ba422dec5694f1a56378ffb7a6"
+  },
+  {
+    "path": "references/captions.md",
+    "sha256": "7b587991c1a9166155248a375579013c9e07e7a63484bd7825020a27b1c6f7ca"
+  },
+  {
+    "path": "references/character-actions.md",
+    "sha256": "f3bd7824db32d9878b87d0994e09f80c2987e6e0568f5b66c51d83677f301fb7"
+  },
+  {
+    "path": "references/fast-narration-tutorial.md",
+    "sha256": "3cafa629ac97484e42bdb39ccdc0143901ac1d376068d57a10e002703a779eac"
+  },
+  {
+    "path": "references/fixtures.md",
+    "sha256": "0fe018459269b07ec35e8da3300ea3ab9bcad8165565e9efa6f76bcd9eec5650"
+  },
+  {
+    "path": "references/implementation-verification.md",
+    "sha256": "2ce66c9b8097e6e7655b35d407c0d19d50fc009a5c9d56273a729dabc66fd732"
+  },
+  {
+    "path": "references/look-and-review.md",
+    "sha256": "45d11586da32253d07c416210e7efc952834636f459b86c7b13a0b2e439c6afb"
+  },
+  {
+    "path": "references/production-decisions.md",
+    "sha256": "30505109c1257209604c59dc7e85fe57d9e774cda5bde353c472f47b127dbd5e"
+  },
+  {
+    "path": "references/production-handoff-status.md",
+    "sha256": "0cfd6677646e3c74f7d4a0294402e84743a919c60fa5759df64f1b6d0b508ba3"
+  },
+  {
+    "path": "references/production.md",
+    "sha256": "fb7d865f4e7434a1f1d0dfd6bd56ca025b6e5845d37e669cabd51993f441104b"
+  },
+  {
+    "path": "references/requirements-verification.md",
+    "sha256": "b67138cd741c7536e4a74169c9e4e6257a7f722b4c5b000d5ad64e62af4d5e53"
+  },
+  {
+    "path": "references/story-direction.md",
+    "sha256": "6a7ac5e47d9ce80b0afdb2355987d0c67b409ec940fd4858f5db50156818fab2"
+  },
+  {
+    "path": "references/tutorial-analysis.md",
+    "sha256": "848e6a83e9d49f825616f6265c4ee69a5e3da930a33f474ffb144698ccf50bbf"
+  },
+  {
+    "path": "references/validation.md",
+    "sha256": "2e947bd6748526517dc5a78f52ce900f305ae701e8a2ed9d6c5c022bbbac8f7e"
+  },
+  {
+    "path": "references/voice.md",
+    "sha256": "70c02d63771a2d52496d889dd98ff7a2a183ffc45e8272ddf858b7888db9df8f"
+  },
+  {
+    "path": "references/reference-capabilities.json",
+    "sha256": "b531eb76a6ed82f59245b00eaa46a02b821583ad8387b9487143541b1a11378c"
+  },
+  {
+    "path": "scripts/lock-direction.py",
+    "sha256": "d50f40fc09b6b4275eb35580464579af2406dff1e371841a0d86cb1b34c5d2f9"
+  },
+  {
+    "path": "assets/remotion-starter/src/studio/action-camera.ts",
+    "sha256": "20593d4ae4396718032f0d619e3620ab60735226eb5d378076f193805131c74a"
+  }
+]

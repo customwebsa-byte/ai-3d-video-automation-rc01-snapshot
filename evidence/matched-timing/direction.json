@@ -1,0 +1,1357 @@
+{
+  "topic": "The frog that survives freezing",
+  "fps": 30,
+  "events": {
+    "opening": {
+      "frame": 0
+    },
+    "freeze": {
+      "phrase": "It freezes"
+    },
+    "winter": {
+      "phrase": "A wood frog can spend winter"
+    },
+    "thaw": {
+      "phrase": "The surprising part"
+    },
+    "inside": {
+      "phrase": "First, look inside"
+    },
+    "threat": {
+      "phrase": "Freezing threatens"
+    },
+    "defense": {
+      "phrase": "The frog prepares"
+    },
+    "protected": {
+      "phrase": "In the successful frozen state"
+    },
+    "hold": {
+      "phrase": "Now return to the frog"
+    },
+    "spring": {
+      "phrase": "When conditions warm"
+    },
+    "limits": {
+      "phrase": "This is a specialized adaptation"
+    },
+    "payoff": {
+      "phrase": "For this frog"
+    },
+    "takeoff": {
+      "phrase": "When conditions warm",
+      "offsetFrames": 30
+    },
+    "landing": {
+      "phrase": "When conditions warm",
+      "offsetFrames": 100
+    },
+    "settled": {
+      "phrase": "When conditions warm",
+      "offsetFrames": 112
+    },
+    "compareCompartments": {
+      "phrase": "Our close view separates those locations"
+    }
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "Unexpected winter strategy",
+      "narration": "This frog has a winter strategy that looks like a terrible idea.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            0.8,
+            0.95,
+            2.1
+          ],
+          "look": [
+            0,
+            0.22,
+            0
+          ],
+          "fov": 42,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "followActor": "frog",
+        "orbitWithActor": true,
+        "worldStart": {
+          "pos": [
+            1.1,
+            1.6,
+            3.1
+          ],
+          "look": [
+            0,
+            0.22,
+            0
+          ],
+          "fov": 42,
+          "roll": 0
+        },
+        "openingArrivalFrames": 27
+      },
+      "boxes": [
+        {
+          "label": "Frog",
+          "x": -60,
+          "y": 0,
+          "width": 120,
+          "height": 60
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Frog",
+          "actor": "frog",
+          "center": [
+            0,
+            0.22,
+            0
+          ],
+          "size": [
+            0.9,
+            0.5,
+            1.1
+          ]
+        },
+        {
+          "label": "Cell cutaway",
+          "center": [
+            3,
+            0.65,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            0.2
+          ]
+        },
+        {
+          "label": "Pond",
+          "center": [
+            1.9,
+            0.01,
+            -0.9
+          ],
+          "size": [
+            1.4,
+            0.02,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "It freezes",
+      "purpose": "Show motion stopping",
+      "narration": "It freezes.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            -0.65,
+            0.8,
+            1.75
+          ],
+          "look": [
+            0,
+            0.22,
+            0
+          ],
+          "fov": 42,
+          "roll": 0.045
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "followActor": "frog",
+        "orbitWithActor": true
+      },
+      "boxes": [
+        {
+          "label": "Frog",
+          "x": -60,
+          "y": 0,
+          "width": 120,
+          "height": 60
+        },
+        {
+          "label": "Ice",
+          "x": -75,
+          "y": -15,
+          "width": 150,
+          "height": 90
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Frog",
+          "actor": "frog",
+          "center": [
+            0,
+            0.22,
+            0
+          ],
+          "size": [
+            0.9,
+            0.5,
+            1.1
+          ]
+        },
+        {
+          "label": "Cell cutaway",
+          "center": [
+            3,
+            0.65,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            0.2
+          ]
+        },
+        {
+          "label": "Pond",
+          "center": [
+            1.9,
+            0.01,
+            -0.9
+          ],
+          "size": [
+            1.4,
+            0.02,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "A wood frog can spend winter",
+      "purpose": "Establish leaf shelter",
+      "narration": "A wood frog can spend winter on land beneath leaves while ice forms in its body.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            -0.65,
+            0.8,
+            1.75
+          ],
+          "look": [
+            0,
+            0.22,
+            0
+          ],
+          "fov": 42,
+          "roll": 0.045
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "followActor": "frog",
+        "orbitWithActor": true
+      },
+      "boxes": [
+        {
+          "label": "Leaves",
+          "x": -140,
+          "y": -40,
+          "width": 280,
+          "height": 15
+        },
+        {
+          "label": "Frog",
+          "x": -60,
+          "y": 0,
+          "width": 120,
+          "height": 60
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Frog",
+          "actor": "frog",
+          "center": [
+            0,
+            0.22,
+            0
+          ],
+          "size": [
+            0.9,
+            0.5,
+            1.1
+          ]
+        },
+        {
+          "label": "Cell cutaway",
+          "center": [
+            3,
+            0.65,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            0.2
+          ]
+        },
+        {
+          "label": "Pond",
+          "center": [
+            1.9,
+            0.01,
+            -0.9
+          ],
+          "size": [
+            1.4,
+            0.02,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "The surprising part",
+      "purpose": "Promise spring reversal",
+      "narration": "The surprising part is what happens when it thaws.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            0.5,
+            0.75,
+            1.8
+          ],
+          "look": [
+            0,
+            0.22,
+            0
+          ],
+          "fov": 42,
+          "roll": -0.025
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "followActor": "frog",
+        "orbitWithActor": true
+      },
+      "boxes": [
+        {
+          "label": "Frog",
+          "x": -60,
+          "y": 0,
+          "width": 120,
+          "height": 60
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Frog",
+          "actor": "frog",
+          "center": [
+            0,
+            0.22,
+            0
+          ],
+          "size": [
+            0.9,
+            0.5,
+            1.1
+          ]
+        },
+        {
+          "label": "Cell cutaway",
+          "center": [
+            3,
+            0.65,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            0.2
+          ]
+        },
+        {
+          "label": "Pond",
+          "center": [
+            1.9,
+            0.01,
+            -0.9
+          ],
+          "size": [
+            1.4,
+            0.02,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "First, look inside",
+      "purpose": "Magnify cell boundary",
+      "narration": "First, look inside our simplified frog.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            3.2,
+            0.85,
+            1.65
+          ],
+          "look": [
+            3,
+            0.65,
+            0
+          ],
+          "fov": 39,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "followActor": "frog",
+        "orbitWithActor": true
+      },
+      "boxes": [
+        {
+          "label": "Cell",
+          "x": -70,
+          "y": -70,
+          "width": 140,
+          "height": 140
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Frog",
+          "actor": "frog",
+          "center": [
+            0,
+            0.22,
+            0
+          ],
+          "size": [
+            0.9,
+            0.5,
+            1.1
+          ]
+        },
+        {
+          "label": "Cell cutaway",
+          "center": [
+            3,
+            0.65,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            0.2
+          ]
+        },
+        {
+          "label": "Pond",
+          "center": [
+            1.9,
+            0.01,
+            -0.9
+          ],
+          "size": [
+            1.4,
+            0.02,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "Freezing threatens",
+      "purpose": "Show dehydration risk",
+      "narration": "Freezing threatens its cells in more than one way.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            2.75,
+            0.83,
+            1.45
+          ],
+          "look": [
+            3,
+            0.65,
+            0
+          ],
+          "fov": 39,
+          "roll": -0.035
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "followActor": "frog",
+        "orbitWithActor": true
+      },
+      "boxes": [
+        {
+          "label": "Cell",
+          "x": -45,
+          "y": -45,
+          "width": 90,
+          "height": 90
+        },
+        {
+          "label": "Outside ice",
+          "x": 60,
+          "y": -60,
+          "width": 40,
+          "height": 120
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Frog",
+          "actor": "frog",
+          "center": [
+            0,
+            0.22,
+            0
+          ],
+          "size": [
+            0.9,
+            0.5,
+            1.1
+          ]
+        },
+        {
+          "label": "Cell cutaway",
+          "center": [
+            3,
+            0.65,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            0.2
+          ]
+        },
+        {
+          "label": "Pond",
+          "center": [
+            1.9,
+            0.01,
+            -0.9
+          ],
+          "size": [
+            1.4,
+            0.02,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "The frog prepares",
+      "purpose": "Show chemical protection",
+      "narration": "The frog prepares a chemical defense.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            3.25,
+            0.75,
+            1.4
+          ],
+          "look": [
+            3,
+            0.65,
+            0
+          ],
+          "fov": 39,
+          "roll": 0.03
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "followActor": "frog",
+        "orbitWithActor": true
+      },
+      "boxes": [
+        {
+          "label": "Liver",
+          "x": -70,
+          "y": -25,
+          "width": 70,
+          "height": 50
+        },
+        {
+          "label": "Glucose",
+          "x": 40,
+          "y": -15,
+          "width": 30,
+          "height": 30
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Frog",
+          "actor": "frog",
+          "center": [
+            0,
+            0.22,
+            0
+          ],
+          "size": [
+            0.9,
+            0.5,
+            1.1
+          ]
+        },
+        {
+          "label": "Cell cutaway",
+          "center": [
+            3,
+            0.65,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            0.2
+          ]
+        },
+        {
+          "label": "Pond",
+          "center": [
+            1.9,
+            0.01,
+            -0.9
+          ],
+          "size": [
+            1.4,
+            0.02,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "In the successful frozen state",
+      "purpose": "Distinguish outside ice from cell",
+      "narration": "In the successful frozen state, ice forms outside the cells while the cells themselves are protected.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            3,
+            0.95,
+            1.85
+          ],
+          "look": [
+            3,
+            0.65,
+            0
+          ],
+          "fov": 39,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "followActor": "frog",
+        "orbitWithActor": true
+      },
+      "boxes": [
+        {
+          "label": "Cell",
+          "x": -45,
+          "y": -45,
+          "width": 90,
+          "height": 90
+        },
+        {
+          "label": "Outside ice",
+          "x": 60,
+          "y": -60,
+          "width": 40,
+          "height": 120
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Frog",
+          "actor": "frog",
+          "center": [
+            0,
+            0.22,
+            0
+          ],
+          "size": [
+            0.9,
+            0.5,
+            1.1
+          ]
+        },
+        {
+          "label": "Cell cutaway",
+          "center": [
+            3,
+            0.65,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            0.2
+          ]
+        },
+        {
+          "label": "Pond",
+          "center": [
+            1.9,
+            0.01,
+            -0.9
+          ],
+          "size": [
+            1.4,
+            0.02,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "Our close view separates those locations",
+      "purpose": "Compare external ice with the protected interior",
+      "narration": "Our close view separates those locations because a lump of ice inside a cell would tell the wrong story.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            3.35,
+            0.87,
+            1.6
+          ],
+          "look": [
+            3.13,
+            0.65,
+            0
+          ],
+          "fov": 39,
+          "roll": -0.025
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "followActor": "frog",
+        "orbitWithActor": true
+      },
+      "boxes": [
+        {
+          "label": "Cell",
+          "x": -45,
+          "y": -45,
+          "width": 90,
+          "height": 90
+        },
+        {
+          "label": "Outside ice",
+          "x": 60,
+          "y": -60,
+          "width": 40,
+          "height": 120
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Frog",
+          "actor": "frog",
+          "center": [
+            0,
+            0.22,
+            0
+          ],
+          "size": [
+            0.9,
+            0.5,
+            1.1
+          ]
+        },
+        {
+          "label": "Cell cutaway",
+          "center": [
+            3,
+            0.65,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            0.2
+          ]
+        },
+        {
+          "label": "Pond",
+          "center": [
+            1.9,
+            0.01,
+            -0.9
+          ],
+          "size": [
+            1.4,
+            0.02,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "Now return to the frog",
+      "purpose": "Earn stillness in winter",
+      "narration": "Now return to the frog beneath the leaves.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            0.8,
+            0.95,
+            2.1
+          ],
+          "look": [
+            0,
+            0.22,
+            0
+          ],
+          "fov": 42,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "followActor": "frog",
+        "orbitWithActor": true
+      },
+      "boxes": [
+        {
+          "label": "Frog",
+          "x": -60,
+          "y": 0,
+          "width": 120,
+          "height": 60
+        },
+        {
+          "label": "Leaves",
+          "x": -140,
+          "y": -40,
+          "width": 280,
+          "height": 15
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Frog",
+          "actor": "frog",
+          "center": [
+            0,
+            0.22,
+            0
+          ],
+          "size": [
+            0.9,
+            0.5,
+            1.1
+          ]
+        },
+        {
+          "label": "Cell cutaway",
+          "center": [
+            3,
+            0.65,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            0.2
+          ]
+        },
+        {
+          "label": "Pond",
+          "center": [
+            1.9,
+            0.01,
+            -0.9
+          ],
+          "size": [
+            1.4,
+            0.02,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "When conditions warm",
+      "purpose": "Thaw and resume action",
+      "narration": "When conditions warm, thawing allows activity to return, and the frog can head toward a breeding pond.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            -0.9,
+            1.5,
+            2.5
+          ],
+          "look": [
+            0,
+            0.22,
+            0
+          ],
+          "fov": 42,
+          "roll": -0.025
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "followActor": "frog",
+        "orbitWithActor": true
+      },
+      "boxes": [
+        {
+          "label": "Frog",
+          "x": -60,
+          "y": 0,
+          "width": 120,
+          "height": 60
+        },
+        {
+          "label": "Pond",
+          "x": 60,
+          "y": 45,
+          "width": 140,
+          "height": 20
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Frog",
+          "actor": "frog",
+          "center": [
+            0,
+            0.22,
+            0
+          ],
+          "size": [
+            0.9,
+            0.5,
+            1.1
+          ]
+        },
+        {
+          "label": "Cell cutaway",
+          "center": [
+            3,
+            0.65,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            0.2
+          ]
+        },
+        {
+          "label": "Pond",
+          "center": [
+            1.9,
+            0.01,
+            -0.9
+          ],
+          "size": [
+            1.4,
+            0.02,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "This is a specialized adaptation",
+      "purpose": "Keep biological limits clear",
+      "narration": "This is a specialized adaptation, with limits that depend on conditions and the animal.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            0.7,
+            1.2,
+            2.3
+          ],
+          "look": [
+            0,
+            0.22,
+            0
+          ],
+          "fov": 42,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "followActor": "frog",
+        "orbitWithActor": true
+      },
+      "boxes": [
+        {
+          "label": "Protected cell",
+          "x": -60,
+          "y": -60,
+          "width": 120,
+          "height": 120
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Frog",
+          "actor": "frog",
+          "center": [
+            0,
+            0.22,
+            0
+          ],
+          "size": [
+            0.9,
+            0.5,
+            1.1
+          ]
+        },
+        {
+          "label": "Cell cutaway",
+          "center": [
+            3,
+            0.65,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            0.2
+          ]
+        },
+        {
+          "label": "Pond",
+          "center": [
+            1.9,
+            0.01,
+            -0.9
+          ],
+          "size": [
+            1.4,
+            0.02,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "For this frog",
+      "purpose": "Resolve the unexpected strategy",
+      "narration": "For this frog, looking finished can be part of getting through winter.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            0.2,
+            0.8,
+            1.8
+          ],
+          "look": [
+            0,
+            0.22,
+            0
+          ],
+          "fov": 42,
+          "roll": 0.02
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "followActor": "frog",
+        "orbitWithActor": true
+      },
+      "boxes": [
+        {
+          "label": "Active frog",
+          "x": -60,
+          "y": 0,
+          "width": 120,
+          "height": 60
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Frog",
+          "actor": "frog",
+          "center": [
+            0,
+            0.22,
+            0
+          ],
+          "size": [
+            0.9,
+            0.5,
+            1.1
+          ]
+        },
+        {
+          "label": "Cell cutaway",
+          "center": [
+            3,
+            0.65,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            0.2
+          ]
+        },
+        {
+          "label": "Pond",
+          "center": [
+            1.9,
+            0.01,
+            -0.9
+          ],
+          "size": [
+            1.4,
+            0.02,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "targetLUFS": -16,
+    "cues": [
+      {
+        "id": "incidental",
+        "priority": 0,
+        "purpose": "Omit decorative motion and irrelevant environment sounds"
+      }
+    ],
+    "music": [
+      {
+        "startFrame": 0,
+        "endFrame": null,
+        "gainDB": 0,
+        "identity": "Warm pad and pluck",
+        "purpose": "Support the question, mechanism and payoff",
+        "recipe": {
+          "kind": "score",
+          "tempo": 112,
+          "mode": "major",
+          "tonicMidi": 48,
+          "seed": 41,
+          "peakDBFS": -28,
+          "intensity": [
+            {
+              "event": "opening",
+              "value": 0.25
+            },
+            {
+              "event": "defense",
+              "value": 0.65
+            },
+            {
+              "event": "payoff",
+              "value": 0.2
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "captionY": 1680,
+  "actions": [
+    {
+      "actor": "frog",
+      "target": "pond-bank",
+      "purpose": "Thaw, turn in the air, and jump toward the breeding pond",
+      "start": "spring",
+      "contact": "takeoff",
+      "effect": "landing",
+      "end": "settled",
+      "motion": {
+        "kind": "jump",
+        "from": [
+          0,
+          0,
+          0
+        ],
+        "to": [
+          1.25,
+          0,
+          -0.65
+        ],
+        "arcHeight": 0.7,
+        "fromYaw": 0,
+        "toYaw": 2.0503156187874927,
+        "turnFrames": 22
+      }
+    }
+  ]
+}

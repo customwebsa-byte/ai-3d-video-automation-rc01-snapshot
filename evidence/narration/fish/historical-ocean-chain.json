@@ -1,0 +1,145 @@
+{
+  "inputs": {
+    "dry": {
+      "file": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\direction-regression\\ocean\\voice\\edit-HE4vR5\\narration-1004-community.wav",
+      "sha256": "a2144e2fa0d81dd478601115cf1861d66823efe6251b62ddf9c3bb951d2cfc7e"
+    },
+    "premaster": {
+      "file": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\direction-regression\\ocean\\voice\\premaster.wav",
+      "sha256": "d901d71c7edddb84b50818c63b5d4c30969de9b457546732c368ad8b162c6717"
+    },
+    "master": {
+      "file": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\direction-regression\\ocean\\voice\\voice.wav",
+      "sha256": "780c3d6254e18821df5535f86187e9366a7c0d95bec4a83d73b4a66487e19bd5"
+    },
+    "mix": {
+      "file": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\direction-regression\\ocean\\out\\directed-audio-preview\\runs\\056e2059f1f9e500ab8397d4b19c67fe28ca98c741c1a87c24f86040eaf4394a\\mix.wav",
+      "sha256": "46167862609dd8a2fbe69093b10137324ebfd6e79ae7ee2e9f91ca0ab4c38cd3"
+    },
+    "aac": {
+      "file": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\direction-regression\\ocean\\out\\shared-plan-captioned-preview.mp4",
+      "sha256": "20196974981e9d78e4c7250dab898cbc265ad5dc8b6883e2c7c1301016b701af"
+    }
+  },
+  "sampleRate": 48000,
+  "windows": [
+    {
+      "historicalWindowSeconds": [
+        26.16,
+        26.24
+      ],
+      "stages": {
+        "dry": {
+          "maxStep": 0.05716824531555176,
+          "timeOfMaxStep": 26.180145833333334,
+          "rms": 0.12098714284001849,
+          "peak": 0.42644792795181274
+        },
+        "premaster": {
+          "maxStep": 0.05716824531555176,
+          "timeOfMaxStep": 26.180145833333334,
+          "rms": 0.12098714284001849,
+          "peak": 0.42644792795181274
+        },
+        "master": {
+          "maxStep": 0.051300048828125,
+          "timeOfMaxStep": 26.185875,
+          "rms": 0.10749273640433747,
+          "peak": 0.452392578125
+        },
+        "mix": {
+          "maxStep": 0.05897188186645508,
+          "timeOfMaxStep": 26.185875,
+          "rms": 0.1238784024802926,
+          "peak": 0.5211867690086365
+        },
+        "aac": {
+          "maxStep": 0.05858302116394043,
+          "timeOfMaxStep": 26.185875,
+          "rms": 0.12346907772032396,
+          "peak": 0.5179901719093323
+        }
+      }
+    },
+    {
+      "historicalWindowSeconds": [
+        34.35,
+        34.46
+      ],
+      "stages": {
+        "dry": {
+          "maxStep": 0.10417917743325233,
+          "timeOfMaxStep": 34.35297916666667,
+          "rms": 0.10816551256704604,
+          "peak": 0.3348090946674347
+        },
+        "premaster": {
+          "maxStep": 0.10417917743325233,
+          "timeOfMaxStep": 34.35297916666667,
+          "rms": 0.10816551256704604,
+          "peak": 0.3348090946674347
+        },
+        "master": {
+          "maxStep": 0.113037109375,
+          "timeOfMaxStep": 34.35647916666667,
+          "rms": 0.09693920789132393,
+          "peak": 0.332305908203125
+        },
+        "mix": {
+          "maxStep": 0.12982416152954102,
+          "timeOfMaxStep": 34.35647916666667,
+          "rms": 0.11190827872264267,
+          "peak": 0.3809047341346741
+        },
+        "aac": {
+          "maxStep": 0.12984102964401245,
+          "timeOfMaxStep": 34.35647916666667,
+          "rms": 0.11183974852082003,
+          "peak": 0.3809660077095032
+        }
+      }
+    },
+    {
+      "historicalWindowSeconds": [
+        57.79,
+        57.89
+      ],
+      "stages": {
+        "dry": {
+          "maxStep": 0.05791495740413666,
+          "timeOfMaxStep": 57.82635416666667,
+          "rms": 0.09898866917058341,
+          "peak": 0.41046297550201416
+        },
+        "premaster": {
+          "maxStep": 0.05791495740413666,
+          "timeOfMaxStep": 57.82635416666667,
+          "rms": 0.09898866917058341,
+          "peak": 0.41046297550201416
+        },
+        "master": {
+          "maxStep": 0.05523681640625,
+          "timeOfMaxStep": 57.82635416666667,
+          "rms": 0.08800998986486683,
+          "peak": 0.401763916015625
+        },
+        "mix": {
+          "maxStep": 0.06329888105392456,
+          "timeOfMaxStep": 57.82635416666667,
+          "rms": 0.10195450997965326,
+          "peak": 0.4704276919364929
+        },
+        "aac": {
+          "maxStep": 0.06279486417770386,
+          "timeOfMaxStep": 57.82635416666667,
+          "rms": 0.10187533482326071,
+          "peak": 0.4695013165473938
+        }
+      }
+    }
+  ],
+  "placements": 1,
+  "dryPremasterMaxDifference": 0.0,
+  "dryPremasterIdentical": true,
+  "interpretation": "Single placement, same sample grid, downmixed to mono for comparison. Step magnitude can be an ordinary consonant. Listening annotations are required to call a defect and distinguish upstream reference/generation/decoding from mastering or encoding."
+}

@@ -1,0 +1,13 @@
+{
+  "preview": true,
+  "secondsDecoded": 56.98133333333333,
+  "sampleRate": 48000,
+  "integratedLUFS": -16.03157615950715,
+  "truePeakDBTP": -1.62638406722765,
+  "videoFrames": 1709,
+  "videoSeconds": 56.96666666666667,
+  "audioVideoDurationDifferenceSeconds": 0.0006666666666674814,
+  "timingReview": "Provisional ASR; exact wording and two pulse candidates pending review",
+  "voiceSettingsChanged": false,
+  "artifactSha256": "081ac102b9f868c1f2293c072b97e86e53a23515c8ef7aaaceba094f2b52bcd2"
+}

@@ -1,0 +1,28 @@
+{
+  "record": {
+    "revision": "a9471d4d213f",
+    "files": 950,
+    "manifest": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json"
+  },
+  "verify": {
+    "revision": "a9471d4d213f",
+    "scope": "all",
+    "filesChecked": 950,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "state": "candidate pending evidence and owner review",
+      "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+    }
+  },
+  "previousCandidate": "e0a6a2641f51",
+  "newCandidate": "a9471d4d213f",
+  "modifiedFiles": [
+    "scripts/voice.mjs"
+  ],
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\a9471d4d213f-from-bac9d1e42ab6.zip",
+  "bundleSha256": "c2ecbdaf03c54e053ea15fc4ee5716ef8cf150a07f6fe335a6adf23b55815ad2",
+  "archiveMembers": 26
+}

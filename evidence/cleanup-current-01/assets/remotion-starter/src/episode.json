@@ -1,0 +1,256 @@
+{
+  "id": "DirectedEpisode",
+  "packet": {
+    "preview": true,
+    "timingReview": "layout example; no narration or publication approval",
+    "plan": {
+      "topic": "Lever layout example",
+      "fps": 30,
+      "total": 1800,
+      "cameraMode": "inspection-v1",
+      "beats": [
+        {
+          "start": 0,
+          "end": 360,
+          "purpose": "Hand to lever",
+          "narration": "Layout demonstration; replace with verified episode narration.",
+          "camera": {
+            "world": {
+              "pos": [
+                -2,
+                2.6,
+                5
+              ],
+              "look": [
+                0,
+                1,
+                0
+              ],
+              "fov": 43,
+              "roll": 0
+            },
+            "departure": {
+              "frame": 338,
+              "pose": {
+                "pos": [
+                  -1.5,
+                  2.4,
+                  4.6
+                ],
+                "look": [
+                  0,
+                  1,
+                  0
+                ],
+                "fov": 43,
+                "roll": 0
+              }
+            },
+            "inspectionTarget": "handle and operator"
+          },
+          "worldBoxes": [
+            {
+              "label": "operator",
+              "center": [
+                0,
+                1,
+                0
+              ],
+              "size": [
+                0.8,
+                2,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "start": 360,
+          "end": 780,
+          "purpose": "Inspect grip and consequence",
+          "narration": "Layout demonstration; replace with verified episode narration.",
+          "camera": {
+            "world": {
+              "pos": [
+                0.8,
+                1.65,
+                3.4
+              ],
+              "look": [
+                0.4,
+                0.8,
+                0
+              ],
+              "fov": 43,
+              "roll": 0
+            },
+            "departure": {
+              "frame": 758,
+              "pose": {
+                "pos": [
+                  1.1,
+                  1.6,
+                  3.1
+                ],
+                "look": [
+                  0.4,
+                  0.7,
+                  0
+                ],
+                "fov": 43,
+                "roll": 0
+              }
+            },
+            "inspectionTarget": "grip and indicator"
+          },
+          "worldBoxes": [
+            {
+              "label": "operator",
+              "center": [
+                0,
+                1,
+                0
+              ],
+              "size": [
+                0.8,
+                2,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "start": 780,
+          "end": 1260,
+          "purpose": "Return across the working area",
+          "narration": "Layout demonstration; replace with verified episode narration.",
+          "camera": {
+            "world": {
+              "pos": [
+                1.8,
+                2.3,
+                4
+              ],
+              "look": [
+                0,
+                1,
+                0
+              ],
+              "fov": 43,
+              "roll": 0
+            },
+            "departure": {
+              "frame": 1238,
+              "pose": {
+                "pos": [
+                  1.4,
+                  2.1,
+                  4.3
+                ],
+                "look": [
+                  0,
+                  1,
+                  0
+                ],
+                "fov": 43,
+                "roll": 0
+              }
+            },
+            "inspectionTarget": "working area"
+          },
+          "worldBoxes": [
+            {
+              "label": "operator",
+              "center": [
+                0,
+                1,
+                0
+              ],
+              "size": [
+                0.8,
+                2,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "start": 1260,
+          "end": 1800,
+          "purpose": "Closing comparison",
+          "narration": "Layout demonstration; replace with verified episode narration.",
+          "camera": {
+            "world": {
+              "pos": [
+                -1.6,
+                2.7,
+                5
+              ],
+              "look": [
+                0,
+                1,
+                0
+              ],
+              "fov": 43,
+              "roll": 0
+            },
+            "departure": {
+              "frame": 1799,
+              "pose": {
+                "pos": [
+                  -0.8,
+                  2.6,
+                  5.2
+                ],
+                "look": [
+                  0,
+                  1,
+                  0
+                ],
+                "fov": 43,
+                "roll": 0
+              }
+            },
+            "inspectionTarget": "handle and indicator"
+          },
+          "worldBoxes": [
+            {
+              "label": "operator",
+              "center": [
+                0,
+                1,
+                0
+              ],
+              "size": [
+                0.8,
+                2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "timing": {
+      "fps": 30,
+      "total": 1800,
+      "events": {
+        "reach": 30,
+        "contact": 60,
+        "effect": 120,
+        "release": 180
+      },
+      "actions": [
+        {
+          "actor": "operator",
+          "target": "lever",
+          "purpose": "Reach, grasp, operate the lever and reveal the indicator change",
+          "start": "reach",
+          "contact": "contact",
+          "effect": "effect",
+          "end": "release"
+        }
+      ]
+    }
+  }
+}

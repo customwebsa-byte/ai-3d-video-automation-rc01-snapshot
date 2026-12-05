@@ -1,0 +1,15 @@
+{
+  "ordinarySceneByteIdentical": true,
+  "usesParentNodeModules": true,
+  "packetSha256": "d3fab66127985b98120a5f32496713af751edb47865921bf4c72907693761176",
+  "pictureClockFrames": 164,
+  "sourceVoiceSha256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a",
+  "renderSeconds": 66.73,
+  "backend": "angle",
+  "frameRange": [
+    0,
+    149
+  ],
+  "pictureSha256": "d943528e702495d16db98deb9915b9a498e08a2edcb122ee749b16e839696e97",
+  "queueScratchRemoved": true
+}

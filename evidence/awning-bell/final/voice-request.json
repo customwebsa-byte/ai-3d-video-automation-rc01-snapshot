@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "profile": "sampleaudio-fast-short",
+  "maxAudioSeconds": 18,
+  "endingRoomMs": 320,
+  "segments": [
+    {
+      "id": "awning",
+      "text": "A red stripe slides across the bicycle bell. But the bell hasn't moved. Look up! A striped awning is opening overhead.",
+      "seeds": [
+        1006
+      ],
+      "takeSeed": 1006
+    }
+  ]
+}

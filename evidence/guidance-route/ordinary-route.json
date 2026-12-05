@@ -1,0 +1,42 @@
+{
+  "activeLinks": [
+    {
+      "from": "AGENTS.md",
+      "to": "SKILL.md",
+      "anchor": ""
+    },
+    {
+      "from": "SKILL.md",
+      "to": "references\\fast-narration-tutorial.md",
+      "anchor": ""
+    },
+    {
+      "from": "SKILL.md",
+      "to": "references\\production.md",
+      "anchor": ""
+    },
+    {
+      "from": "SKILL.md",
+      "to": "references\\audio-direction.md",
+      "anchor": ""
+    },
+    {
+      "from": "references/production.md",
+      "to": "references\\story-direction.md",
+      "anchor": "inspection-camera-contract"
+    },
+    {
+      "from": "references/production.md",
+      "to": "references\\production.md",
+      "anchor": "walk-and-interact"
+    }
+  ],
+  "ordinaryEntryPassed": true,
+  "packageTypecheckPassed": true,
+  "rendererDependencyResolvedFrom": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\remotion-starter\\node_modules\\three\\build\\three.cjs",
+  "episodeLocalNodeModulesUsed": false,
+  "stockSceneUntouched": true,
+  "checkedRainPacketByteIdentical": true,
+  "disposableEpisodeRemoved": true,
+  "scope": "Targeted guidance and entry verification with existing checked narration. The final comprehensive audit and independent fresh productions remain open."
+}

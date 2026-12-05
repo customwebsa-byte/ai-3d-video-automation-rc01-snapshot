@@ -1,0 +1,70 @@
+{
+  "existingPackets": [
+    {
+      "episode": "face-occlusion-proof",
+      "frames": 164
+    },
+    {
+      "episode": "face-occlusion-reverse",
+      "frames": 164
+    },
+    {
+      "episode": "foot-support-study",
+      "frames": 164
+    },
+    {
+      "episode": "lantern-walk-study",
+      "frames": 164
+    },
+    {
+      "episode": "moving-yaw-proof",
+      "frames": 164
+    },
+    {
+      "episode": "paper-bridge-colors",
+      "frames": 323
+    },
+    {
+      "episode": "platform-camera-handoff",
+      "frames": 164
+    },
+    {
+      "episode": "platform-environment-ink",
+      "frames": 164
+    },
+    {
+      "episode": "platform-joined-arms",
+      "frames": 164
+    },
+    {
+      "episode": "platform-street-reverse",
+      "frames": 164
+    },
+    {
+      "episode": "platform-turn-control",
+      "frames": 164
+    },
+    {
+      "episode": "platform-turn-study",
+      "frames": 164
+    },
+    {
+      "episode": "practical-light-calibration",
+      "frames": 164
+    },
+    {
+      "episode": "score-retake-proof",
+      "frames": 149
+    },
+    {
+      "episode": "sluice-lever",
+      "frames": 269
+    },
+    {
+      "episode": "spot-shadow-study",
+      "frames": 164
+    }
+  ],
+  "identicalActorFrameStates": 2873,
+  "scope": "Current episode packets with root motion, including supported sections. Each travel sampler is checked at three positions."
+}

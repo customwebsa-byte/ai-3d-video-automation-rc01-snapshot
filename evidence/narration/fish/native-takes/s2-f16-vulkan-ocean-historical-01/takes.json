@@ -1,0 +1,14 @@
+[
+  {
+    "id": "oceanHistorical",
+    "seed": null,
+    "audio": {
+      "inputForASR": {
+        "file": "speech-review-48k.wav",
+        "sha256": "3be9df7cc62cd3575eb013b74936f1e3fddb5cb3550a0c9b8542e7f53f680ba1",
+        "sampleRate": 48000,
+        "frames": 590716
+      }
+    }
+  }
+]

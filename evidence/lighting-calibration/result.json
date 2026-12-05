@@ -1,0 +1,49 @@
+{
+  "revision": "01ae9b364f90",
+  "manifestEntries": 950,
+  "recoverySHA256": "8bf7a95312cb146d30b9f3ce4e2f34a55864c01603e0e8089b1be2e654262e2e",
+  "changedFiles": [
+    "assets/remotion-starter/src/studio/DirectedEpisode.tsx",
+    "assets/remotion-starter/src/studio/EpisodeScene.tsx",
+    "assets/remotion-starter/src/studio/episode-world.ts",
+    "references/production.md",
+    "scripts/lock-direction.py"
+  ],
+  "sourceEvidence": [
+    "reference-intake.json",
+    "color-route.json",
+    "codec-swatches.json",
+    "market-source-export.json",
+    "direction-regression.json",
+    "shadow-wall-measurements.json",
+    "shadow-wall-native.png",
+    "shadow-coverage-comparison.jpg",
+    "day-key-fill.jpg",
+    "surface-before-after.jpg"
+  ],
+  "shadowControls": "Lighting sunShadow span, mapSize and filterRadius use the timing lock and standard episode world. Explicit PCF replaces deprecated alias. HumanWalker still supplies contact shadows. Grade strength is optional.",
+  "shadowSamples": {
+    "baseline": {
+      "effectiveWidthM": 0.013671875,
+      "medianWallResidualPx": 2.517770830974506,
+      "framesWithTrace": 21
+    },
+    "soft4096": {
+      "effectiveWidthM": 0.0068359375,
+      "medianWallResidualPx": 1.8774595389711943,
+      "framesWithTrace": 21
+    },
+    "fitted2048": {
+      "effectiveWidthM": 0.00634765625,
+      "medianWallResidualPx": 1.732478598989912,
+      "framesWithTrace": 21
+    },
+    "skinny4096": {
+      "effectiveWidthM": 0.003173828125,
+      "medianWallResidualPx": 1.5487896132756196,
+      "framesWithTrace": 21
+    }
+  },
+  "shadowLimit": "13 m reduced the stall-edge stairs and truncated a foreground cast shadow late in the tracking shot. The 28 m configuration retains its coverage. Alpha-card and spot shadows remain open.",
+  "surfaceStudy": "Existing ctex/rep and beam map applied to the market episode to test weave, wood, tread bump and a shaped saddle with rails. No shared asset promotion. Surface stability and other focal props remain open."
+}

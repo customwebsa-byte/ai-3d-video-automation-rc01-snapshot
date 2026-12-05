@@ -1,0 +1,8 @@
+{
+  "wordAnchorResolved": true,
+  "beatBoundariesShared": true,
+  "actionLandmarksValidated": true,
+  "repeatLockByteIdentical": true,
+  "failedLockPreservesPacket": true,
+  "stalePacketRejected": true
+}

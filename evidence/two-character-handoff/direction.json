@@ -1,0 +1,384 @@
+{
+  "topic": "The harbor parcel exchange",
+  "cameraMode": "inspection-v2",
+  "fps": 30,
+  "events": {
+    "start": {
+      "frame": 0
+    },
+    "courierStep": {
+      "frame": 3
+    },
+    "courierStride": {
+      "frame": 8
+    },
+    "courierBrake": {
+      "frame": 36
+    },
+    "courierPlant": {
+      "frame": 43
+    },
+    "keeperStep": {
+      "frame": 19
+    },
+    "keeperStride": {
+      "frame": 24
+    },
+    "keeperBrake": {
+      "frame": 42
+    },
+    "keeperPlant": {
+      "frame": 49
+    },
+    "courierReach": {
+      "frame": 44
+    },
+    "pickup": {
+      "frame": 60
+    },
+    "offer": {
+      "frame": 66
+    },
+    "keeperReach": {
+      "frame": 50
+    },
+    "accept": {
+      "frame": 70
+    },
+    "transfer": {
+      "frame": 75
+    },
+    "release": {
+      "frame": 81
+    },
+    "courierRest": {
+      "frame": 96
+    },
+    "sharedEnd": {
+      "frame": 85
+    },
+    "drawIn": {
+      "frame": 102
+    },
+    "keeperHold": {
+      "frame": 139
+    },
+    "keeperRest": {
+      "frame": 148
+    }
+  },
+  "cast": {
+    "courier": {
+      "outfit": {
+        "jacket": "#177d79",
+        "pants": "#493e50",
+        "boots": "#302b32",
+        "hat": "cap",
+        "cap": "#c26943",
+        "sash": "#dbaf72",
+        "skin": "#f7eade",
+        "cloth": "ribbed",
+        "hair": "#534239"
+      },
+      "seed": 32,
+      "reach": {
+        "side": 1,
+        "target": [
+          -0.145,
+          1.023,
+          0.238
+        ],
+        "start": "courierReach",
+        "contact": "pickup",
+        "release": "release",
+        "end": "courierRest",
+        "waypoints": [
+          {
+            "at": "offer",
+            "target": [
+              -0.145,
+              1.09,
+              0.238
+            ]
+          }
+        ]
+      },
+      "castShadow": true
+    },
+    "keeper": {
+      "outfit": {
+        "jacket": "#a94c44",
+        "pants": "#494e6d",
+        "boots": "#333444",
+        "hat": "hair",
+        "skin": "#d59c78",
+        "cloth": "ribbed",
+        "hair": "#392c31",
+        "sash": "#efd282"
+      },
+      "seed": 61,
+      "reach": {
+        "side": -1,
+        "target": [
+          0.145,
+          1.09,
+          0.238
+        ],
+        "start": "keeperReach",
+        "contact": "accept",
+        "release": "keeperHold",
+        "end": "keeperRest",
+        "waypoints": [
+          {
+            "at": "sharedEnd",
+            "target": [
+              0.145,
+              1.09,
+              0.238
+            ]
+          },
+          {
+            "at": "drawIn",
+            "target": [
+              0.26,
+              1.14,
+              0.255
+            ]
+          }
+        ]
+      },
+      "reaction": {
+        "start": "keeperReach",
+        "peak": "transfer",
+        "end": "keeperRest"
+      },
+      "castShadow": true
+    }
+  },
+  "lighting": {
+    "preset": "day",
+    "sunPosition": [
+      -4.5,
+      5.6,
+      4.8
+    ],
+    "target": [
+      0.3,
+      0.65,
+      -0.8
+    ],
+    "keyIntensity": 2.55,
+    "fillIntensity": 1.18,
+    "fillColor": "#def0ff",
+    "groundColor": "#f4ddba",
+    "bloom": 0.12,
+    "sunShadow": {
+      "span": 12,
+      "mapSize": 2048,
+      "filterRadius": 2
+    },
+    "keyColor": "#fff8ed",
+    "gradeAmount": 0.75,
+    "environmentInk": "subtle"
+  },
+  "actions": [
+    {
+      "actor": "courier",
+      "target": "parcel",
+      "purpose": "Approach exchange position",
+      "start": "courierStep",
+      "contact": "courierStride",
+      "effect": "courierBrake",
+      "end": "courierPlant",
+      "motion": {
+        "kind": "linear",
+        "from": [
+          -1.5,
+          0,
+          -0.045
+        ],
+        "to": [
+          -0.52,
+          0,
+          -0.045
+        ],
+        "fromYaw": 0,
+        "toYaw": 0
+      }
+    },
+    {
+      "actor": "keeper",
+      "target": "parcel",
+      "purpose": "Approach exchange position",
+      "start": "keeperStep",
+      "contact": "keeperStride",
+      "effect": "keeperBrake",
+      "end": "keeperPlant",
+      "motion": {
+        "kind": "linear",
+        "from": [
+          0.8,
+          0,
+          0.01
+        ],
+        "to": [
+          0.52,
+          0,
+          0.01
+        ],
+        "fromYaw": 3.141592653589793,
+        "toYaw": 3.141592653589793
+      }
+    }
+  ],
+  "audio": {
+    "cues": [],
+    "music": []
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "Show approach and stable footing",
+      "stage": {
+        "zone": "covered harbor exchange",
+        "move": "Show approach and stable footing",
+        "change": "Show approach and stable footing",
+        "handoff": "hands and parcel handle"
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            -0.95,
+            1.78,
+            5.3
+          ],
+          "look": [
+            -0.34,
+            1.03,
+            0.02
+          ],
+          "fov": 47,
+          "roll": 0
+        },
+        "inspectionTarget": "Show approach and stable footing",
+        "departure": {
+          "at": {
+            "frame": 45
+          },
+          "pose": {
+            "pos": [
+              -0.54,
+              1.6,
+              4.36
+            ],
+            "look": [
+              -0.12,
+              1.04,
+              0.08
+            ],
+            "fov": 46,
+            "roll": 0
+          }
+        },
+        "cut": false
+      },
+      "narration": "The light swings as she crosses the platform."
+    },
+    {
+      "frame": 49,
+      "purpose": "Show separate hands and the switch in support",
+      "stage": {
+        "zone": "covered harbor exchange",
+        "move": "Show separate hands and the switch in support",
+        "change": "Show separate hands and the switch in support",
+        "handoff": "hands and parcel handle"
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            -0.44,
+            1.74,
+            3.72
+          ],
+          "look": [
+            0.0,
+            1.05,
+            0.16
+          ],
+          "fov": 44,
+          "roll": 0
+        },
+        "inspectionTarget": "Show separate hands and the switch in support",
+        "departure": {
+          "at": {
+            "frame": 86
+          },
+          "pose": {
+            "pos": [
+              0.35,
+              1.55,
+              3.66
+            ],
+            "look": [
+              0.0,
+              1.07,
+              0.16
+            ],
+            "fov": 44,
+            "roll": 0
+          }
+        },
+        "cut": true
+      },
+      "narration": "Then her shadow climbs the wall."
+    },
+    {
+      "frame": 96,
+      "purpose": "Follow the parcel and the receiver after release",
+      "stage": {
+        "zone": "covered harbor exchange",
+        "move": "Follow the parcel and the receiver after release",
+        "change": "Follow the parcel and the receiver after release",
+        "handoff": "hands and parcel handle"
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            0.58,
+            1.57,
+            3.78
+          ],
+          "look": [
+            0.04,
+            1.08,
+            0.16
+          ],
+          "fov": 44,
+          "roll": 0
+        },
+        "inspectionTarget": "Follow the parcel and the receiver after release",
+        "departure": {
+          "at": {
+            "end": true
+          },
+          "pose": {
+            "pos": [
+              0.94,
+              1.49,
+              3.74
+            ],
+            "look": [
+              0.15,
+              1.1,
+              0.18
+            ],
+            "fov": 44,
+            "roll": 0
+          }
+        },
+        "cut": true
+      },
+      "narration": "the wall, even though her feet stay on the ground."
+    }
+  ]
+}

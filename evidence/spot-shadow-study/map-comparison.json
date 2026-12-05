@@ -1,0 +1,307 @@
+{
+  "window": [
+    103,
+    115
+  ],
+  "edgeROI": [
+    495,
+    365,
+    773,
+    535
+  ],
+  "method": "Subtract each cast render from character-no-cast control in the unobstructed upper shadow. Ignore columns without depth of >10 dark pixels. Take first vertical crossing of positive 15 weighted RGB codes after 1 px vertical smoothing, fit a 4th degree curve, compute residual. Limited to this shape and window. Static set edge response can differ with map option.",
+  "conditions": {
+    "existing": {
+      "medianPx": 1.7186209439307945,
+      "frames": [
+        {
+          "frame": 103,
+          "RMSedgeResidualPx": 1.6782500487973748,
+          "columnCount": 278
+        },
+        {
+          "frame": 104,
+          "RMSedgeResidualPx": 1.5177830607998055,
+          "columnCount": 268
+        },
+        {
+          "frame": 105,
+          "RMSedgeResidualPx": 1.7327039819543866,
+          "columnCount": 268
+        },
+        {
+          "frame": 106,
+          "RMSedgeResidualPx": 1.7186209439307945,
+          "columnCount": 268
+        },
+        {
+          "frame": 107,
+          "RMSedgeResidualPx": 1.720515233245489,
+          "columnCount": 256
+        },
+        {
+          "frame": 108,
+          "RMSedgeResidualPx": 1.6016929770458581,
+          "columnCount": 257
+        },
+        {
+          "frame": 109,
+          "RMSedgeResidualPx": 1.501501901716742,
+          "columnCount": 257
+        },
+        {
+          "frame": 110,
+          "RMSedgeResidualPx": 2.0530951484455215,
+          "columnCount": 258
+        },
+        {
+          "frame": 111,
+          "RMSedgeResidualPx": 1.5463280598607667,
+          "columnCount": 258
+        },
+        {
+          "frame": 112,
+          "RMSedgeResidualPx": 1.8787470151355223,
+          "columnCount": 257
+        },
+        {
+          "frame": 113,
+          "RMSedgeResidualPx": 1.912124427074999,
+          "columnCount": 258
+        },
+        {
+          "frame": 114,
+          "RMSedgeResidualPx": 1.8819088598602283,
+          "columnCount": 258
+        },
+        {
+          "frame": 115,
+          "RMSedgeResidualPx": 1.5309869540421124,
+          "columnCount": 258
+        }
+      ],
+      "seconds": 38.2,
+      "gpuFirstSampleMiB": 4673,
+      "wholeGpuPeakMiB": 5361
+    },
+    "dense": {
+      "medianPx": 1.0359000014079123,
+      "frames": [
+        {
+          "frame": 103,
+          "RMSedgeResidualPx": 1.034033544103148,
+          "columnCount": 271
+        },
+        {
+          "frame": 104,
+          "RMSedgeResidualPx": 1.0955126175583614,
+          "columnCount": 270
+        },
+        {
+          "frame": 105,
+          "RMSedgeResidualPx": 1.0879745180149059,
+          "columnCount": 263
+        },
+        {
+          "frame": 106,
+          "RMSedgeResidualPx": 1.0755136192892203,
+          "columnCount": 259
+        },
+        {
+          "frame": 107,
+          "RMSedgeResidualPx": 1.0359000014079123,
+          "columnCount": 258
+        },
+        {
+          "frame": 108,
+          "RMSedgeResidualPx": 1.0411566890499697,
+          "columnCount": 259
+        },
+        {
+          "frame": 109,
+          "RMSedgeResidualPx": 0.9949990378238031,
+          "columnCount": 258
+        },
+        {
+          "frame": 110,
+          "RMSedgeResidualPx": 1.1779886762084755,
+          "columnCount": 259
+        },
+        {
+          "frame": 111,
+          "RMSedgeResidualPx": 1.0319815824063336,
+          "columnCount": 258
+        },
+        {
+          "frame": 112,
+          "RMSedgeResidualPx": 1.1593914556803977,
+          "columnCount": 258
+        },
+        {
+          "frame": 113,
+          "RMSedgeResidualPx": 1.0106446184023485,
+          "columnCount": 258
+        },
+        {
+          "frame": 114,
+          "RMSedgeResidualPx": 1.011137588485625,
+          "columnCount": 259
+        },
+        {
+          "frame": 115,
+          "RMSedgeResidualPx": 1.0107134836186844,
+          "columnCount": 257
+        }
+      ],
+      "seconds": 19.3,
+      "gpuFirstSampleMiB": 4673,
+      "wholeGpuPeakMiB": 5390
+    },
+    "fitted": {
+      "medianPx": 0.572852193932107,
+      "frames": [
+        {
+          "frame": 103,
+          "RMSedgeResidualPx": 0.722897356947642,
+          "columnCount": 273
+        },
+        {
+          "frame": 104,
+          "RMSedgeResidualPx": 0.5654956495227795,
+          "columnCount": 268
+        },
+        {
+          "frame": 105,
+          "RMSedgeResidualPx": 0.5726950662031227,
+          "columnCount": 262
+        },
+        {
+          "frame": 106,
+          "RMSedgeResidualPx": 0.5491619543602998,
+          "columnCount": 260
+        },
+        {
+          "frame": 107,
+          "RMSedgeResidualPx": 0.5496766334383625,
+          "columnCount": 258
+        },
+        {
+          "frame": 108,
+          "RMSedgeResidualPx": 0.6067648813324228,
+          "columnCount": 258
+        },
+        {
+          "frame": 109,
+          "RMSedgeResidualPx": 0.572852193932107,
+          "columnCount": 257
+        },
+        {
+          "frame": 110,
+          "RMSedgeResidualPx": 0.7548613661726737,
+          "columnCount": 258
+        },
+        {
+          "frame": 111,
+          "RMSedgeResidualPx": 0.6045727233043028,
+          "columnCount": 256
+        },
+        {
+          "frame": 112,
+          "RMSedgeResidualPx": 0.7422563171427249,
+          "columnCount": 257
+        },
+        {
+          "frame": 113,
+          "RMSedgeResidualPx": 0.5419783716604853,
+          "columnCount": 257
+        },
+        {
+          "frame": 114,
+          "RMSedgeResidualPx": 0.6101822882683388,
+          "columnCount": 259
+        },
+        {
+          "frame": 115,
+          "RMSedgeResidualPx": 0.5478376376623986,
+          "columnCount": 256
+        }
+      ],
+      "seconds": 16.2,
+      "gpuFirstSampleMiB": 4673,
+      "wholeGpuPeakMiB": 5393
+    },
+    "fine": {
+      "medianPx": 0.6143007775080248,
+      "frames": [
+        {
+          "frame": 103,
+          "RMSedgeResidualPx": 0.5870606847747349,
+          "columnCount": 274
+        },
+        {
+          "frame": 104,
+          "RMSedgeResidualPx": 0.6202184810338597,
+          "columnCount": 268
+        },
+        {
+          "frame": 105,
+          "RMSedgeResidualPx": 0.6924000594558304,
+          "columnCount": 262
+        },
+        {
+          "frame": 106,
+          "RMSedgeResidualPx": 0.6913885015398271,
+          "columnCount": 262
+        },
+        {
+          "frame": 107,
+          "RMSedgeResidualPx": 0.5846706465363921,
+          "columnCount": 258
+        },
+        {
+          "frame": 108,
+          "RMSedgeResidualPx": 0.6268196733575436,
+          "columnCount": 259
+        },
+        {
+          "frame": 109,
+          "RMSedgeResidualPx": 0.6143007775080248,
+          "columnCount": 258
+        },
+        {
+          "frame": 110,
+          "RMSedgeResidualPx": 0.8029490474844496,
+          "columnCount": 258
+        },
+        {
+          "frame": 111,
+          "RMSedgeResidualPx": 0.613761783131246,
+          "columnCount": 259
+        },
+        {
+          "frame": 112,
+          "RMSedgeResidualPx": 0.7916308104394325,
+          "columnCount": 258
+        },
+        {
+          "frame": 113,
+          "RMSedgeResidualPx": 0.5858824542690025,
+          "columnCount": 258
+        },
+        {
+          "frame": 114,
+          "RMSedgeResidualPx": 0.6015369341600808,
+          "columnCount": 259
+        },
+        {
+          "frame": 115,
+          "RMSedgeResidualPx": 0.5739684091905429,
+          "columnCount": 259
+        }
+      ],
+      "seconds": 18.33,
+      "gpuFirstSampleMiB": 4673,
+      "wholeGpuPeakMiB": 5502
+    }
+  }
+}

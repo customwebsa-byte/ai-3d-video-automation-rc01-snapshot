@@ -1,0 +1,1152 @@
+{
+  "source": "C:\\Users\\USER\\Downloads\\Why Astronauts Can't Flush in Space [NpRAk-5VKlo].mkv",
+  "size": [
+    1080,
+    1920
+  ],
+  "rate": "15301/510",
+  "timeBase": "1/1000",
+  "videoId": "NpRAk-5VKlo",
+  "windowsSeconds": [
+    [
+      33.3,
+      40.4
+    ]
+  ],
+  "purpose": "Supplementary supplied environment video. Camera research by equivalent mechanism reveal, outside the Issue 04 list of eleven links.",
+  "sourceSHA256": "5ffaf3a557b79a19731e05a4f3e640450f85a5bf172c3150d24054d9ba633eea",
+  "frames": [
+    {
+      "pts": 33267,
+      "seconds": 33.267,
+      "uncaptionedUpperLumaMeanDifference": null
+    },
+    {
+      "pts": 33300,
+      "seconds": 33.3,
+      "uncaptionedUpperLumaMeanDifference": 5.421463414634147
+    },
+    {
+      "pts": 33333,
+      "seconds": 33.333,
+      "uncaptionedUpperLumaMeanDifference": 6.8097967479674795
+    },
+    {
+      "pts": 33367,
+      "seconds": 33.367,
+      "uncaptionedUpperLumaMeanDifference": 6.229471544715447
+    },
+    {
+      "pts": 33400,
+      "seconds": 33.4,
+      "uncaptionedUpperLumaMeanDifference": 7.765243902439025
+    },
+    {
+      "pts": 33433,
+      "seconds": 33.433,
+      "uncaptionedUpperLumaMeanDifference": 6.584430894308944
+    },
+    {
+      "pts": 33467,
+      "seconds": 33.467,
+      "uncaptionedUpperLumaMeanDifference": 6.618292682926829
+    },
+    {
+      "pts": 33500,
+      "seconds": 33.5,
+      "uncaptionedUpperLumaMeanDifference": 5.255528455284553
+    },
+    {
+      "pts": 33533,
+      "seconds": 33.533,
+      "uncaptionedUpperLumaMeanDifference": 4.451463414634146
+    },
+    {
+      "pts": 33567,
+      "seconds": 33.567,
+      "uncaptionedUpperLumaMeanDifference": 3.5743495934959353
+    },
+    {
+      "pts": 33600,
+      "seconds": 33.6,
+      "uncaptionedUpperLumaMeanDifference": 1.9580487804878048
+    },
+    {
+      "pts": 33634,
+      "seconds": 33.634,
+      "uncaptionedUpperLumaMeanDifference": 1.5482926829268293
+    },
+    {
+      "pts": 33667,
+      "seconds": 33.667,
+      "uncaptionedUpperLumaMeanDifference": 1.4852032520325202
+    },
+    {
+      "pts": 33700,
+      "seconds": 33.7,
+      "uncaptionedUpperLumaMeanDifference": 1.4535772357723575
+    },
+    {
+      "pts": 33734,
+      "seconds": 33.734,
+      "uncaptionedUpperLumaMeanDifference": 1.5184146341463414
+    },
+    {
+      "pts": 33767,
+      "seconds": 33.767,
+      "uncaptionedUpperLumaMeanDifference": 1.856666666666667
+    },
+    {
+      "pts": 33800,
+      "seconds": 33.8,
+      "uncaptionedUpperLumaMeanDifference": 2.123495934959349
+    },
+    {
+      "pts": 33834,
+      "seconds": 33.834,
+      "uncaptionedUpperLumaMeanDifference": 2.2311788617886177
+    },
+    {
+      "pts": 33867,
+      "seconds": 33.867,
+      "uncaptionedUpperLumaMeanDifference": 2.0542276422764227
+    },
+    {
+      "pts": 33900,
+      "seconds": 33.9,
+      "uncaptionedUpperLumaMeanDifference": 2.743170731707317
+    },
+    {
+      "pts": 33934,
+      "seconds": 33.934,
+      "uncaptionedUpperLumaMeanDifference": 2.684390243902439
+    },
+    {
+      "pts": 33967,
+      "seconds": 33.967,
+      "uncaptionedUpperLumaMeanDifference": 2.35479674796748
+    },
+    {
+      "pts": 34000,
+      "seconds": 34.0,
+      "uncaptionedUpperLumaMeanDifference": 2.3736585365853657
+    },
+    {
+      "pts": 34034,
+      "seconds": 34.034,
+      "uncaptionedUpperLumaMeanDifference": 2.0144308943089433
+    },
+    {
+      "pts": 34067,
+      "seconds": 34.067,
+      "uncaptionedUpperLumaMeanDifference": 2.0511382113821135
+    },
+    {
+      "pts": 34100,
+      "seconds": 34.1,
+      "uncaptionedUpperLumaMeanDifference": 2.065
+    },
+    {
+      "pts": 34134,
+      "seconds": 34.134,
+      "uncaptionedUpperLumaMeanDifference": 2.1115853658536587
+    },
+    {
+      "pts": 34167,
+      "seconds": 34.167,
+      "uncaptionedUpperLumaMeanDifference": 2.121910569105691
+    },
+    {
+      "pts": 34200,
+      "seconds": 34.2,
+      "uncaptionedUpperLumaMeanDifference": 2.1601219512195122
+    },
+    {
+      "pts": 34234,
+      "seconds": 34.234,
+      "uncaptionedUpperLumaMeanDifference": 2.146544715447154
+    },
+    {
+      "pts": 34267,
+      "seconds": 34.267,
+      "uncaptionedUpperLumaMeanDifference": 2.1695934959349596
+    },
+    {
+      "pts": 34300,
+      "seconds": 34.3,
+      "uncaptionedUpperLumaMeanDifference": 2.2752439024390245
+    },
+    {
+      "pts": 34334,
+      "seconds": 34.334,
+      "uncaptionedUpperLumaMeanDifference": 2.381422764227642
+    },
+    {
+      "pts": 34367,
+      "seconds": 34.367,
+      "uncaptionedUpperLumaMeanDifference": 2.3641056910569107
+    },
+    {
+      "pts": 34400,
+      "seconds": 34.4,
+      "uncaptionedUpperLumaMeanDifference": 2.438455284552846
+    },
+    {
+      "pts": 34434,
+      "seconds": 34.434,
+      "uncaptionedUpperLumaMeanDifference": 2.404390243902439
+    },
+    {
+      "pts": 34467,
+      "seconds": 34.467,
+      "uncaptionedUpperLumaMeanDifference": 2.3859349593495938
+    },
+    {
+      "pts": 34500,
+      "seconds": 34.5,
+      "uncaptionedUpperLumaMeanDifference": 2.4048373983739832
+    },
+    {
+      "pts": 34534,
+      "seconds": 34.534,
+      "uncaptionedUpperLumaMeanDifference": 2.5233739837398375
+    },
+    {
+      "pts": 34567,
+      "seconds": 34.567,
+      "uncaptionedUpperLumaMeanDifference": 3.1746341463414636
+    },
+    {
+      "pts": 34600,
+      "seconds": 34.6,
+      "uncaptionedUpperLumaMeanDifference": 3.0934552845528454
+    },
+    {
+      "pts": 34634,
+      "seconds": 34.634,
+      "uncaptionedUpperLumaMeanDifference": 3.087439024390244
+    },
+    {
+      "pts": 34667,
+      "seconds": 34.667,
+      "uncaptionedUpperLumaMeanDifference": 3.0284552845528454
+    },
+    {
+      "pts": 34700,
+      "seconds": 34.7,
+      "uncaptionedUpperLumaMeanDifference": 2.709512195121951
+    },
+    {
+      "pts": 34734,
+      "seconds": 34.734,
+      "uncaptionedUpperLumaMeanDifference": 2.749715447154472
+    },
+    {
+      "pts": 34767,
+      "seconds": 34.767,
+      "uncaptionedUpperLumaMeanDifference": 2.7365040650406507
+    },
+    {
+      "pts": 34800,
+      "seconds": 34.8,
+      "uncaptionedUpperLumaMeanDifference": 2.6818292682926828
+    },
+    {
+      "pts": 34834,
+      "seconds": 34.834,
+      "uncaptionedUpperLumaMeanDifference": 2.7828861788617885
+    },
+    {
+      "pts": 34867,
+      "seconds": 34.867,
+      "uncaptionedUpperLumaMeanDifference": 2.838211382113821
+    },
+    {
+      "pts": 34900,
+      "seconds": 34.9,
+      "uncaptionedUpperLumaMeanDifference": 2.8961382113821137
+    },
+    {
+      "pts": 34934,
+      "seconds": 34.934,
+      "uncaptionedUpperLumaMeanDifference": 2.816056910569106
+    },
+    {
+      "pts": 34967,
+      "seconds": 34.967,
+      "uncaptionedUpperLumaMeanDifference": 2.745
+    },
+    {
+      "pts": 35000,
+      "seconds": 35.0,
+      "uncaptionedUpperLumaMeanDifference": 2.844065040650406
+    },
+    {
+      "pts": 35034,
+      "seconds": 35.034,
+      "uncaptionedUpperLumaMeanDifference": 3.240528455284553
+    },
+    {
+      "pts": 35067,
+      "seconds": 35.067,
+      "uncaptionedUpperLumaMeanDifference": 3.480853658536585
+    },
+    {
+      "pts": 35100,
+      "seconds": 35.1,
+      "uncaptionedUpperLumaMeanDifference": 3.4369105691056907
+    },
+    {
+      "pts": 35134,
+      "seconds": 35.134,
+      "uncaptionedUpperLumaMeanDifference": 3.7402032520325204
+    },
+    {
+      "pts": 35167,
+      "seconds": 35.167,
+      "uncaptionedUpperLumaMeanDifference": 4.038780487804878
+    },
+    {
+      "pts": 35200,
+      "seconds": 35.2,
+      "uncaptionedUpperLumaMeanDifference": 3.8892682926829267
+    },
+    {
+      "pts": 35234,
+      "seconds": 35.234,
+      "uncaptionedUpperLumaMeanDifference": 4.145813008130081
+    },
+    {
+      "pts": 35267,
+      "seconds": 35.267,
+      "uncaptionedUpperLumaMeanDifference": 4.570934959349594
+    },
+    {
+      "pts": 35300,
+      "seconds": 35.3,
+      "uncaptionedUpperLumaMeanDifference": 4.7559756097560975
+    },
+    {
+      "pts": 35334,
+      "seconds": 35.334,
+      "uncaptionedUpperLumaMeanDifference": 5.372804878048781
+    },
+    {
+      "pts": 35367,
+      "seconds": 35.367,
+      "uncaptionedUpperLumaMeanDifference": 5.9300406504065055
+    },
+    {
+      "pts": 35400,
+      "seconds": 35.4,
+      "uncaptionedUpperLumaMeanDifference": 6.55430894308943
+    },
+    {
+      "pts": 35434,
+      "seconds": 35.434,
+      "uncaptionedUpperLumaMeanDifference": 6.7247967479674795
+    },
+    {
+      "pts": 35467,
+      "seconds": 35.467,
+      "uncaptionedUpperLumaMeanDifference": 7.015650406504064
+    },
+    {
+      "pts": 35500,
+      "seconds": 35.5,
+      "uncaptionedUpperLumaMeanDifference": 8.185691056910569
+    },
+    {
+      "pts": 35534,
+      "seconds": 35.534,
+      "uncaptionedUpperLumaMeanDifference": 7.253943089430894
+    },
+    {
+      "pts": 35567,
+      "seconds": 35.567,
+      "uncaptionedUpperLumaMeanDifference": 7.094308943089431
+    },
+    {
+      "pts": 35600,
+      "seconds": 35.6,
+      "uncaptionedUpperLumaMeanDifference": 9.11390243902439
+    },
+    {
+      "pts": 35634,
+      "seconds": 35.634,
+      "uncaptionedUpperLumaMeanDifference": 10.771544715447154
+    },
+    {
+      "pts": 35667,
+      "seconds": 35.667,
+      "uncaptionedUpperLumaMeanDifference": 10.433130081300813
+    },
+    {
+      "pts": 35700,
+      "seconds": 35.7,
+      "uncaptionedUpperLumaMeanDifference": 9.055650406504064
+    },
+    {
+      "pts": 35734,
+      "seconds": 35.734,
+      "uncaptionedUpperLumaMeanDifference": 8.168373983739837
+    },
+    {
+      "pts": 35767,
+      "seconds": 35.767,
+      "uncaptionedUpperLumaMeanDifference": 7.486869918699187
+    },
+    {
+      "pts": 35800,
+      "seconds": 35.8,
+      "uncaptionedUpperLumaMeanDifference": 6.830528455284552
+    },
+    {
+      "pts": 35834,
+      "seconds": 35.834,
+      "uncaptionedUpperLumaMeanDifference": 5.307845528455285
+    },
+    {
+      "pts": 35867,
+      "seconds": 35.867,
+      "uncaptionedUpperLumaMeanDifference": 4.242845528455285
+    },
+    {
+      "pts": 35900,
+      "seconds": 35.9,
+      "uncaptionedUpperLumaMeanDifference": 4.5475203252032514
+    },
+    {
+      "pts": 35934,
+      "seconds": 35.934,
+      "uncaptionedUpperLumaMeanDifference": 4.381747967479674
+    },
+    {
+      "pts": 35967,
+      "seconds": 35.967,
+      "uncaptionedUpperLumaMeanDifference": 4.845731707317073
+    },
+    {
+      "pts": 36000,
+      "seconds": 36.0,
+      "uncaptionedUpperLumaMeanDifference": 4.789878048780488
+    },
+    {
+      "pts": 36034,
+      "seconds": 36.034,
+      "uncaptionedUpperLumaMeanDifference": 5.928292682926829
+    },
+    {
+      "pts": 36067,
+      "seconds": 36.067,
+      "uncaptionedUpperLumaMeanDifference": 5.948414634146341
+    },
+    {
+      "pts": 36100,
+      "seconds": 36.1,
+      "uncaptionedUpperLumaMeanDifference": 4.498699186991869
+    },
+    {
+      "pts": 36134,
+      "seconds": 36.134,
+      "uncaptionedUpperLumaMeanDifference": 5.195487804878049
+    },
+    {
+      "pts": 36167,
+      "seconds": 36.167,
+      "uncaptionedUpperLumaMeanDifference": 5.114918699186992
+    },
+    {
+      "pts": 36200,
+      "seconds": 36.2,
+      "uncaptionedUpperLumaMeanDifference": 5.592073170731707
+    },
+    {
+      "pts": 36234,
+      "seconds": 36.234,
+      "uncaptionedUpperLumaMeanDifference": 7.59849593495935
+    },
+    {
+      "pts": 36267,
+      "seconds": 36.267,
+      "uncaptionedUpperLumaMeanDifference": 8.05130081300813
+    },
+    {
+      "pts": 36300,
+      "seconds": 36.3,
+      "uncaptionedUpperLumaMeanDifference": 8.179146341463415
+    },
+    {
+      "pts": 36334,
+      "seconds": 36.334,
+      "uncaptionedUpperLumaMeanDifference": 8.213902439024391
+    },
+    {
+      "pts": 36367,
+      "seconds": 36.367,
+      "uncaptionedUpperLumaMeanDifference": 8.431056910569104
+    },
+    {
+      "pts": 36400,
+      "seconds": 36.4,
+      "uncaptionedUpperLumaMeanDifference": 9.206219512195123
+    },
+    {
+      "pts": 36434,
+      "seconds": 36.434,
+      "uncaptionedUpperLumaMeanDifference": 9.482845528455284
+    },
+    {
+      "pts": 36467,
+      "seconds": 36.467,
+      "uncaptionedUpperLumaMeanDifference": 8.807195121951219
+    },
+    {
+      "pts": 36500,
+      "seconds": 36.5,
+      "uncaptionedUpperLumaMeanDifference": 8.041219512195122
+    },
+    {
+      "pts": 36534,
+      "seconds": 36.534,
+      "uncaptionedUpperLumaMeanDifference": 8.273414634146341
+    },
+    {
+      "pts": 36567,
+      "seconds": 36.567,
+      "uncaptionedUpperLumaMeanDifference": 12.386504065040652
+    },
+    {
+      "pts": 36600,
+      "seconds": 36.6,
+      "uncaptionedUpperLumaMeanDifference": 15.230487804878049
+    },
+    {
+      "pts": 36634,
+      "seconds": 36.634,
+      "uncaptionedUpperLumaMeanDifference": 15.881626016260164
+    },
+    {
+      "pts": 36667,
+      "seconds": 36.667,
+      "uncaptionedUpperLumaMeanDifference": 17.078130081300813
+    },
+    {
+      "pts": 36700,
+      "seconds": 36.7,
+      "uncaptionedUpperLumaMeanDifference": 22.11471544715447
+    },
+    {
+      "pts": 36734,
+      "seconds": 36.734,
+      "uncaptionedUpperLumaMeanDifference": 22.600813008130082
+    },
+    {
+      "pts": 36767,
+      "seconds": 36.767,
+      "uncaptionedUpperLumaMeanDifference": 19.288536585365854
+    },
+    {
+      "pts": 36800,
+      "seconds": 36.8,
+      "uncaptionedUpperLumaMeanDifference": 15.400487804878049
+    },
+    {
+      "pts": 36834,
+      "seconds": 36.834,
+      "uncaptionedUpperLumaMeanDifference": 12.298170731707316
+    },
+    {
+      "pts": 36867,
+      "seconds": 36.867,
+      "uncaptionedUpperLumaMeanDifference": 10.068130081300813
+    },
+    {
+      "pts": 36900,
+      "seconds": 36.9,
+      "uncaptionedUpperLumaMeanDifference": 8.304186991869917
+    },
+    {
+      "pts": 36934,
+      "seconds": 36.934,
+      "uncaptionedUpperLumaMeanDifference": 9.823414634146342
+    },
+    {
+      "pts": 36967,
+      "seconds": 36.967,
+      "uncaptionedUpperLumaMeanDifference": 10.535731707317073
+    },
+    {
+      "pts": 37000,
+      "seconds": 37.0,
+      "uncaptionedUpperLumaMeanDifference": 9.242113821138213
+    },
+    {
+      "pts": 37034,
+      "seconds": 37.034,
+      "uncaptionedUpperLumaMeanDifference": 10.41178861788618
+    },
+    {
+      "pts": 37067,
+      "seconds": 37.067,
+      "uncaptionedUpperLumaMeanDifference": 9.292439024390244
+    },
+    {
+      "pts": 37100,
+      "seconds": 37.1,
+      "uncaptionedUpperLumaMeanDifference": 9.40410569105691
+    },
+    {
+      "pts": 37134,
+      "seconds": 37.134,
+      "uncaptionedUpperLumaMeanDifference": 15.327560975609757
+    },
+    {
+      "pts": 37167,
+      "seconds": 37.167,
+      "uncaptionedUpperLumaMeanDifference": 24.18264227642276
+    },
+    {
+      "pts": 37200,
+      "seconds": 37.2,
+      "uncaptionedUpperLumaMeanDifference": 27.925934959349593
+    },
+    {
+      "pts": 37234,
+      "seconds": 37.234,
+      "uncaptionedUpperLumaMeanDifference": 30.547926829268288
+    },
+    {
+      "pts": 37267,
+      "seconds": 37.267,
+      "uncaptionedUpperLumaMeanDifference": 33.570162601626016
+    },
+    {
+      "pts": 37300,
+      "seconds": 37.3,
+      "uncaptionedUpperLumaMeanDifference": 36.54020325203251
+    },
+    {
+      "pts": 37334,
+      "seconds": 37.334,
+      "uncaptionedUpperLumaMeanDifference": 35.12784552845528
+    },
+    {
+      "pts": 37367,
+      "seconds": 37.367,
+      "uncaptionedUpperLumaMeanDifference": 33.89711382113821
+    },
+    {
+      "pts": 37400,
+      "seconds": 37.4,
+      "uncaptionedUpperLumaMeanDifference": 33.15235772357724
+    },
+    {
+      "pts": 37434,
+      "seconds": 37.434,
+      "uncaptionedUpperLumaMeanDifference": 32.21247967479675
+    },
+    {
+      "pts": 37467,
+      "seconds": 37.467,
+      "uncaptionedUpperLumaMeanDifference": 29.58959349593496
+    },
+    {
+      "pts": 37500,
+      "seconds": 37.5,
+      "uncaptionedUpperLumaMeanDifference": 31.119837398373978
+    },
+    {
+      "pts": 37534,
+      "seconds": 37.534,
+      "uncaptionedUpperLumaMeanDifference": 31.505406504065043
+    },
+    {
+      "pts": 37567,
+      "seconds": 37.567,
+      "uncaptionedUpperLumaMeanDifference": 33.23833333333333
+    },
+    {
+      "pts": 37600,
+      "seconds": 37.6,
+      "uncaptionedUpperLumaMeanDifference": 36.65386178861789
+    },
+    {
+      "pts": 37634,
+      "seconds": 37.634,
+      "uncaptionedUpperLumaMeanDifference": 35.63008130081301
+    },
+    {
+      "pts": 37667,
+      "seconds": 37.667,
+      "uncaptionedUpperLumaMeanDifference": 32.706504065040654
+    },
+    {
+      "pts": 37700,
+      "seconds": 37.7,
+      "uncaptionedUpperLumaMeanDifference": 33.43796747967479
+    },
+    {
+      "pts": 37734,
+      "seconds": 37.734,
+      "uncaptionedUpperLumaMeanDifference": 31.47886178861788
+    },
+    {
+      "pts": 37767,
+      "seconds": 37.767,
+      "uncaptionedUpperLumaMeanDifference": 29.626463414634145
+    },
+    {
+      "pts": 37800,
+      "seconds": 37.8,
+      "uncaptionedUpperLumaMeanDifference": 24.40857723577236
+    },
+    {
+      "pts": 37834,
+      "seconds": 37.834,
+      "uncaptionedUpperLumaMeanDifference": 23.32130081300813
+    },
+    {
+      "pts": 37867,
+      "seconds": 37.867,
+      "uncaptionedUpperLumaMeanDifference": 26.140081300813005
+    },
+    {
+      "pts": 37900,
+      "seconds": 37.9,
+      "uncaptionedUpperLumaMeanDifference": 27.277073170731708
+    },
+    {
+      "pts": 37934,
+      "seconds": 37.934,
+      "uncaptionedUpperLumaMeanDifference": 27.530853658536586
+    },
+    {
+      "pts": 37967,
+      "seconds": 37.967,
+      "uncaptionedUpperLumaMeanDifference": 26.631056910569104
+    },
+    {
+      "pts": 38000,
+      "seconds": 38.0,
+      "uncaptionedUpperLumaMeanDifference": 28.46178861788618
+    },
+    {
+      "pts": 38034,
+      "seconds": 38.034,
+      "uncaptionedUpperLumaMeanDifference": 32.88565040650407
+    },
+    {
+      "pts": 38067,
+      "seconds": 38.067,
+      "uncaptionedUpperLumaMeanDifference": 40.44682926829268
+    },
+    {
+      "pts": 38100,
+      "seconds": 38.1,
+      "uncaptionedUpperLumaMeanDifference": 37.443495934959344
+    },
+    {
+      "pts": 38134,
+      "seconds": 38.134,
+      "uncaptionedUpperLumaMeanDifference": 30.47930894308943
+    },
+    {
+      "pts": 38167,
+      "seconds": 38.167,
+      "uncaptionedUpperLumaMeanDifference": 28.26349593495935
+    },
+    {
+      "pts": 38200,
+      "seconds": 38.2,
+      "uncaptionedUpperLumaMeanDifference": 26.340975609756093
+    },
+    {
+      "pts": 38234,
+      "seconds": 38.234,
+      "uncaptionedUpperLumaMeanDifference": 23.992886178861788
+    },
+    {
+      "pts": 38267,
+      "seconds": 38.267,
+      "uncaptionedUpperLumaMeanDifference": 22.03117886178862
+    },
+    {
+      "pts": 38300,
+      "seconds": 38.3,
+      "uncaptionedUpperLumaMeanDifference": 20.597073170731708
+    },
+    {
+      "pts": 38334,
+      "seconds": 38.334,
+      "uncaptionedUpperLumaMeanDifference": 19.005447154471547
+    },
+    {
+      "pts": 38367,
+      "seconds": 38.367,
+      "uncaptionedUpperLumaMeanDifference": 17.680284552845524
+    },
+    {
+      "pts": 38400,
+      "seconds": 38.4,
+      "uncaptionedUpperLumaMeanDifference": 16.476504065040647
+    },
+    {
+      "pts": 38434,
+      "seconds": 38.434,
+      "uncaptionedUpperLumaMeanDifference": 15.488739837398375
+    },
+    {
+      "pts": 38467,
+      "seconds": 38.467,
+      "uncaptionedUpperLumaMeanDifference": 14.925772357723579
+    },
+    {
+      "pts": 38500,
+      "seconds": 38.5,
+      "uncaptionedUpperLumaMeanDifference": 14.513292682926831
+    },
+    {
+      "pts": 38534,
+      "seconds": 38.534,
+      "uncaptionedUpperLumaMeanDifference": 14.211910569105692
+    },
+    {
+      "pts": 38567,
+      "seconds": 38.567,
+      "uncaptionedUpperLumaMeanDifference": 14.176463414634146
+    },
+    {
+      "pts": 38600,
+      "seconds": 38.6,
+      "uncaptionedUpperLumaMeanDifference": 14.046178861788617
+    },
+    {
+      "pts": 38634,
+      "seconds": 38.634,
+      "uncaptionedUpperLumaMeanDifference": 14.304674796747966
+    },
+    {
+      "pts": 38667,
+      "seconds": 38.667,
+      "uncaptionedUpperLumaMeanDifference": 14.31471544715447
+    },
+    {
+      "pts": 38700,
+      "seconds": 38.7,
+      "uncaptionedUpperLumaMeanDifference": 14.27369918699187
+    },
+    {
+      "pts": 38734,
+      "seconds": 38.734,
+      "uncaptionedUpperLumaMeanDifference": 14.267479674796748
+    },
+    {
+      "pts": 38767,
+      "seconds": 38.767,
+      "uncaptionedUpperLumaMeanDifference": 14.307032520325203
+    },
+    {
+      "pts": 38800,
+      "seconds": 38.8,
+      "uncaptionedUpperLumaMeanDifference": 15.335447154471543
+    },
+    {
+      "pts": 38834,
+      "seconds": 38.834,
+      "uncaptionedUpperLumaMeanDifference": 18.465813008130084
+    },
+    {
+      "pts": 38867,
+      "seconds": 38.867,
+      "uncaptionedUpperLumaMeanDifference": 22.72386178861788
+    },
+    {
+      "pts": 38900,
+      "seconds": 38.9,
+      "uncaptionedUpperLumaMeanDifference": 27.745203252032518
+    },
+    {
+      "pts": 38934,
+      "seconds": 38.934,
+      "uncaptionedUpperLumaMeanDifference": 30.318780487804883
+    },
+    {
+      "pts": 38967,
+      "seconds": 38.967,
+      "uncaptionedUpperLumaMeanDifference": 30.525487804878047
+    },
+    {
+      "pts": 39000,
+      "seconds": 39.0,
+      "uncaptionedUpperLumaMeanDifference": 29.368943089430896
+    },
+    {
+      "pts": 39034,
+      "seconds": 39.034,
+      "uncaptionedUpperLumaMeanDifference": 30.08934959349594
+    },
+    {
+      "pts": 39067,
+      "seconds": 39.067,
+      "uncaptionedUpperLumaMeanDifference": 30.374065040650404
+    },
+    {
+      "pts": 39100,
+      "seconds": 39.1,
+      "uncaptionedUpperLumaMeanDifference": 28.336260162601622
+    },
+    {
+      "pts": 39134,
+      "seconds": 39.134,
+      "uncaptionedUpperLumaMeanDifference": 24.676829268292682
+    },
+    {
+      "pts": 39167,
+      "seconds": 39.167,
+      "uncaptionedUpperLumaMeanDifference": 18.27508130081301
+    },
+    {
+      "pts": 39200,
+      "seconds": 39.2,
+      "uncaptionedUpperLumaMeanDifference": 14.102926829268291
+    },
+    {
+      "pts": 39234,
+      "seconds": 39.234,
+      "uncaptionedUpperLumaMeanDifference": 17.88138211382114
+    },
+    {
+      "pts": 39267,
+      "seconds": 39.267,
+      "uncaptionedUpperLumaMeanDifference": 25.747235772357726
+    },
+    {
+      "pts": 39300,
+      "seconds": 39.3,
+      "uncaptionedUpperLumaMeanDifference": 19.580650406504066
+    },
+    {
+      "pts": 39334,
+      "seconds": 39.334,
+      "uncaptionedUpperLumaMeanDifference": 18.33426829268293
+    },
+    {
+      "pts": 39367,
+      "seconds": 39.367,
+      "uncaptionedUpperLumaMeanDifference": 14.296788617886179
+    },
+    {
+      "pts": 39400,
+      "seconds": 39.4,
+      "uncaptionedUpperLumaMeanDifference": 17.15211382113821
+    },
+    {
+      "pts": 39434,
+      "seconds": 39.434,
+      "uncaptionedUpperLumaMeanDifference": 18.606016260162598
+    },
+    {
+      "pts": 39467,
+      "seconds": 39.467,
+      "uncaptionedUpperLumaMeanDifference": 14.056747967479675
+    },
+    {
+      "pts": 39500,
+      "seconds": 39.5,
+      "uncaptionedUpperLumaMeanDifference": 14.855894308943087
+    },
+    {
+      "pts": 39534,
+      "seconds": 39.534,
+      "uncaptionedUpperLumaMeanDifference": 25.384796747967478
+    },
+    {
+      "pts": 39567,
+      "seconds": 39.567,
+      "uncaptionedUpperLumaMeanDifference": 22.691585365853662
+    },
+    {
+      "pts": 39600,
+      "seconds": 39.6,
+      "uncaptionedUpperLumaMeanDifference": 10.982723577235774
+    },
+    {
+      "pts": 39634,
+      "seconds": 39.634,
+      "uncaptionedUpperLumaMeanDifference": 22.309837398373986
+    },
+    {
+      "pts": 39667,
+      "seconds": 39.667,
+      "uncaptionedUpperLumaMeanDifference": 29.51040650406504
+    },
+    {
+      "pts": 39700,
+      "seconds": 39.7,
+      "uncaptionedUpperLumaMeanDifference": 13.46951219512195
+    },
+    {
+      "pts": 39734,
+      "seconds": 39.734,
+      "uncaptionedUpperLumaMeanDifference": 8.994593495934959
+    },
+    {
+      "pts": 39767,
+      "seconds": 39.767,
+      "uncaptionedUpperLumaMeanDifference": 7.256869918699186
+    },
+    {
+      "pts": 39800,
+      "seconds": 39.8,
+      "uncaptionedUpperLumaMeanDifference": 9.95170731707317
+    },
+    {
+      "pts": 39834,
+      "seconds": 39.834,
+      "uncaptionedUpperLumaMeanDifference": 12.721666666666666
+    },
+    {
+      "pts": 39867,
+      "seconds": 39.867,
+      "uncaptionedUpperLumaMeanDifference": 11.934552845528454
+    },
+    {
+      "pts": 39900,
+      "seconds": 39.9,
+      "uncaptionedUpperLumaMeanDifference": 10.747235772357724
+    },
+    {
+      "pts": 39934,
+      "seconds": 39.934,
+      "uncaptionedUpperLumaMeanDifference": 11.823414634146342
+    },
+    {
+      "pts": 39967,
+      "seconds": 39.967,
+      "uncaptionedUpperLumaMeanDifference": 15.130365853658537
+    },
+    {
+      "pts": 40000,
+      "seconds": 40.0,
+      "uncaptionedUpperLumaMeanDifference": 22.788495934959347
+    },
+    {
+      "pts": 40034,
+      "seconds": 40.034,
+      "uncaptionedUpperLumaMeanDifference": 23.323455284552843
+    },
+    {
+      "pts": 40067,
+      "seconds": 40.067,
+      "uncaptionedUpperLumaMeanDifference": 18.24390243902439
+    },
+    {
+      "pts": 40100,
+      "seconds": 40.1,
+      "uncaptionedUpperLumaMeanDifference": 17.311504065040648
+    },
+    {
+      "pts": 40134,
+      "seconds": 40.134,
+      "uncaptionedUpperLumaMeanDifference": 10.607886178861788
+    },
+    {
+      "pts": 40167,
+      "seconds": 40.167,
+      "uncaptionedUpperLumaMeanDifference": 9.209268292682927
+    },
+    {
+      "pts": 40200,
+      "seconds": 40.2,
+      "uncaptionedUpperLumaMeanDifference": 10.700284552845527
+    },
+    {
+      "pts": 40234,
+      "seconds": 40.234,
+      "uncaptionedUpperLumaMeanDifference": 11.184065040650406
+    },
+    {
+      "pts": 40267,
+      "seconds": 40.267,
+      "uncaptionedUpperLumaMeanDifference": 11.731463414634147
+    },
+    {
+      "pts": 40300,
+      "seconds": 40.3,
+      "uncaptionedUpperLumaMeanDifference": 13.02069105691057
+    },
+    {
+      "pts": 40334,
+      "seconds": 40.334,
+      "uncaptionedUpperLumaMeanDifference": 13.942195121951219
+    },
+    {
+      "pts": 40367,
+      "seconds": 40.367,
+      "uncaptionedUpperLumaMeanDifference": 13.657276422764228
+    },
+    {
+      "pts": 40400,
+      "seconds": 40.4,
+      "uncaptionedUpperLumaMeanDifference": 13.416991869918698
+    },
+    {
+      "pts": 40434,
+      "seconds": 40.434,
+      "uncaptionedUpperLumaMeanDifference": 11.453333333333335
+    }
+  ],
+  "largestAdjacentChanges": [
+    {
+      "pts": 38067,
+      "seconds": 38.067,
+      "uncaptionedUpperLumaMeanDifference": 40.44682926829268
+    },
+    {
+      "pts": 38100,
+      "seconds": 38.1,
+      "uncaptionedUpperLumaMeanDifference": 37.443495934959344
+    },
+    {
+      "pts": 37600,
+      "seconds": 37.6,
+      "uncaptionedUpperLumaMeanDifference": 36.65386178861789
+    },
+    {
+      "pts": 37300,
+      "seconds": 37.3,
+      "uncaptionedUpperLumaMeanDifference": 36.54020325203251
+    },
+    {
+      "pts": 37634,
+      "seconds": 37.634,
+      "uncaptionedUpperLumaMeanDifference": 35.63008130081301
+    },
+    {
+      "pts": 37334,
+      "seconds": 37.334,
+      "uncaptionedUpperLumaMeanDifference": 35.12784552845528
+    },
+    {
+      "pts": 37367,
+      "seconds": 37.367,
+      "uncaptionedUpperLumaMeanDifference": 33.89711382113821
+    },
+    {
+      "pts": 37267,
+      "seconds": 37.267,
+      "uncaptionedUpperLumaMeanDifference": 33.570162601626016
+    },
+    {
+      "pts": 37700,
+      "seconds": 37.7,
+      "uncaptionedUpperLumaMeanDifference": 33.43796747967479
+    },
+    {
+      "pts": 37567,
+      "seconds": 37.567,
+      "uncaptionedUpperLumaMeanDifference": 33.23833333333333
+    }
+  ]
+}

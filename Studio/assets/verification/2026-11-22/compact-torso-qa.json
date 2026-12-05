@@ -1,0 +1,14 @@
+{
+  "reference": "Original sign officer, cast index 99, seed 2",
+  "contoursChecked": 216,
+  "legacyDrawingTracesMatchedExceptAuthorizedLimbCorrections": 216,
+  "maxContourErrorCanvasUnits": 6.821210263296962e-13,
+  "walkingFrames": 240,
+  "maxPlantedFootDriftMetres": 3.552713678800501e-15,
+  "handTargetExact": true,
+  "lightingFilesUnchanged": 4,
+  "limits": [
+    "Drawing traces compare the actual torso contour before world rotation and perspective.",
+    "Artistic acceptance belongs to the user; exact outline equivalence is not a promise of subjective perfection."
+  ]
+}

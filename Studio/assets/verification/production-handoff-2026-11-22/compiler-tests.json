@@ -1,0 +1,17 @@
+{
+  "scope": "Synthetic silence tests format and atomic lock behavior only; no voice quality claim.",
+  "rejected": [
+    "departure before arrival",
+    "departure past next beat",
+    "missing departure",
+    "invalid pose",
+    "bad final endpoint",
+    "missing follow actor",
+    "unknown camera mode",
+    "missing event"
+  ],
+  "repeatedLockDeterministic": true,
+  "failedLocksPreservePacket": true,
+  "eventAndPhraseDepartures": true,
+  "openingAndFinal": true
+}

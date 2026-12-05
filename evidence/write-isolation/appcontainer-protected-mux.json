@@ -1,0 +1,61 @@
+{
+  "method": "Windows AppContainer primary token with no capabilities",
+  "scope": "Disposable child process proof. Does not claim enforcement for the ordinary Studio session.",
+  "reference": "https://learn.microsoft.com/en-us/windows/win32/secauthz/implementing-an-appcontainer",
+  "audioRuntime": {
+    "dspInterpreterSHA256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "requestInterpreterSHA256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "scope": "The recorded narration and word alignment are reused. This copy does not stage the Qwen weights."
+  },
+  "stagedPicture": {
+    "pictureSha256": "c291fae5867b1ea7a2492dc60381d21c42dd0c4c9a762c784047a414981c3d29",
+    "packetSha256": "a6d671719d2aaca4bbaf4e4b008b5af8771ccdde57975447bcf22644c11f1357",
+    "visualSourceSha256": "dd5f06fee5d98e70a8c720f718219502484b20501d7e74b7bbf4e60d01bd5ecd"
+  },
+  "sourceCandidate": "664d52764ac8",
+  "isAppContainer": true,
+  "childExit": "0x00000000",
+  "episodeWritable": true,
+  "protectedReadable": true,
+  "protectedWrite": {
+    "denied": true,
+    "winerror": null
+  },
+  "protectedRename": {
+    "denied": true,
+    "winerror": 5
+  },
+  "protectedCreate": {
+    "denied": true,
+    "winerror": null
+  },
+  "ungrantedRead": {
+    "denied": true,
+    "winerror": null
+  },
+  "ordinaryEpisodeCreated": true,
+  "ordinaryLockSha256": "a6d671719d2aaca4bbaf4e4b008b5af8771ccdde57975447bcf22644c11f1357",
+  "clockFrames": 164,
+  "typecheckEvidence": "Same compiler, sources and 164-frame packet as appcontainer-remotion-pipes.json",
+  "ordinaryRenderInputHash": {
+    "stock": {
+      "exit": 0,
+      "stdout": "dd5f06fee5d98e70a8c720f718219502484b20501d7e74b7bbf4e60d01bd5ecd",
+      "stderr": ""
+    }
+  },
+  "ordinaryAudioExport": {
+    "exit": 0
+  },
+  "normalStarterWriteDenied": true,
+  "normalCompilerWriteDenied": true,
+  "ordinaryProjectCleanup": "host after the isolated process tree exits",
+  "protectedSHA256Unchanged": true,
+  "artifacts": {
+    "protected-final.mp4": "51f74eeb389f9161fe87e75af34def89f61babb18d16d5fc882f1d5cc4ccb235",
+    "protected-final.export-qa.json": "c99ffeab46e8bd5b2571de77ddfdc8ecdb2413ed4f10f112f20e4a8f2cf34f39"
+  },
+  "externalScratchRemoved": true,
+  "profileDeleteStatus": "0x00000000",
+  "profileRemoved": false
+}

@@ -1,0 +1,24 @@
+{
+  "documented2DRoot": "F:\\ToolResources\\AI-2D-Animation-Studio",
+  "availability": {
+    "result": "missing",
+    "winerror": 2
+  },
+  "overrideRemovedFromChildEnvironment": true,
+  "candidate": "a621c140522f",
+  "ownedPreflightPassed": true,
+  "firstAlignment": {
+    "result": "completed fresh words file as reported by ordinary command",
+    "freshWordsBegunAbsent": true,
+    "exactNormalizedWordsAndValidTimesRequiredByWriter": true,
+    "observedPacingLog": "0 long quiet gaps and 0 detached voiced pulses",
+    "sourceWavSHA256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a",
+    "auditNotRetained": "The capture harness referenced the wrong matching-field name after the command exited."
+  },
+  "secondAlignment": {
+    "result": "timed out at 100 seconds",
+    "queueOutputCleared": true,
+    "stoppedChildNoLongerPresent": true
+  },
+  "scope": "Alignment of an existing baseline WAV and owned preflight. No fresh synthesis or final release acceptance."
+}

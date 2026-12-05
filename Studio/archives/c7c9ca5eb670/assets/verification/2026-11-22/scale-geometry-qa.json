@@ -1,0 +1,14 @@
+{
+  "actualProductionConstructor": true,
+  "diameterRatio": 109,
+  "markerInstances": 109,
+  "instancedDiameterSpan": 26.159999122619627,
+  "sunDiameter": 26.16,
+  "spanError": 8.773803727990526e-7,
+  "widthDemoRatio": 2,
+  "volumeDemoRatio": 8,
+  "updateFramesChecked": 1767,
+  "limits": [
+    "Texture and material factories are substituted in this geometry test; the separate rendered preview checks their appearance."
+  ]
+}

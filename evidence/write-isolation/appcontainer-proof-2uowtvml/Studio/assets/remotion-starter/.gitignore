@@ -1,0 +1,7 @@
+node_modules/
+out/
+render-temp/
+audio/_cache/
+audio/*.wav
+voice/
+__pycache__/

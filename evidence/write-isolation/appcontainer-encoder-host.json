@@ -1,0 +1,15 @@
+{
+  "exit": 0,
+  "stderr": "",
+  "encoded": {
+    "codec_name": "h264",
+    "width": 960,
+    "height": 1356,
+    "pix_fmt": "yuvj420p",
+    "nb_frames": "3",
+    "r_frame_rate": "30/1"
+  },
+  "codecBinarySHA256": "5d1aa3706022b2f1814993c7108ca689a0a2e6fe9af91ec15dbf0bc05d6d39e4",
+  "sourcePictureSHA256": "b50b892856a19c79978415361fe6278c1574aa42ebae3dee1259d46a14579a3f",
+  "scratchRemoved": true
+}

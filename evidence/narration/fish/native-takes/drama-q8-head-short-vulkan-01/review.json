@@ -1,0 +1,88 @@
+[
+  {
+    "pacing": {
+      "clickCandidatesForListening": [],
+      "quietThresholdDbfs": -49,
+      "reviewGapMs": 280,
+      "longestInternalQuietMs": 305,
+      "leadingQuietMs": 35,
+      "trailingQuietMs": 153,
+      "editorialEndHoldMs": null,
+      "joins": [],
+      "quietGapsForReview": [
+        {
+          "startSeconds": 2.36,
+          "endSeconds": 2.665,
+          "quietMs": 305,
+          "type": "withinTake",
+          "joins": [],
+          "wordBefore": "platform.",
+          "wordAfter": null,
+          "overlappingWords": []
+        }
+      ],
+      "voicedPulsesForReview": []
+    },
+    "id": "approved",
+    "seed": 1006,
+    "decoder": "inputForASR",
+    "file": "speech-review-48k.wav",
+    "sha256": "c8e772041d28726a8a9610bd605b5592d96f56371959d13b309064dc3c69c526",
+    "expected": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+    "recognized": "The light swings as she crosses the platform.",
+    "normalizedWordsMatch": false,
+    "words": [
+      {
+        "w": "The",
+        "s": 0.0,
+        "e": 0.12,
+        "probability": 0.7403690218925476
+      },
+      {
+        "w": "light",
+        "s": 0.12,
+        "e": 0.38,
+        "probability": 0.9829633235931396
+      },
+      {
+        "w": "swings",
+        "s": 0.38,
+        "e": 0.82,
+        "probability": 0.9940871000289917
+      },
+      {
+        "w": "as",
+        "s": 0.82,
+        "e": 1.04,
+        "probability": 0.9940495491027832
+      },
+      {
+        "w": "she",
+        "s": 1.04,
+        "e": 1.18,
+        "probability": 0.9979708790779114
+      },
+      {
+        "w": "crosses",
+        "s": 1.18,
+        "e": 1.52,
+        "probability": 0.9968948364257812
+      },
+      {
+        "w": "the",
+        "s": 1.52,
+        "e": 1.72,
+        "probability": 0.9972422122955322
+      },
+      {
+        "w": "platform.",
+        "s": 1.72,
+        "e": 2.22,
+        "probability": 0.9920381307601929
+      }
+    ],
+    "wordGapsOverHalfSecond": [],
+    "duration": 6.548041666666666,
+    "peak": 0.678159236907959
+  }
+]

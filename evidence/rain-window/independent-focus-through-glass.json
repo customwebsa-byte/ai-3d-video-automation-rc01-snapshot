@@ -1,0 +1,69 @@
+{
+  "pictureOnly": true,
+  "cameraActionAndLightingFieldsMatch": true,
+  "samples": [
+    136,
+    147,
+    156,
+    167,
+    176
+  ],
+  "dimensions": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "videos": [
+    {
+      "file": "evidence\\rain-window\\glass-sharp.mp4",
+      "sha256": "b643ea5d5f6c2cc83b38388e1878679fb96de1f9cfba1208cc462cef929dbf91",
+      "actualFrames": 41
+    },
+    {
+      "file": "evidence\\rain-window\\glass-focal-pull.mp4",
+      "sha256": "dbeb9bd2406b64a400ec27b5b2c22204e687741cf8731b96bd0ff105d153e51d",
+      "actualFrames": 41
+    }
+  ],
+  "comparisonImage": "evidence\\rain-window\\independent-focus-through-glass.jpg",
+  "paneDepthVariants": {
+    "glass-sharp.mp4": {
+      "path": "evidence\\rain-window\\glass-sharp.mp4",
+      "sha256": "b643ea5d5f6c2cc83b38388e1878679fb96de1f9cfba1208cc462cef929dbf91",
+      "frames": 41
+    },
+    "glass-focal-pull.mp4": {
+      "path": "evidence\\rain-window\\glass-focal-pull.mp4",
+      "sha256": "dbeb9bd2406b64a400ec27b5b2c22204e687741cf8731b96bd0ff105d153e51d",
+      "frames": 41
+    },
+    "glass-sharp-no-depth.mp4": {
+      "path": "evidence\\rain-window\\glass-sharp-no-depth.mp4",
+      "sha256": "4163e686962bee79b568ef862b7c457dd524f4be00a0405fe627a8c06cf28a97",
+      "frames": 41
+    },
+    "glass-focal-pull-no-depth.mp4": {
+      "path": "evidence\\rain-window\\glass-focal-pull-no-depth.mp4",
+      "sha256": "c1bfce6ec5f11b7e58ad7418291f09a2a795c84e8b0d97cb6b283680ebe50828",
+      "frames": 41
+    }
+  },
+  "paneDepthComparisonImage": "evidence\\rain-window\\focus-glass-depth-strategies.jpg",
+  "imageDifferences": {
+    "136": {
+      "sharpPaneStrategyMean8bitLumaDifference": 0.6659529320987654
+    },
+    "156": {
+      "sharpPaneStrategyMean8bitLumaDifference": 0.7768557098765432
+    },
+    "176": {
+      "sharpPaneStrategyMean8bitLumaDifference": 1.091201774691358
+    }
+  },
+  "review": {
+    "paneWritesDepth": "The clear view under sharp settings preserved the lamp hood, post and condensed surround. Pulling focus to the lamp softened the transmitted lamp and nearby detail together.",
+    "paneWithoutDepthWrite": "The lamp stayed readable with the far focal target, but sharp dark outlines from external geometry showed through the fogged portion of the pane in both sharp and focused ranges.",
+    "recommendedForThisShot": "Use the retained sharp view with the pane writing depth. The glass variant did not qualify as a general material default.",
+    "limit": "This used matched 540 by 960 picture-only ranges and five selected frames for the first comparison, then three sampled frames across the four depth variants. No general finding for transparent artwork or layered glass."
+  }
+}

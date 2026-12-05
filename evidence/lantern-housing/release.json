@@ -1,0 +1,27 @@
+{
+  "record": {
+    "revision": "59a13dda2187",
+    "files": 950,
+    "manifest": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json"
+  },
+  "verify": {
+    "revision": "59a13dda2187",
+    "scope": "all",
+    "filesChecked": 950,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "state": "candidate pending evidence and owner review",
+      "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+    }
+  },
+  "changes": [
+    "assets/remotion-starter/src/videos/bridge/build.ts",
+    "references/production.md"
+  ],
+  "membersVerified": 35,
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\59a13dda2187-from-bac9d1e42ab6.zip",
+  "bundleSha256": "7e85483e16a6454341d7aa0397adcd0dc253152d9a39f0c5ea94678ef6c6415e"
+}

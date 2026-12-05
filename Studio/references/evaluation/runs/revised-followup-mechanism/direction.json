@@ -1,0 +1,1063 @@
+{
+  "topic": "Why an illustrative reciprocating hand pump delivers air one way",
+  "fps": 30,
+  "cameraMode": "inspection-v1",
+  "events": {
+    "firstDelivery": {
+      "frame": 30
+    },
+    "scope": {
+      "frame": 150
+    },
+    "pullStart": {
+      "frame": 330
+    },
+    "refill": {
+      "frame": 540
+    },
+    "pushStart": {
+      "frame": 750
+    },
+    "outletOpens": {
+      "frame": 960
+    },
+    "pullAgain": {
+      "frame": 1170
+    },
+    "pressureSummary": {
+      "frame": 1380
+    },
+    "nextStroke": {
+      "frame": 1560
+    },
+    "alreadyHolding": {
+      "frame": 0
+    },
+    "inletSeated": {
+      "frame": 810
+    },
+    "markerCrosses": {
+      "frame": 1020
+    },
+    "outletSeated": {
+      "frame": 1200
+    },
+    "refillAgain": {
+      "frame": 1260
+    },
+    "secondDelivery": {
+      "frame": 1680
+    },
+    "operatorSettled": {
+      "frame": 1770
+    }
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "Handle reverses after a delivery; the same amber marker stays downstream.",
+      "narration": "One hand moves back and forth. So why does the air keep going one way?",
+      "camera": {
+        "world": {
+          "pos": [
+            -2,
+            2.6,
+            5
+          ],
+          "look": [
+            0,
+            1.1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "handle and outlet",
+        "departure": {
+          "at": {
+            "frame": 128
+          },
+          "pose": {
+            "pos": [
+              -1.9,
+              2.6,
+              4.88
+            ],
+            "look": [
+              0,
+              1.1,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        }
+      },
+      "worldBoxes": [
+        {
+          "label": "operator",
+          "center": [
+            -0.85,
+            0.85,
+            0.05
+          ],
+          "size": [
+            0.55,
+            1.7,
+            0.25
+          ]
+        },
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            0.95,
+            0
+          ],
+          "size": [
+            0.65,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "downstream tube",
+          "center": [
+            0.95,
+            0.65,
+            0
+          ],
+          "size": [
+            0.85,
+            0.22,
+            0.25
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 150,
+      "purpose": "Label the inlet at left and outlet at right; reset to an illustrative cycle.",
+      "narration": "Here is an illustrative chamber with two check valves: one inlet, one outlet.",
+      "camera": {
+        "world": {
+          "pos": [
+            0,
+            1.7,
+            3.7
+          ],
+          "look": [
+            0,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "two valves",
+        "departure": {
+          "at": {
+            "frame": 308
+          },
+          "pose": {
+            "pos": [
+              0.1,
+              1.7,
+              3.58
+            ],
+            "look": [
+              0,
+              1,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        }
+      },
+      "worldBoxes": [
+        {
+          "label": "operator",
+          "center": [
+            -0.85,
+            0.85,
+            0.05
+          ],
+          "size": [
+            0.55,
+            1.7,
+            0.25
+          ]
+        },
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            0.95,
+            0
+          ],
+          "size": [
+            0.65,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "downstream tube",
+          "center": [
+            0.95,
+            0.65,
+            0
+          ],
+          "size": [
+            0.85,
+            0.22,
+            0.25
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 330,
+      "purpose": "Hand lifts the piston; chamber volume grows and its comparative pressure indicator falls.",
+      "narration": "Pull up. The piston makes more room inside the chamber, lowering its pressure.",
+      "camera": {
+        "world": {
+          "pos": [
+            -0.8,
+            2,
+            3.1
+          ],
+          "look": [
+            0,
+            1.35,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "piston and chamber",
+        "departure": {
+          "at": {
+            "frame": 518
+          },
+          "pose": {
+            "pos": [
+              -0.7000000000000001,
+              2,
+              2.98
+            ],
+            "look": [
+              0,
+              1.35,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        }
+      },
+      "worldBoxes": [
+        {
+          "label": "operator",
+          "center": [
+            -0.85,
+            0.85,
+            0.05
+          ],
+          "size": [
+            0.55,
+            1.7,
+            0.25
+          ]
+        },
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            0.95,
+            0
+          ],
+          "size": [
+            0.65,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "downstream tube",
+          "center": [
+            0.95,
+            0.65,
+            0
+          ],
+          "size": [
+            0.85,
+            0.22,
+            0.25
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 540,
+      "purpose": "Inlet opens under the favorable pressure difference; markers enter while outlet stays seated.",
+      "narration": "When the pressure difference permits, air enters through the inlet. The outlet stays closed.",
+      "camera": {
+        "world": {
+          "pos": [
+            -0.8,
+            1.2,
+            2.8
+          ],
+          "look": [
+            -0.3,
+            0.8,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "inlet and closed outlet",
+        "departure": {
+          "at": {
+            "frame": 728
+          },
+          "pose": {
+            "pos": [
+              -0.7000000000000001,
+              1.2,
+              2.6799999999999997
+            ],
+            "look": [
+              -0.3,
+              0.8,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        }
+      },
+      "worldBoxes": [
+        {
+          "label": "operator",
+          "center": [
+            -0.85,
+            0.85,
+            0.05
+          ],
+          "size": [
+            0.55,
+            1.7,
+            0.25
+          ]
+        },
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            0.95,
+            0
+          ],
+          "size": [
+            0.65,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "downstream tube",
+          "center": [
+            0.95,
+            0.65,
+            0
+          ],
+          "size": [
+            0.85,
+            0.22,
+            0.25
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 750,
+      "purpose": "Hand lowers piston; inlet seats as compression begins. Outlet initially remains seated.",
+      "narration": "Push down. The chamber gets smaller. Compression closes the inlet, keeping that route shut.",
+      "camera": {
+        "world": {
+          "pos": [
+            -0.6,
+            1.6,
+            3
+          ],
+          "look": [
+            0,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "piston and inlet seat",
+        "departure": {
+          "at": {
+            "frame": 938
+          },
+          "pose": {
+            "pos": [
+              -0.5,
+              1.6,
+              2.88
+            ],
+            "look": [
+              0,
+              1,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        }
+      },
+      "worldBoxes": [
+        {
+          "label": "operator",
+          "center": [
+            -0.85,
+            0.85,
+            0.05
+          ],
+          "size": [
+            0.55,
+            1.7,
+            0.25
+          ]
+        },
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            0.95,
+            0
+          ],
+          "size": [
+            0.65,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "downstream tube",
+          "center": [
+            0.95,
+            0.65,
+            0
+          ],
+          "size": [
+            0.85,
+            0.22,
+            0.25
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 960,
+      "purpose": "Comparative chamber indicator exceeds downstream indicator; outlet opens and amber group crosses.",
+      "narration": "The outlet opens once chamber pressure exceeds the pressure downstream. Now air leaves the chamber.",
+      "camera": {
+        "world": {
+          "pos": [
+            1.1,
+            1.2,
+            2.8
+          ],
+          "look": [
+            0.6,
+            0.8,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "outlet and crossing marker",
+        "departure": {
+          "at": {
+            "frame": 1148
+          },
+          "pose": {
+            "pos": [
+              1.2000000000000002,
+              1.2,
+              2.6799999999999997
+            ],
+            "look": [
+              0.6,
+              0.8,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        }
+      },
+      "worldBoxes": [
+        {
+          "label": "operator",
+          "center": [
+            -0.85,
+            0.85,
+            0.05
+          ],
+          "size": [
+            0.55,
+            1.7,
+            0.25
+          ]
+        },
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            0.95,
+            0
+          ],
+          "size": [
+            0.65,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "downstream tube",
+          "center": [
+            0.95,
+            0.65,
+            0
+          ],
+          "size": [
+            0.85,
+            0.22,
+            0.25
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1170,
+      "purpose": "Reverse handle; outlet seats. Amber group remains beyond it as new air enters the inlet.",
+      "narration": "Pull again. The outlet closes, and the air already delivered stays downstream while the chamber refills.",
+      "camera": {
+        "world": {
+          "pos": [
+            1.2,
+            1.5,
+            3.2
+          ],
+          "look": [
+            0.75,
+            0.85,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "outlet and delivered marker",
+        "departure": {
+          "at": {
+            "frame": 1358
+          },
+          "pose": {
+            "pos": [
+              1.3,
+              1.5,
+              3.08
+            ],
+            "look": [
+              0.75,
+              0.85,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        }
+      },
+      "worldBoxes": [
+        {
+          "label": "operator",
+          "center": [
+            -0.85,
+            0.85,
+            0.05
+          ],
+          "size": [
+            0.55,
+            1.7,
+            0.25
+          ]
+        },
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            0.95,
+            0
+          ],
+          "size": [
+            0.65,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "downstream tube",
+          "center": [
+            0.95,
+            0.65,
+            0
+          ],
+          "size": [
+            0.85,
+            0.22,
+            0.25
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1380,
+      "purpose": "Return wide; follow handle linkage to piston, then comparative pressure indicators to valve states.",
+      "narration": "The handle moves the piston. Pressure differences decide when the valves open and close.",
+      "camera": {
+        "world": {
+          "pos": [
+            -1.5,
+            2.5,
+            4.7
+          ],
+          "look": [
+            0,
+            1.15,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "handle, piston and both valves",
+        "departure": {
+          "at": {
+            "frame": 1538
+          },
+          "pose": {
+            "pos": [
+              -1.4,
+              2.5,
+              4.58
+            ],
+            "look": [
+              0,
+              1.15,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        }
+      },
+      "worldBoxes": [
+        {
+          "label": "operator",
+          "center": [
+            -0.85,
+            0.85,
+            0.05
+          ],
+          "size": [
+            0.55,
+            1.7,
+            0.25
+          ]
+        },
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            0.95,
+            0
+          ],
+          "size": [
+            0.65,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "downstream tube",
+          "center": [
+            0.95,
+            0.65,
+            0
+          ],
+          "size": [
+            0.85,
+            0.22,
+            0.25
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1560,
+      "purpose": "Repeat compression; a second marked group joins the first downstream, demonstrating the answer.",
+      "narration": "Watch the next stroke: back and forth at the handle, another delivery through the outlet.",
+      "camera": {
+        "world": {
+          "pos": [
+            -1.8,
+            2.4,
+            5
+          ],
+          "look": [
+            0.2,
+            1.1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "handle and two delivered groups",
+        "departure": {
+          "at": {
+            "end": true
+          },
+          "pose": {
+            "pos": [
+              -1.7,
+              2.4,
+              4.88
+            ],
+            "look": [
+              0.2,
+              1.1,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        }
+      },
+      "worldBoxes": [
+        {
+          "label": "operator",
+          "center": [
+            -0.85,
+            0.85,
+            0.05
+          ],
+          "size": [
+            0.55,
+            1.7,
+            0.25
+          ]
+        },
+        {
+          "label": "chamber",
+          "center": [
+            0,
+            0.95,
+            0
+          ],
+          "size": [
+            0.65,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "label": "inlet",
+          "center": [
+            -0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "outlet",
+          "center": [
+            0.42,
+            0.65,
+            0
+          ],
+          "size": [
+            0.2,
+            0.18,
+            0.25
+          ]
+        },
+        {
+          "label": "downstream tube",
+          "center": [
+            0.95,
+            0.65,
+            0
+          ],
+          "size": [
+            0.85,
+            0.22,
+            0.25
+          ]
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "actor": "operator",
+      "target": "handle",
+      "purpose": "Maintain grip and reciprocate piston; pressure differences govern valve response",
+      "initialState": "holding",
+      "start": "alreadyHolding",
+      "contact": "alreadyHolding",
+      "effect": "firstDelivery",
+      "end": "operatorSettled"
+    }
+  ],
+  "audio": {
+    "cues": [
+      {
+        "id": "delivery-marker",
+        "priority": 2,
+        "purpose": "Quiet illustrative accent for air crossing, not a real valve recording",
+        "event": "markerCrosses",
+        "duration": 0.16,
+        "realism": "synthetic",
+        "recipe": {
+          "kind": "ding",
+          "frequency": 660,
+          "brightness": 0.15,
+          "decay": 0.12,
+          "seed": 42
+        },
+        "peakDBFS": -24,
+        "musicDuckDB": -2
+      }
+    ],
+    "music": []
+  }
+}

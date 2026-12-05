@@ -1,0 +1,1337 @@
+{
+  "preview": true,
+  "timingReview": "provisional ASR",
+  "wordTimingsPath": "voice/speech-audit.json",
+  "timing": {
+    "total": 1767,
+    "fps": 30,
+    "events": {
+      "opening": 0,
+      "pullback": 42,
+      "spacing": 136,
+      "diameter": 229,
+      "line": 403,
+      "volume": 524,
+      "doubling": 705,
+      "ratio": 951,
+      "qualification": 1060,
+      "return": 1203,
+      "framing": 1381,
+      "payoff": 1686,
+      "travelLaunch": 20
+    },
+    "actions": []
+  },
+  "audio": {
+    "targetLUFS": -16,
+    "cues": [
+      {
+        "id": "incidental",
+        "priority": 0,
+        "purpose": "Omit decorative motion and irrelevant environment sounds"
+      },
+      {
+        "id": "travel",
+        "event": "travelLaunch",
+        "priority": 3,
+        "purpose": "Align the whoosh with the actual 22-frame main pullback, rather than its arrival key",
+        "duration": 0.7,
+        "realism": "synthetic",
+        "recipe": {
+          "kind": "whoosh",
+          "seed": 7
+        },
+        "peakDBFS": -23,
+        "musicDuckDB": -4
+      }
+    ],
+    "music": [
+      {
+        "startFrame": 0,
+        "endFrame": 1767,
+        "gainDB": 0,
+        "identity": "Warm pad and pluck",
+        "purpose": "Support the question, mechanism and payoff",
+        "recipe": {
+          "kind": "score",
+          "tempo": 100,
+          "mode": "major",
+          "tonicMidi": 48,
+          "seed": 41,
+          "peakDBFS": -28,
+          "intensity": [
+            {
+              "event": "opening",
+              "value": 0.25
+            },
+            {
+              "event": "doubling",
+              "value": 0.65
+            },
+            {
+              "event": "payoff",
+              "value": 0.2
+            }
+          ]
+        }
+      }
+    ],
+    "fps": 30
+  },
+  "plan": {
+    "topic": "Earth compared with the Sun",
+    "fps": 30,
+    "total": 1767,
+    "beats": [
+      {
+        "frame": 0,
+        "purpose": "Recognizable Earth marker",
+        "narration": "This little sphere is Earth.",
+        "camera": {
+          "mode": "brisk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              0.03,
+              0.17,
+              0.85
+            ],
+            "look": [
+              0,
+              0.15,
+              0
+            ],
+            "fov": 40,
+            "roll": 0
+          },
+          "travelFrames": 22,
+          "delayFrames": 5
+        },
+        "boxes": [
+          {
+            "label": "Earth",
+            "x": -30,
+            "y": -30,
+            "width": 60,
+            "height": 60
+          }
+        ],
+        "sound": "Selected event cues only",
+        "music": "Develop one theme through the narrative",
+        "worldBoxes": [
+          {
+            "label": "Earth",
+            "center": [
+              0,
+              0.15,
+              0
+            ],
+            "size": [
+              0.24,
+              0.24,
+              0.24
+            ]
+          },
+          {
+            "label": "Sun",
+            "center": [
+              16,
+              0.15,
+              0
+            ],
+            "size": [
+              26.16,
+              26.16,
+              26.16
+            ]
+          }
+        ],
+        "start": 0,
+        "end": 42
+      },
+      {
+        "phrase": "Pull the camera back",
+        "purpose": "Reveal larger reference",
+        "narration": "Pull the camera back, and the bright sphere beside it keeps getting bigger.",
+        "camera": {
+          "mode": "brisk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              13.5,
+              4,
+              65
+            ],
+            "look": [
+              13.5,
+              0.15,
+              0
+            ],
+            "fov": 48,
+            "roll": -0.035
+          },
+          "travelFrames": 22,
+          "delayFrames": 5
+        },
+        "boxes": [
+          {
+            "label": "Earth",
+            "x": -120,
+            "y": 0,
+            "width": 8,
+            "height": 8
+          },
+          {
+            "label": "Sun",
+            "x": -40,
+            "y": -140,
+            "width": 280,
+            "height": 280
+          }
+        ],
+        "sound": "Selected event cues only",
+        "music": "Develop one theme through the narrative",
+        "worldBoxes": [
+          {
+            "label": "Earth",
+            "center": [
+              0,
+              0.15,
+              0
+            ],
+            "size": [
+              0.24,
+              0.24,
+              0.24
+            ]
+          },
+          {
+            "label": "Sun",
+            "center": [
+              16,
+              0.15,
+              0
+            ],
+            "size": [
+              26.16,
+              26.16,
+              26.16
+            ]
+          }
+        ],
+        "start": 42,
+        "end": 136
+      },
+      {
+        "phrase": "We are comparing sizes",
+        "purpose": "Clarify illustrated spacing",
+        "narration": "We are comparing sizes, so their spacing here is an illustration.",
+        "camera": {
+          "mode": "brisk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              13.5,
+              6,
+              66
+            ],
+            "look": [
+              13.5,
+              0.15,
+              0
+            ],
+            "fov": 48,
+            "roll": 0
+          },
+          "travelFrames": 22,
+          "delayFrames": 5
+        },
+        "boxes": [
+          {
+            "label": "Earth",
+            "x": -120,
+            "y": 0,
+            "width": 8,
+            "height": 8
+          },
+          {
+            "label": "Sun",
+            "x": -40,
+            "y": -140,
+            "width": 280,
+            "height": 280
+          }
+        ],
+        "sound": "Selected event cues only",
+        "music": "Develop one theme through the narrative",
+        "worldBoxes": [
+          {
+            "label": "Earth",
+            "center": [
+              0,
+              0.15,
+              0
+            ],
+            "size": [
+              0.24,
+              0.24,
+              0.24
+            ]
+          },
+          {
+            "label": "Sun",
+            "center": [
+              16,
+              0.15,
+              0
+            ],
+            "size": [
+              26.16,
+              26.16,
+              26.16
+            ]
+          }
+        ],
+        "start": 136,
+        "end": 229
+      },
+      {
+        "phrase": "The Sun is about",
+        "purpose": "Mark diameter ratio",
+        "narration": "The Sun is about a hundred and nine times wider than Earth.",
+        "camera": {
+          "mode": "brisk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              13.5,
+              1.8,
+              65
+            ],
+            "look": [
+              13.5,
+              0.15,
+              0
+            ],
+            "fov": 48,
+            "roll": 0
+          },
+          "travelFrames": 22,
+          "delayFrames": 5
+        },
+        "boxes": [
+          {
+            "label": "Diameter",
+            "x": -140,
+            "y": -5,
+            "width": 280,
+            "height": 10
+          }
+        ],
+        "sound": "Selected event cues only",
+        "music": "Develop one theme through the narrative",
+        "worldBoxes": [
+          {
+            "label": "Earth",
+            "center": [
+              0,
+              0.15,
+              0
+            ],
+            "size": [
+              0.24,
+              0.24,
+              0.24
+            ]
+          },
+          {
+            "label": "Sun",
+            "center": [
+              16,
+              0.15,
+              0
+            ],
+            "size": [
+              26.16,
+              26.16,
+              26.16
+            ]
+          }
+        ],
+        "start": 229,
+        "end": 403
+      },
+      {
+        "phrase": "Place Earth",
+        "purpose": "Count along one dimension",
+        "narration": "Place Earth sized markers along the Sun's diameter and the line explains the comparison.",
+        "camera": {
+          "mode": "brisk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              13.5,
+              1.8,
+              65
+            ],
+            "look": [
+              13.5,
+              0.15,
+              0
+            ],
+            "fov": 48,
+            "roll": 0
+          },
+          "travelFrames": 22,
+          "delayFrames": 5
+        },
+        "boxes": [
+          {
+            "label": "Earth markers",
+            "x": -140,
+            "y": 0,
+            "width": 280,
+            "height": 8
+          }
+        ],
+        "sound": "Selected event cues only",
+        "music": "Develop one theme through the narrative",
+        "worldBoxes": [
+          {
+            "label": "Earth",
+            "center": [
+              0,
+              0.15,
+              0
+            ],
+            "size": [
+              0.24,
+              0.24,
+              0.24
+            ]
+          },
+          {
+            "label": "Sun",
+            "center": [
+              16,
+              0.15,
+              0
+            ],
+            "size": [
+              26.16,
+              26.16,
+              26.16
+            ]
+          }
+        ],
+        "start": 403,
+        "end": 524
+      },
+      {
+        "phrase": "But a line of planets",
+        "purpose": "Introduce volume comparison",
+        "narration": "But a line of planets does not tell us how much space is inside the sphere.",
+        "camera": {
+          "mode": "brisk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              13.5,
+              4,
+              65
+            ],
+            "look": [
+              13.5,
+              0.15,
+              0
+            ],
+            "fov": 48,
+            "roll": 0
+          },
+          "travelFrames": 22,
+          "delayFrames": 5
+        },
+        "boxes": [
+          {
+            "label": "Sphere",
+            "x": -80,
+            "y": -80,
+            "width": 160,
+            "height": 160
+          }
+        ],
+        "sound": "Selected event cues only",
+        "music": "Develop one theme through the narrative",
+        "worldBoxes": [
+          {
+            "label": "Earth",
+            "center": [
+              0,
+              0.15,
+              0
+            ],
+            "size": [
+              0.24,
+              0.24,
+              0.24
+            ]
+          },
+          {
+            "label": "Sun",
+            "center": [
+              16,
+              0.15,
+              0
+            ],
+            "size": [
+              26.16,
+              26.16,
+              26.16
+            ]
+          }
+        ],
+        "start": 524,
+        "end": 705
+      },
+      {
+        "phrase": "Double",
+        "purpose": "Demonstrate cubic scaling",
+        "narration": "Double a sphere's width while keeping its shape, and its volume grows by a factor of eight.",
+        "camera": {
+          "mode": "brisk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              0.1,
+              1.3,
+              3.2
+            ],
+            "look": [
+              0,
+              0.85,
+              0
+            ],
+            "fov": 42,
+            "roll": 0.03
+          },
+          "travelFrames": 22,
+          "delayFrames": 5
+        },
+        "boxes": [
+          {
+            "label": "Small sphere",
+            "x": -120,
+            "y": -30,
+            "width": 60,
+            "height": 60
+          },
+          {
+            "label": "Double sphere",
+            "x": 0,
+            "y": -60,
+            "width": 120,
+            "height": 120
+          }
+        ],
+        "sound": "Selected event cues only",
+        "music": "Develop one theme through the narrative",
+        "worldBoxes": [
+          {
+            "label": "Earth",
+            "center": [
+              0,
+              0.15,
+              0
+            ],
+            "size": [
+              0.24,
+              0.24,
+              0.24
+            ]
+          },
+          {
+            "label": "Sun",
+            "center": [
+              16,
+              0.15,
+              0
+            ],
+            "size": [
+              26.16,
+              26.16,
+              26.16
+            ]
+          },
+          {
+            "label": "1x width",
+            "center": [
+              -0.45,
+              0.9,
+              0
+            ],
+            "size": [
+              0.24,
+              0.24,
+              0.24
+            ]
+          },
+          {
+            "label": "2x width / 8x volume",
+            "center": [
+              0.35,
+              0.9,
+              0
+            ],
+            "size": [
+              0.48,
+              0.48,
+              0.48
+            ]
+          }
+        ],
+        "start": 705,
+        "end": 951
+      },
+      {
+        "phrase": "NASA's comparison",
+        "purpose": "Show million-scale volume ratio",
+        "narration": "NASA's comparison puts the Sun's volume at about one point three million Earth volumes.",
+        "camera": {
+          "mode": "brisk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              13.5,
+              4,
+              65
+            ],
+            "look": [
+              13.5,
+              0.15,
+              0
+            ],
+            "fov": 48,
+            "roll": 0
+          },
+          "travelFrames": 22,
+          "delayFrames": 5
+        },
+        "boxes": [
+          {
+            "label": "Volume",
+            "x": -110,
+            "y": -100,
+            "width": 220,
+            "height": 200
+          }
+        ],
+        "sound": "Selected event cues only",
+        "music": "Develop one theme through the narrative",
+        "worldBoxes": [
+          {
+            "label": "Earth",
+            "center": [
+              0,
+              0.15,
+              0
+            ],
+            "size": [
+              0.24,
+              0.24,
+              0.24
+            ]
+          },
+          {
+            "label": "Sun",
+            "center": [
+              16,
+              0.15,
+              0
+            ],
+            "size": [
+              26.16,
+              26.16,
+              26.16
+            ]
+          }
+        ],
+        "start": 951,
+        "end": 1060
+      },
+      {
+        "phrase": "That is a volume ratio",
+        "purpose": "Distinguish comparison from packing",
+        "narration": "That is a volume ratio, rather than a claim about tightly packing actual planets inside a hollow star.",
+        "camera": {
+          "mode": "brisk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              13.5,
+              4,
+              65
+            ],
+            "look": [
+              13.5,
+              0.15,
+              0
+            ],
+            "fov": 48,
+            "roll": 0
+          },
+          "travelFrames": 22,
+          "delayFrames": 5
+        },
+        "boxes": [
+          {
+            "label": "Sphere",
+            "x": -80,
+            "y": -80,
+            "width": 160,
+            "height": 160
+          }
+        ],
+        "sound": "Selected event cues only",
+        "music": "Develop one theme through the narrative",
+        "worldBoxes": [
+          {
+            "label": "Earth",
+            "center": [
+              0,
+              0.15,
+              0
+            ],
+            "size": [
+              0.24,
+              0.24,
+              0.24
+            ]
+          },
+          {
+            "label": "Sun",
+            "center": [
+              16,
+              0.15,
+              0
+            ],
+            "size": [
+              26.16,
+              26.16,
+              26.16
+            ]
+          }
+        ],
+        "start": 1060,
+        "end": 1203
+      },
+      {
+        "phrase": "Now return to the original",
+        "purpose": "Keep same marker identity",
+        "narration": "Now return to the original Earth marker.",
+        "camera": {
+          "mode": "brisk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              0.03,
+              0.17,
+              0.85
+            ],
+            "look": [
+              0,
+              0.15,
+              0
+            ],
+            "fov": 40,
+            "roll": 0
+          },
+          "travelFrames": 22,
+          "delayFrames": 5
+        },
+        "boxes": [
+          {
+            "label": "Earth",
+            "x": -30,
+            "y": -30,
+            "width": 60,
+            "height": 60
+          }
+        ],
+        "sound": "Selected event cues only",
+        "music": "Develop one theme through the narrative",
+        "worldBoxes": [
+          {
+            "label": "Earth",
+            "center": [
+              0,
+              0.15,
+              0
+            ],
+            "size": [
+              0.24,
+              0.24,
+              0.24
+            ]
+          },
+          {
+            "label": "Sun",
+            "center": [
+              16,
+              0.15,
+              0
+            ],
+            "size": [
+              26.16,
+              26.16,
+              26.16
+            ]
+          }
+        ],
+        "start": 1203,
+        "end": 1381
+      },
+      {
+        "phrase": "A close shot",
+        "purpose": "Compare camera framings",
+        "narration": "A close shot made our planet fill the frame, while the wider shot made the same planet appear tiny.",
+        "camera": {
+          "mode": "brisk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              13.5,
+              4,
+              65
+            ],
+            "look": [
+              13.5,
+              0.15,
+              0
+            ],
+            "fov": 48,
+            "roll": 0
+          },
+          "travelFrames": 22,
+          "delayFrames": 5
+        },
+        "boxes": [
+          {
+            "label": "Earth",
+            "x": -120,
+            "y": 0,
+            "width": 8,
+            "height": 8
+          },
+          {
+            "label": "Sun",
+            "x": -40,
+            "y": -140,
+            "width": 280,
+            "height": 280
+          }
+        ],
+        "sound": "Selected event cues only",
+        "music": "Develop one theme through the narrative",
+        "worldBoxes": [
+          {
+            "label": "Earth",
+            "center": [
+              0,
+              0.15,
+              0
+            ],
+            "size": [
+              0.24,
+              0.24,
+              0.24
+            ]
+          },
+          {
+            "label": "Sun",
+            "center": [
+              16,
+              0.15,
+              0
+            ],
+            "size": [
+              26.16,
+              26.16,
+              26.16
+            ]
+          }
+        ],
+        "start": 1381,
+        "end": 1686
+      },
+      {
+        "phrase": "One small familiar sphere",
+        "purpose": "Resolve scale through familiar anchor",
+        "narration": "One small familiar sphere gives the much larger sphere a meaning.",
+        "camera": {
+          "mode": "brisk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1.12
+          ],
+          "world": {
+            "pos": [
+              13.5,
+              4,
+              65
+            ],
+            "look": [
+              13.5,
+              0.15,
+              0
+            ],
+            "fov": 48,
+            "roll": 0
+          },
+          "travelFrames": 22,
+          "delayFrames": 5
+        },
+        "boxes": [
+          {
+            "label": "Earth",
+            "x": -120,
+            "y": 0,
+            "width": 8,
+            "height": 8
+          },
+          {
+            "label": "Sun",
+            "x": -40,
+            "y": -140,
+            "width": 280,
+            "height": 280
+          }
+        ],
+        "sound": "Selected event cues only",
+        "music": "Develop one theme through the narrative",
+        "worldBoxes": [
+          {
+            "label": "Earth",
+            "center": [
+              0,
+              0.15,
+              0
+            ],
+            "size": [
+              0.24,
+              0.24,
+              0.24
+            ]
+          },
+          {
+            "label": "Sun",
+            "center": [
+              16,
+              0.15,
+              0
+            ],
+            "size": [
+              26.16,
+              26.16,
+              26.16
+            ]
+          }
+        ],
+        "start": 1686,
+        "end": 1767
+      }
+    ]
+  },
+  "captions": [
+    {
+      "s": 0.0,
+      "e": 1.56,
+      "text": "This little sphere is Earth. Pull"
+    },
+    {
+      "s": 1.56,
+      "e": 2.8,
+      "text": "the camera back, and the bright"
+    },
+    {
+      "s": 2.8,
+      "e": 4.06,
+      "text": "sphere beside it keeps getting"
+    },
+    {
+      "s": 4.06,
+      "e": 5.59,
+      "text": "bigger. We are comparing sizes,"
+    },
+    {
+      "s": 5.78,
+      "e": 6.78,
+      "text": "so their spacing here is"
+    },
+    {
+      "s": 6.78,
+      "e": 7.96,
+      "text": "an illustration. The Sun is"
+    },
+    {
+      "s": 7.96,
+      "e": 9.56,
+      "text": "about 109 times wider than"
+    },
+    {
+      "s": 9.56,
+      "e": 10.56,
+      "text": "Earth. That is a measurement"
+    },
+    {
+      "s": 10.56,
+      "e": 11.85,
+      "text": "across one dimension,"
+    },
+    {
+      "s": 11.98,
+      "e": 13.27,
+      "text": "from one side to the other."
+    },
+    {
+      "s": 13.46,
+      "e": 14.82,
+      "text": "Place Earth -size markers along"
+    },
+    {
+      "s": 14.82,
+      "e": 16.26,
+      "text": "the Sun's diameter, and the line"
+    },
+    {
+      "s": 16.26,
+      "e": 17.56,
+      "text": "explains the comparison. But"
+    },
+    {
+      "s": 17.56,
+      "e": 19.0,
+      "text": "a line of planets does not tell"
+    },
+    {
+      "s": 19.0,
+      "e": 20.24,
+      "text": "us how much space is inside"
+    },
+    {
+      "s": 20.24,
+      "e": 22.14,
+      "text": "the sphere. Width. Area and volume"
+    },
+    {
+      "s": 22.14,
+      "e": 23.66,
+      "text": "grow at different rates. Double"
+    },
+    {
+      "s": 23.66,
+      "e": 24.86,
+      "text": "a sphere's width while keeping"
+    },
+    {
+      "s": 24.86,
+      "e": 25.94,
+      "text": "its shape, and its volume"
+    },
+    {
+      "s": 25.94,
+      "e": 27.56,
+      "text": "grows by a factor of 8. Apply"
+    },
+    {
+      "s": 27.56,
+      "e": 28.96,
+      "text": "that idea to a ratio as large"
+    },
+    {
+      "s": 28.96,
+      "e": 30.2,
+      "text": "as this one. And the volume"
+    },
+    {
+      "s": 30.2,
+      "e": 31.31,
+      "text": "difference becomes enormous."
+    },
+    {
+      "s": 31.72,
+      "e": 33.02,
+      "text": "NASA's comparison puts the Sun's"
+    },
+    {
+      "s": 33.02,
+      "e": 34.8,
+      "text": "volume at about 1 .3 million Earth"
+    },
+    {
+      "s": 34.8,
+      "e": 36.47,
+      "text": "volumes. That is a volume ratio,"
+    },
+    {
+      "s": 36.54,
+      "e": 37.52,
+      "text": "rather than a claim about"
+    },
+    {
+      "s": 37.52,
+      "e": 38.9,
+      "text": "tightly packing actual planets"
+    },
+    {
+      "s": 38.9,
+      "e": 40.54,
+      "text": "inside a hollow star. Now return"
+    },
+    {
+      "s": 40.54,
+      "e": 41.87,
+      "text": "to the original Earth marker."
+    },
+    {
+      "s": 42.08,
+      "e": 43.06,
+      "text": "Nothing about its size has"
+    },
+    {
+      "s": 43.06,
+      "e": 44.32,
+      "text": "changed. The camera has simply"
+    },
+    {
+      "s": 44.32,
+      "e": 45.4,
+      "text": "shown the larger reference"
+    },
+    {
+      "s": 45.4,
+      "e": 46.96,
+      "text": "beside it. A close shot made"
+    },
+    {
+      "s": 46.96,
+      "e": 48.09,
+      "text": "our planet fill the frame,"
+    },
+    {
+      "s": 48.14,
+      "e": 49.44,
+      "text": "while the wider shot made the same"
+    },
+    {
+      "s": 49.44,
+      "e": 50.9,
+      "text": "planet appear tiny. Keeping that"
+    },
+    {
+      "s": 50.9,
+      "e": 52.12,
+      "text": "marker visible during the move"
+    },
+    {
+      "s": 52.12,
+      "e": 53.51,
+      "text": "lets us follow the scale change."
+    },
+    {
+      "s": 53.62,
+      "e": 54.79,
+      "text": "The camera creates the reveal,"
+    },
+    {
+      "s": 54.9,
+      "e": 55.76,
+      "text": "and the measurement keeps it"
+    },
+    {
+      "s": 55.76,
+      "e": 56.92,
+      "text": "honest. One small familiar"
+    },
+    {
+      "s": 56.92,
+      "e": 57.86,
+      "text": "sphere gives the much"
+    },
+    {
+      "s": 57.86,
+      "e": 58.77,
+      "text": "larger sphere a meaning."
+    }
+  ],
+  "captionY": 1700,
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 42
+    },
+    {
+      "id": 2,
+      "a": 42,
+      "b": 136
+    },
+    {
+      "id": 3,
+      "a": 136,
+      "b": 229
+    },
+    {
+      "id": 4,
+      "a": 229,
+      "b": 403
+    },
+    {
+      "id": 5,
+      "a": 403,
+      "b": 524
+    },
+    {
+      "id": 6,
+      "a": 524,
+      "b": 705
+    },
+    {
+      "id": 7,
+      "a": 705,
+      "b": 951
+    },
+    {
+      "id": 8,
+      "a": 951,
+      "b": 1060
+    },
+    {
+      "id": 9,
+      "a": 1060,
+      "b": 1203
+    },
+    {
+      "id": 10,
+      "a": 1203,
+      "b": 1381
+    },
+    {
+      "id": 11,
+      "a": 1381,
+      "b": 1686
+    },
+    {
+      "id": 12,
+      "a": 1686,
+      "b": 1767
+    }
+  ],
+  "voiceSha256": "c8f67bd705346baede1071773b7fdcf86170dbf2c6ab179357c852010b266940",
+  "wordsSha256": "0c1ee0893a90d85a6fa32b91f0d1f01ee81154856d88329a37e2576d47762256",
+  "directionSha256": "27f8dc986d8c583123bfae8990f5ac27ec3e0bc21ca5790a1a9c714440d40582"
+}

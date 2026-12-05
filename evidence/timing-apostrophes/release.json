@@ -1,0 +1,29 @@
+{
+  "record": {
+    "revision": "43236c3eb044",
+    "files": 950,
+    "manifest": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json"
+  },
+  "verify": {
+    "revision": "43236c3eb044",
+    "scope": "all",
+    "filesChecked": 950,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "state": "candidate pending evidence and owner review",
+      "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+    }
+  },
+  "bundleSha256": "66659be7bec00804a91e3ba58fcb417b0951760d36f696c3ae430d76576773cd",
+  "filesChanged": [
+    "references/fast-narration-tutorial.md",
+    "scripts/lock-direction.py",
+    "scripts/test-direction-handoff.py",
+    "scripts/voice_transcript.py"
+  ],
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\43236c3eb044-from-bac9d1e42ab6.zip",
+  "previousRevision": "a9471d4d213f"
+}

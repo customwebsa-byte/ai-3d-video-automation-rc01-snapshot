@@ -1,0 +1,32 @@
+{
+  "decodedCopies": [
+    {
+      "topic": "mechanism",
+      "maxDecodedPCMQuantizationDifference": 1.1920928955078125e-07,
+      "framesPerChannel": 2734368
+    },
+    {
+      "topic": "ocean",
+      "maxDecodedPCMQuantizationDifference": 1.1920928955078125e-07,
+      "framesPerChannel": 2915184
+    },
+    {
+      "topic": "history",
+      "maxDecodedPCMQuantizationDifference": 1.1920928955078125e-07,
+      "framesPerChannel": 2988768
+    },
+    {
+      "topic": "unusual",
+      "maxDecodedPCMQuantizationDifference": 1.1920928955078125e-07,
+      "framesPerChannel": 3049584
+    },
+    {
+      "topic": "scale",
+      "maxDecodedPCMQuantizationDifference": 1.1920928955078125e-07,
+      "framesPerChannel": 2827200
+    }
+  ],
+  "narrationFilesUnchanged": true,
+  "scaleEndingUserConfirmation": "../scale-caption-ending-listening-review.json",
+  "listeningAcceptanceNotInferred": true
+}

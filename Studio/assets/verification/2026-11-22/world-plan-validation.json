@@ -1,0 +1,46 @@
+{
+  "validWorldPlanAccepted": true,
+  "invalidPlansRejected": [
+    {
+      "case": "short-position",
+      "rejected": true,
+      "reason": "World camera positions and look targets need three coordinates"
+    },
+    {
+      "case": "invalid-fov",
+      "rejected": true,
+      "reason": "World camera pose contains invalid coordinates or lens values"
+    },
+    {
+      "case": "negative-box",
+      "rejected": true,
+      "reason": "World staging box has invalid coordinates or dimensions"
+    },
+    {
+      "case": "missing-follow-actor",
+      "rejected": true,
+      "reason": "Camera follows an actor without authored world motion"
+    },
+    {
+      "case": "incomplete-camera-plan",
+      "rejected": true,
+      "reason": "Every beat in a world camera plan needs its authored pose"
+    },
+    {
+      "case": "late-opening-arrival",
+      "rejected": true,
+      "reason": "Opening world-camera arrival must precede the next beat"
+    },
+    {
+      "case": "invalid-turn",
+      "rejected": true,
+      "reason": "World motion turn duration must be a positive frame count"
+    },
+    {
+      "case": "nonfinite-motion",
+      "rejected": true,
+      "reason": "World motion contains invalid coordinates"
+    }
+  ],
+  "previousPacketPreserved": true
+}

@@ -1,0 +1,91 @@
+{
+  "case": "scale",
+  "condition": "revised",
+  "guideRoot": "F:/ToolResources/AI-3D-Video-Automation",
+  "guideFilesActuallyRead": [
+    "AGENTS.md",
+    "SKILL.md",
+    "references/production-decisions.md",
+    "references/story-direction.md",
+    "references/production.md",
+    "references/character-actions.md",
+    "references/audio-direction.md"
+  ],
+  "inputFiles": {
+    "AGENTS.md": {
+      "bytes": 383,
+      "whitespaceWords": 53
+    },
+    "SKILL.md": {
+      "bytes": 4083,
+      "whitespaceWords": 506
+    },
+    "references/production-decisions.md": {
+      "bytes": 6644,
+      "whitespaceWords": 836
+    },
+    "references/story-direction.md": {
+      "bytes": 20636,
+      "whitespaceWords": 2971
+    },
+    "references/production.md": {
+      "bytes": 16434,
+      "whitespaceWords": 2234
+    },
+    "references/character-actions.md": {
+      "bytes": 13297,
+      "whitespaceWords": 1970
+    },
+    "references/audio-direction.md": {
+      "bytes": 11708,
+      "whitespaceWords": 1622
+    },
+    "references/evaluation/scale-prompt.md": {
+      "bytes": 1292,
+      "whitespaceWords": 182
+    }
+  },
+  "inputTotals": {
+    "bytes": 74477.0,
+    "whitespaceWords": 10374.0
+  },
+  "outputs": {
+    "SCRIPT.md": {
+      "bytes": 13885,
+      "whitespaceWords": 2153
+    },
+    "direction.json": {
+      "bytes": 27688,
+      "whitespaceWords": 2581
+    }
+  },
+  "outputTotalsExcludingMetadata": {
+    "bytes": 41573.0,
+    "whitespaceWords": 4734.0
+  },
+  "startUtc": "2026-11-22T20:25:44.230Z",
+  "startTimestampScope": "Recorded immediately after initial AGENTS.md, SKILL.md and brief read; earlier run start telemetry unavailable.",
+  "endUtc": "2026-11-22T20:29:58.0130119Z",
+  "reasoningEffort": "medium",
+  "model": "inherited parent model, no override",
+  "tokenTelemetry": {
+    "status": "unavailable",
+    "inputTokens": null,
+    "outputTokens": null,
+    "reasoningTokens": null
+  },
+  "readAccounting": "Full named guide files read by shell; combined display truncated part of story-direction.md, then missing schema sections read separately. Counts are full on-disk source-file counts, not model-visible token counts. No archives or other evaluation outputs inspected.",
+  "validation": {
+    "beats": 8,
+    "narrationWords": 140,
+    "timing": "provisional; no synthesis, alignment, lock, render or audience test",
+    "jsonParse": "passed"
+  },
+  "publicRationale": "Preserve a fixed Earth marker, reveal diameter ruler, demonstrate cubic scaling separately, finish with both ratios and equivalent-volume and spacing limits.",
+  "implementationAmbiguities": [
+    "No compiler schema execution in text exercise; custom geometry/staging metadata requires episode adapter.",
+    "Frame-zero pre-existing contact and immediate effect need compiler equality support; if unsupported omit ruler_press from compiled actions and drive button directly from open/rulerDepress while preserving zero-frame visible state.",
+    "Camera paths and six-unit equation panel need actual phone-size and corridor proof; wide E0 recognition depends on explicitly labeled live inset.",
+    "All phrase timing and 60-second estimate provisional until checked voice alignment; no scratch audio or audience proof exists."
+  ]
+}

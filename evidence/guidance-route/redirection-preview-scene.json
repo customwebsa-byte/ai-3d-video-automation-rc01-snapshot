@@ -1,0 +1,46 @@
+{
+  "provisionalSceneUsesOrdinaryComposition": true,
+  "checkedSceneUsesOrdinaryComposition": true,
+  "streamChecks": [
+    [
+      {
+        "codec_type": "video",
+        "width": 270,
+        "height": 480,
+        "nb_read_frames": "12",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "nb_read_frames": "19"
+      }
+    ],
+    [
+      {
+        "codec_type": "video",
+        "width": 270,
+        "height": 480,
+        "nb_read_frames": "12",
+        "side_data_list": [
+          {}
+        ]
+      }
+    ]
+  ],
+  "previewReceipt": {
+    "pictureSha256": "cfd8a66008cbdeeaa723f6fc406f581c8444fac1cc524b95cec5e33f48077e75",
+    "packetSha256": "3a31653363264ad55ce26a70ebaeb1fb44acd126eaf7a5875e7cd80f12e65e14",
+    "visualSourceSha256": "43591eb29a767197f6bb7f61b2f8bc5b801960a3c105c5217027fa5dfd0d3164",
+    "preview": true
+  },
+  "checkedReceipt": {
+    "pictureSha256": "cfd8a66008cbdeeaa723f6fc406f581c8444fac1cc524b95cec5e33f48077e75",
+    "packetSha256": "6acec9714aa442edc026e7bcd45eebc5dce572c812f808a60ce63d95fab5a34c",
+    "visualSourceSha256": "43591eb29a767197f6bb7f61b2f8bc5b801960a3c105c5217027fa5dfd0d3164"
+  },
+  "scope": "Synthetic tone and a simple technical scene measure route only. No speech or artistic acceptance.",
+  "scratchRemoved": true
+}

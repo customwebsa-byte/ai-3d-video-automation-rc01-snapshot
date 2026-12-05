@@ -1,0 +1,39 @@
+Usage: s2 [options]
+Options:
+  -m, --model        <path>   Path to GGUF model
+  -t, --tokenizer    <path>   Path to tokenizer.json
+  -text, --text      <text>   Text to synthesize
+  -pa, --prompt-audio <path>  Path to reference audio for cloning
+  -pt, --prompt-text <text>   Text of the reference audio
+  --voice            <id>     Load a saved voice profile
+  --save-voice                Save the encoded reference as a voice profile
+  --voice-dir        <path>   Directory used for saved voice profiles
+  --list-voices               List available saved voice profiles and exit
+  -o, --output       <path>   Output WAV path
+  -v, --vulkan     <id>   Vulkan device index (-1 = CPU)
+  -c, --cuda       <id>   CUDA device index (-1 = CPU)
+  -M, --metal             Use Metal backend (macOS only)
+  -ngl, --gpu-layers  <n>     Transformer layers on GPU (-1 = auto, 0 = CPU only)
+  -threads, --threads <n>     CPU threads (0 = auto)
+  -max-tokens, --max-tokens <n>  Max tokens to generate
+  --min-tokens-before-end <n> Minimum tokens before EOS is allowed
+  -temp, --temp, --temperature <f>  Temperature
+  -top-p, --top-p    <f>      Top-p sampling
+  -top-k, --top-k    <n>      Top-k sampling
+  --dynamic-normalize         Apply dynamic RMS normalization
+  --no-dynamic-normalize      Disable dynamic RMS normalization
+  --no-trim-silence           Keep trailing silence in output WAV
+  --trim-silence              Trim trailing silence in output WAV
+  --no-normalize              Keep original output peak level
+  --normalize                 Peak-normalize output WAV to 0.95
+  --codec-auto                Benchmark codec backends and keep the fastest (default)
+  --codec-follow-backend      Force codec to follow the selected GPU backend
+  --codec-cpu                 Force codec on CPU even when model uses GPU
+  --stream-file               Write output WAV through the streaming path
+  --stream-decode-stride <n>  Decode cadence in frames (0 = auto: server 4, file/offline 16)
+  --codec-context-frames <n>  Override codec decode history (lower uses less VRAM, default: auto)
+  --log-level <level>         error, warn, info, or debug (default: info)
+  --server                    Start HTTP server
+  -H, --host         <host>   Server host (default: 127.0.0.1)
+  -P, --port         <port>   Server port (default: 3030)
+  -h, --help                  Show this help

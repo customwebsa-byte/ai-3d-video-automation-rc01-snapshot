@@ -1,0 +1,643 @@
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+1
+ENGINEERING HANDOFF / MODULE 02 OF 18
+AI-3D-Video-Automation
+Audio Artifacts and Narration Stability
+Approved requirements, evidence, controlled local investigation and implementation acceptance plan.
+Document control
+Value
+Prepared
+24 November 2026
+Status
+Requirements agreed; practical investigation and implementation pending
+Baseline
+23 November 2026 release 3a60cf89903c; 840 reusable files verified in handoff
+Historical baseline
+22 November 2026 release c7c9ca5eb670; 495 files verified
+Intended operator
+AI agent in ChatGPT desktop / Work, with access to the Studio and local audio runtimes
+Authority
+Owner approves all shared Studio changes, model replacement/deletion and narrator
+identity; agent selects engineering methods within requirements
+Dependency
+Separate AI-2D-Animation-Studio provides approved reference and synthesis resources
+Primary objective
+Generate clear, stable, professional microphone-like narration locally. Preserve the personality and
+character of the approved SampleAudio Narrator. Deliver fast but natural speech with restrained,
+topic-appropriate emotion. Remove the cause of audible blips, cracking, buzz and robotic instability,
+rather than conceal them with processing.
+Quality takes precedence over compute time, resource use and token efficiency. Select the best suitable
+local models after testing. Do not define the final speaking rate or pause limits before the owner hears
+controlled samples.
+This is a specification, not an implementation receipt. No live Studio files, models or settings were changed. No
+recordings were listened to in this planning task. ElevenLabs-level quality is a target, not an established result.
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+2
+ISSUE 02 / 02
+Reader guide and scope
+ Pages
+Contents
+03–04
+Incident evidence and current status
+05–06
+Exact baseline, model inventory and sample-rate architecture
+07–08
+Approved quality requirements, model selection and cleanup
+09–10
+Controlled root-cause investigation and test design
+11–12
+Local fallback, guidance, workflow and owner auditions
+13
+Implementation sequence and acceptance criteria
+14–16
+Owner statements and engineering interpretations
+17
+Issue boundaries, deliverables and sources
+Read before implementation
+Use the current F: Studio root and the current production entry, not an old archive. Compare the live
+release to the November 23 record. Inspect active source, manifests and shared dependencies. If the
+live state differs, document it before applying this specification. Do not reintroduce historical instructions
+that were superseded.
+Scope
+Issue 02 covers source speech quality, generation stability, decoder, reference conditioning, model
+selection, acoustic processing and local recovery. The pacing audition is a required cross-module
+handoff; exact timing standards belong to Issue 03. Narrative endings belong to Issue 13; production
+architecture to Issue 15; sound effects and music to Issue 17; script and story to Issue 18.
+Issue 01 constraints
+Use existing working capabilities and progressive disclosure. Fix root causes. Use one responsible
+reviewer per issue, with deterministic tests for measurable properties. Avoid duplicate agents and
+redundant checks. Ordinary episode production cannot modify the shared Studio. Engineering
+improvements must be tested and pitched to the owner before integration. No arbitrary token budget
+may lower quality.
+Evidence labels: documented = source-backed; reported = owner observation; candidate = detector or hypothesis, not
+diagnosis; proposed = engineering decision requiring implementation/testing.
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+3
+ISSUE 02 / 03
+Incident record: zombie-ant narration
+The November 23 handoff attributes the investigated export to the zombie-ant project. The owner
+reported audible blips and an abrupt ending. The source request contains eight thoughts, each with one
+selected seed (1004). The owner’s exact audible blips have not been matched to timecodes.
+Candidate time
+Word
+Closest join
+Decoder screening
+10.47152 s
+body
+2.521 s
+Both community and native flagged
+17.08852 s
+bites
+2.106 s
+Community flagged; native not flagged
+46.34652 s
+becomes
+1.093 s
+Community flagged; native not flagged
+49.03652 s
+helping
+3.783 s
+Community flagged; native not flagged
+All four candidates are within takes, not at joins. The native decoder uses a different sample rate. A
+second-difference transient screen may respond differently to real consonants or sample-rate changes.
+Neither a positive nor a negative result proves audible quality. Do not conclude that the community
+decoder caused three defects without listening.
+Measured property
+Finding
+Source assembly
+8 thoughts, 7 joins; zero requested inserted silence; 12 ms trim guard
+Final encoded audio
+Approximately −16.05 LUFS, −2.67 dBTP; audio decoded 20 ms longer than picture
+Ending
+Final word aligned at 50.22 s; original dry end 50.428 s; trailing quiet about 13 ms
+Revised assembler
+Added 13,824 samples at 48 kHz (288 ms); new dry end 50.716 s; reserves 300 ms
+after estimated activity
+No packet evidence of an early mux cutoff was found. Word alignment is not an acoustic endpoint.
+Added silence provides room for resolution, but cannot repair a rising cadence, incomplete phoneme or
+poor ending performance. The full mix and actual defect timestamps remain unconfirmed.
+Source [H], PDF pp. 4, 8–9; embedded fresh-chat-evidence.zip, ant-review/review.json and zombie-ant/voice-request.json.
+The review manifest records listeningPerformed=false.
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+4
+ISSUE 02 / 04
+Historical evidence and open
+hypotheses
+ Fixture
+Speech duration
+Longest quiet
+Flagged pulses
+ASR edit groups
+Mechanism
+56.96 s
+150 ms
+8
+2
+Ocean
+60.72 s
+115 ms
+3
+5
+History
+62.24 s
+120 ms
+2
+3
+Unusual (frog)
+63.52 s
+150 ms
+1
+0
+Scale
+58.88 s
+145 ms
+0
+5
+The five source tracks had no full-scale or nonfinite samples. Historical screening used −40 dBFS for
+quiet and a 300 ms review threshold. The pulse counts are not confirmed audible artifacts and are not
+directly comparable to the later short-click detector. The Tonga case used a single 49.28 s, 48 kHz
+placement, so an internal splice cannot explain the reported defect in that particular take. A prior
+memory allocation failure does not explain an already generated rough syllable.
+What to investigate, not assume
+Possible causes: unsuitable conditioning or reference transcript; model-generated acoustic codes;
+sampling/seed or duration limits; decoder reconstruction; resampling; clipping or trim of speech sounds;
+fades and joins; pitch resets; mastering; masking by music/effects; encoder artifacts; playback device.
+Some are independent and may coexist.
+Detection limits
+The older pulse screen targets approximately 20–110 ms detached voiced pulses. The new screen
+targets roughly 1–3 ms local peaks relative to a 25 ms neighborhood. Both may miss audible problems
+or flag speech. A perfect ASR match, plausible duration, clean numerical peaks, and a passing technical
+report do not establish naturalness.
+The original November 22 guides favored a connected take; November 23 changed the default audition
+to complete spoken thoughts while retaining a connected comparator. The user reports shorter takes
+sound better. No controlled optimal duration has been measured.
+Sources [H] pp. 4, 26–28, 38, 74–76; [R] voice and acceptance sections. Historical approvals of specific sound effects are
+not complete-mix acceptance.
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+5
+ISSUE 02 / 05
+Exact documented voice baseline
+ Component
+Pinned setting / identity
+Narrator / production
+profile
+sample-audio-narrator-v1 / sampleaudio-fast-short
+Model
+Qwen/Qwen3-TTS-12Hz-1.7B-Base; revision
+fd4b254389122332181a7c3db7f27e918eec64e3
+Conditioning
+Recording 00, 3.29–12.95 s (9.66 s), 24 kHz mono; exact reference transcript and
+x_vector_only_mode=False
+Generation
+English; cuda:0; float16; eager attention; 6 CPU threads; seed 1004 per segment;
+maxNewTokens 1800; nonstreaming; other package defaults
+Decoding
+Codes after conditioning prefix only; pinned community 48 kHz CPU decoder; mono
+PCM16; attenuate uniformly only if peak would exceed 0.98
+Runtime versions
+qwen-tts 0.1.1; torch 2.8.0+cu126; transformers 4.57.3; soundfile 0.14.0
+Recognition
+Systran/faster-whisper-small.en; d1d751a5f8271d482d14ca55d9e2deeebbae577f; CPU
+int8, 6 threads, beam 5, English, word timestamps, VAD, no prior-text/script prompt
+Mastering
+75 Hz high-pass; 1.8 dB cut near 330 Hz; 1.5 dB presence boost near 3.9 kHz
+Assembly
+48 kHz PCM; 12 ms guard; up to 4 ms fade in quiet margin; joinPauseMs=0; −49 dBFS/280
+ms review flag in fast profile
+Export
+48 kHz stereo; target near −16 LUFS integrated, ≤ −2 dBTP post-encode
+These are recorded baseline settings, not requirements to preserve every parameter. Retain a
+reproducible baseline for comparison and obtain approval before changing the active profile. Confirm
+current files and hashes.
+Source [H] pp. 26, 74–76; shorts-evidence.zip:
+kb/assets/voice/{model-lock.json,sample-audio-narrator-v1.json,sampleaudio-fast-short.json}. The older profile has an
+unavailable historical Whale Fall audition path; do not treat it as an accessible reference.
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+6
+ISSUE 02 / 06
+Model inventory and signal
+architecture
+ Recorded model
+entry
+Repository / pinned revision
+qwen
+Qwen/Qwen3-TTS-12Hz-1.7B-Base
+fd4b254389122332181a7c3db7f27e918eec64e3
+customVoice
+Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice
+0c0e3051f131929182e2c023b9537f8b1c68adfe
+voiceDesign
+Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign
+5ecdb67327fd37bb2e042aab12ff7391903235d3
+whisper
+Systran/faster-whisper-small.en
+d1d751a5f8271d482d14ca55d9e2deeebbae577f
+The archived lock records all three Qwen variants at 1.7B. It does not prove every weight is physically
+installed or used. Base has about 3.86 GB of main weights; CustomVoice and VoiceDesign about 3.83 GB
+each. Each records an identical 682,293,092-byte tokenizer weight hash. Verify actual duplicates and
+safe sharing; do not delete a tokenizer that a retained model needs.
+12 Hz is not the waveform sample rate
+Qwen’s 12Hz designation refers to a 12.5 Hz encoded speech frame rate (16 codebooks in the
+documented architecture). The model predicts speech codes; the decoder reconstructs audio from them.
+The input reference is 24 kHz. The native decoder outputs 24 kHz; the pinned community decoder
+outputs 48 kHz. The production timeline remains 48 kHz.
+A 24 kHz waveform has a theoretical Nyquist limit of 12 kHz, and 48 kHz has a limit of 24 kHz.
+Resampling does not recover lost information. A learned higher-rate decoder can synthesize additional
+detail, but that is not evidence of superior or authentic high-frequency reconstruction. Buzz, phonetic
+errors and crackles can exist well below either limit.
+Official Qwen public family documentation distinguishes reference-cloning Base from
+instruction-controlled CustomVoice (1.7B) and VoiceDesign. Base’s performance notes in our current
+workflow guide selection, not direct emotional instructions. Research reports describe 25 Hz
+architectures, not proof of released compatible weights. Recheck availability at implementation.
+Sources [H] pp. 74–76; archived model lock; [Q], [T], [D].
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+7
+ISSUE 02 / 07
+Approved production requirements
+ ID
+Requirement
+N-01
+Generate locally. Do not introduce a paid or external generation dependency. Local alternatives and local
+fallback are required.
+N-02
+Prioritize perceptual speech quality, not inference time, model size or a numerical sample rate. Compare
+quality at matched playback level.
+N-03
+Preserve the approved voice personality, character and recognizable narrator identity. Alternative identity
+only after evidence and explicit owner listening approval.
+N-04
+Professional close-microphone impression: clean, intelligible, natural consonants, stable proximity, balanced
+warmth/presence, no distracting noise or synthetic buzz.
+N-05
+Balanced expressiveness; subtle exaggeration and emotional variation as the subject requires. Avoid
+monotone, theatrical extremes and uniform overemphasis.
+N-06
+Maintain natural speech articulation, breathing, pitch and cadence. Preserve whole phonemes and coherent
+thoughts. Fast does not mean rushed.
+N-07
+Do not set a permanent numeric speed or pause limit until comparative samples have been reviewed.
+Intentional pauses are permitted.
+N-08
+Select best validated model per required capability. Research current releases and test high-quality
+precision first; hardware feasibility is a deployment constraint.
+N-09
+Remove obsolete/unused models only after approved, tested replacements and verified dependency
+closure.
+N-10
+Do not modify shared Studio or 2D dependency during normal episode production. Engineering changes
+require owner approval.
+Quality target
+Aim for narration comparable to or better than ElevenLabs in naturalness, clarity, stability,
+expressiveness and repeatability. This is a perceptual benchmark, not a requirement to use ElevenLabs,
+obtain a paid account, or claim equivalence before evidence. Use lawfully available comparison material
+only; otherwise report the benchmark as unverified.
+Owner requirements from this conversation; N-01–N-10 are engineering interpretations. The exact pacing and new
+narrator approval remain open.
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+8
+ISSUE 02 / 08
+Model selection and safe resource
+cleanup
+ Capability
+Quality-first target / decision
+Reference cloning
+Current Qwen 1.7B Base is the largest listed public Base variant of the documented family.
+Retain baseline; test released superior local successor if available.
+Performance-controlled
+speech
+1.7B CustomVoice or VoiceDesign only if needed to test a useful, distinct capability. Both
+already have 1.7B entries in lock. Do not retain unneeded models.
+Tokenizer / decoder
+Compatible tokenizer; compare native 24 kHz and pinned community 48 kHz on identical
+codes. Verify exact source and revision; choose by listening.
+Recognition / alignment
+Evaluate Systran/faster-whisper-large-v3 (full model, not Turbo as initial quality-first
+candidate). Compare WER and actual timestamp accuracy; larger is not proof of better
+alignment.
+Other resources
+Inventory all audio-related models and optional restorers. Investigate improved released
+variants. Do not add speculative tools permanently.
+Controlled replacement and deletion
+1. Inventory model files, caches, symlinks/junctions, actual versions, checksums, dependencies, runtime
+precision, storage and GPU/CPU/RAM. 2. Identify all consumers including the sibling 2D Studio. 3.
+Research supported highest-quality candidates and licensing. 4. Stage replacements outside active
+Studio. 5. Run quality and feasibility tests, including offline fresh generation and alignment. 6. Pitch with
+evidence, costs and rollback. 7. Obtain explicit approval. 8. Switch active routes and manifests
+atomically; verify both Studios where affected. 9. Delete only confirmed unused/replaced weights and
+redundant caches; record actual freed bytes and deleted paths. Keep small version/hash/provenance
+records and recoverability instructions.
+Do not delete baseline weights before acceptance and rollback verification. Do not remove the native
+decoder or tokenizer needed by conditioning. Do not retain failed experimental model weights
+indefinitely; keep reproducible records, representative samples and any necessary rollback information.
+Never treat a shared resource as unused solely because it is not referenced in a 3D episode.
+Sources [H] pp. 74–76; archived lock; [Q], [W], [F]. Highest-quality candidate selection is proposed, not a completed
+model upgrade.
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+9
+ISSUE 02 / 09
+Root-cause investigation: first audible
+defect
+Work in an isolated engineering directory. Preserve original WAVs, generated codes where available,
+source request, profile, hashes, runtime versions, and final MP4. Reproduce the defect before changing
+configuration. Begin with the retained ant listening excerpts, then retrieve the full original sources from
+the live episode if available.
+Compare in order
+If defect first becomes audible here
+Raw decoder output
+Investigate reference conditioning, generated codes, model behavior or decoder.
+Compare identical codes through both decoder paths.
+Placed premaster
+Investigate sample conversion, trim, fades, joins, overlap, accidental discontinuities
+or phoneme loss.
+Mastered dry narration
+Investigate EQ, compression, de-essing, limiting, saturation or enhanced existing
+artifacts.
+Full soundtrack
+Investigate masking, stereo interaction, effects/music timing and gain; solo stems.
+Decoded final MP4
+Investigate encoding, sample-rate conversion, mux and playback; compare decoded
+PCM at matched level.
+Required evidence
+For every defect: identify episode, source file/hash, timestamp, word or sound, audible description, stage
+first heard, waveform/spectrogram context, hypotheses tested, exact changed variable, retest and
+residual uncertainty. Use waveform and spectral measures to guide listening, not as substitutes for it.
+Ant review windows: listen-01 through listen-07 at joins 5.354, 12.993, 19.195, 25.359, 32.273, 38.890
+and 45.254 s; listen-08 through listen-11 for four candidate clicks; listen-12 at 46.428–50.428 s. Each
+repeats premaster, dry mastered voice, encoded mono. The archive does not contain all necessary full
+raw takes. If unavailable, record missing evidence and regenerate a reproducible test without claiming it
+diagnoses the original incident.
+Listening authority
+Use one responsible reviewer and objective helpers. The agent must not claim to hear audio if its tools
+only measure or transcribe it. If actual listening is not available, present lossless audition files to the
+owner and mark listening acceptance pending.
+Source [H] pp. 4, 8, 26, 38; ant-review/review.json.
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+10
+ISSUE 02 / 10
+Controlled local experiments
+ Test
+Method and decision evidence
+T01 Baseline
+Regenerate known text with pinned reference, profile, seed and environment. Record
+output identity and whether the defect recurs.
+T02 Decoder
+Decode identical generated codes natively and with community model. Resample native
+once for a common 48 kHz comparison; retain original rates. Level-match, blind labels,
+compare audible artifacts, consonants and bandwidth.
+T03 Segment duration
+Compare connected, complete-thought and grouped-thought takes. Hold
+text/reference/profile constant; test several seeds. Listen to full passages, not isolated
+phrases only.
+T04 Generation settings
+Change one parameter or precision at a time; compare seeds, phoneme integrity, tone,
+output length and stability. Do not increase token cap blindly.
+T05 Reference
+Assess clean authorized references of same approved personality. Verify transcript and
+rights. Compare conditioning without changing other variables; test expressive context only
+if supported.
+T06 Mastering
+Compare raw, assembled, processed and decoded results. Start with light EQ; add
+restoration only when a demonstrated problem merits it.
+T07 Models
+Compare high-quality local candidates with baseline on same scripts, comparable identity,
+matched playback. Test full production-length passages and repeatability.
+T08 ASR
+Compare Small English and full Large V3 or better suitable model against human-reviewed
+transcript and word boundaries. Check names, numbers, hallucinations and timing.
+T09 Export
+Test final 48 kHz PCM and encoded MP4. Verify loudness, peaks, duration, speech
+intelligibility and artifacts under music/effects.
+Use multiple scripts: straightforward explanation, technical terminology, suspense/reveal, and natural
+closing. Use the same text across paired conditions. Record all failures, including out-of-memory and
+time requirements. Avoid cherry-picking one attractive sentence. A user-selected narrator/pacing
+sample is not sufficient evidence of reliability.
+Proposed protocol; actual sample count and tolerances are engineering decisions justified by evidence, not invented
+acceptance metrics.
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+11
+ISSUE 02 / 11
+Local fallback and guidance integration
+Primary recovery path
+Use the approved local generation route. If a take fails, identify where and why. Regenerate the affected
+complete thought using an alternative seed, preserve context, and select in passage. If clean clips join
+badly, retake both sides as one thought or move the boundary. If the defect is in decoding, compare the
+validated local decoder alternative; if in trimming or mixing, correct that stage. Re-align after a change.
+Fallback if the primary method cannot meet quality
+Prefer an already validated local route that preserves identity (e.g. alternate decoder or supported
+generation method). Investigate full-precision, CPU/offload or sequential execution where feasible rather
+than defaulting to a lower-quality model. If hardware prevents the preferred model, report the blocker,
+required resources and the best verified local alternative. Do not assume an external service, API key,
+subscription or cloud compute. No paid option is required for this project.
+Continue the episode with the best feasible recovery within approved boundaries. If quality remains
+below the standard, report the defect, attempts, chosen recovery and remaining limitation; label the
+output a technical preview or incomplete-quality result, not an approved final. Do not change shared
+Studio files during recovery.
+Instruction routing
+Retain the primary SKILL.md entry and specialist links. Route narration direction to the actual
+text/reference inputs, model-supported controls, audition/selection, assembly and alignment. Explicitly
+mark Base delivery fields as selection guidance. Preserve progressive disclosure; do not copy every
+voice instruction into every stage. Align active voice guides and configuration after approved changes.
+The 280 ms flag is a review cue, not a rejection limit. The zero-added-pause default does not mean no
+natural pause. Do not force speech into a duration by cutting phonemes, accelerating beyond natural
+articulation or erasing breathing. If a duration is fixed, coordinate script and picture with the narration
+timeline.
+Audio resolution
+Retain 48 kHz production. Assess lossless 24-bit masters and 32-bit float internal processing where
+useful. Existing PCM16 sources cannot regain missing precision. Test any precision changes across
+actual adapters before promotion. Do not apply generic noise reduction to every take or use EQ to
+conceal generation defects.
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+12
+ISSUE 02 / 12
+Auditions for the owner: pacing and
+identity
+Pacing is intentionally unresolved. The owner prefers fast, expressive narration with restrained
+emotional depth, close to the timing of Zack D. Films, but has not approved a particular speaking speed
+or pause distribution. Do not encode a blanket 250 ms maximum or the tentative one-second idea as a
+permanent requirement.
+Sample
+Audition intent
+A
+Fast, near-continuous delivery; reference for high momentum.
+B
+Fast with natural phrase separation; baseline candidate.
+C
+Fast with selective emphasis and purposeful pauses at meaningful changes.
+D
+Variable speed for simple versus dense information; natural breathing.
+E
+Moderately fast, clearer articulation; compare intelligibility.
+F
+Reference-matched timing using an owner-approved example, if lawfully accessible.
+Provide comparable WAV samples of the same original text with consistent voice and loudness. Include
+full thought transitions, not only an isolated phrase. Supply actual overall WPM (words / elapsed time ×
+60), articulation rate (words / speaking time × 60, with documented silence method), measured pause
+durations, total duration, reference/model/decoder/seed and any deliberate edits. Mark whether tempo
+changes are native performance or post-processing. Avoid arbitrary time stretching as the primary
+solution.
+The owner chooses which sample best represents the desired sound; the implementing agent converts
+the choice into practical conditional guidance. Defer exact pacing rules to Issue 03. Existing
+pauseAfterMs and pauseReason support purposeful breaks; measured gaps depend on source margins.
+Alternative narrator pitch
+First demonstrate the agent’s candidate against the approved narrator. Preserve personality, character,
+accent and energy as closely as practicable. Supply blind matched-level samples, then label them and
+describe benefits, drawbacks, resource needs and repeatability. Ask the owner for final approval before
+replacing the voice or reference. Keep the approved voice until the decision.
+No samples were generated or listened to for this handoff. The sample set is a proposed experimental design, not
+approved numerical pacing.
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+13
+ISSUE 02 / 13
+Implementation sequence and
+acceptance
+ Phase
+Required output / exit condition
+1. Inspect
+Current source and installed inventory; baseline hashes and dependency map; identify missing
+evidence.
+2. Reproduce
+Timestamped baseline comparison and source-to-export trace; no unsupported cause claim.
+3. Experiment
+Isolated T01–T09 results, controls, failures, resource feasibility and raw/processed samples.
+4. Select
+Best proven local path, narrator-preserving options, fallback, pacing auditions, owner pitch.
+5. Approve
+Explicit owner approval of shared changes, replacement identity and model deletion scope.
+6. Integrate
+Update active routes, model lock, profiles, guides and runtime setup; run fresh end-to-end
+audio test and affected 2D compatibility checks.
+7. Clean
+Remove only approved obsolete/unused weights; verify all consumers, hashes, storage and
+recovery.
+8. Accept
+Actual full-passage listening, complete export review and report of remaining limitations.
+Acceptance requirements
+A. No audible unwanted blips, buzz, cracking, robotic interruptions or damaged speech sounds in
+reviewed samples. B. Stable recognizable narrator, natural restrained emotion and professional clarity.
+C. Smooth complete thoughts, natural breath and intentional pauses. D. Reliable generation across
+multiple scripts and lengths, not one seed only. E. Correct recognition/alignment against actual speech.
+F. Clean encoded full mix at approved technical target; no unverified listening claim. G. Tested local
+fallback. H. Verified model inventory, no unnecessary weights, no broken dependencies. I. No shared
+changes without approval.
+Document the evaluated sample scope, reviewer, method, remaining failures and user approval. Do not
+mark the issue resolved if material listening, integration or quality evidence is missing. Numerical checks
+are necessary but cannot establish perceptual quality alone.
+Engineering sequence proposed to implement owner requirements under Issue 01. No live implementation performed.
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+14
+ISSUE 02 / 14
+Owner statements — quality and timing
+ I was thinking of a type of narration that sounded that it was recorded on a high quality microphone by a
+real person. It would have fast pacing but still retain emotional depth along. It would be crisp and clear
+audio that did not sound AI generated at all with that certain buzzing sound commonly found in AI
+generated voices.
+Engineering interpretation: Professional human-like source quality is the target. Acoustic defects and
+performance both require testing; 48 kHz alone is not a cure.
+ I want to equate or even be better than elevenlabs audio generation.
+Engineering interpretation: Use professional ElevenLabs-quality naturalness as an aspirational
+comparison; do not assert parity without controlled listening or introduce paid generation.
+ I specifically did not want pauses that were too long that didn't or weren't suppose to be there but
+maybe I did want a very short pause that is not more than 1 seconds long. I'm still not quite sure of what
+I wanted so could you please give me a few samples on Youtube that could help me pinpoint exactly the
+pacing.
+Engineering interpretation: The earlier pause restriction is not a fixed standard. Purpose matters. Exact
+pause range remains unresolved pending auditions.
+ It should sound expressive but not overly expressive with strong emotional points rather it should have
+a balanced equality for expressiveness. Maybe only a slight exaggeration depth but has emotional depth
+depending on the mood almost like how Zack D. Films.
+Engineering interpretation: Moderate baseline expressiveness, natural emphasis and topic-dependent
+emotion. Reference creator is a preference, not an instruction to clone a voice or copy content.
+ I think that we should leave the pacing part as a gray area that we must prove.
+Engineering interpretation: Do not select a permanent numerical pacing specification in this handoff.
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+15
+ISSUE 02 / 15
+Owner statements — models and
+resource policy
+ Alright in the PDF that we are going to generate that relates to this specific issue in the project I want
+you to include the fact that we must update every resource to the highest quality variant of each model.
+Engineering interpretation: Investigate and validate highest-quality released suitable models for every
+required audio capability. The archived Qwen lock already specifies 1.7B variants; do not assume an
+upgrade is available or useful.
+ I want to ensure that we do not have any additional an unnecessary models that are on the project so in
+the PDF I want an instruction that basically informs to delete the old models if they will be replaced and
+any unused models that we are not using completely.
+Engineering interpretation: Remove superseded and genuinely unused weights after approved
+replacements and dependency checks. Retain required shared resources, manifests and recoverability
+records.
+ Please also name me the variants in which we are updating to the highest quality regardless of
+compatibility with the strength of our GPU.
+Engineering interpretation: Select candidates on quality merits first, then explicitly verify hardware
+feasibility. Do not claim an infeasible model can execute locally. Report a blocker and a validated local
+alternative.
+ I think that we should instead instruct the agent that will be reconstructing and fixing our project create
+a few samples of speaking speeds and the articulation. After the options are shown let's choose what fits
+best.
+Engineering interpretation: Provide controlled audio auditions and measurements. Owner chooses
+preference; defer final timing policy to Issue 03.
+ For now I think that we should discuss more on how we can enhance the quality of the audio and
+narration along with the sound effects rather than specifying the speeds which is not possible.
+Engineering interpretation: Investigate narration quality now; preserve sound-effect requirements for
+Issue 17.
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+16
+ISSUE 02 / 16
+Owner statements — narrator and local
+generation
+ Question 01 - Yes i would permit that we would replace the narrator after listening to it but I would like
+to give a quick note. I like the current structure of the voice already, the personality of the voice I mean.
+I just want to enhance the voice in of itself not the personality behind it or the character behind the
+voice. We have the final say in that one but if the agent chooses to create it's own sample and pitch an
+audio to us then they are permitted to do that if they can prove it to themselves firs .
+Engineering interpretation: Keep the present personality and character as baseline. Permit tested
+alternative samples and a persuasive evidence-based pitch; owner decides whether the narrator
+changes. The agent must actually demonstrate the candidate rather than claim it sounds better.
+ Question 02 - We have no other choice but to prioritize local generation. I suppose to should create a
+back-up plan for that where we try to get the best quality as much as possible. I think that we just need
+better guidance here along with enhanced instructions.
+Engineering interpretation: Local generation is the production requirement. Provide a tested local
+fallback with the best feasible quality. No external or paid dependency is assumed. Improve guidance
+and execution of current capabilities before adding complexity.
+Prior module governance (retained)
+ Unless we are not actively modifying the Project then let's not permit or allow any modifications to it.
+Engineering interpretation: Separate episode production and authorized Studio engineering. No
+production-time modifications to shared code, profiles, models or library.
+ Our word has the final say.
+Engineering interpretation: All permanent shared changes require owner approval. Provide technical
+evidence and a pitch; do not silently integrate even a tested improvement.
+Quoted owner statements are verbatim excerpts from this planning conversation; spelling retained. Operational
+requirements are the interpretations, not unstructured quotations.
+AI-3D-Video-Automation  |  Issue 02  |  Planning handoff
+17
+ISSUE 02 / 17
+Files, related issues and source index
+Inspect and use existing routes
+F:\ToolResources\AI-3D-Video-Automation: SKILL.md; references/voice.md, fast-narration-tutorial.md,
+production.md, audio-direction.md; scripts/voice.mjs, voice-edit.py, voice-align.py, voice-review.py,
+voice_quality.py, setup-voice.ps1, lock-direction.py, directed-audio.py; assets/voice/model-lock.json,
+sampleaudio-fast-short.json, sample-audio-narrator-v1.json. Verify names against live files.
+Commands: node scripts/voice.mjs check; then audition, review, generate, align with
+projects/my-episode/voice-request.json and projects/my-episode. Read voice/voice.wav, narration.json,
+words.json, speech-audit.json and pacing-audit.json. Use schemaVersion 2 and stable segment IDs,
+seeds, takeSeed and intentional pause fields. Use AI_2D_STUDIO_ROOT or sibling installation; shared 2D
+paths include 02_Source_Code/Audio_Engine/reference-narration.mjs, reference_voice.py, voice.mjs,
+03_Configuration/Voice/default-narrator.json and 05_Assets/Reusable_Audio/SampleAudio_Narrator_v1.
+Verify profile/worker/decoder hashes.
+Deferred work
+Issue 03: audio continuity and synchronization, selected pace, articulation, pauses, retake timing and
+shared clock. Issue 05: captions. Issue 13: closing performance and release. Issue 15: module interfaces.
+Issue 17: procedural sounds, approved local recordings, licensed online sources, hybrids; optional AI
+audio only if justified (no installed service assumed). Realism and fit govern selection; rights and owner
+approval govern reusable library promotion. Issue 18: script and storytelling. Do not expand this repair
+into those modules.
+Source index
+[H] Shorts_Knowledge_Base_Production_Handoff.pdf, 232 pp.; current pp. 1–10, especially 4, 8–10; field guide pp. 26–28,
+38; voice pp. 74–76. Embedded fresh-chat-evidence.zip and shorts-evidence.zip (model lock, profiles, tutorial, requests,
+listening manifest). [R] YouTube_Shorts_Knowledge_Base_Conversation_and_System_Report_2026-11-22.pdf, 182 pp.,
+especially voice pp. 24–26 and acceptance. [I] Issue 01 Engineering Handoff, 24 Nov 2026. Owner statements from the
+current conversation.
+[Q] https://github.com/QwenLM/Qwen3-TTS | [T] https://arxiv.org/abs/2601.15621
+[D] https://huggingface.co/takuma104/Qwen3-TTS-Tokenizer-12Hz-48kHz
+[W] https://github.com/openai/whisper | [F] https://github.com/SYSTRAN/faster-whisper
+Public documentation checked 24 Nov 2026. The community decoder page is a candidate identity; exact local origin must
+be verified. Check current releases again before implementing.

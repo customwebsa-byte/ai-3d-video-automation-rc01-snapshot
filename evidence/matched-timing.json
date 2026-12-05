@@ -1,0 +1,22 @@
+[
+  {
+    "preview": false,
+    "removed": [
+      "captionY",
+      "captions"
+    ],
+    "sameNonCaptionFields": true,
+    "voiceSha256": "6e004e2694738470e0b0ed637f4f5b167fb6935faadda0060e970d31752ead12",
+    "wordsSha256": "ca24203651d27d86ca2eca4c00862b35428971220334fbab6243f0995ce808ae"
+  },
+  {
+    "preview": true,
+    "removed": [
+      "captionY",
+      "captions"
+    ],
+    "sameNonCaptionFields": true,
+    "voiceSha256": "6e004e2694738470e0b0ed637f4f5b167fb6935faadda0060e970d31752ead12",
+    "wordsSha256": "e969128253575eb467813032c233a72fb9c955339a156e96106480f252558006"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "revision": "eef253960738",
+  "prior": "37057725b2b9",
+  "modifiedPaths": [
+    "assets/remotion-starter/src/studio/character-action.ts",
+    "references/production.md",
+    "scripts/test-production-handoff.cjs"
+  ],
+  "bundle": "recovery/eef253960738-from-bac9d1e42ab6.zip",
+  "bundleMembersVerified": 48,
+  "bundleSHA256": "59a3b315bde32c40be96059fa22a982dd181c81f0ae2874783d3885c448c8e3b",
+  "filesVerified": 950,
+  "compilerRegression": "redirection-hold-compiler.json",
+  "productionRegression": "redirection-hold-runtime.json",
+  "existingPoseParity": "redirection-hold-existing-motion.json",
+  "motionPreview": "held-pose/encoded-comparison.json",
+  "scope": "Stationary hold, walk into hold, matched encoded excerpt and existing motion compatibility. Full artistic and independent acceptance remain open.",
+  "requirementLedgerLinks": {
+    "issues": 18,
+    "rows": 689,
+    "rowsWithEvidenceReferences": 184,
+    "localReferencesResolved": 746,
+    "scope": "Checks local artifact availability. Coverage and acceptance still require review."
+  }
+}

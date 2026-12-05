@@ -1,0 +1,51 @@
+{
+  "preview": true,
+  "seconds": 62.266666666666666,
+  "masterGain": 1.1564870729565062,
+  "integratedLUFS": -16.00000000000009,
+  "truePeakDBTP": -3.8237446827754367,
+  "cues": [
+    {
+      "id": "incidental",
+      "omitted": true,
+      "purpose": "Omit decorative motion and irrelevant environment sounds"
+    },
+    {
+      "id": "camera-reveal",
+      "frame": 1503,
+      "priority": 2,
+      "purpose": "Support the explanatory pull-back; not a recording of the bridge breaking",
+      "effectPeakDBFS": -24.899238045217473,
+      "localVoiceRMS": 0.09549553777377284,
+      "listeningReview": "required"
+    },
+    {
+      "id": "fastening-fracture",
+      "frame": 1123,
+      "priority": 3,
+      "purpose": "Make the visible fastening fracture recognizable using the approved stylized metal effect",
+      "effectPeakDBFS": -15.994472624968932,
+      "localVoiceRMS": 0.09031493294820823,
+      "listeningReview": "required"
+    },
+    {
+      "id": "deck-impact",
+      "frame": 1225,
+      "priority": 3,
+      "purpose": "Mark the deck reaching the water with the approved designed water impact",
+      "effectPeakDBFS": -16.966792383559884,
+      "localVoiceRMS": 0.08858164086303388,
+      "listeningReview": "required"
+    }
+  ],
+  "attribution": [],
+  "artisticReview": "pending listening",
+  "monoPeakDBFS": -3.846675036018752,
+  "runId": "233cda97c8d06a03da17528b4ca9736247cbcf0984131e82532774be8de7fbef",
+  "files": {
+    "voice.wav": "88e7c750906827e718a6e90128c0b0ddb351b450915aee7107f12d0c92e478a3",
+    "effects.wav": "94f80bba8b462584f81b81222a9e6a2a0d267cb07205623360ef09c059550cf4",
+    "music.wav": "986c2b91bbb3388bbc36f9cf0188e277cd93a1a206b1e0de51adaed751dc6fe5",
+    "mix.wav": "b8996234fe119eb82cf55b60700e4a0ae554a3ee5f73d03bba10b2ee0dbd9fb3"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "method": "Windows AppContainer primary token with no capabilities",
+  "scope": "Disposable child process proof. Does not claim enforcement for the ordinary Studio session.",
+  "reference": "https://learn.microsoft.com/en-us/windows/win32/secauthz/implementing-an-appcontainer",
+  "audioRuntime": {
+    "dspInterpreterSHA256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "requestInterpreterSHA256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "scope": "The recorded narration and word alignment are reused. This copy does not stage the Qwen weights."
+  },
+  "diagnosticChanges": {
+    "remotionVersion": "4.0.540",
+    "disposableOnly": true,
+    "chromeSHA256": "40fcceffa39380a1188ead560d9dea125d1075284ad56448be0c1282e4f652a7",
+    "stockBrowserRunnerSHA256": "e5401a2f9ddacefd34814025ce2a26c378584cab31237b1655d74c880e07adfe",
+    "pipeDiagnosticSHA256": "d7f9a825abdc7381ff3976c33e625ff19eb77738c2e599630ff2de66a6b78b08",
+    "scope": "Stock renderer, bundler and browser with test-only process and native path adapters.",
+    "encoder": {
+      "distribution": "Gyan FFmpeg 9.1 essentials",
+      "sha256": "ed8f66cb877087a96f5bbb40a2944f0e764f2ad8870d5cb647360d912e62bc07",
+      "scope": "Disposable staging only"
+    }
+  },
+  "sourceCandidate": "1dc2a56bcafc",
+  "isAppContainer": true,
+  "childExit": "0x00000000",
+  "episodeWritable": true,
+  "protectedReadable": true,
+  "protectedWrite": {
+    "denied": true,
+    "winerror": null
+  },
+  "protectedRename": {
+    "denied": true,
+    "winerror": 5
+  },
+  "protectedCreate": {
+    "denied": true,
+    "winerror": null
+  },
+  "ungrantedRead": {
+    "denied": true,
+    "winerror": null
+  },
+  "ordinaryEpisodeCreated": true,
+  "ordinaryLockSha256": "a6d671719d2aaca4bbaf4e4b008b5af8771ccdde57975447bcf22644c11f1357",
+  "clockFrames": 164,
+  "typecheckEvidence": "Same compiler, sources and 164-frame packet as appcontainer-remotion-pipes.json",
+  "ordinaryRenderInputHash": {
+    "stock": {
+      "exit": 0,
+      "stdout": "dd5f06fee5d98e70a8c720f718219502484b20501d7e74b7bbf4e60d01bd5ecd",
+      "stderr": ""
+    }
+  },
+  "diagnosticRender": {
+    "exit": 0,
+    "args": [
+      "ProtectedRoute",
+      "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation\\appcontainer-proof-_bslcwps\\Studio\\projects\\ProtectedRoute\\out\\protected-picture.mp4",
+      "--props=src/direction.json",
+      "--concurrency=1",
+      "--bundle-cache=false",
+      "--disallow-parallel-encoding"
+    ]
+  },
+  "ordinaryRouteError": "Command '[WindowsPath('F:/ToolResources/3D-Studio-Reconstruction/RC01/evidence/write-isolation/appcontainer-proof-_bslcwps/Studio/Dependencies/VideoAnalysis/python.exe'), '-B', WindowsPath('F:/ToolResources/3D-Studio-Reconstruction/RC01/evidence/write-isolation/appcontainer-proof-_bslcwps/Studio/scripts/directed-audio.py'), WindowsPath('F:/ToolResources/3D-Studio-Reconstruction/RC01/evidence/write-isolation/appcontainer-proof-_bslcwps/Studio/projects/ProtectedRoute'), '--picture', WindowsPath('F:/ToolResources/3D-Studio-Reconstruction/RC01/evidence/write-isolation/appcontainer-proof-_bslcwps/Studio/projects/ProtectedRoute/out/protected-picture.mp4'), '--export', WindowsPath('F:/ToolResources/3D-Studio-Reconstruction/RC01/evidence/write-isolation/appcontainer-proof-_bslcwps/Studio/exports/protected-final.mp4')]' timed out after 95.0 seconds",
+  "protectedSHA256Unchanged": true,
+  "artifacts": {
+    "protected-picture.receipt.json": "143413c372e447181e6e278a8b0f5c603c0e7c8649ad614596dee23beeb91198",
+    "protected-audio.log": "b3e483721324896e4814616a63bddaaaba8b49fcca8a0c148be98e4ac3f7ab1f"
+  },
+  "externalScratchRemoved": true,
+  "profileDeleteStatus": "0x00000000",
+  "profileRemoved": false
+}

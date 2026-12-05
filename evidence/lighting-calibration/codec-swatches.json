@@ -1,0 +1,335 @@
+{
+  "scope": "Known RGB input chips sent directly to bundled FFmpeg using the installed Remotion H.264 flags at reduced resolution. Pillow JPEG quality 80 approximates browser JPEG capture. Flat interior patches omit color bleeding at edges. This isolates encoding, not the Three.js render passes. PNG output is decoded as 601 limited where no tags are present.",
+  "results": [
+    {
+      "captureInput": "JPEG",
+      "codec": "mjpeg",
+      "matrixEnumReported": 5,
+      "rangeEnumReported": 2,
+      "maxPatchError": 2,
+      "patches": [
+        {
+          "authoredRGB": [
+            0,
+            0,
+            0
+          ],
+          "decodedRGB": [
+            0,
+            0,
+            0
+          ],
+          "maxChannelError": 0
+        },
+        {
+          "authoredRGB": [
+            20,
+            20,
+            20
+          ],
+          "decodedRGB": [
+            20,
+            20,
+            20
+          ],
+          "maxChannelError": 0
+        },
+        {
+          "authoredRGB": [
+            96,
+            96,
+            96
+          ],
+          "decodedRGB": [
+            96,
+            96,
+            96
+          ],
+          "maxChannelError": 0
+        },
+        {
+          "authoredRGB": [
+            128,
+            128,
+            128
+          ],
+          "decodedRGB": [
+            128,
+            128,
+            128
+          ],
+          "maxChannelError": 0
+        },
+        {
+          "authoredRGB": [
+            235,
+            235,
+            235
+          ],
+          "decodedRGB": [
+            235,
+            235,
+            235
+          ],
+          "maxChannelError": 0
+        },
+        {
+          "authoredRGB": [
+            255,
+            255,
+            255
+          ],
+          "decodedRGB": [
+            255,
+            255,
+            255
+          ],
+          "maxChannelError": 0
+        },
+        {
+          "authoredRGB": [
+            228,
+            52,
+            38
+          ],
+          "decodedRGB": [
+            227,
+            51,
+            37
+          ],
+          "maxChannelError": 1
+        },
+        {
+          "authoredRGB": [
+            21,
+            153,
+            178
+          ],
+          "decodedRGB": [
+            20,
+            151,
+            178
+          ],
+          "maxChannelError": 2
+        },
+        {
+          "authoredRGB": [
+            254,
+            214,
+            135
+          ],
+          "decodedRGB": [
+            253,
+            213,
+            135
+          ],
+          "maxChannelError": 1
+        },
+        {
+          "authoredRGB": [
+            168,
+            205,
+            255
+          ],
+          "decodedRGB": [
+            167,
+            205,
+            254
+          ],
+          "maxChannelError": 1
+        },
+        {
+          "authoredRGB": [
+            45,
+            147,
+            77
+          ],
+          "decodedRGB": [
+            45,
+            147,
+            77
+          ],
+          "maxChannelError": 0
+        },
+        {
+          "authoredRGB": [
+            125,
+            62,
+            170
+          ],
+          "decodedRGB": [
+            125,
+            61,
+            169
+          ],
+          "maxChannelError": 1
+        }
+      ]
+    },
+    {
+      "captureInput": "PNG",
+      "codec": "png",
+      "matrixEnumReported": 2,
+      "rangeEnumReported": 0,
+      "maxPatchError": 3,
+      "patches": [
+        {
+          "authoredRGB": [
+            0,
+            0,
+            0
+          ],
+          "decodedRGB": [
+            0,
+            0,
+            0
+          ],
+          "maxChannelError": 0
+        },
+        {
+          "authoredRGB": [
+            20,
+            20,
+            20
+          ],
+          "decodedRGB": [
+            19,
+            19,
+            19
+          ],
+          "maxChannelError": 1
+        },
+        {
+          "authoredRGB": [
+            96,
+            96,
+            96
+          ],
+          "decodedRGB": [
+            95,
+            95,
+            95
+          ],
+          "maxChannelError": 1
+        },
+        {
+          "authoredRGB": [
+            128,
+            128,
+            128
+          ],
+          "decodedRGB": [
+            128,
+            128,
+            128
+          ],
+          "maxChannelError": 0
+        },
+        {
+          "authoredRGB": [
+            235,
+            235,
+            235
+          ],
+          "decodedRGB": [
+            235,
+            235,
+            235
+          ],
+          "maxChannelError": 0
+        },
+        {
+          "authoredRGB": [
+            255,
+            255,
+            255
+          ],
+          "decodedRGB": [
+            255,
+            255,
+            255
+          ],
+          "maxChannelError": 0
+        },
+        {
+          "authoredRGB": [
+            228,
+            52,
+            38
+          ],
+          "decodedRGB": [
+            226,
+            50,
+            35
+          ],
+          "maxChannelError": 3
+        },
+        {
+          "authoredRGB": [
+            21,
+            153,
+            178
+          ],
+          "decodedRGB": [
+            20,
+            151,
+            178
+          ],
+          "maxChannelError": 2
+        },
+        {
+          "authoredRGB": [
+            254,
+            214,
+            135
+          ],
+          "decodedRGB": [
+            252,
+            213,
+            133
+          ],
+          "maxChannelError": 2
+        },
+        {
+          "authoredRGB": [
+            168,
+            205,
+            255
+          ],
+          "decodedRGB": [
+            167,
+            204,
+            253
+          ],
+          "maxChannelError": 2
+        },
+        {
+          "authoredRGB": [
+            45,
+            147,
+            77
+          ],
+          "decodedRGB": [
+            44,
+            145,
+            77
+          ],
+          "maxChannelError": 2
+        },
+        {
+          "authoredRGB": [
+            125,
+            62,
+            170
+          ],
+          "decodedRGB": [
+            124,
+            61,
+            169
+          ],
+          "maxChannelError": 1
+        }
+      ]
+    }
+  ]
+}

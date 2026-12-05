@@ -1,0 +1,300 @@
+{
+  "preview": false,
+  "timingReview": "checked words file",
+  "wordTimingsPath": "voice/words.json",
+  "timing": {
+    "total": 164,
+    "fps": 30,
+    "events": {
+      "start": 0,
+      "contact": 1,
+      "effect": 94,
+      "end": 100,
+      "shadowStarts": 69,
+      "shadowHigh": 97,
+      "notice": 89,
+      "press": 108,
+      "letGo": 125,
+      "settled": 145
+    },
+    "actions": [
+      {
+        "actor": "walker",
+        "target": "platform",
+        "purpose": "carry the lantern",
+        "start": "start",
+        "contact": "contact",
+        "effect": "effect",
+        "end": "end",
+        "motion": {
+          "kind": "linear",
+          "from": [
+            -1.7,
+            0,
+            0
+          ],
+          "to": [
+            1.4,
+            0,
+            0
+          ],
+          "fromYaw": 0,
+          "toYaw": 0
+        }
+      }
+    ]
+  },
+  "audio": {
+    "cues": [
+      {
+        "id": "contact",
+        "priority": 2,
+        "event": "press",
+        "duration": 0.15,
+        "peakDBFS": -28,
+        "purpose": "The station button clicks under the free hand.",
+        "recipe": {
+          "kind": "ding",
+          "frequency": 720,
+          "decay": 34
+        }
+      }
+    ],
+    "music": [],
+    "fps": 30
+  },
+  "plan": {
+    "topic": "The platform shadow",
+    "fps": 30,
+    "total": 164,
+    "beats": [
+      {
+        "frame": 0,
+        "purpose": "The light swings as she crosses the platform.",
+        "narration": "The light swings as she crosses the platform.",
+        "stage": {
+          "zone": "platform",
+          "move": "parallel track",
+          "change": "The light swings as she crosses the platform.",
+          "handoff": "lantern in moving hand"
+        },
+        "camera": {
+          "world": {
+            "pos": [
+              0.18,
+              1.25,
+              3.7
+            ],
+            "look": [
+              0,
+              1.0,
+              0
+            ],
+            "fov": 38,
+            "roll": 0
+          },
+          "inspectionTarget": "hand and lantern",
+          "departure": {
+            "frame": 64,
+            "pose": {
+              "pos": [
+                0.35,
+                1.23,
+                3.65
+              ],
+              "look": [
+                0.08,
+                1.01,
+                0
+              ],
+              "fov": 38,
+              "roll": 0
+            }
+          },
+          "cut": false,
+          "followActor": "walker"
+        },
+        "start": 0,
+        "end": 69
+      },
+      {
+        "purpose": "Then her shadow climbs the wall.",
+        "narration": "Then her shadow climbs the wall.",
+        "stage": {
+          "zone": "street end of platform",
+          "move": "reverse down the platform toward the street",
+          "change": "Then her shadow climbs the wall.",
+          "handoff": "lantern in moving hand"
+        },
+        "camera": {
+          "world": {
+            "pos": [
+              -3.2,
+              1.3,
+              -0.65
+            ],
+            "look": [
+              0.2,
+              0.98,
+              0.1
+            ],
+            "fov": 43,
+            "roll": 0
+          },
+          "inspectionTarget": "back of cap, working hand and street beyond the platform",
+          "departure": {
+            "frame": 98,
+            "pose": {
+              "pos": [
+                -2.9,
+                1.4,
+                -0.68
+              ],
+              "look": [
+                0.3,
+                1,
+                0.12
+              ],
+              "fov": 44,
+              "roll": 0
+            }
+          },
+          "cut": true,
+          "followActor": "walker"
+        },
+        "phrase": "Then her shadow",
+        "start": 69,
+        "end": 100
+      },
+      {
+        "purpose": "The free hand presses the station button.",
+        "narration": "the wall, even though her feet stay on the ground.",
+        "stage": {
+          "zone": "street end of platform",
+          "move": "cut to working side",
+          "change": "Hand presses button; its light comes on.",
+          "handoff": "follow the free hand to the call post"
+        },
+        "camera": {
+          "world": {
+            "pos": [
+              1.8,
+              1.7,
+              2.6
+            ],
+            "look": [
+              0.24,
+              1.23,
+              0.05
+            ],
+            "fov": 36,
+            "roll": 0
+          },
+          "inspectionTarget": "hand touching the station button and the reaction",
+          "departure": {
+            "frame": 163,
+            "pose": {
+              "pos": [
+                1.5,
+                1.5,
+                2.95
+              ],
+              "look": [
+                0.16,
+                1.22,
+                0
+              ],
+              "fov": 39,
+              "roll": 0
+            }
+          },
+          "cut": true,
+          "followActor": "walker"
+        },
+        "frame": 100,
+        "start": 100,
+        "end": 164
+      }
+    ],
+    "cameraMode": "inspection-v1"
+  },
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 69
+    },
+    {
+      "id": 2,
+      "a": 69,
+      "b": 100
+    },
+    {
+      "id": 3,
+      "a": 100,
+      "b": 164
+    }
+  ],
+  "voiceSha256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a",
+  "wordsSha256": "651e7d511a13c0bb80ba300ca883e16b30b11a682015f8ca9b7633787eef8f9e",
+  "directionSha256": "e3cfd33863d323ce150a64138eaf3144824dd72d1ce9f943ee5b9bf6173c36f5",
+  "cast": {
+    "walker": {
+      "outfit": {
+        "jacket": "#177d79",
+        "pants": "#493e50",
+        "boots": "#302b32",
+        "hat": "cap",
+        "cap": "#c26943",
+        "sash": "#dbaf72",
+        "skin": "#f7eade",
+        "cloth": "ribbed",
+        "hair": "#534239"
+      },
+      "seed": 32,
+      "reach": {
+        "side": 1,
+        "target": [
+          1.81,
+          1.08,
+          0.27
+        ],
+        "start": "notice",
+        "contact": "press",
+        "release": "letGo",
+        "end": "settled"
+      },
+      "reaction": {
+        "start": "shadowStarts",
+        "peak": "press",
+        "end": "settled"
+      }
+    }
+  },
+  "lighting": {
+    "preset": "day",
+    "sunPosition": [
+      -4,
+      4,
+      3
+    ],
+    "target": [
+      0,
+      0.7,
+      -1
+    ],
+    "keyIntensity": 0.82,
+    "fillIntensity": 0.66,
+    "bloom": 0.05
+  },
+  "planned": [
+    [
+      69,
+      69
+    ],
+    [
+      100,
+      100
+    ]
+  ]
+}

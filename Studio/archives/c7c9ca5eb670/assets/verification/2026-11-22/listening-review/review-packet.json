@@ -1,0 +1,270 @@
+{
+  "date": "2026-11-22",
+  "parentRevision": "067b13313728",
+  "method": "Actual encoded stereo AAC decoded at 48 kHz and written as PCM24 with no gain, pitch or speed processing. The focused mono-source ending uses the decoder standard mono-to-stereo mapping and the stated source interval; no speech content was edited.",
+  "reviewer": "User confirmed scale ending only; complete mixes await listening",
+  "accepted": false,
+  "narrationModified": false,
+  "generationSettingsModified": false,
+  "items": [
+    {
+      "topic": "mechanism",
+      "encodedVideo": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\mechanism\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4",
+      "encodedVideoSha256": "0df4961acdcf080326cbab5629b15a04e2f1961e443f19c7d683887b572342cb",
+      "sourceNarrationSha256": "b646afc6bae246993b5989e75373311f58fafa488c609fc265eaaf296c707406",
+      "listeningAudio": "assets/verification/2026-11-22/listening-review/mechanism-encoded-mix.wav",
+      "listeningAudioSha256": "83bcd6cfee87da8a49b5392d815b4f00cd36bba5e276d9d70bbcdffdd2f728d0",
+      "seconds": 56.966,
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "here is",
+          "recognized": "here's",
+          "reviewStartSeconds": 34.18,
+          "reviewEndSeconds": 36.04,
+          "decision": "unreviewed; no source or caption edits authorized by this report"
+        },
+        {
+          "kind": "replace",
+          "expected": "enlarged",
+          "recognized": "enlarge",
+          "reviewStartSeconds": 44.88,
+          "reviewEndSeconds": 46.8,
+          "decision": "unreviewed; no source or caption edits authorized by this report"
+        }
+      ],
+      "zeroDurationRecognizedWords": [],
+      "accepted": false,
+      "status": "Ready for actual listening; no inferred approval"
+    },
+    {
+      "topic": "ocean",
+      "encodedVideo": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\ocean\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4",
+      "encodedVideoSha256": "464d273ab98e3e6a5186c4dea29e07a4c3f71d1f3c89ac0655912475ea59e9e0",
+      "sourceNarrationSha256": "780c3d6254e18821df5535f86187e9366a7c0d95bec4a83d73b4a66487e19bd5",
+      "listeningAudio": "assets/verification/2026-11-22/listening-review/ocean-encoded-mix.wav",
+      "listeningAudioSha256": "c6ed1b21fb9956b3f45c7798af0d18d43565d397800ef6d1221a782faffbfa83",
+      "seconds": 60.733,
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "eleven",
+          "recognized": "11",
+          "reviewStartSeconds": 6.24,
+          "reviewEndSeconds": 8.68,
+          "decision": "unreviewed; no source or caption edits authorized by this report"
+        },
+        {
+          "kind": "replace",
+          "expected": "here is",
+          "recognized": "here's",
+          "reviewStartSeconds": 10.34,
+          "reviewEndSeconds": 12.58,
+          "decision": "unreviewed; no source or caption edits authorized by this report"
+        },
+        {
+          "kind": "replace",
+          "expected": "ten",
+          "recognized": "10",
+          "reviewStartSeconds": 19.36,
+          "reviewEndSeconds": 21.28,
+          "decision": "unreviewed; no source or caption edits authorized by this report"
+        },
+        {
+          "kind": "replace",
+          "expected": "hull",
+          "recognized": "hall",
+          "reviewStartSeconds": 48.18,
+          "reviewEndSeconds": 49.86,
+          "decision": "unreviewed; no source or caption edits authorized by this report"
+        },
+        {
+          "kind": "replace",
+          "expected": "has",
+          "recognized": "is",
+          "reviewStartSeconds": 52.9,
+          "reviewEndSeconds": 54.86,
+          "decision": "unreviewed; no source or caption edits authorized by this report"
+        }
+      ],
+      "zeroDurationRecognizedWords": [],
+      "accepted": false,
+      "status": "Ready for actual listening; no inferred approval"
+    },
+    {
+      "topic": "history",
+      "encodedVideo": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\history\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4",
+      "encodedVideoSha256": "4c90961e7ed1401c222a641bee1e2083a79b15be3510eb43c912ea9413e11538",
+      "sourceNarrationSha256": "341fb9cdf4bff9eff632e00faf65e78c24339d5519b2d09c098e2dfc6c7e9730",
+      "listeningAudio": "assets/verification/2026-11-22/listening-review/history-encoded-mix.wav",
+      "listeningAudioSha256": "edd53565f4d40c00f225f142a957d49bab55c0bb875541a4e32185b71fff3a65",
+      "seconds": 62.266,
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "eighteen thirty one",
+          "recognized": "1831",
+          "reviewStartSeconds": 6.32,
+          "reviewEndSeconds": 9.06,
+          "decision": "unreviewed; no source or caption edits authorized by this report"
+        },
+        {
+          "kind": "replace",
+          "expected": "describe",
+          "recognized": "described",
+          "reviewStartSeconds": 35.68,
+          "reviewEndSeconds": 38.06,
+          "decision": "unreviewed; no source or caption edits authorized by this report"
+        },
+        {
+          "kind": "insert",
+          "expected": "",
+          "recognized": "of",
+          "reviewStartSeconds": 56.6,
+          "reviewEndSeconds": 58.4,
+          "decision": "unreviewed; no source or caption edits authorized by this report"
+        }
+      ],
+      "zeroDurationRecognizedWords": [
+        {
+          "word": "Its",
+          "startSeconds": 33.82,
+          "endSeconds": 33.82,
+          "probability": 0.6947898268699646
+        },
+        {
+          "word": "Contemporary",
+          "startSeconds": 36.28,
+          "endSeconds": 36.28,
+          "probability": 0.9527403116226196
+        }
+      ],
+      "accepted": false,
+      "status": "Ready for actual listening; no inferred approval"
+    },
+    {
+      "topic": "unusual",
+      "encodedVideo": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\unusual\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4",
+      "encodedVideoSha256": "1b157330885c5f2e5c7c21138c00b7d1a2ee6d85ba4949b05a4b66ed1e0ee4e2",
+      "sourceNarrationSha256": "6e004e2694738470e0b0ed637f4f5b167fb6935faadda0060e970d31752ead12",
+      "listeningAudio": "assets/verification/2026-11-22/listening-review/unusual-encoded-mix.wav",
+      "listeningAudioSha256": "ab61c8b65395f403c20c75cb26047ef1605558110c16947b2613ef32e7cee098",
+      "seconds": 63.533,
+      "differences": [],
+      "zeroDurationRecognizedWords": [
+        {
+          "word": "A",
+          "startSeconds": 4.1,
+          "endSeconds": 4.1,
+          "probability": 0.9667815566062927
+        },
+        {
+          "word": "Ice",
+          "startSeconds": 19.32,
+          "endSeconds": 19.32,
+          "probability": 0.9897081851959229
+        }
+      ],
+      "accepted": false,
+      "status": "Ready for actual listening; no inferred approval"
+    },
+    {
+      "topic": "scale",
+      "encodedVideo": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\scale\\out\\caption-review-c7c9ca5eb670\\captioned-preview.mp4",
+      "encodedVideoSha256": "bf30671c1c6d6df457075db11649dfbdedb6b54f36dba4f64eaa62f7df71f3e3",
+      "sourceNarrationSha256": "c8f67bd705346baede1071773b7fdcf86170dbf2c6ab179357c852010b266940",
+      "listeningAudio": "assets/verification/2026-11-22/listening-review/scale-encoded-mix.wav",
+      "listeningAudioSha256": "351811ca05523e250ce880c44933e67032a228b57ccf4d1ec8f9da243adfb92f",
+      "seconds": 58.9,
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "a hundred and nine",
+          "recognized": "109",
+          "reviewStartSeconds": 7.36,
+          "reviewEndSeconds": 9.72,
+          "decision": "unreviewed; no source or caption edits authorized by this report"
+        },
+        {
+          "kind": "replace",
+          "expected": "sized",
+          "recognized": "size",
+          "reviewStartSeconds": 12.98,
+          "reviewEndSeconds": 15.06,
+          "decision": "unreviewed; no source or caption edits authorized by this report"
+        },
+        {
+          "kind": "replace",
+          "expected": "eight",
+          "recognized": "8",
+          "reviewStartSeconds": 26.1,
+          "reviewEndSeconds": 28.16,
+          "decision": "unreviewed; no source or caption edits authorized by this report"
+        },
+        {
+          "kind": "replace",
+          "expected": "one point three",
+          "recognized": "1 3",
+          "reviewStartSeconds": 32.82,
+          "reviewEndSeconds": 35.1,
+          "decision": "unreviewed; no source or caption edits authorized by this report"
+        },
+        {
+          "kind": "insert",
+          "expected": "",
+          "recognized": "thank you for watching",
+          "reviewStartSeconds": 57.98,
+          "reviewEndSeconds": 58.9,
+          "decision": "Resolved by user listening: absent in original speech; corrected derivative timing/caption data."
+        }
+      ],
+      "zeroDurationRecognizedWords": [
+        {
+          "word": "Thank",
+          "startSeconds": 58.7,
+          "endSeconds": 58.7,
+          "probability": 0.010847496800124645
+        },
+        {
+          "word": "you",
+          "startSeconds": 58.7,
+          "endSeconds": 58.7,
+          "probability": 0.9495465159416199
+        },
+        {
+          "word": "for",
+          "startSeconds": 58.7,
+          "endSeconds": 58.7,
+          "probability": 0.372050940990448
+        }
+      ],
+      "accepted": false,
+      "status": "Ready for actual listening; no inferred approval",
+      "focusedOriginalEnding": {
+        "path": "assets/verification/2026-11-22/listening-review/scale-ending-original.wav",
+        "sha256": "e92f13637166d12313d2a160324788d586bd479c852e7277c0c1c28cfc622304",
+        "sourceRangeSeconds": [
+          54.5,
+          58.88
+        ],
+        "expectedLastSentence": "One small familiar sphere gives the much larger sphere a meaning.",
+        "asrOnlyAddition": "Thank you for watching.",
+        "recognizerAdditionRangeSeconds": [
+          58.7,
+          58.8
+        ],
+        "zeroDurationAdditionWords": 3,
+        "heardByReviewer": true,
+        "userFeedback": "It ends at “a meaning”",
+        "finding": "User confirmed it ends at a meaning; unsupported closing caption removed and full scale picture rerendered."
+      }
+    }
+  ],
+  "limits": [
+    "Word differences and zero-duration tokens flag recognition uncertainty; they do not establish audible errors.",
+    "The user approval of the 13-second history audition remains separate.",
+    "Full encoded listening is still required for intelligibility, focal sounds, music quality and ending."
+  ],
+  "scaleEndingReview": "../scale-caption-ending-listening-review.json",
+  "currentVideoRevision": "c7c9ca5eb670"
+}

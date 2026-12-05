@@ -1,0 +1,126 @@
+{
+  "scope": "Current protected candidate resource groups, excluding the editable queue and external labs. Byte totals are logical file sizes. Linked directories were not followed or counted again.",
+  "groups": {
+    "Studio/Dependencies": {
+      "role": "installed toolchains and approved voice runtime",
+      "files": 28884,
+      "logicalBytes": 7646716151,
+      "excludedReparsePoints": []
+    },
+    "Studio/AI_Models": {
+      "role": "installed narration and alignment files; optional model disposition remains governed",
+      "files": 41,
+      "logicalBytes": 14071025642,
+      "excludedReparsePoints": []
+    },
+    "Studio/.remotion": {
+      "role": "installed 3D-owned render browser",
+      "files": 22,
+      "logicalBytes": 317701667,
+      "excludedReparsePoints": []
+    },
+    "Studio/assets/remotion-starter/node_modules": {
+      "role": "installed 3D-owned renderer dependency closure",
+      "files": 16993,
+      "logicalBytes": 586682566,
+      "excludedReparsePoints": []
+    },
+    "Studio/assets/remotion-starter": {
+      "role": "new episode source, registered preview and pinned manifests",
+      "files": 54,
+      "logicalBytes": 777132,
+      "excludedReparsePoints": []
+    },
+    "Studio/assets/voice": {
+      "role": "narration authority, reference and runtime support",
+      "files": 111,
+      "logicalBytes": 720914518,
+      "excludedReparsePoints": []
+    },
+    "Studio/assets/character-reference": {
+      "role": "character source and style references",
+      "files": 4,
+      "logicalBytes": 869092,
+      "excludedReparsePoints": []
+    },
+    "Studio/assets/audio": {
+      "role": "approved sound resource registry and cues",
+      "files": 3,
+      "logicalBytes": 372073,
+      "excludedReparsePoints": []
+    },
+    "Studio/assets/verification": {
+      "role": "verified engineering results and release manifests",
+      "files": 127,
+      "logicalBytes": 136843210,
+      "excludedReparsePoints": []
+    },
+    "Studio/assets/captions": {
+      "role": "empty historical path; no production reader discovered",
+      "files": 0,
+      "logicalBytes": 0,
+      "excludedReparsePoints": []
+    },
+    "Studio/references": {
+      "role": "active guides plus retained evidence and optional sources",
+      "files": 209,
+      "logicalBytes": 23849901,
+      "excludedReparsePoints": []
+    },
+    "Studio/fixtures": {
+      "role": "engineering and regression fixtures",
+      "files": 412,
+      "logicalBytes": 2585601745,
+      "excludedReparsePoints": []
+    },
+    "Studio/archives": {
+      "role": "release and historical preservation",
+      "files": 497,
+      "logicalBytes": 955027681,
+      "excludedReparsePoints": []
+    },
+    "Studio/exports": {
+      "role": "delivered or review masters and receipts",
+      "files": 88,
+      "logicalBytes": 296617293,
+      "excludedReparsePoints": []
+    },
+    "Studio/runtime-state/installers": {
+      "role": "local pinned Node setup input",
+      "files": 1,
+      "logicalBytes": 41166246,
+      "excludedReparsePoints": []
+    },
+    "Studio/runtime-state/10_Temporary": {
+      "role": "runtime scratch and lease state; check active jobs before disposal",
+      "files": 1,
+      "logicalBytes": 191,
+      "excludedReparsePoints": []
+    },
+    "recovery": {
+      "role": "rollback packages and procedures",
+      "files": 47,
+      "logicalBytes": 634255749,
+      "excludedReparsePoints": []
+    },
+    "evidence/write-isolation/appcontainer-proof-5o6v7m82": {
+      "role": "retained disposable experiment; earlier cleanup rejected by approval review",
+      "files": 17059,
+      "logicalBytes": 397053550,
+      "excludedReparsePoints": []
+    },
+    "evidence/write-isolation/appcontainer-proof-2uowtvml": {
+      "role": "retained disposable experiment; earlier cleanup rejected by approval review",
+      "files": 17160,
+      "logicalBytes": 716008736,
+      "excludedReparsePoints": []
+    }
+  },
+  "nodeModulesJunction": {
+    "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\node_modules",
+    "target": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\remotion-starter\\node_modules",
+    "sameCandidate": true
+  },
+  "separate2DTreeAccessed": false,
+  "deletionPerformed": false
+}

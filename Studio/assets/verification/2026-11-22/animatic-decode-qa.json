@@ -1,0 +1,96 @@
+{
+  "mechanism": {
+    "path": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\mechanism\\out\\audio-animatic-review-067b13313728\\animatic-with-audio.mp4",
+    "sha256": "0ba8091f7106ac31d2f98c0351219dd195d5cb668ace09cd65b4706e2d4bf473",
+    "decodedFrames": 1709,
+    "width": 540,
+    "height": 960,
+    "fps": 30,
+    "sampledMarkerFrames": [
+      0,
+      161,
+      369,
+      579,
+      1623,
+      1708
+    ],
+    "encodedMixSameAsScene": true,
+    "exportPeakPass": true,
+    "listeningApproval": false
+  },
+  "ocean": {
+    "path": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\ocean\\out\\audio-animatic-review-067b13313728\\animatic-with-audio.mp4",
+    "sha256": "8bd95065334f2d753e6cf8d2d7c5e3fa84d718ab9cc46426c393f37cfff6ec3e",
+    "decodedFrames": 1822,
+    "width": 540,
+    "height": 960,
+    "fps": 30,
+    "sampledMarkerFrames": [
+      0,
+      10,
+      86,
+      859,
+      1380,
+      1641,
+      1821
+    ],
+    "encodedMixSameAsScene": true,
+    "exportPeakPass": true,
+    "listeningApproval": false
+  },
+  "history": {
+    "path": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\history\\out\\audio-animatic-review-067b13313728\\animatic-with-audio.mp4",
+    "sha256": "c54508056b913213e043dddec649b029c23ac71e6f50df7675c068a77503987d",
+    "decodedFrames": 1868,
+    "width": 540,
+    "height": 960,
+    "fps": 30,
+    "sampledMarkerFrames": [
+      0,
+      1014,
+      1123,
+      1225,
+      1503,
+      1777,
+      1867
+    ],
+    "encodedMixSameAsScene": true,
+    "exportPeakPass": true,
+    "listeningApproval": false
+  },
+  "unusual": {
+    "path": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\unusual\\out\\audio-animatic-review-067b13313728\\animatic-with-audio.mp4",
+    "sha256": "4a452fbd5d74957cb7252838f097640613a0e470a4905b8f315ed442d7e15453",
+    "decodedFrames": 1906,
+    "width": 540,
+    "height": 960,
+    "fps": 30,
+    "sampledMarkerFrames": [
+      0,
+      704,
+      1821,
+      1905
+    ],
+    "encodedMixSameAsScene": true,
+    "exportPeakPass": true,
+    "listeningApproval": false
+  },
+  "scale": {
+    "path": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\scale\\out\\audio-animatic-review-067b13313728\\animatic-with-audio.mp4",
+    "sha256": "f88f2316daa1ba6104ee0159f0617b9923384b62edd0e466c347d76a49e36fff",
+    "decodedFrames": 1767,
+    "width": 540,
+    "height": 960,
+    "fps": 30,
+    "sampledMarkerFrames": [
+      0,
+      20,
+      705,
+      1686,
+      1766
+    ],
+    "encodedMixSameAsScene": true,
+    "exportPeakPass": true,
+    "listeningApproval": false
+  }
+}

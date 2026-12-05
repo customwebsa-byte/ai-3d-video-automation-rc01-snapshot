@@ -1,0 +1,1335 @@
+{
+  "sourceSha256": "b646afc6bae246993b5989e75373311f58fafa488c609fc265eaaf296c707406",
+  "expected": "This handle moves up and down, but the air keeps going one way. Watch the two little doors inside our pump. Pull the piston upward and the chamber gets bigger. The pressure inside falls, the inlet opens, and outside air enters the space. Now push the handle down. The piston squeezes that air into a smaller volume. The inlet shuts, so the air cannot simply escape the way it came in. When the chamber pressure is high enough, the outlet opens and air moves into the container. Then something easy to miss happens. Pull the handle up again and the outlet closes. The air already delivered stays on the other side while the chamber fills for another stroke. Without that one way action, pulling the handle could undo the work of pushing it. Here is the same cycle from the side. More space draws air in. Less space raises its pressure and pushes it out. The doors respond to the pressure difference, so they take turns without a tiny person opening them. We have slowed the motion and enlarged the valves to make their jobs visible. Real pumps can arrange their seals and valves differently. But in this simplified piston pump, the handle supplies the work and the valves decide the route. One hand moves back and forth. The air makes progress.",
+  "recognized": "This handle moves up and down, but the air keeps going one way. Watch the two little doors inside our pump. Pull the piston upward, and the chamber gets bigger. The pressure inside falls, the inlet opens, and outside air enters the space. Now push the handle down. The piston squeezes that air into a smaller volume, the inlet shuts, so the air cannot simply escape the way it came in. When the chamber pressure is high enough, the outlet opens, and air moves into the container. Then something easy to miss happens. Pull the handle up again, and the outlet closes. The air already delivered stays on the other side While the chamber fills for another stroke without that one -way action pulling the handle could undo the work of pushing it Here's the same cycle from the side more space draws air in less space raises its pressure and pushes it out the doors respond to The pressure difference so they take turns without a tiny person opening them We have slowed the motion and enlarge the valves to make their jobs visible real pumps can arrange their seals and valves differently But in this simplified piston pump the handle supplies the work and the valves decide the route one hand moves back and forth The air makes progress",
+  "normalizedWordsMatch": false,
+  "validTimes": true,
+  "words": [
+    {
+      "w": "This",
+      "s": 0.0,
+      "e": 0.18,
+      "probability": 0.45361676812171936
+    },
+    {
+      "w": "handle",
+      "s": 0.18,
+      "e": 0.44,
+      "probability": 0.958199143409729
+    },
+    {
+      "w": "moves",
+      "s": 0.44,
+      "e": 0.76,
+      "probability": 0.9903993010520935
+    },
+    {
+      "w": "up",
+      "s": 0.76,
+      "e": 0.94,
+      "probability": 0.997469425201416
+    },
+    {
+      "w": "and",
+      "s": 0.94,
+      "e": 1.08,
+      "probability": 0.9933252334594727
+    },
+    {
+      "w": "down,",
+      "s": 1.08,
+      "e": 1.36,
+      "probability": 0.9962669014930725
+    },
+    {
+      "w": "but",
+      "s": 1.56,
+      "e": 1.62,
+      "probability": 0.9770689606666565
+    },
+    {
+      "w": "the",
+      "s": 1.62,
+      "e": 1.78,
+      "probability": 0.9960775971412659
+    },
+    {
+      "w": "air",
+      "s": 1.78,
+      "e": 2.04,
+      "probability": 0.9914320707321167
+    },
+    {
+      "w": "keeps",
+      "s": 2.04,
+      "e": 2.32,
+      "probability": 0.9952231049537659
+    },
+    {
+      "w": "going",
+      "s": 2.32,
+      "e": 2.62,
+      "probability": 0.9970832467079163
+    },
+    {
+      "w": "one",
+      "s": 2.62,
+      "e": 2.86,
+      "probability": 0.9937258362770081
+    },
+    {
+      "w": "way.",
+      "s": 2.86,
+      "e": 3.12,
+      "probability": 0.9742568731307983
+    },
+    {
+      "w": "Watch",
+      "s": 3.4,
+      "e": 3.44,
+      "probability": 0.9884487986564636
+    },
+    {
+      "w": "the",
+      "s": 3.44,
+      "e": 3.66,
+      "probability": 0.9972808361053467
+    },
+    {
+      "w": "two",
+      "s": 3.66,
+      "e": 3.86,
+      "probability": 0.969623327255249
+    },
+    {
+      "w": "little",
+      "s": 3.86,
+      "e": 4.02,
+      "probability": 0.9972557425498962
+    },
+    {
+      "w": "doors",
+      "s": 4.02,
+      "e": 4.36,
+      "probability": 0.9973100423812866
+    },
+    {
+      "w": "inside",
+      "s": 4.36,
+      "e": 4.72,
+      "probability": 0.9930053353309631
+    },
+    {
+      "w": "our",
+      "s": 4.72,
+      "e": 4.94,
+      "probability": 0.9902920126914978
+    },
+    {
+      "w": "pump.",
+      "s": 4.94,
+      "e": 5.18,
+      "probability": 0.997565507888794
+    },
+    {
+      "w": "Pull",
+      "s": 5.38,
+      "e": 5.46,
+      "probability": 0.9791916012763977
+    },
+    {
+      "w": "the",
+      "s": 5.46,
+      "e": 5.62,
+      "probability": 0.9984691739082336
+    },
+    {
+      "w": "piston",
+      "s": 5.62,
+      "e": 5.88,
+      "probability": 0.9986416697502136
+    },
+    {
+      "w": "upward,",
+      "s": 5.88,
+      "e": 6.24,
+      "probability": 0.9818982481956482
+    },
+    {
+      "w": "and",
+      "s": 6.5,
+      "e": 6.6,
+      "probability": 0.9940631985664368
+    },
+    {
+      "w": "the",
+      "s": 6.6,
+      "e": 6.7,
+      "probability": 0.9976689219474792
+    },
+    {
+      "w": "chamber",
+      "s": 6.7,
+      "e": 6.98,
+      "probability": 0.9973829388618469
+    },
+    {
+      "w": "gets",
+      "s": 6.98,
+      "e": 7.24,
+      "probability": 0.9961703419685364
+    },
+    {
+      "w": "bigger.",
+      "s": 7.24,
+      "e": 7.58,
+      "probability": 0.9979756474494934
+    },
+    {
+      "w": "The",
+      "s": 7.8,
+      "e": 7.9,
+      "probability": 0.9933329224586487
+    },
+    {
+      "w": "pressure",
+      "s": 7.9,
+      "e": 8.18,
+      "probability": 0.9990449547767639
+    },
+    {
+      "w": "inside",
+      "s": 8.18,
+      "e": 8.6,
+      "probability": 0.9984625577926636
+    },
+    {
+      "w": "falls,",
+      "s": 8.6,
+      "e": 9.02,
+      "probability": 0.9927016496658325
+    },
+    {
+      "w": "the",
+      "s": 9.32,
+      "e": 9.4,
+      "probability": 0.9872745275497437
+    },
+    {
+      "w": "inlet",
+      "s": 9.4,
+      "e": 9.72,
+      "probability": 0.9988058507442474
+    },
+    {
+      "w": "opens,",
+      "s": 9.72,
+      "e": 10.1,
+      "probability": 0.9966973066329956
+    },
+    {
+      "w": "and",
+      "s": 10.32,
+      "e": 10.42,
+      "probability": 0.9958245754241943
+    },
+    {
+      "w": "outside",
+      "s": 10.42,
+      "e": 10.8,
+      "probability": 0.9898890852928162
+    },
+    {
+      "w": "air",
+      "s": 10.8,
+      "e": 11.16,
+      "probability": 0.9958672523498535
+    },
+    {
+      "w": "enters",
+      "s": 11.16,
+      "e": 11.6,
+      "probability": 0.9951202273368835
+    },
+    {
+      "w": "the",
+      "s": 11.6,
+      "e": 11.78,
+      "probability": 0.9958721995353699
+    },
+    {
+      "w": "space.",
+      "s": 11.78,
+      "e": 12.06,
+      "probability": 0.9984263181686401
+    },
+    {
+      "w": "Now",
+      "s": 12.32,
+      "e": 12.44,
+      "probability": 0.9942576885223389
+    },
+    {
+      "w": "push",
+      "s": 12.44,
+      "e": 12.72,
+      "probability": 0.9228076934814453
+    },
+    {
+      "w": "the",
+      "s": 12.72,
+      "e": 12.92,
+      "probability": 0.9990562796592712
+    },
+    {
+      "w": "handle",
+      "s": 12.92,
+      "e": 13.16,
+      "probability": 0.9966281056404114
+    },
+    {
+      "w": "down.",
+      "s": 13.16,
+      "e": 13.48,
+      "probability": 0.9991770386695862
+    },
+    {
+      "w": "The",
+      "s": 13.68,
+      "e": 13.76,
+      "probability": 0.9913996458053589
+    },
+    {
+      "w": "piston",
+      "s": 13.76,
+      "e": 14.02,
+      "probability": 0.9961214661598206
+    },
+    {
+      "w": "squeezes",
+      "s": 14.02,
+      "e": 14.52,
+      "probability": 0.9976142942905426
+    },
+    {
+      "w": "that",
+      "s": 14.52,
+      "e": 14.7,
+      "probability": 0.9845550656318665
+    },
+    {
+      "w": "air",
+      "s": 14.7,
+      "e": 14.92,
+      "probability": 0.9972311854362488
+    },
+    {
+      "w": "into",
+      "s": 14.92,
+      "e": 15.1,
+      "probability": 0.9952995777130127
+    },
+    {
+      "w": "a",
+      "s": 15.1,
+      "e": 15.24,
+      "probability": 0.9799306392669678
+    },
+    {
+      "w": "smaller",
+      "s": 15.24,
+      "e": 15.54,
+      "probability": 0.9990918636322021
+    },
+    {
+      "w": "volume,",
+      "s": 15.54,
+      "e": 15.96,
+      "probability": 0.99925297498703
+    },
+    {
+      "w": "the",
+      "s": 16.14,
+      "e": 16.26,
+      "probability": 0.9789491891860962
+    },
+    {
+      "w": "inlet",
+      "s": 16.26,
+      "e": 16.58,
+      "probability": 0.99802166223526
+    },
+    {
+      "w": "shuts,",
+      "s": 16.58,
+      "e": 16.9,
+      "probability": 0.9986475110054016
+    },
+    {
+      "w": "so",
+      "s": 17.04,
+      "e": 17.22,
+      "probability": 0.9881829619407654
+    },
+    {
+      "w": "the",
+      "s": 17.22,
+      "e": 17.34,
+      "probability": 0.9866058230400085
+    },
+    {
+      "w": "air",
+      "s": 17.34,
+      "e": 17.5,
+      "probability": 0.9985048770904541
+    },
+    {
+      "w": "cannot",
+      "s": 17.5,
+      "e": 17.74,
+      "probability": 0.9665007591247559
+    },
+    {
+      "w": "simply",
+      "s": 17.74,
+      "e": 18.14,
+      "probability": 0.9947531223297119
+    },
+    {
+      "w": "escape",
+      "s": 18.14,
+      "e": 18.46,
+      "probability": 0.9988818764686584
+    },
+    {
+      "w": "the",
+      "s": 18.46,
+      "e": 18.6,
+      "probability": 0.9966374635696411
+    },
+    {
+      "w": "way",
+      "s": 18.6,
+      "e": 18.74,
+      "probability": 0.9991464614868164
+    },
+    {
+      "w": "it",
+      "s": 18.74,
+      "e": 18.86,
+      "probability": 0.9928870797157288
+    },
+    {
+      "w": "came",
+      "s": 18.86,
+      "e": 18.96,
+      "probability": 0.9994188547134399
+    },
+    {
+      "w": "in.",
+      "s": 18.96,
+      "e": 19.2,
+      "probability": 0.9987620115280151
+    },
+    {
+      "w": "When",
+      "s": 19.32,
+      "e": 19.4,
+      "probability": 0.9957925081253052
+    },
+    {
+      "w": "the",
+      "s": 19.4,
+      "e": 19.54,
+      "probability": 0.9988646507263184
+    },
+    {
+      "w": "chamber",
+      "s": 19.54,
+      "e": 19.74,
+      "probability": 0.9990979433059692
+    },
+    {
+      "w": "pressure",
+      "s": 19.74,
+      "e": 20.0,
+      "probability": 0.9976905584335327
+    },
+    {
+      "w": "is",
+      "s": 20.0,
+      "e": 20.22,
+      "probability": 0.9985694885253906
+    },
+    {
+      "w": "high",
+      "s": 20.22,
+      "e": 20.4,
+      "probability": 0.9992788434028625
+    },
+    {
+      "w": "enough,",
+      "s": 20.4,
+      "e": 20.6,
+      "probability": 0.998695433139801
+    },
+    {
+      "w": "the",
+      "s": 20.8,
+      "e": 20.9,
+      "probability": 0.9960448145866394
+    },
+    {
+      "w": "outlet",
+      "s": 20.9,
+      "e": 21.2,
+      "probability": 0.9938313961029053
+    },
+    {
+      "w": "opens,",
+      "s": 21.2,
+      "e": 21.6,
+      "probability": 0.9989386200904846
+    },
+    {
+      "w": "and",
+      "s": 21.78,
+      "e": 21.88,
+      "probability": 0.9961554408073425
+    },
+    {
+      "w": "air",
+      "s": 21.88,
+      "e": 22.1,
+      "probability": 0.9922932386398315
+    },
+    {
+      "w": "moves",
+      "s": 22.1,
+      "e": 22.4,
+      "probability": 0.997588038444519
+    },
+    {
+      "w": "into",
+      "s": 22.4,
+      "e": 22.68,
+      "probability": 0.9901836514472961
+    },
+    {
+      "w": "the",
+      "s": 22.68,
+      "e": 22.86,
+      "probability": 0.9990467429161072
+    },
+    {
+      "w": "container.",
+      "s": 22.86,
+      "e": 23.18,
+      "probability": 0.9988310933113098
+    },
+    {
+      "w": "Then",
+      "s": 23.38,
+      "e": 23.52,
+      "probability": 0.9936578869819641
+    },
+    {
+      "w": "something",
+      "s": 23.52,
+      "e": 23.84,
+      "probability": 0.9339325428009033
+    },
+    {
+      "w": "easy",
+      "s": 23.84,
+      "e": 24.16,
+      "probability": 0.9964979887008667
+    },
+    {
+      "w": "to",
+      "s": 24.16,
+      "e": 24.4,
+      "probability": 0.9323344230651855
+    },
+    {
+      "w": "miss",
+      "s": 24.4,
+      "e": 24.56,
+      "probability": 0.9973351359367371
+    },
+    {
+      "w": "happens.",
+      "s": 24.56,
+      "e": 24.94,
+      "probability": 0.9978433847427368
+    },
+    {
+      "w": "Pull",
+      "s": 25.1,
+      "e": 25.24,
+      "probability": 0.9974387884140015
+    },
+    {
+      "w": "the",
+      "s": 25.24,
+      "e": 25.36,
+      "probability": 0.997602641582489
+    },
+    {
+      "w": "handle",
+      "s": 25.36,
+      "e": 25.58,
+      "probability": 0.9980716109275818
+    },
+    {
+      "w": "up",
+      "s": 25.58,
+      "e": 25.76,
+      "probability": 0.9957809448242188
+    },
+    {
+      "w": "again,",
+      "s": 25.76,
+      "e": 26.04,
+      "probability": 0.996777355670929
+    },
+    {
+      "w": "and",
+      "s": 26.04,
+      "e": 26.26,
+      "probability": 0.9983223080635071
+    },
+    {
+      "w": "the",
+      "s": 26.26,
+      "e": 26.36,
+      "probability": 0.9974833130836487
+    },
+    {
+      "w": "outlet",
+      "s": 26.36,
+      "e": 26.6,
+      "probability": 0.9974514842033386
+    },
+    {
+      "w": "closes.",
+      "s": 26.6,
+      "e": 26.94,
+      "probability": 0.9985255599021912
+    },
+    {
+      "w": "The",
+      "s": 27.24,
+      "e": 27.38,
+      "probability": 0.9938323497772217
+    },
+    {
+      "w": "air",
+      "s": 27.38,
+      "e": 27.6,
+      "probability": 0.9980266690254211
+    },
+    {
+      "w": "already",
+      "s": 27.6,
+      "e": 28.04,
+      "probability": 0.8328173160552979
+    },
+    {
+      "w": "delivered",
+      "s": 28.04,
+      "e": 28.46,
+      "probability": 0.9954217076301575
+    },
+    {
+      "w": "stays",
+      "s": 28.46,
+      "e": 28.78,
+      "probability": 0.9710211753845215
+    },
+    {
+      "w": "on",
+      "s": 28.78,
+      "e": 28.96,
+      "probability": 0.9953887462615967
+    },
+    {
+      "w": "the",
+      "s": 28.96,
+      "e": 29.08,
+      "probability": 0.9988338351249695
+    },
+    {
+      "w": "other",
+      "s": 29.08,
+      "e": 29.24,
+      "probability": 0.9983855485916138
+    },
+    {
+      "w": "side",
+      "s": 29.24,
+      "e": 29.52,
+      "probability": 0.9993864297866821
+    },
+    {
+      "w": "While",
+      "s": 29.52,
+      "e": 29.68,
+      "probability": 0.27006950974464417
+    },
+    {
+      "w": "the",
+      "s": 29.68,
+      "e": 29.82,
+      "probability": 0.9801280498504639
+    },
+    {
+      "w": "chamber",
+      "s": 29.82,
+      "e": 30.04,
+      "probability": 0.9712048172950745
+    },
+    {
+      "w": "fills",
+      "s": 30.04,
+      "e": 30.34,
+      "probability": 0.9757260680198669
+    },
+    {
+      "w": "for",
+      "s": 30.34,
+      "e": 30.56,
+      "probability": 0.9931311011314392
+    },
+    {
+      "w": "another",
+      "s": 30.56,
+      "e": 30.82,
+      "probability": 0.9944015145301819
+    },
+    {
+      "w": "stroke",
+      "s": 30.82,
+      "e": 31.2,
+      "probability": 0.9927559494972229
+    },
+    {
+      "w": "without",
+      "s": 31.2,
+      "e": 31.58,
+      "probability": 0.7043979167938232
+    },
+    {
+      "w": "that",
+      "s": 31.58,
+      "e": 31.78,
+      "probability": 0.9949997663497925
+    },
+    {
+      "w": "one",
+      "s": 31.78,
+      "e": 32.02,
+      "probability": 0.9891452193260193
+    },
+    {
+      "w": "-way",
+      "s": 32.02,
+      "e": 32.16,
+      "probability": 0.9028390944004059
+    },
+    {
+      "w": "action",
+      "s": 32.16,
+      "e": 32.5,
+      "probability": 0.9897052645683289
+    },
+    {
+      "w": "pulling",
+      "s": 32.5,
+      "e": 32.88,
+      "probability": 0.9144922494888306
+    },
+    {
+      "w": "the",
+      "s": 32.88,
+      "e": 33.1,
+      "probability": 0.9837334752082825
+    },
+    {
+      "w": "handle",
+      "s": 33.1,
+      "e": 33.42,
+      "probability": 0.9962097406387329
+    },
+    {
+      "w": "could",
+      "s": 33.42,
+      "e": 33.64,
+      "probability": 0.9901770949363708
+    },
+    {
+      "w": "undo",
+      "s": 33.64,
+      "e": 34.0,
+      "probability": 0.9736027717590332
+    },
+    {
+      "w": "the",
+      "s": 34.0,
+      "e": 34.2,
+      "probability": 0.9778658151626587
+    },
+    {
+      "w": "work",
+      "s": 34.2,
+      "e": 34.38,
+      "probability": 0.9988223910331726
+    },
+    {
+      "w": "of",
+      "s": 34.38,
+      "e": 34.54,
+      "probability": 0.9965051412582397
+    },
+    {
+      "w": "pushing",
+      "s": 34.54,
+      "e": 34.78,
+      "probability": 0.998407781124115
+    },
+    {
+      "w": "it",
+      "s": 34.78,
+      "e": 35.02,
+      "probability": 0.9604004621505737
+    },
+    {
+      "w": "Here's",
+      "s": 35.02,
+      "e": 35.3,
+      "probability": 0.8204483985900879
+    },
+    {
+      "w": "the",
+      "s": 35.3,
+      "e": 35.44,
+      "probability": 0.9991872906684875
+    },
+    {
+      "w": "same",
+      "s": 35.44,
+      "e": 35.66,
+      "probability": 0.9994578957557678
+    },
+    {
+      "w": "cycle",
+      "s": 35.66,
+      "e": 35.94,
+      "probability": 0.9969750642776489
+    },
+    {
+      "w": "from",
+      "s": 35.94,
+      "e": 36.16,
+      "probability": 0.9987150430679321
+    },
+    {
+      "w": "the",
+      "s": 36.16,
+      "e": 36.3,
+      "probability": 0.9986041188240051
+    },
+    {
+      "w": "side",
+      "s": 36.3,
+      "e": 36.56,
+      "probability": 0.9979828596115112
+    },
+    {
+      "w": "more",
+      "s": 36.56,
+      "e": 36.84,
+      "probability": 0.9308997988700867
+    },
+    {
+      "w": "space",
+      "s": 36.84,
+      "e": 37.18,
+      "probability": 0.9882243871688843
+    },
+    {
+      "w": "draws",
+      "s": 37.18,
+      "e": 37.44,
+      "probability": 0.997352123260498
+    },
+    {
+      "w": "air",
+      "s": 37.44,
+      "e": 37.72,
+      "probability": 0.9792819023132324
+    },
+    {
+      "w": "in",
+      "s": 37.72,
+      "e": 37.98,
+      "probability": 0.9840182662010193
+    },
+    {
+      "w": "less",
+      "s": 37.98,
+      "e": 38.28,
+      "probability": 0.9392032027244568
+    },
+    {
+      "w": "space",
+      "s": 38.28,
+      "e": 38.62,
+      "probability": 0.9739460349082947
+    },
+    {
+      "w": "raises",
+      "s": 38.62,
+      "e": 38.98,
+      "probability": 0.8526297211647034
+    },
+    {
+      "w": "its",
+      "s": 38.98,
+      "e": 39.18,
+      "probability": 0.9678406715393066
+    },
+    {
+      "w": "pressure",
+      "s": 39.18,
+      "e": 39.52,
+      "probability": 0.9981385469436646
+    },
+    {
+      "w": "and",
+      "s": 39.52,
+      "e": 39.78,
+      "probability": 0.9658007025718689
+    },
+    {
+      "w": "pushes",
+      "s": 39.78,
+      "e": 40.06,
+      "probability": 0.9874962568283081
+    },
+    {
+      "w": "it",
+      "s": 40.06,
+      "e": 40.24,
+      "probability": 0.9781103730201721
+    },
+    {
+      "w": "out",
+      "s": 40.24,
+      "e": 40.46,
+      "probability": 0.9906222224235535
+    },
+    {
+      "w": "the",
+      "s": 40.46,
+      "e": 40.64,
+      "probability": 0.6766397953033447
+    },
+    {
+      "w": "doors",
+      "s": 40.64,
+      "e": 40.86,
+      "probability": 0.9756779670715332
+    },
+    {
+      "w": "respond",
+      "s": 40.86,
+      "e": 41.2,
+      "probability": 0.9246891736984253
+    },
+    {
+      "w": "to",
+      "s": 41.2,
+      "e": 41.34,
+      "probability": 0.9704123139381409
+    },
+    {
+      "w": "The",
+      "s": 41.34,
+      "e": 41.44,
+      "probability": 0.033394839614629745
+    },
+    {
+      "w": "pressure",
+      "s": 41.44,
+      "e": 41.68,
+      "probability": 0.9946686625480652
+    },
+    {
+      "w": "difference",
+      "s": 41.68,
+      "e": 42.04,
+      "probability": 0.9958498477935791
+    },
+    {
+      "w": "so",
+      "s": 42.04,
+      "e": 42.32,
+      "probability": 0.9102514386177063
+    },
+    {
+      "w": "they",
+      "s": 42.32,
+      "e": 42.44,
+      "probability": 0.9985047578811646
+    },
+    {
+      "w": "take",
+      "s": 42.44,
+      "e": 42.64,
+      "probability": 0.9982185959815979
+    },
+    {
+      "w": "turns",
+      "s": 42.64,
+      "e": 42.9,
+      "probability": 0.9989493489265442
+    },
+    {
+      "w": "without",
+      "s": 42.9,
+      "e": 43.16,
+      "probability": 0.9946210384368896
+    },
+    {
+      "w": "a",
+      "s": 43.16,
+      "e": 43.32,
+      "probability": 0.9977774024009705
+    },
+    {
+      "w": "tiny",
+      "s": 43.32,
+      "e": 43.5,
+      "probability": 0.9958991408348083
+    },
+    {
+      "w": "person",
+      "s": 43.5,
+      "e": 43.76,
+      "probability": 0.9944085478782654
+    },
+    {
+      "w": "opening",
+      "s": 43.76,
+      "e": 44.14,
+      "probability": 0.9583134055137634
+    },
+    {
+      "w": "them",
+      "s": 44.14,
+      "e": 44.38,
+      "probability": 0.9973660111427307
+    },
+    {
+      "w": "We",
+      "s": 44.38,
+      "e": 44.58,
+      "probability": 0.6468154788017273
+    },
+    {
+      "w": "have",
+      "s": 44.58,
+      "e": 44.7,
+      "probability": 0.998343825340271
+    },
+    {
+      "w": "slowed",
+      "s": 44.7,
+      "e": 44.98,
+      "probability": 0.998284637928009
+    },
+    {
+      "w": "the",
+      "s": 44.98,
+      "e": 45.16,
+      "probability": 0.9940442442893982
+    },
+    {
+      "w": "motion",
+      "s": 45.16,
+      "e": 45.48,
+      "probability": 0.9985243678092957
+    },
+    {
+      "w": "and",
+      "s": 45.48,
+      "e": 45.7,
+      "probability": 0.9956110119819641
+    },
+    {
+      "w": "enlarge",
+      "s": 45.7,
+      "e": 46.0,
+      "probability": 0.7888319492340088
+    },
+    {
+      "w": "the",
+      "s": 46.0,
+      "e": 46.2,
+      "probability": 0.9969883561134338
+    },
+    {
+      "w": "valves",
+      "s": 46.2,
+      "e": 46.46,
+      "probability": 0.9816571474075317
+    },
+    {
+      "w": "to",
+      "s": 46.46,
+      "e": 46.64,
+      "probability": 0.9986642599105835
+    },
+    {
+      "w": "make",
+      "s": 46.64,
+      "e": 46.76,
+      "probability": 0.9974738955497742
+    },
+    {
+      "w": "their",
+      "s": 46.76,
+      "e": 46.92,
+      "probability": 0.9983622431755066
+    },
+    {
+      "w": "jobs",
+      "s": 46.92,
+      "e": 47.2,
+      "probability": 0.991782546043396
+    },
+    {
+      "w": "visible",
+      "s": 47.2,
+      "e": 47.6,
+      "probability": 0.9167448878288269
+    },
+    {
+      "w": "real",
+      "s": 47.6,
+      "e": 47.94,
+      "probability": 0.8777078986167908
+    },
+    {
+      "w": "pumps",
+      "s": 47.94,
+      "e": 48.24,
+      "probability": 0.9859895706176758
+    },
+    {
+      "w": "can",
+      "s": 48.24,
+      "e": 48.4,
+      "probability": 0.9514905214309692
+    },
+    {
+      "w": "arrange",
+      "s": 48.4,
+      "e": 48.64,
+      "probability": 0.963375449180603
+    },
+    {
+      "w": "their",
+      "s": 48.64,
+      "e": 48.84,
+      "probability": 0.9800370931625366
+    },
+    {
+      "w": "seals",
+      "s": 48.84,
+      "e": 49.04,
+      "probability": 0.9888232350349426
+    },
+    {
+      "w": "and",
+      "s": 49.04,
+      "e": 49.24,
+      "probability": 0.9727243185043335
+    },
+    {
+      "w": "valves",
+      "s": 49.24,
+      "e": 49.48,
+      "probability": 0.9840757250785828
+    },
+    {
+      "w": "differently",
+      "s": 49.48,
+      "e": 49.88,
+      "probability": 0.9847546815872192
+    },
+    {
+      "w": "But",
+      "s": 49.88,
+      "e": 50.14,
+      "probability": 0.5730542540550232
+    },
+    {
+      "w": "in",
+      "s": 50.14,
+      "e": 50.28,
+      "probability": 0.997373104095459
+    },
+    {
+      "w": "this",
+      "s": 50.28,
+      "e": 50.4,
+      "probability": 0.9985390901565552
+    },
+    {
+      "w": "simplified",
+      "s": 50.4,
+      "e": 50.9,
+      "probability": 0.9966607093811035
+    },
+    {
+      "w": "piston",
+      "s": 50.9,
+      "e": 51.24,
+      "probability": 0.9978067278862
+    },
+    {
+      "w": "pump",
+      "s": 51.24,
+      "e": 51.52,
+      "probability": 0.997683048248291
+    },
+    {
+      "w": "the",
+      "s": 51.52,
+      "e": 51.72,
+      "probability": 0.9708483219146729
+    },
+    {
+      "w": "handle",
+      "s": 51.72,
+      "e": 51.98,
+      "probability": 0.9826168417930603
+    },
+    {
+      "w": "supplies",
+      "s": 51.98,
+      "e": 52.36,
+      "probability": 0.9631026983261108
+    },
+    {
+      "w": "the",
+      "s": 52.36,
+      "e": 52.54,
+      "probability": 0.9934031367301941
+    },
+    {
+      "w": "work",
+      "s": 52.54,
+      "e": 52.76,
+      "probability": 0.9990215301513672
+    },
+    {
+      "w": "and",
+      "s": 52.76,
+      "e": 52.96,
+      "probability": 0.9662896990776062
+    },
+    {
+      "w": "the",
+      "s": 52.96,
+      "e": 53.06,
+      "probability": 0.9992300271987915
+    },
+    {
+      "w": "valves",
+      "s": 53.06,
+      "e": 53.34,
+      "probability": 0.9581195712089539
+    },
+    {
+      "w": "decide",
+      "s": 53.34,
+      "e": 53.68,
+      "probability": 0.9749643802642822
+    },
+    {
+      "w": "the",
+      "s": 53.68,
+      "e": 53.84,
+      "probability": 0.9927921295166016
+    },
+    {
+      "w": "route",
+      "s": 53.84,
+      "e": 54.12,
+      "probability": 0.994061291217804
+    },
+    {
+      "w": "one",
+      "s": 54.12,
+      "e": 54.46,
+      "probability": 0.7904717326164246
+    },
+    {
+      "w": "hand",
+      "s": 54.46,
+      "e": 54.7,
+      "probability": 0.9894220232963562
+    },
+    {
+      "w": "moves",
+      "s": 54.7,
+      "e": 54.88,
+      "probability": 0.9880656003952026
+    },
+    {
+      "w": "back",
+      "s": 54.88,
+      "e": 55.12,
+      "probability": 0.9330861568450928
+    },
+    {
+      "w": "and",
+      "s": 55.12,
+      "e": 55.28,
+      "probability": 0.8207229971885681
+    },
+    {
+      "w": "forth",
+      "s": 55.28,
+      "e": 55.5,
+      "probability": 0.9797781705856323
+    },
+    {
+      "w": "The",
+      "s": 55.5,
+      "e": 55.78,
+      "probability": 0.2079954594373703
+    },
+    {
+      "w": "air",
+      "s": 55.78,
+      "e": 55.98,
+      "probability": 0.9697298407554626
+    },
+    {
+      "w": "makes",
+      "s": 55.98,
+      "e": 56.2,
+      "probability": 0.9960525035858154
+    },
+    {
+      "w": "progress",
+      "s": 56.2,
+      "e": 56.62,
+      "probability": 0.993769109249115
+    }
+  ]
+}

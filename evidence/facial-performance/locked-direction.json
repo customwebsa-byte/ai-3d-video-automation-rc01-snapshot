@@ -1,0 +1,396 @@
+{
+  "preview": false,
+  "timingReview": "checked words file",
+  "wordTimingsPath": "voice/words.json",
+  "timing": {
+    "total": 164,
+    "fps": 30,
+    "events": {
+      "start": 0,
+      "courierStep": 3,
+      "courierStride": 8,
+      "courierBrake": 36,
+      "courierPlant": 43,
+      "keeperStep": 19,
+      "keeperStride": 24,
+      "keeperBrake": 42,
+      "keeperPlant": 49,
+      "courierReach": 44,
+      "pickup": 60,
+      "offer": 66,
+      "keeperReach": 50,
+      "accept": 70,
+      "transfer": 75,
+      "release": 81,
+      "courierRest": 96,
+      "sharedEnd": 85,
+      "drawIn": 102,
+      "keeperHold": 139,
+      "keeperRest": 148,
+      "noticeWeight": 53,
+      "weightSurprise": 67,
+      "steadyAfterLift": 90,
+      "reliefStarts": 75,
+      "reliefPeak": 98,
+      "reliefSettles": 127
+    },
+    "actions": [
+      {
+        "actor": "courier",
+        "target": "parcel",
+        "purpose": "Approach exchange position",
+        "start": "courierStep",
+        "contact": "courierStride",
+        "effect": "courierBrake",
+        "end": "courierPlant",
+        "motion": {
+          "kind": "linear",
+          "from": [
+            -1.5,
+            0,
+            -0.045
+          ],
+          "to": [
+            -0.52,
+            0,
+            -0.045
+          ],
+          "fromYaw": 0,
+          "toYaw": 0
+        }
+      },
+      {
+        "actor": "keeper",
+        "target": "parcel",
+        "purpose": "Approach exchange position",
+        "start": "keeperStep",
+        "contact": "keeperStride",
+        "effect": "keeperBrake",
+        "end": "keeperPlant",
+        "motion": {
+          "kind": "linear",
+          "from": [
+            0.8,
+            0,
+            0.01
+          ],
+          "to": [
+            0.52,
+            0,
+            0.01
+          ],
+          "fromYaw": 3.141592653589793,
+          "toYaw": 3.141592653589793
+        }
+      }
+    ]
+  },
+  "audio": {
+    "cues": [],
+    "music": [],
+    "fps": 30
+  },
+  "plan": {
+    "topic": "Reading the weight of the parcel",
+    "fps": 30,
+    "total": 164,
+    "beats": [
+      {
+        "frame": 0,
+        "purpose": "Show approach and stable footing",
+        "stage": {
+          "zone": "covered harbor exchange",
+          "move": "Show approach and stable footing",
+          "change": "Show approach and stable footing",
+          "handoff": "hands and parcel handle"
+        },
+        "camera": {
+          "world": {
+            "pos": [
+              -0.95,
+              1.78,
+              5.3
+            ],
+            "look": [
+              -0.34,
+              1.03,
+              0.02
+            ],
+            "fov": 47,
+            "roll": 0
+          },
+          "inspectionTarget": "Show approach and stable footing",
+          "departure": {
+            "frame": 48,
+            "pose": {
+              "pos": [
+                -0.54,
+                1.6,
+                4.36
+              ],
+              "look": [
+                -0.12,
+                1.04,
+                0.08
+              ],
+              "fov": 46,
+              "roll": 0
+            }
+          },
+          "cut": false
+        },
+        "narration": "The light swings as she crosses the platform.",
+        "start": 0,
+        "end": 49
+      },
+      {
+        "frame": 49,
+        "purpose": "Show separate hands and the switch in support",
+        "stage": {
+          "zone": "covered harbor exchange",
+          "move": "Show separate hands and the switch in support",
+          "change": "Show separate hands and the switch in support",
+          "handoff": "the parcel grip and the two different reactions"
+        },
+        "camera": {
+          "world": {
+            "pos": [
+              -0.44,
+              1.74,
+              3.72
+            ],
+            "look": [
+              0.0,
+              1.05,
+              0.16
+            ],
+            "fov": 44,
+            "roll": 0
+          },
+          "inspectionTarget": "Show separate hands and the switch in support",
+          "departure": {
+            "frame": 95,
+            "pose": {
+              "pos": [
+                0.35,
+                1.55,
+                3.66
+              ],
+              "look": [
+                0.0,
+                1.07,
+                0.16
+              ],
+              "fov": 44,
+              "roll": 0
+            }
+          },
+          "cut": true
+        },
+        "narration": "Then her shadow climbs the wall.",
+        "start": 49,
+        "end": 96
+      },
+      {
+        "frame": 96,
+        "purpose": "Follow the parcel and the receiver after release",
+        "stage": {
+          "zone": "covered harbor exchange",
+          "move": "Follow the parcel and the receiver after release",
+          "change": "Follow the parcel and the receiver after release",
+          "handoff": "the parcel grip and the two different reactions"
+        },
+        "camera": {
+          "world": {
+            "pos": [
+              0.58,
+              1.57,
+              3.78
+            ],
+            "look": [
+              0.04,
+              1.08,
+              0.16
+            ],
+            "fov": 44,
+            "roll": 0
+          },
+          "inspectionTarget": "Follow the parcel and the receiver after release",
+          "departure": {
+            "frame": 163,
+            "pose": {
+              "pos": [
+                0.94,
+                1.49,
+                3.74
+              ],
+              "look": [
+                0.15,
+                1.1,
+                0.18
+              ],
+              "fov": 44,
+              "roll": 0
+            }
+          },
+          "cut": true
+        },
+        "narration": "the wall, even though her feet stay on the ground.",
+        "start": 96,
+        "end": 164
+      }
+    ],
+    "cameraMode": "inspection-v2"
+  },
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 49
+    },
+    {
+      "id": 2,
+      "a": 49,
+      "b": 96
+    },
+    {
+      "id": 3,
+      "a": 96,
+      "b": 164
+    }
+  ],
+  "voiceSha256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a",
+  "wordsSha256": "651e7d511a13c0bb80ba300ca883e16b30b11a682015f8ca9b7633787eef8f9e",
+  "directionSha256": "43642508828f3e4e4115773773bbd389342aaad1afd8f3c5f2862185db301485",
+  "cast": {
+    "courier": {
+      "outfit": {
+        "jacket": "#177d79",
+        "pants": "#493e50",
+        "boots": "#302b32",
+        "hat": "cap",
+        "cap": "#c26943",
+        "sash": "#dbaf72",
+        "skin": "#f7eade",
+        "cloth": "ribbed",
+        "hair": "#534239"
+      },
+      "seed": 32,
+      "reach": {
+        "side": 1,
+        "target": [
+          -0.145,
+          1.023,
+          0.238
+        ],
+        "start": "courierReach",
+        "contact": "pickup",
+        "release": "release",
+        "end": "courierRest",
+        "waypoints": [
+          {
+            "at": "offer",
+            "target": [
+              -0.145,
+              1.09,
+              0.238
+            ]
+          }
+        ]
+      },
+      "castShadow": true,
+      "reaction": {
+        "start": "noticeWeight",
+        "peak": "weightSurprise",
+        "end": "steadyAfterLift",
+        "kind": "surprise"
+      }
+    },
+    "keeper": {
+      "outfit": {
+        "jacket": "#a94c44",
+        "pants": "#494e6d",
+        "boots": "#333444",
+        "hat": "hair",
+        "skin": "#d59c78",
+        "cloth": "ribbed",
+        "hair": "#392c31",
+        "sash": "#efd282"
+      },
+      "seed": 61,
+      "reach": {
+        "side": -1,
+        "target": [
+          0.145,
+          1.09,
+          0.238
+        ],
+        "start": "keeperReach",
+        "contact": "accept",
+        "release": "keeperHold",
+        "end": "keeperRest",
+        "waypoints": [
+          {
+            "at": "sharedEnd",
+            "target": [
+              0.145,
+              1.09,
+              0.238
+            ]
+          },
+          {
+            "at": "drawIn",
+            "target": [
+              0.26,
+              1.14,
+              0.255
+            ]
+          }
+        ]
+      },
+      "reaction": {
+        "start": "reliefStarts",
+        "peak": "reliefPeak",
+        "end": "reliefSettles",
+        "kind": "relief"
+      },
+      "castShadow": true
+    }
+  },
+  "lighting": {
+    "preset": "day",
+    "sunPosition": [
+      -4.5,
+      5.6,
+      4.8
+    ],
+    "target": [
+      0.3,
+      0.65,
+      -0.8
+    ],
+    "keyIntensity": 2.55,
+    "fillIntensity": 1.18,
+    "fillColor": "#def0ff",
+    "groundColor": "#f4ddba",
+    "bloom": 0.12,
+    "sunShadow": {
+      "span": 12,
+      "mapSize": 2048,
+      "filterRadius": 2
+    },
+    "keyColor": "#fff8ed",
+    "gradeAmount": 0.75,
+    "environmentInk": "subtle"
+  },
+  "planned": [
+    [
+      49,
+      49
+    ],
+    [
+      96,
+      96
+    ]
+  ]
+}

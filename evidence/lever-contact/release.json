@@ -1,0 +1,31 @@
+{
+  "record": {
+    "revision": "890745a77272",
+    "files": 950,
+    "manifest": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json"
+  },
+  "verify": {
+    "revision": "890745a77272",
+    "scope": "all",
+    "filesChecked": 950,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "state": "candidate pending evidence and owner review",
+      "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+    }
+  },
+  "previousCandidate": "c9fb2ab840b3",
+  "changes": [
+    "assets/remotion-starter/src/studio/EpisodeScene.tsx",
+    "references/production.md",
+    "scripts/lock-direction.py",
+    "scripts/test-direction-handoff.py"
+  ],
+  "membersVerified": 36,
+  "firstHop": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6-delta.zip",
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\890745a77272-from-bac9d1e42ab6.zip",
+  "bundleSha256": "048fbca273b224b7e6c8f7c52345ebe4ad365215b275f36e6659e6c36584fca6"
+}

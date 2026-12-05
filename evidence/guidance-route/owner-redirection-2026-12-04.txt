@@ -1,0 +1,475 @@
+# Reconstruction Redirection — Comprehensive Guidance Reconstruction, Instruction Reconciliation and Project Optimization
+
+**Date:** 4 December 2026  
+**Authority:** Project owner  
+**Classification:** Formal reconstruction redirection  
+**Primary scope:** Issues 01, 09 and 11, including their relationships with all other reconstruction issues.
+
+## 1. Purpose and immediate redirection
+
+Following an independent review conducted with my advisory agent, I have identified significant concerns regarding the organization, accuracy, clarity and effectiveness of the Studio's production guidance.
+
+These concerns extend beyond individual engineering or artistic defects.
+
+There is evidence that historical instructions, superseded decisions, repetitive guidance, restrictive implementation requirements and incomplete instruction reconciliation may be contributing to the deterioration in the quality of our generated videos.
+
+I am therefore redirecting the current reconstruction priority.
+
+Temporarily suspend unrelated reconstruction activities, including new capability studies, narration experiments and other investigations that do not directly support this redirection.
+
+Safely preserve ongoing work, completed results, active experiment information and the current reconstruction checkpoint. Where an operation cannot be interrupted safely, bring it to an appropriate stopping point without initiating additional unrelated work.
+
+This is a temporary change in priority, not a cancellation or restart of the reconstruction.
+
+The immediate objective is to comprehensively reconstruct, reconcile and optimize the instructions and associated resources that govern ordinary Studio production.
+
+## 2. Complete preservation of existing requirements
+
+This section is particularly important.
+
+Every existing requirement, applicable detail, approved preference, correction and acceptance condition contained within our governing reconstruction documents must be accounted for during this work.
+
+This includes:
+
+- The complete Master Specification.
+- All eighteen reconstruction issue specifications.
+- Their applicable revisions and amendments.
+- All authorized supplementary PDFs.
+- Subsequent owner-approved artistic and technical decisions.
+- Clarifications and corrections communicated during reconstruction.
+- Existing protection, recovery, verification and approval requirements.
+
+Use the actual governing documents and recorded owner decisions as the source of authority. Do not rely exclusively on abbreviated summaries, historical implementation reports or your recollection of previous discussions.
+
+Verify the applicable revision of each governing document.
+
+I do not want to repeat any preference, requirement or decision that I have already communicated.
+
+The objective of instruction compression is not to simplify our requirements by removing their substance.
+
+You may improve the wording, organization, routing and presentation of the instructions. You may consolidate multiple instructions where they express the same requirement. However, you must preserve the complete meaning, relevant conditions, exceptions and intended outcome of every applicable requirement.
+
+Where a later authorized decision explicitly supersedes an earlier one, preserve the later decision as active authority and retain the earlier decision as historical evidence.
+
+Do not combine conflicting decisions in a manner that weakens or changes their intended meaning.
+
+Where an actual unresolved conflict exists between authoritative owner requirements, identify it and obtain clarification if it cannot be resolved from the existing records. Do not ask me to repeat decisions that are already established.
+
+Reuse the existing requirement register to maintain traceability between the governing specifications and the reconstructed guidance.
+
+A reduction in instruction length must never be treated as justification for a reduction in production quality, functionality, security or artistic fidelity.
+
+## 3. Project-wide investigation
+
+Conduct a comprehensive investigation of the complete Studio and its ordinary production routes.
+
+Do not limit this investigation to the `references/` directory or the files already identified by my advisory agent.
+
+Inspect all resources capable of influencing the decisions, actions or outputs of a producing agent.
+
+This includes, where applicable:
+
+- Root entry instructions and nested agent instructions.
+- `AGENTS.md` and `SKILL.md`.
+- Specialist Markdown guidance.
+- Production and directing briefs.
+- Episode templates and inherited instructions.
+- JSON examples, schemas and default configurations.
+- Production scripts and compilers.
+- Runtime defaults and shared implementation interfaces.
+- Verification procedures and regression tests.
+- Reusable assets, fixtures and their associated instructions.
+- Historical documents and their links from active guidance.
+- External or inherited capabilities used by ordinary production.
+- Workspace routing and episode creation procedures.
+- Any additional files discovered during the investigation.
+
+Trace the actual production flow from the initial topic through story development, narration, direction, scene construction, rendering, review and final delivery.
+
+Determine which resources are actually consumed, inherited, executed or consulted at each stage.
+
+Distinguish active production resources from engineering resources, historical evidence, optional references and disposable materials.
+
+Investigate indirect influences as well as explicitly documented instructions.
+
+For example, an artistic restriction may exist in a compiler, template or regression test even after it has been removed from the written guidance.
+
+Identify such discrepancies across the complete project.
+
+Use the current isolated reconstruction candidate as the primary subject of this investigation. Historical releases may provide diagnostic evidence, but do not assume that findings from an older release remain present in the current candidate.
+
+## 4. Reconstruction of the active guidance
+
+Reconstruct the active production guidance so that it communicates our complete intended production behavior clearly, directly and consistently.
+
+The producing agent should receive instructions that are understandable without requiring knowledge of the chronological development of this project.
+
+The reconstructed guidance should be:
+
+- Accurate and sufficiently specific.
+- Concise without becoming excessively broad.
+- Independent of unnecessary historical context.
+- Consistent across production stages.
+- Clear about authority, conditions and exceptions.
+- Explicit about intended results and undesirable behavior.
+- Flexible regarding appropriate engineering and artistic methods.
+- Efficient to read and apply.
+- Suitable for ordinary independent production.
+
+Do not pursue an arbitrary reduction in word count, token count or file count.
+
+A longer instruction is preferable when its additional detail materially improves understanding, prevents misinterpretation or preserves an important requirement.
+
+Conversely, additional text that merely repeats existing information or describes irrelevant historical circumstances should not remain in active production guidance.
+
+Maintain sufficient specificity to prevent an agent from technically satisfying an instruction while producing a result that contradicts its intended purpose.
+
+For important artistic requirements, explain the expected result, relevant behavior, common undesirable outcomes, legitimate exceptions and appropriate review considerations.
+
+Do not unnecessarily prescribe exact algorithms, numerical parameters, camera trajectories or artistic decisions where these should depend on the story and environment.
+
+## 5. Separation of historical evidence and production instructions
+
+The independent review identified active or historically active guidance that repeatedly discusses old productions and previously encountered failures.
+
+Examples include Ocean Teleport, Wood Frog, the original bridge production, historical camera movement comparisons and other engineering studies.
+
+I do not consider this an appropriate general method of instructing an ordinary producing agent.
+
+Extract the transferable knowledge from these investigations and express it as independent production guidance.
+
+For example, rather than requiring the agent to understand an old camera movement that travelled approximately 18 degrees over eight seconds, communicate the actual principle governing camera speed, travel distance, visual readability and narrative purpose.
+
+Rather than repeatedly discussing an earlier video's unsuccessful opening, establish clear instructions for creating effective openings.
+
+Historical failures should inform the instructions. They should not constitute the instructions.
+
+Separate the following information according to its purpose:
+
+1. Active and authoritative production guidance.
+2. Technical capability documentation and implementation interfaces.
+3. Optional artistic and technical references.
+4. Historical investigations and engineering evidence.
+5. Recovery, maintenance and verification resources.
+
+Reuse the existing project structure wherever it adequately supports this separation.
+
+I am not requiring a particular number of directories or a complete filesystem reorganization.
+
+Keep references in clearly identified, separate sections or appropriate supporting resources. References should be consulted when they contribute useful information to the current task.
+
+A producing agent should not need to read extensive historical material merely to understand how to perform ordinary production.
+
+Preserve important original evidence, historical receipts and source provenance. Removing historical material from the active instruction route does not automatically authorize its permanent deletion.
+
+## 6. Instruction hierarchy and entry files
+
+Review the roles and responsibilities of `AGENTS.md`, `SKILL.md`, specialist guides and inherited episode instructions.
+
+The overall structure of the previously reviewed `AGENTS.md` and `SKILL.md` is reasonable. I do not intend for these files to become unnecessarily large.
+
+However, `AGENTS.md` should establish sufficient operating context before routing the agent to the production workflow.
+
+Consider including the essential project identity, agent responsibilities, instruction authority, permitted workspace, protected resources and relevant operating boundaries.
+
+`SKILL.md` should remain the primary route through ordinary production, with specialist guidance disclosed at the appropriate stages.
+
+Avoid reproducing the complete contents of specialist guides in either entry file.
+
+Establish a clear distinction between:
+
+- Mandatory requirements.
+- Default behavior.
+- Conditional instructions.
+- Discretionary artistic and engineering decisions.
+- Historical or non-authoritative information.
+
+Maintain one authoritative definition for each substantive production decision wherever practical.
+
+When multiple files must communicate the same requirement, ensure that their wording, conditions and intended meaning agree.
+
+A concise entry file is acceptable when its routing is complete, unambiguous and effective.
+
+## 7. Specificity of artistic instructions
+
+I want to emphasize that concise guidance must not become vague guidance.
+
+For example, an instruction that merely asks the agent to create smooth camera movements is insufficient.
+
+The following illustrates the level of specificity I expect. It is not a replacement for the complete Issue 04 specification or our subsequent artistic decisions.
+
+### Camera movement and editorial continuity
+
+Prefer a connected camera journey when the action continues within the same environment.
+
+Maintain natural movement between changes in composition. Avoid unnecessary stops, repeated losses of momentum and abrupt changes in speed.
+
+Select camera travel duration according to distance, perspective change, subject importance and the time needed for visual inspection.
+
+Slow the camera when the viewer requires additional time to understand an object or action. Use complete stops when deliberate stillness provides a genuine visual or narrative benefit.
+
+Use meaningful changes in viewing direction, elevation and perspective to reveal information.
+
+Avoid relying primarily on forward, backward or sideways translation when reorientation would provide a more effective composition.
+
+Coordinate camera position, orientation, focal attention and framing throughout the movement.
+
+A change in narration, subject or focal attention does not independently justify a cut.
+
+Before introducing a cut during continuous action, consider whether camera travel, reorientation or a change in composition could reveal the next subject naturally.
+
+Use cuts when they provide a genuine storytelling benefit, including appropriate changes in location, elapsed time or deliberate visual contrast.
+
+Avoid replacing unnecessary cuts with excessively rapid camera movements that produce a similarly abrupt visual effect.
+
+Maintain readable framing of important objects, character actions and expressions. Avoid unintended cropping, obstructed focal subjects and intersections with scene geometry.
+
+Evaluate the complete moving sequence at normal playback speed. Mathematical smoothness and valid camera parameters do not independently establish satisfactory cinematography.
+
+This example demonstrates the intended writing approach: direct, specific, independent of historical media and flexible in implementation.
+
+Apply an appropriate level of specificity to all relevant artistic and technical guidance.
+
+Preserve the additional details and requirements already established in our governing specifications.
+
+## 8. Findings from the independent review
+
+My advisory agent and I reviewed reference documents, entry instructions, Python scripts and reconstruction records.
+
+The following findings should inform your investigation. Some originate from an older Studio revision and may already have been corrected in the current candidate.
+
+Do not blindly repeat the corrections. Verify their current disposition.
+
+### 8.1 Camera guidance and implementation
+
+Earlier guidance repeatedly emphasized approximately 22-frame camera movements.
+
+A timing preference selected during a historical comparison appears to have been communicated across several production documents.
+
+Such timings should not become universal artistic defaults unless explicitly required by the current authoritative specification.
+
+The earlier arrival, inspection and departure structure also encouraged concern regarding segmented camera movement and repeated loss of momentum.
+
+Your reconstruction record subsequently identified independent quintic easing as an actual cause of zero-velocity boundaries and reported the implementation of `inspection-v2`.
+
+Preserve the verified improvement while investigating the remaining authoring and directing problems.
+
+The paper-bridge production demonstrates that a technically improved camera system can still receive an unsuitable authored trajectory. Its initial five-frame widening movement was subsequently extended to 32 frames.
+
+This indicates that implementation quality and authoring quality require separate consideration.
+
+Our concern is not merely whether the camera system supports continuous movement. It is whether ordinary production consistently uses that capability to achieve our intended cinematographic direction.
+
+### 8.2 Compulsory artistic restrictions
+
+The older reviewed `lock-direction.py` enforced:
+
+- At least two distinct playing areas.
+- At least three camera treatments.
+- A maximum interval of four seconds without a staged change.
+- A fixed narration duration of 50–70 seconds.
+- An older camera contract.
+
+The older `test-direction-handoff.py` also contained regression tests that protected several of these restrictions.
+
+Some of these restrictions have reportedly already been corrected.
+
+Verify that no superseded artistic prescription remains enforced through another active compiler, example, template, renderer or test.
+
+Distinguish legitimate technical validation from artistic requirements that should be evaluated through informed directing and perceptual review.
+
+Do not weaken valid timing, synchronization, integrity or safety checks merely because an older artistic restriction also existed in the same system.
+
+### 8.3 Episode creation and inherited instructions
+
+The reviewed `create-episode.py` copies the shared Remotion starter into each new episode.
+
+It also copies an example direction plan and transfers the directing brief into the episode's working script.
+
+Investigate whether this process propagates unnecessary instructions, obsolete examples, duplicate information or unused resources.
+
+Preserve episode independence, reproducibility and the ability to recover previous productions.
+
+A new episode should inherit the resources necessary for production, not unnecessary historical context.
+
+### 8.4 Verification limitations
+
+The reviewed `review-episode.py` generates a visual contact sheet using samples taken every two seconds.
+
+This is useful supporting evidence, but short defects can occur between those samples.
+
+Ensure that the existing verification process does not substitute sparse frame samples, successful compilation, hash verification or numerical measurements for necessary review of the complete moving picture and soundtrack.
+
+Use targeted inspection of intermediate frames when investigating short visual defects.
+
+Preserve the existing verification architecture and improve its application where required. Do not create another independent review system unnecessarily.
+
+### 8.5 Other instruction conflicts
+
+The earlier review also identified potential discrepancies involving:
+
+- Historical bright-neutral lighting defaults.
+- Older character appearance restrictions.
+- Caption-generation instructions.
+- Screen-space text policies.
+- Multiple production and camera interfaces.
+- Historical fixture paths.
+- Fixed episode durations.
+- Repeated artistic preferences.
+- Historical narration dependencies.
+- Instructions that describe capabilities differently from their actual implementation.
+
+Investigate these and discover additional issues independently.
+
+The supplied findings are starting points, not the complete scope of the audit.
+
+## 9. Project organization and resource optimization
+
+Conduct a project-wide investigation of unnecessary files, duplicate resources, obsolete implementations, redundant instructions and excessive storage consumption.
+
+I understand that an active reconstruction may temporarily require substantial experimental data, models, recordings, render comparisons, recovery packages and supporting evidence.
+
+Their temporary existence is acceptable when they serve a legitimate purpose.
+
+However, I expect unnecessary accumulation to be resolved before final release.
+
+Distinguish the following:
+
+- Essential production resources.
+- Protected shared resources.
+- Required dependencies.
+- Active experimental resources.
+- Valuable historical evidence.
+- Required recovery materials.
+- Redundant copies.
+- Obsolete production resources.
+- Disposable scratch data.
+- Resources whose purpose or dependency remains uncertain.
+
+Determine whether files are actually required before removing them.
+
+Do not assume that a file is necessary merely because it appears in a release manifest or passes an integrity check.
+
+Equally, do not assume that a large file or an infrequently used file is unnecessary.
+
+Consider actual dependencies, conditional capabilities, reproducibility, recovery and the full ordinary production route.
+
+Where existing authority permits routine cleanup of verified disposable resources, perform it safely.
+
+For irreversible removal, protected assets, model deletion or uncertain resources, retain the existing owner-approval requirements. Present the exact proposed disposition when approval is necessary.
+
+Do not bypass existing approval or execution restrictions.
+
+If cleanup cannot be completed because of a legitimate dependency, permission restriction or approval boundary, record the outstanding item and its reason.
+
+The objective is a more efficient and understandable Studio without sacrificing functionality or quality.
+
+## 10. Narration and ongoing audio investigation
+
+The narration system remains under active investigation.
+
+I am aware that some existing audio instructions and dependencies may reflect the earlier production system.
+
+Do not interpret this redirection as a request to resolve the outstanding acoustic investigation prematurely, select a final narration model or modify previously established audio approval boundaries.
+
+Preserve Sample A as the approved delivery benchmark and retain the outstanding acoustic-quality concerns.
+
+Preserve the working narration configuration, experimental models, authorized reference recordings, generated takes, comparison results and experiment state as required for resumption.
+
+You may reconcile clear instruction conflicts and improve the organization of audio guidance during this review.
+
+Where the final wording or implementation depends on the unresolved narration decision, identify that dependency and retain the currently authorized working behavior.
+
+Do not allow the unresolved model selection to prevent completion of the non-audio guidance reconstruction.
+
+Resume the existing narration investigation when this redirection has been adequately completed.
+
+## 11. Verification of the reconstructed guidance
+
+Do not consider this redirection complete merely because files have been rewritten, shortened or reorganized.
+
+Verify the resulting system using the existing reconstruction and verification framework.
+
+Establish that:
+
+- Every applicable governing requirement remains represented and traceable.
+- Every recorded owner-approved preference remains accounted for.
+- No substantive requirement was lost during consolidation.
+- Superseded decisions no longer govern ordinary production.
+- Active instructions do not contradict one another.
+- References and historical evidence have appropriate authority and routing.
+- The entry files lead to the correct production resources.
+- Newly created episodes inherit appropriate guidance.
+- Templates, examples, scripts, compilers and tests agree with the corrected instructions.
+- Necessary production capabilities remain available.
+- Existing technical protections and recovery mechanisms remain effective.
+- Unnecessary resources have been appropriately classified and resolved.
+- The ordinary producing agent can discover and apply the relevant guidance without unnecessary investigation.
+
+Use focused practical checks where necessary to establish that the reconstructed instructions are usable.
+
+Do not rely exclusively on document inspection.
+
+Where appropriate, exercise the ordinary production route and inspect the decisions generated from the revised guidance.
+
+Reuse the existing requirement register, regression tests, production entry and verification procedures.
+
+Update existing tests where they incorrectly protect superseded behavior. Preserve tests that establish valid technical properties and previously demonstrated capabilities.
+
+Do not prematurely claim final G3 or G4 acceptance. Any remaining dependencies, including the final narration disposition, must still be completed through the existing reconstruction sequence.
+
+## 12. Completion report
+
+Before resuming unrelated reconstruction activities, provide a concise but sufficiently complete account of this redirection.
+
+Include:
+
+1. The scope of the project-wide investigation and the active production routes examined.
+2. The principal contradictions, ambiguities, repetitions and obsolete instructions discovered.
+3. The actual causes established and any remaining uncertainties.
+4. The corrections made to guidance, templates, implementation or verification.
+5. The disposition of historical instructions and supporting references.
+6. Evidence that the complete governing PDF requirements and subsequent owner decisions remain accounted for.
+7. The resulting instruction hierarchy and production flow.
+8. Resource cleanup performed and outstanding proposed removals.
+9. Relevant before-and-after measurements, where they can establish a meaningful improvement.
+10. Verification results, unresolved dependencies and any necessary owner decisions.
+11. The preserved reconstruction checkpoint and intended resumption point.
+
+Reuse the existing reconstruction record and supporting evidence structure where practical.
+
+Avoid introducing another large collection of permanent documentation merely to describe this investigation.
+
+The report should make it possible for me to understand what changed, why it changed and whether any important requirement remains unresolved.
+
+## 13. Resumption of the original reconstruction
+
+After the immediate guidance reconstruction objectives have been adequately addressed and verified, resume the original authorized reconstruction from the preserved checkpoint.
+
+Do not restart completed investigations without a demonstrated reason.
+
+Preserve the successful technical and artistic improvements already achieved.
+
+Continue the outstanding narration, camera, character, environment, lighting, integration, security, recovery and production work according to the existing requirements.
+
+Carry the reconstructed guidance into the remaining engineering studies and eventual independent productions.
+
+The final comprehensive audit must still account for subsequent implementation changes and the eventual approved narration configuration.
+
+The existing final acceptance, independent production and owner-release requirements remain in effect.
+
+No promotion of the isolated candidate, irreversible removal of protected resources or replacement of an approved production model is authorized by this redirection alone.
+
+## 14. Final intent
+
+The purpose of this redirection is not simply to reduce the size of our project or improve the appearance of its documentation.
+
+It is to reconstruct the knowledge and instructions that govern production so that the Studio can consistently apply its capabilities to produce the quality of video that we intend.
+
+I expect you to investigate beyond the findings supplied here, identify additional weaknesses independently and exercise your engineering judgment in selecting the appropriate corrections.
+
+Do not sacrifice requirements for brevity, artistic quality for technical convenience or useful capabilities for a smaller project.
+
+Our final guidance should represent our complete current understanding of the intended product, rather than an accumulation of historical failures and incremental corrections.
+
+Temporarily suspend unrelated reconstruction work and proceed with this comprehensive guidance reconstruction and project optimization.

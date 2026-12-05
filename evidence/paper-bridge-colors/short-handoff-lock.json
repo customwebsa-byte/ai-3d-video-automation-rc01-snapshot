@@ -1,0 +1,432 @@
+{
+  "preview": false,
+  "timingReview": "checked words file",
+  "wordTimingsPath": "voice/words.json",
+  "timing": {
+    "total": 323,
+    "fps": 30,
+    "events": {
+      "begin": 0,
+      "walk": 3,
+      "yellow": 54,
+      "arrive": 75,
+      "steady": 108,
+      "touch": 125,
+      "fibers": 126,
+      "letGo": 148,
+      "settleHand": 166,
+      "later": 180,
+      "arrival": 209,
+      "dropBlue": 235,
+      "dropYellow": 243,
+      "look": 262,
+      "green": 296,
+      "payoff": 322
+    },
+    "actions": [
+      {
+        "actor": "observer",
+        "target": "right edge of the workbench",
+        "purpose": "Approach the workbench from the open aisle and stand beside the yellow jar.",
+        "start": "begin",
+        "contact": "walk",
+        "effect": "arrive",
+        "end": "steady",
+        "motion": {
+          "kind": "linear",
+          "from": [
+            1.68,
+            0,
+            -0.36
+          ],
+          "to": [
+            1.107,
+            0,
+            -0.12
+          ],
+          "fromYaw": -2.744944180899542,
+          "toYaw": -2.744944180899542
+        }
+      }
+    ]
+  },
+  "audio": {
+    "cues": [
+      {
+        "id": "bench-touch",
+        "event": "touch",
+        "priority": 2,
+        "duration": 0.18,
+        "peakDBFS": -36,
+        "pan": 0.26,
+        "purpose": "A restrained wooden tick as the hand rests on the bench.",
+        "recipe": {
+          "kind": "ding",
+          "frequency": 296,
+          "brightness": 0.13,
+          "decay": 27
+        }
+      },
+      {
+        "id": "left-drop",
+        "event": "dropBlue",
+        "priority": 2,
+        "duration": 0.24,
+        "peakDBFS": -32,
+        "pan": -0.2,
+        "purpose": "First drop reaches the center jar.",
+        "recipe": {
+          "kind": "ding",
+          "frequency": 897,
+          "brightness": 0.18,
+          "decay": 16
+        }
+      },
+      {
+        "id": "right-drop",
+        "event": "dropYellow",
+        "priority": 2,
+        "duration": 0.24,
+        "peakDBFS": -32,
+        "pan": 0.18,
+        "purpose": "The second drop reaches the mixture.",
+        "recipe": {
+          "kind": "ding",
+          "frequency": 638,
+          "brightness": 0.18,
+          "decay": 16
+        }
+      }
+    ],
+    "music": [
+      {
+        "identity": "Paper paths",
+        "purpose": "Let the two color fronts establish their routes.",
+        "gainDB": -3,
+        "recipe": {
+          "kind": "score",
+          "tempo": 118,
+          "tonicMidi": 58,
+          "mode": "major",
+          "layers": [
+            "pad",
+            "vibes",
+            "bass"
+          ],
+          "beatsPerBar": 3,
+          "peakDBFS": -24,
+          "seed": 43,
+          "intensity": [
+            {
+              "event": "begin",
+              "value": 0.21
+            },
+            {
+              "event": "yellow",
+              "value": 0.38
+            },
+            {
+              "event": "later",
+              "value": 0.28
+            },
+            {
+              "event": "green",
+              "value": 0.56
+            },
+            {
+              "event": "payoff",
+              "value": 0.26
+            }
+          ]
+        },
+        "startFrame": 7,
+        "endFrame": 176
+      },
+      {
+        "identity": "Paper paths",
+        "purpose": "Return after the drops and leave room for the word ending.",
+        "gainDB": -2,
+        "recipe": {
+          "kind": "score",
+          "tempo": 118,
+          "tonicMidi": 58,
+          "mode": "major",
+          "layers": [
+            "pad",
+            "vibes",
+            "bass"
+          ],
+          "beatsPerBar": 3,
+          "peakDBFS": -24,
+          "seed": 43,
+          "intensity": [
+            {
+              "event": "begin",
+              "value": 0.21
+            },
+            {
+              "event": "yellow",
+              "value": 0.38
+            },
+            {
+              "event": "later",
+              "value": 0.28
+            },
+            {
+              "event": "green",
+              "value": 0.56
+            },
+            {
+              "event": "payoff",
+              "value": 0.26
+            }
+          ]
+        },
+        "startFrame": 249,
+        "endFrame": 323
+      }
+    ],
+    "fps": 30
+  },
+  "plan": {
+    "topic": "The paper bridge that walks water uphill",
+    "fps": 30,
+    "total": 323,
+    "beats": [
+      {
+        "frame": 0,
+        "purpose": "See blue water above the line of the left jar.",
+        "narration": "Blue water climbs out of its jar.",
+        "stage": {
+          "zone": "Blue jar at the left end of the workbench",
+          "move": "The first wet front climbs the absorbent paper.",
+          "change": "Blue advances into already readable dry fibers.",
+          "handoff": "Follow the same arch in the foreground toward its neighbor."
+        },
+        "camera": {
+          "world": {
+            "pos": [
+              -0.7,
+              1.79,
+              1.68
+            ],
+            "look": [
+              -0.43,
+              1.087,
+              -0.016
+            ],
+            "fov": 35,
+            "roll": 0
+          },
+          "departure": {
+            "frame": 49,
+            "pose": {
+              "pos": [
+                -0.49,
+                1.76,
+                2.21
+              ],
+              "look": [
+                -0.32,
+                1.1,
+                -0.025
+              ],
+              "fov": 40,
+              "roll": 0
+            }
+          },
+          "inspectionTarget": "Blue water line and the moving edge on its white strip"
+        },
+        "start": 0,
+        "end": 54
+      },
+      {
+        "phrase": "Yellow follows",
+        "purpose": "See the child and the second route into the middle jar.",
+        "narration": "Yellow follows another paper bridge. Water clings to the fibers and pulls more along.",
+        "stage": {
+          "zone": "Three jars and the standing child",
+          "move": "The child settles near the far jar. A second wet edge climbs.",
+          "change": "The second path belongs to a different color.",
+          "handoff": "Both paths end independently in the same jar."
+        },
+        "camera": {
+          "world": {
+            "pos": [
+              0.37,
+              1.8,
+              3.42
+            ],
+            "look": [
+              0.27,
+              1.075,
+              -0.045
+            ],
+            "fov": 50,
+            "roll": 0
+          },
+          "departure": {
+            "frame": 175,
+            "pose": {
+              "pos": [
+                0.64,
+                1.64,
+                2.53
+              ],
+              "look": [
+                0.47,
+                1.1,
+                -0.06
+              ],
+              "fov": 44,
+              "roll": 0
+            }
+          },
+          "inspectionTarget": "Yellow front and the child resting a hand on the nearby wooden edge"
+        },
+        "start": 54,
+        "end": 180
+      },
+      {
+        "phrase": "After a while",
+        "purpose": "Return later to the same clear receiving jar and find green water.",
+        "narration": "After a while, both colors reach the empty jar. Look inside now. It is green.",
+        "stage": {
+          "zone": "Center jar from a closer angle on the same bench",
+          "move": "Both wet tips drip and mixed water becomes visible.",
+          "change": "The receiving jar turns green and the child reacts.",
+          "handoff": "Hold the mixed color with both paper routes still identifiable."
+        },
+        "camera": {
+          "world": {
+            "pos": [
+              0.36,
+              1.61,
+              1.57
+            ],
+            "look": [
+              0.04,
+              1.057,
+              -0.025
+            ],
+            "fov": 39,
+            "roll": 0
+          },
+          "cut": true,
+          "departure": {
+            "frame": 322,
+            "pose": {
+              "pos": [
+                0.58,
+                1.73,
+                3.16
+              ],
+              "look": [
+                0.38,
+                1.096,
+                -0.055
+              ],
+              "fov": 51,
+              "roll": 0
+            }
+          },
+          "inspectionTarget": "Both wet ends above the green liquid and the child's reaction"
+        },
+        "start": 180,
+        "end": 323
+      }
+    ],
+    "cameraMode": "inspection-v2"
+  },
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 54
+    },
+    {
+      "id": 2,
+      "a": 54,
+      "b": 180
+    },
+    {
+      "id": 3,
+      "a": 180,
+      "b": 323
+    }
+  ],
+  "voiceSha256": "2885f298f76b6279000dde5b517e9812bbd38279ad14fcda00761d01f670edb7",
+  "wordsSha256": "5db33c9c4c4e2006a02de774f9702f63b891093525859ede86572811545b6f76",
+  "directionSha256": "a44b6fc90696087dee2505715f4af984cc3223f1316047fcdd0ad5f7d635980a",
+  "cast": {
+    "observer": {
+      "seed": 41,
+      "outfit": {
+        "build": "kid",
+        "jacket": "#906caa",
+        "pants": "#4b5d6d",
+        "boots": "#3c3b45",
+        "hat": "cap",
+        "cap": "#bc7b47",
+        "hair": "#504044",
+        "skin": "#f3d7aa",
+        "cloth": "ribbed",
+        "sash": "#79a78d"
+      },
+      "reach": {
+        "side": -1,
+        "target": [
+          0.963,
+          0.836,
+          0.033
+        ],
+        "start": "yellow",
+        "contact": "touch",
+        "release": "letGo",
+        "end": "settleHand"
+      },
+      "reaction": {
+        "start": "look",
+        "peak": "green",
+        "end": "payoff",
+        "kind": "surprise"
+      }
+    }
+  },
+  "lighting": {
+    "preset": "day",
+    "sunPosition": [
+      -3.9,
+      6.5,
+      4.1
+    ],
+    "target": [
+      0,
+      0.72,
+      -0.4
+    ],
+    "keyIntensity": 1.85,
+    "fillIntensity": 1.17,
+    "keyColor": "#fff5ea",
+    "fillColor": "#e9f6ff",
+    "groundColor": "#b8a985",
+    "gradeAmount": 0.12,
+    "bloom": 0.085,
+    "fog": "#dce7e3",
+    "fogRange": [
+      8,
+      36
+    ],
+    "sunShadow": {
+      "span": 13,
+      "mapSize": 2048,
+      "filterRadius": 1.7
+    }
+  },
+  "planned": [
+    [
+      180,
+      180
+    ]
+  ]
+}

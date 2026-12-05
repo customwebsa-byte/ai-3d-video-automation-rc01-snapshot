@@ -1,0 +1,28 @@
+{
+  "purpose": "Stage a visible time advance in one connected moving image. During the former hard cut the wet edge had jumped before continuing.",
+  "path": "Studio/projects/paper-bridge-colors/src/studio/episode-set.ts",
+  "priorSha256": "e7d4f569c1e25fc3bc68e54cc2612cb3aa22242ee06d2dbc20b69fa9757b6c17",
+  "currentSha256": "90dd53c2ff8eed521292fe766ffceaa297fc34fc4177066f8746d73643701b85",
+  "resolvedEvents": {
+    "settleHand": 166,
+    "later": 180,
+    "arrival": 209
+  },
+  "blueFractionBefore": [
+    0.655,
+    0.86
+  ],
+  "yellowFractionBefore": [
+    0.622,
+    0.84
+  ],
+  "blueFractionAfter": [
+    0.73929,
+    0.75086
+  ],
+  "yellowFractionAfter": [
+    0.71352,
+    0.72608
+  ],
+  "scope": "Exact source difference and vertex-progress formula. Moving encoded review remains required."
+}

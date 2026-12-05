@@ -1,0 +1,90 @@
+{
+  "sourceRoot": "F:\\ToolResources\\AI-3D-Video-Automation",
+  "liveProjectsPreserved": true,
+  "runs": [
+    {
+      "root": "F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\copy-1",
+      "emptyProjects": true,
+      "currentFiles": 723,
+      "historicalFiles": 495,
+      "recordedHashesMatch": true,
+      "starterTypecheck": true,
+      "fixtureTypecheck": true,
+      "imports": [
+        "react: F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\copy-1\\assets\\remotion-starter\\node_modules\\react\\index.js",
+        "remotion: F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\copy-1\\assets\\remotion-starter\\node_modules\\remotion\\dist\\cjs\\index.js",
+        "three: F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\copy-1\\assets\\remotion-starter\\node_modules\\three\\build\\three.cjs"
+      ],
+      "linkResolution": {
+        "checked": 192,
+        "broken": []
+      },
+      "freshEpisode": "F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\fresh-1",
+      "freshNpmCiAndTypecheck": true,
+      "dependencyTarget": "F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\copy-1\\assets\\remotion-starter\\node_modules",
+      "latestFreshEpisode": {
+        "root": "F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\final-fresh-1",
+        "npmCi": true,
+        "typecheck": true,
+        "compositionListing": "Bundling code        \u2501                  6%\nBundling code        \u2501\u2501\u2501\u2578               21%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2578             32%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578           43%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578         54%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578       65%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578      71%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578     76%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578    81%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578   87%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578  92%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578 98%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 100%\nBundled code         \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 11457ms\n\u26a1\ufe0f Cached bundle. Subsequent renders will be faster.\n\nThe following compositions are available:\n\nBridgeShort    30      1080x1920      2025 (67.50 sec)\nFinalQueue1    30      1080x1920      1800 (60.00 sec)\n",
+        "source": "final refreshed staged starter; independent local dependencies"
+      },
+      "finalRefresh": {
+        "revision": "77d76b4444ec",
+        "updatedFiles": 109,
+        "currentFiles": 832,
+        "historicalFiles": 495,
+        "hashesMatch": true,
+        "starterAndFixtureTypechecks": true,
+        "cameraAndCompilerTests": true,
+        "localLinks": {
+          "checked": 208,
+          "broken": []
+        },
+        "emptyProjects": true
+      }
+    },
+    {
+      "root": "F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\copy-2",
+      "emptyProjects": true,
+      "currentFiles": 723,
+      "historicalFiles": 495,
+      "recordedHashesMatch": true,
+      "starterTypecheck": true,
+      "fixtureTypecheck": true,
+      "imports": [
+        "react: F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\copy-2\\assets\\remotion-starter\\node_modules\\react\\index.js",
+        "remotion: F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\copy-2\\assets\\remotion-starter\\node_modules\\remotion\\dist\\cjs\\index.js",
+        "three: F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\copy-2\\assets\\remotion-starter\\node_modules\\three\\build\\three.cjs"
+      ],
+      "linkResolution": {
+        "checked": 192,
+        "broken": []
+      },
+      "freshEpisode": "F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\fresh-2",
+      "freshNpmCiAndTypecheck": true,
+      "dependencyTarget": "F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\copy-2\\assets\\remotion-starter\\node_modules",
+      "latestFreshEpisode": {
+        "root": "F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\final-fresh-2",
+        "npmCi": true,
+        "typecheck": true,
+        "compositionListing": "Bundling code        \u2501                  6%\nBundling code        \u2501\u2501\u2501\u2578               21%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2578             32%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578           43%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578         54%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578       65%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578      71%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578     76%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578    81%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578   87%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578  92%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578 98%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 100%\nBundled code         \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 10793ms\n\u26a1\ufe0f Cached bundle. Subsequent renders will be faster.\n\nThe following compositions are available:\n\nBridgeShort    30      1080x1920      2025 (67.50 sec)\nFinalQueue2    30      1080x1920      1800 (60.00 sec)\n",
+        "source": "final refreshed staged starter; independent local dependencies"
+      },
+      "finalRefresh": {
+        "revision": "77d76b4444ec",
+        "updatedFiles": 109,
+        "currentFiles": 832,
+        "historicalFiles": 495,
+        "hashesMatch": true,
+        "starterAndFixtureTypechecks": true,
+        "cameraAndCompilerTests": true,
+        "localLinks": {
+          "checked": 208,
+          "broken": []
+        },
+        "emptyProjects": true
+      }
+    }
+  ]
+}

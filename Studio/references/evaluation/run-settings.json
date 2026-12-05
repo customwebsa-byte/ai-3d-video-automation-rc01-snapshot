@@ -1,0 +1,18 @@
+{
+  "conditions": [
+    "archived",
+    "revised"
+  ],
+  "cases": [
+    "mechanism",
+    "history",
+    "scale"
+  ],
+  "freshContextPerRun": true,
+  "reasoningEffort": "medium",
+  "model": "inherited parent model; no override",
+  "userAuthorizedSeparateAgents": true,
+  "factNotes": "same constrained fact notes in each paired run; no existing scripts or storyboards provided",
+  "tools": "read assigned guide and routed specialist files only; save text artifacts",
+  "telemetryLimit": "Per-agent actual context/output token telemetry may be unavailable; record bytes/words separately rather than invent token counts"
+}

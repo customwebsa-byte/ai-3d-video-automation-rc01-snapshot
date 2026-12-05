@@ -1,0 +1,298 @@
+{
+  "topic": "The platform shadow",
+  "cameraMode": "inspection-v1",
+  "fps": 30,
+  "events": {
+    "start": {
+      "frame": 0
+    },
+    "contact": {
+      "frame": 1
+    },
+    "effect": {
+      "frame": 94
+    },
+    "end": {
+      "frame": 100
+    },
+    "shadowStarts": {
+      "phrase": "Then her shadow"
+    },
+    "shadowHigh": {
+      "phrase": "the wall"
+    },
+    "notice": {
+      "frame": 89
+    },
+    "press": {
+      "frame": 108
+    },
+    "letGo": {
+      "frame": 125
+    },
+    "settled": {
+      "frame": 145
+    }
+  },
+  "cast": {
+    "walker": {
+      "outfit": {
+        "jacket": "#177d79",
+        "pants": "#493e50",
+        "boots": "#302b32",
+        "hat": "cap",
+        "cap": "#c26943",
+        "sash": "#dbaf72",
+        "skin": "#f7eade",
+        "cloth": "ribbed",
+        "hair": "#534239"
+      },
+      "seed": 32,
+      "reach": {
+        "side": 1,
+        "target": [
+          1.81,
+          1.08,
+          0.27
+        ],
+        "start": "notice",
+        "contact": "press",
+        "release": "letGo",
+        "end": "settled"
+      },
+      "reaction": {
+        "start": "shadowStarts",
+        "peak": "press",
+        "end": "settled"
+      },
+      "castShadow": true
+    }
+  },
+  "lighting": {
+    "preset": "day",
+    "sky": "#18283c",
+    "fog": "#223148",
+    "sunPosition": [
+      -4,
+      7,
+      2
+    ],
+    "target": [
+      0,
+      0.95,
+      -1
+    ],
+    "keyColor": "#a3b6d6",
+    "keyIntensity": 0.68,
+    "fillColor": "#899dce",
+    "groundColor": "#4c465a",
+    "fillIntensity": 0.62,
+    "characterExposure": 0.58,
+    "characterTint": "#eeebf1",
+    "gradeAmount": 0.54,
+    "bloom": 0.18,
+    "practicals": {
+      "platformLamp": {
+        "intensity": 10,
+        "color": "#ffe7bb"
+      },
+      "lanternGlow": {
+        "intensity": 2.7,
+        "color": "#ffd69c"
+      }
+    },
+    "characterPracticalResponse": 0.48
+  },
+  "actions": [
+    {
+      "actor": "walker",
+      "target": "platform",
+      "purpose": "carry the lantern",
+      "start": "start",
+      "contact": "contact",
+      "effect": "effect",
+      "end": "end",
+      "motion": {
+        "kind": "linear",
+        "from": [
+          -1.7,
+          0,
+          0
+        ],
+        "to": [
+          1.4,
+          0,
+          0
+        ],
+        "fromYaw": 0,
+        "toYaw": 0
+      }
+    }
+  ],
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "The light swings as she crosses the platform.",
+      "narration": "The light swings as she crosses the platform.",
+      "stage": {
+        "zone": "platform",
+        "move": "parallel track",
+        "change": "The light swings as she crosses the platform.",
+        "handoff": "Let the light and performer lead to the wall as she crosses the platform."
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            0.18,
+            1.25,
+            3.7
+          ],
+          "look": [
+            0,
+            1.0,
+            0
+          ],
+          "fov": 38,
+          "roll": 0
+        },
+        "inspectionTarget": "hand and lantern",
+        "departure": {
+          "at": {
+            "phrase": "crosses"
+          },
+          "pose": {
+            "pos": [
+              0.35,
+              1.23,
+              3.65
+            ],
+            "look": [
+              0.08,
+              1.01,
+              0
+            ],
+            "fov": 38,
+            "roll": 0
+          }
+        },
+        "cut": false,
+        "followActor": "walker"
+      }
+    },
+    {
+      "purpose": "Then her shadow climbs the wall.",
+      "narration": "Then her shadow climbs the wall.",
+      "stage": {
+        "zone": "platform and the wall behind it",
+        "move": "widen the follow and transfer attention to the wall",
+        "change": "Then her shadow climbs the wall.",
+        "handoff": "keep her head and the post in their screen order before cutting closer"
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            2.72,
+            1.52,
+            4.1
+          ],
+          "look": [
+            0.98,
+            1.05,
+            -0.4
+          ],
+          "fov": 40,
+          "roll": 0
+        },
+        "inspectionTarget": "performer at left, climbing silhouette behind her to the right",
+        "departure": {
+          "at": {
+            "frame": 98
+          },
+          "pose": {
+            "pos": [
+              2.96,
+              1.45,
+              4.03
+            ],
+            "look": [
+              1.58,
+              1.03,
+              -0.48
+            ],
+            "fov": 40,
+            "roll": 0
+          }
+        },
+        "cut": false
+      },
+      "phrase": "Then her shadow"
+    },
+    {
+      "purpose": "The free hand presses the station button.",
+      "narration": "the wall, even though her feet stay on the ground.",
+      "stage": {
+        "zone": "street end of platform",
+        "move": "cut beside the free hand before contact, ease back to her feet on the last phrase",
+        "change": "Hand presses button; its light comes on.",
+        "handoff": "finish with the foot, post and projected shadow in the same view"
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            0.12,
+            1.38,
+            2.68
+          ],
+          "look": [
+            0.2,
+            1.07,
+            0.04
+          ],
+          "fov": 38,
+          "roll": 0
+        },
+        "inspectionTarget": "hand touching the station button and the reaction",
+        "departure": {
+          "at": {
+            "end": true
+          },
+          "pose": {
+            "pos": [
+              0.27,
+              1.42,
+              3.48
+            ],
+            "look": [
+              0.2,
+              0.77,
+              -0.07
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "cut": true,
+        "followActor": "walker"
+      },
+      "frame": 100
+    }
+  ],
+  "audio": {
+    "cues": [
+      {
+        "id": "contact",
+        "priority": 2,
+        "event": "press",
+        "duration": 0.15,
+        "peakDBFS": -28,
+        "purpose": "The station button clicks under the free hand.",
+        "recipe": {
+          "kind": "ding",
+          "frequency": 720,
+          "decay": 34
+        }
+      }
+    ],
+    "music": []
+  }
+}

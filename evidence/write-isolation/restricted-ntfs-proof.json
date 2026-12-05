@@ -1,0 +1,23 @@
+{
+  "method": "NTFS writes from a thread impersonating a WRITE_RESTRICTED token",
+  "scope": "Kernel file-access proof. Host process is trusted and can revert impersonation.",
+  "episodeWritable": true,
+  "protectedReadable": true,
+  "protectedWrite": {
+    "denied": true,
+    "error": "[Errno 13] Permission denied: 'F:\\\\ToolResources\\\\3D-Studio-Reconstruction\\\\RC01\\\\evidence\\\\write-isolation\\\\restricted-token-probe\\\\protected\\\\studio-owned.txt'"
+  },
+  "protectedCreate": {
+    "denied": true,
+    "error": "[Errno 13] Permission denied: 'F:\\\\ToolResources\\\\3D-Studio-Reconstruction\\\\RC01\\\\evidence\\\\write-isolation\\\\restricted-token-probe\\\\protected\\\\created-bad.txt'"
+  },
+  "protectedRename": {
+    "denied": true,
+    "error": "[WinError 5] Access is denied: 'F:\\\\ToolResources\\\\3D-Studio-Reconstruction\\\\RC01\\\\evidence\\\\write-isolation\\\\restricted-token-probe\\\\protected\\\\studio-owned.txt' -> 'F:\\\\ToolResources\\\\3D-Studio-Reconstruction\\\\RC01\\\\evidence\\\\write-isolation\\\\restricted-token-probe\\\\protected\\\\renamed-bad.txt'"
+  },
+  "throughJunction": {
+    "denied": true,
+    "error": "[Errno 13] Permission denied: 'F:\\\\ToolResources\\\\3D-Studio-Reconstruction\\\\RC01\\\\evidence\\\\write-isolation\\\\restricted-token-probe\\\\episode\\\\protected-alias\\\\studio-owned.txt'"
+  },
+  "disposableFilesIntact": true
+}

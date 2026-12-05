@@ -1,0 +1,33 @@
+{
+  "candidateRevision": "8624a6ada19d",
+  "ordinaryEpisode": "Studio\\projects\\sluice-lever",
+  "usedReleasedSleeveAndMotionFiles": {
+    "src/studio/human-walker.ts": "b6533d37f4b41ab43587f6e7c754f58c5313f5d5362ef35c1e60ee6c62d19558",
+    "src/studio/walking-pose.ts": "a9f54382518640c82edc2289fb2a506133254659b093611b268c0f5a77da5a99",
+    "src/studio/EpisodeScene.tsx": "c0125f20f5fc2a3e97b47cac5534ad64b9892842a003da9b7ec5df8c09635e33",
+    "src/videos/bridge/toon.ts": "7f7b8ef13ebcaa41449e8711c81577e94e359ec06975dce09bd3cb78a40a3bc7"
+  },
+  "verifiedArticulation": {
+    "gripFrame": 134,
+    "pullFrame": 165,
+    "gateOpenFrame": 193,
+    "letGoFrame": 216,
+    "stationaryGripFrames": 31,
+    "maximumMeasuredGripErrorM": 0,
+    "gripErrorDisplayResolutionM": 1e-06,
+    "heldFrames": 83
+  },
+  "sameDeclaredCameraPath": true,
+  "sameDecodedAAC": true,
+  "pictureVideoTracksMatchInFormat": true,
+  "originalProof": "first-pass.json",
+  "retakeProof": "retake.json",
+  "matchedFrameReview": "grip-pull-matched.jpg",
+  "scope": "Pre-audit engineering production with new local Qwen narration and a compact quilted outfit. Acoustic effect balance and independent production remain open.",
+  "visualReview": {
+    "sleeve": "The compact quilted jacket and upper-arm stroke remain visually joined in the near miss, at the captured grip and throughout sampled lever movement.",
+    "contact": "The near miss is readable at frame 25. The hand meets the handle by frame 134 and remains on it while the lever swings through the pull.",
+    "retake": "The encoded lever is still upright at frame 165 and has moved by frame 179. The gate is open by frame 193.",
+    "limitation": "The final compositions follow the gate and crop the operator. Naturalness of the final soundtrack and wider production acceptance remain open."
+  }
+}

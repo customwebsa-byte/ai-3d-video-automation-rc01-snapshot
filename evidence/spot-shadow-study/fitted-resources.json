@@ -1,0 +1,96 @@
+{
+  "returnCode": 0,
+  "seconds": 16.2,
+  "samples": [
+    {
+      "elapsed": 0.14,
+      "wholeGpuMiB": 4673,
+      "gpuLoadPct": 51,
+      "wholeSystemMiB": 16368
+    },
+    {
+      "elapsed": 1.22,
+      "wholeGpuMiB": 4673,
+      "gpuLoadPct": 51,
+      "wholeSystemMiB": 16461
+    },
+    {
+      "elapsed": 2.31,
+      "wholeGpuMiB": 4673,
+      "gpuLoadPct": 53,
+      "wholeSystemMiB": 16487
+    },
+    {
+      "elapsed": 3.42,
+      "wholeGpuMiB": 4685,
+      "gpuLoadPct": 51,
+      "wholeSystemMiB": 16923
+    },
+    {
+      "elapsed": 4.95,
+      "wholeGpuMiB": 4685,
+      "gpuLoadPct": 52,
+      "wholeSystemMiB": 17139
+    },
+    {
+      "elapsed": 6.03,
+      "wholeGpuMiB": 4685,
+      "gpuLoadPct": 51,
+      "wholeSystemMiB": 17145
+    },
+    {
+      "elapsed": 7.14,
+      "wholeGpuMiB": 4689,
+      "gpuLoadPct": 51,
+      "wholeSystemMiB": 17265
+    },
+    {
+      "elapsed": 8.25,
+      "wholeGpuMiB": 4877,
+      "gpuLoadPct": 50,
+      "wholeSystemMiB": 17308
+    },
+    {
+      "elapsed": 9.34,
+      "wholeGpuMiB": 4973,
+      "gpuLoadPct": 54,
+      "wholeSystemMiB": 17344
+    },
+    {
+      "elapsed": 10.44,
+      "wholeGpuMiB": 5297,
+      "gpuLoadPct": 53,
+      "wholeSystemMiB": 17376
+    },
+    {
+      "elapsed": 11.52,
+      "wholeGpuMiB": 5393,
+      "gpuLoadPct": 56,
+      "wholeSystemMiB": 17005
+    },
+    {
+      "elapsed": 12.66,
+      "wholeGpuMiB": 5393,
+      "gpuLoadPct": 56,
+      "wholeSystemMiB": 17055
+    },
+    {
+      "elapsed": 13.77,
+      "wholeGpuMiB": 5393,
+      "gpuLoadPct": 54,
+      "wholeSystemMiB": 17091
+    },
+    {
+      "elapsed": 14.86,
+      "wholeGpuMiB": 5393,
+      "gpuLoadPct": 55,
+      "wholeSystemMiB": 16950
+    },
+    {
+      "elapsed": 15.94,
+      "wholeGpuMiB": 5393,
+      "gpuLoadPct": 55,
+      "wholeSystemMiB": 16827
+    }
+  ]
+}

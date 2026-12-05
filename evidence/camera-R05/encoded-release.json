@@ -1,0 +1,141 @@
+{
+  "method": "Same stationary upper window mullion corner in the two encoded outputs; 1080x1920 decoded then measured at 360x640, integer-pixel tracking. Same packet, initial seed (242,42), frames 32-42.",
+  "tracks": {
+    "platform-camera-handoff-revised": [
+      {
+        "frame": 32,
+        "x": 242,
+        "y": 42,
+        "correlation": 1.0
+      },
+      {
+        "frame": 33,
+        "x": 235,
+        "y": 42,
+        "correlation": 0.9473
+      },
+      {
+        "frame": 34,
+        "x": 228,
+        "y": 42,
+        "correlation": 0.881
+      },
+      {
+        "frame": 35,
+        "x": 228,
+        "y": 42,
+        "correlation": 0.981
+      },
+      {
+        "frame": 36,
+        "x": 228,
+        "y": 42,
+        "correlation": 0.9325
+      },
+      {
+        "frame": 37,
+        "x": 227,
+        "y": 42,
+        "correlation": 0.9573
+      },
+      {
+        "frame": 38,
+        "x": 225,
+        "y": 42,
+        "correlation": 0.9267
+      },
+      {
+        "frame": 39,
+        "x": 223,
+        "y": 43,
+        "correlation": 0.876
+      },
+      {
+        "frame": 40,
+        "x": 219,
+        "y": 44,
+        "correlation": 0.8723
+      },
+      {
+        "frame": 41,
+        "x": 214,
+        "y": 45,
+        "correlation": 0.8848
+      },
+      {
+        "frame": 42,
+        "x": 208,
+        "y": 46,
+        "correlation": 0.8987
+      }
+    ],
+    "platform-camera-continuous": [
+      {
+        "frame": 32,
+        "x": 242,
+        "y": 42,
+        "correlation": 1.0
+      },
+      {
+        "frame": 33,
+        "x": 235,
+        "y": 42,
+        "correlation": 0.948
+      },
+      {
+        "frame": 34,
+        "x": 228,
+        "y": 42,
+        "correlation": 0.8816
+      },
+      {
+        "frame": 35,
+        "x": 221,
+        "y": 42,
+        "correlation": 0.9321
+      },
+      {
+        "frame": 36,
+        "x": 214,
+        "y": 42,
+        "correlation": 0.9596
+      },
+      {
+        "frame": 37,
+        "x": 207,
+        "y": 42,
+        "correlation": 0.9602
+      },
+      {
+        "frame": 38,
+        "x": 200,
+        "y": 43,
+        "correlation": 0.8984
+      },
+      {
+        "frame": 39,
+        "x": 192,
+        "y": 44,
+        "correlation": 0.8685
+      },
+      {
+        "frame": 40,
+        "x": 184,
+        "y": 45,
+        "correlation": 0.9539
+      },
+      {
+        "frame": 41,
+        "x": 176,
+        "y": 46,
+        "correlation": 0.9098
+      },
+      {
+        "frame": 42,
+        "x": 167,
+        "y": 48,
+        "correlation": 0.862
+      }
+    ]
+  }
+}

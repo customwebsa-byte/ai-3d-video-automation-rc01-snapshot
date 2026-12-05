@@ -1,0 +1,28 @@
+{
+  "sampleRate": 48000,
+  "frames": 3048960,
+  "endHoldSamples": 0,
+  "placements": [
+    {
+      "file": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\unusual\\voice\\edit-Ta0Fym\\narration-1004-community.wav",
+      "sha256": "66e3e0e29ef7239d6ddec22698f64ef3b14052d50557fc0587ee1c554c99162c",
+      "sampleRate": 48000,
+      "frames": 3048960,
+      "codesSha256": "26c263c01656879011a8e8304545991d9a835f0a6167fc0095fbf0bc53cc025d",
+      "id": "narration",
+      "seed": 1004,
+      "sourceStartSampleAt48k": 0,
+      "sourceEndSampleAt48k": 3048960,
+      "startSample": 0,
+      "endSample": 3048960,
+      "activityStartSample": 0,
+      "activityEndSample": 3048960,
+      "measuredGapBeforeMs": null
+    }
+  ],
+  "masterMeasurements": {
+    "peakSafetyGainDb": 0.0
+  },
+  "premasterSha256": "1a2c89680f46db4a3dd66f13e3477d9efe46d249f05e04e1cddceb2001f5941f",
+  "audioSha256": "6e004e2694738470e0b0ed637f4f5b167fb6935faadda0060e970d31752ead12"
+}

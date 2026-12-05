@@ -1,0 +1,24 @@
+{
+  "preview": false,
+  "seconds": 63.53333333333333,
+  "masterGain": 1.0232995581463866,
+  "integratedLUFS": -16.000000000000103,
+  "truePeakDBTP": -3.7429751323150464,
+  "cues": [
+    {
+      "id": "incidental",
+      "omitted": true,
+      "purpose": "Omit decorative motion and irrelevant environment sounds"
+    }
+  ],
+  "attribution": [],
+  "artisticReview": "pending listening",
+  "monoPeakDBFS": -3.7835415310129896,
+  "runId": "176b527f4968d76123a3f046a1db7413ca96b6764ca75f654dc78c5bc3025702",
+  "files": {
+    "voice.wav": "43b54fdddcfb76eb5e9439f0a80b3d4785e2babb7d5541f31a8a617e29ebbb01",
+    "effects.wav": "3c75bb169bdd77dd02656328aadb1678e05f84b2764340c5108e79cc8cd1b76b",
+    "music.wav": "4b703479f62906d342deee8a12ef3234609c8c10aa48f8fc87e3037a8fa6863d",
+    "mix.wav": "a401cf6da2a1b62d840fa3b85098c6a746cdae09c2650cbd32e1a8aefa93c1f6"
+  }
+}

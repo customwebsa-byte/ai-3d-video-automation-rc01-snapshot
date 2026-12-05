@@ -1,0 +1,83 @@
+{
+  "baselineFiles": 234,
+  "unchangedFiles": 222,
+  "changes": [
+    {
+      "path": "SKILL.md",
+      "beforeSha256": "bc07406495c3e1d49c7169cea926be7607eaa75564a19a48d7fd1c24f61034e6",
+      "currentSha256": "27df6c301bb72215e645a8b77972c61f8ae89b183c8786196da3ee737ab03598",
+      "authorized": true
+    },
+    {
+      "path": "references/captions.md",
+      "beforeSha256": "1de0ea1bc25aaa5bfd0fb2a87c9aea01153ed175824fd76ee94771b194ef246e",
+      "currentSha256": "aa073ddd51a7341441a86dbc2c75e6ee8f1d3fb8053ce5e973643c394972703a",
+      "authorized": true
+    },
+    {
+      "path": "references/fast-narration-tutorial.md",
+      "beforeSha256": "d4e083c5978a01217db99860d707be816af981ad90d4a36f86a7b6d5668ba027",
+      "currentSha256": "dd561afc59d716d56a2ffcea44cf74bf590fbf8e2e3c24a6c7400cbe835ebd34",
+      "authorized": true
+    },
+    {
+      "path": "references/look-and-review.md",
+      "beforeSha256": "39cb2e9f11ef52994110cd03e278fd9c4639657f3c4928cbf230efb9b1d165d7",
+      "currentSha256": "90e914abae796ca7f9fa126b262d1b42a8452506fcda7ec6ab32aaa36e0e9eb9",
+      "authorized": true
+    },
+    {
+      "path": "references/production.md",
+      "beforeSha256": "5f6b78b1fc81570d8b34f071b3c0a8ece26fb6e03337e2432639a07adbf853f2",
+      "currentSha256": "01904ad099c728910e750fe3b4df2e105dae973faf1ae0f389eb72a4d21823f7",
+      "authorized": true
+    },
+    {
+      "path": "references/story-direction.md",
+      "beforeSha256": "87142178835ede19eed862c512d13f763aad29951a78c5fed0e3838e20642881",
+      "currentSha256": "210159ff82bfcc37c22111f8f76504e4d6da76f193f322ff650e61fa89ff3dc4",
+      "authorized": true
+    },
+    {
+      "path": "references/validation.md",
+      "beforeSha256": "dcb7ca9d79b55ab5dc706580b07ff1710c16d9ef48bc8f3108f5a2dcd4e025ea",
+      "currentSha256": "cd5db7ef04d4f94c61ce7270bb1ee83cda1a04d8730029c867d98550c42868cd",
+      "authorized": true
+    },
+    {
+      "path": "references/voice.md",
+      "beforeSha256": "f906c9cd06bfcf5ffbe6a90a886bdd5af139ffe06023e480002ee626b786e543",
+      "currentSha256": "9bcc2a02445ebc4e1ea67cf0a7f1548c20653af1d23d15ab7b9d398f0418a38a",
+      "authorized": true
+    },
+    {
+      "path": "assets/remotion-starter/scripts/short_qa.py",
+      "beforeSha256": "e6738e251a590d7e8860c515d469d929991b93ee7ad1f6d85405baddd9fc6049",
+      "currentSha256": "aaede4386f7c7c77cbe0f614caddc2e02b8002c0b01d5e971ee79013ecafaf06",
+      "authorized": true
+    },
+    {
+      "path": "assets/remotion-starter/src/videos/bridge/fisherman.ts",
+      "beforeSha256": "e97dd61aa710d7a2f04306f30e525f8ff04dd8a3981fa30bdcabfebf02d459f4",
+      "currentSha256": "21b8a7d06f390062296c69496dff1e063d9aceaa026fbbebac7982c1f0fc8376",
+      "authorized": true
+    },
+    {
+      "path": "assets/remotion-starter/src/videos/bridge/toon.ts",
+      "beforeSha256": "524f6dfa0c41d4976268636ce2c3ff910ca65a7bec04648f88d2588e803b9aa5",
+      "currentSha256": "3e7339890ce841566ff58d2dd265dd9dcaf58ff5aae6190a1c7775863d47d3ac",
+      "authorized": true
+    },
+    {
+      "path": "assets/remotion-starter/src/videos/bridge/world.ts",
+      "beforeSha256": "40798cd9096737a2559b281a6761a3a6fa42051da0f727b1d6f29aae0d721bc3",
+      "currentSha256": "30e76897f04e47a6e2295b78a5a5f3caca391771549b9c32dfa55f98603fccab",
+      "authorized": true
+    }
+  ],
+  "missing": [],
+  "unexpectedChanges": [],
+  "voiceGenerationCodeAndProfilesUnchanged": true,
+  "authorizedCharacterLightingActions": "Later explicit user choices supersede the original research restriction",
+  "analysisDependencyChange": "Pillow 12.0.0 added only to Dependencies/VideoAnalysis; narrator runtime untouched"
+}

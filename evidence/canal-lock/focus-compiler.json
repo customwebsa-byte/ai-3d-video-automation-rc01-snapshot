@@ -1,0 +1,12 @@
+{
+  "oldPacketRecompiledByteExact": true,
+  "nonFocusPacketFieldsMatch": true,
+  "invalidTargetsRejected": [
+    "must be in front",
+    "three finite numbers",
+    "needs an authored motion track"
+  ],
+  "previousPacketPreserved": true,
+  "sharpPacketSha256": "4fdf9825f14cc5c6479fe60d7eaccd2d321d2628c8520b1fb881bee15f970621",
+  "focusPacketSha256": "a75092e26d6d437ec45ff098ec6eda53b6a6cc3f5459ce3413cc65a5c01c0d8c"
+}

@@ -1,0 +1,35 @@
+{
+  "request": {
+    "schemaVersion": 2,
+    "profile": "sampleaudio-fast-short",
+    "maxAudioSeconds": 70,
+    "segments": [
+      {
+        "id": "narration",
+        "text": "This little sphere is Earth. Pull the camera back, and the bright sphere beside it keeps getting bigger. We are comparing sizes, so their spacing here is an illustration. The Sun is about a hundred and nine times wider than Earth. That is a measurement across one dimension, from one side to the other. Place Earth sized markers along the Sun's diameter and the line explains the comparison. But a line of planets does not tell us how much space is inside the sphere. Width, area and volume grow at different rates. Double a sphere's width while keeping its shape, and its volume grows by a factor of eight. Apply that idea to a ratio as large as this one and the volume difference becomes enormous. NASA's comparison puts the Sun's volume at about one point three million Earth volumes. That is a volume ratio, rather than a claim about tightly packing actual planets inside a hollow star. Now return to the original Earth marker. Nothing about its size has changed. The camera has simply shown the larger reference beside it. A close shot made our planet fill the frame, while the wider shot made the same planet appear tiny. Keeping that marker visible during the move lets us follow the scale change. The camera creates the reveal, and the measurement keeps it honest. One small familiar sphere gives the much larger sphere a meaning.",
+        "delivery": "Continuous clear and brisk narration. Preserve consonants and connected clauses. Stress the meaningful contrast and payoff without dramatic gaps.",
+        "seeds": [
+          1004
+        ],
+        "takeSeed": 1004,
+        "pauseAfterMs": 0
+      }
+    ],
+    "engine": "base",
+    "decoder": "community",
+    "master": {
+      "highPassHz": 75,
+      "mudCutDb": 1.8,
+      "presenceDb": 1.5
+    }
+  },
+  "takes": [
+    {
+      "file": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\scale\\voice\\edit-NWNah5\\narration-1004-community.wav",
+      "sha256": "cec173c12bc6dff19079aa73afa63ff49e1610595da8dad0a148ee60fb1a0cd8",
+      "sampleRate": 48000,
+      "frames": 2826240,
+      "codesSha256": "c68a8ccae06640b93852f7046ddff5411026f150766ea5e24e3c21e198d2d364"
+    }
+  ]
+}

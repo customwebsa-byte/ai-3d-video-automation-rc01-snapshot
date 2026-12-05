@@ -1,0 +1,83 @@
+{
+  "case": "mechanism",
+  "condition": "revised-followup",
+  "guideRoot": "F:\\ToolResources\\AI-3D-Video-Automation",
+  "guideFilesActuallyRead": [
+    "AGENTS.md",
+    "SKILL.md",
+    "references/production-decisions.md",
+    "references/story-direction.md",
+    "assets/remotion-starter/direction.example.json",
+    "references/production.md",
+    "references/character-actions.md",
+    "references/audio-direction.md"
+  ],
+  "readScopeNote": "Initial guide and story/example returned in full. Production, action and audio routes read through tool output; combined display was partly truncated, with needed set/action/audio sections available. No linked fixtures, archives, reviews or earlier evaluation outputs inspected.",
+  "factualBrief": "references/evaluation/mechanism-prompt.md",
+  "sourceInput": {
+    "AGENTS.md": {
+      "bytes": 383,
+      "whitespaceWords": 53
+    },
+    "SKILL.md": {
+      "bytes": 4199,
+      "whitespaceWords": 513
+    },
+    "references/production-decisions.md": {
+      "bytes": 6644,
+      "whitespaceWords": 836
+    },
+    "references/story-direction.md": {
+      "bytes": 22665,
+      "whitespaceWords": 3240
+    },
+    "assets/remotion-starter/direction.example.json": {
+      "bytes": 5108,
+      "whitespaceWords": 429
+    },
+    "references/production.md": {
+      "bytes": 16434,
+      "whitespaceWords": 2234
+    },
+    "references/character-actions.md": {
+      "bytes": 13297,
+      "whitespaceWords": 1970
+    },
+    "references/audio-direction.md": {
+      "bytes": 11708,
+      "whitespaceWords": 1622
+    },
+    "references/evaluation/mechanism-prompt.md": {
+      "bytes": 1582,
+      "whitespaceWords": 225
+    }
+  },
+  "sourceInputCountDefinition": "Full UTF-8 source-file byte lengths and whitespace-separated words, including any lines omitted by tool display truncation. These are source sizes, not token telemetry.",
+  "sourceOutput": {
+    "SCRIPT.md": {
+      "bytes": 11937,
+      "whitespaceWords": 1755
+    },
+    "direction.json": {
+      "bytes": 21416,
+      "whitespaceWords": 1722
+    }
+  },
+  "timing": {
+    "startUtc": "2026-11-22T20:33:15.780602+00:00",
+    "endUtc": "2026-11-22T20:36:26.635364+00:00",
+    "elapsedSeconds": 190.854762,
+    "scope": "First recorded UTC timestamp in second work call through artifact writes and metadata preparation. Excludes initial guide read/tool discovery before timestamp, metadata serialization and later reporting. Includes a failed system-python invocation and retry using bundled Python."
+  },
+  "reasoningEffort": "medium",
+  "model": "inherited parent model; no override",
+  "tokenTelemetry": "unavailable",
+  "ratings": "not collected",
+  "validation": "JSON serialization and source-level checks; no timing lock, synthesis or render.",
+  "ambiguities": [
+    "Timing awaits actual voice alignment.",
+    "Supplied evidence gives no geometry, stroke curves or quantitative pressure thresholds.",
+    "Opening choice has only a text-based scratch comparison, no audible or phone playback.",
+    "Retained primary URL supplied, not freshly browsed or verified."
+  ]
+}

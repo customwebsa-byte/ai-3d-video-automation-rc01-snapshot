@@ -1,0 +1,35 @@
+{
+  "request": {
+    "schemaVersion": 2,
+    "profile": "sampleaudio-fast-short",
+    "maxAudioSeconds": 59.6,
+    "segments": [
+      {
+        "id": "narration",
+        "text": "In twenty twenty two, a volcano exploded so violently that its pressure wave traveled around the entire planet. Three times. It started underwater near Tonga, in the South Pacific. The blast shoved the air outward, sending a pulse racing in every direction. Imagine the rings from a stone dropped into water. Now picture those rings moving through air, wrapped around a globe. The wave fronts spread out from Tonga and met again on the far side of the planet. Near the surface, the leading wave raced along at roughly three hundred meters per second. In less than a day it had reached the opposite side of Earth. Weather satellites saw the disturbance spread from Tonga. In the images, you can see a ripple expanding far beyond the eruption cloud. On the ground, barometers registered a brief jump in air pressure as the wave passed. The same pattern appeared at stations thousands of miles apart. The signal came back, then came back again. Researchers tracked it on at least three trips around Earth. Long after the eruption cloud was out of sight, the air was still carrying the pulse.",
+        "delivery": "Keep the first line moving, land on exploded, and put a clear emphasis on Three times. Carry that momentum through the explanation.",
+        "seeds": [
+          1004
+        ],
+        "takeSeed": 1004,
+        "pauseAfterMs": 0
+      }
+    ],
+    "engine": "base",
+    "decoder": "community",
+    "master": {
+      "highPassHz": 75,
+      "mudCutDb": 1.8,
+      "presenceDb": 1.5
+    }
+  },
+  "takes": [
+    {
+      "file": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\revisions\\tonga-pressure-wave\\voice\\edit-pSecD1\\narration-1004-community.wav",
+      "sha256": "63e8695808cf70984e484fc577e27bca5768868abe77aded301ab6d3993054a7",
+      "sampleRate": 48000,
+      "frames": 2365440,
+      "codesSha256": "147abb5e972e239d1de3361283e593b1c7b5fceac8ee4937551f8297ad2c1875"
+    }
+  ]
+}

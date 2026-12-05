@@ -1,0 +1,23 @@
+{
+  "range": [
+    165,
+    216
+  ],
+  "exactCameraAndVoicePacket": "eba2339aa45a5fd0392dd5b119a55a4a73119499dc24034517f871244289ba85",
+  "sameNamedLights": true,
+  "sceneHash": "08d7f486c86e3b279ba5040150c6d703d60c17c2f83f274255a3c513c77088a8",
+  "renderSeconds": 94.65,
+  "gpuBefore": "10, 1660, 4296",
+  "queueScratchRemoved": true,
+  "normalQueuePackageResolution": true,
+  "pictureSha256": "edf2d3e3b942e9cd5a1419b7771fc377e87660a8c8b2de25bcc4286b74ec036e",
+  "decodedFrames": 52,
+  "reviewFrames": [
+    176,
+    177,
+    197,
+    216
+  ],
+  "movingComparisonSha256": "38ddfe50a0311c91abcb2eb660f80ff1ae3688a096bd566d07aafeae3a3eab87",
+  "review": "The cut preserves the reading of the lamp behind the clear trail. Exterior samples show the separate pane enclosure, tiered cap and broader post foot. This is one dusk prop treatment with the previous camera and light controls."
+}

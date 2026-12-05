@@ -1,0 +1,47 @@
+{
+  "firstFullPicture": {
+    "revision": "1dc2a56bcafc",
+    "renderCommandExit": 0,
+    "pictureClockFrames": 164,
+    "pictureReceipt": "full-before-temp-fix/appcontainer-protected-picture.receipt.json",
+    "scope": "Encoded all full-resolution frames in the diagnostic. Final audio timed out and the temporary picture was cleared."
+  },
+  "temporaryDirectoryMatchedControl": {
+    "privateDirectoryModeExit": "Windows 5 access denied",
+    "inheritedDirectoryModeExit": "created and removed",
+    "scope": "Same already-writable episode directory.",
+    "log": "appcontainer-audio-inherited-temp.log"
+  },
+  "updatedCandidate": "664d52764ac8",
+  "ordinaryChange": [
+    "scripts/directed-audio.py",
+    "scripts/audio-library.py"
+  ],
+  "checks": [
+    "The audio registry write needs no waveform libraries.",
+    "A disposable ingest of a 24 kHz fixture still produced a 48 kHz mono candidate."
+  ],
+  "scope": "Full protected picture and final audio export retest is running. Ordinary hosting and release approval remain open.",
+  "verifiedRetest": {
+    "result": "appcontainer-protected-final-decoded.json",
+    "finalSha256": "51f74eeb389f9161fe87e75af34def89f61babb18d16d5fc882f1d5cc4ccb235",
+    "scope": "Matched protected render and mux stages with retained picture and verified receipts.",
+    "profilesRemainingAtRecord": [
+      {
+        "path": "C:\\Users\\USER\\AppData\\Local\\Packages\\studiorc01probe-0cc0d3b890244298aa14e3d5dfd855a6",
+        "files": 14,
+        "bytes": 17483801
+      },
+      {
+        "path": "C:\\Users\\USER\\AppData\\Local\\Packages\\studiorc01probe-653a96bee0bb4721ba6a36f0d9143b91",
+        "files": 13,
+        "bytes": 17445028
+      },
+      {
+        "path": "C:\\Users\\USER\\AppData\\Local\\Packages\\studiorc01probe-f966507faee84c8eb5845ca11ee27215",
+        "files": 13,
+        "bytes": 12432874
+      }
+    ]
+  }
+}

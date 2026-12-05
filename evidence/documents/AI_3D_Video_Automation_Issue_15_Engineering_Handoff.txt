@@ -1,0 +1,390 @@
+AI 3D VIDEO AUTOMATION  /  ISSUE 15
+REVISION 01
+Engineering handoff  |  Planning specification
+1
+ISSUE 15 / 01 / RECONSTRUCTION SPECIFICATION
+Production Architecture and Workflow
+AI 3D Video Automation | Issue 15 of 18 | Revision 01 | 28 November 2026
+Purpose: establish a reliable, interconnected production architecture. Let the producing agent direct the
+story instead of repeatedly solving shared technical implementation problems. Standardize technical
+relationships, not scenes, story structures or artistic treatments.
+Class / ID
+Approved requirement
+Mandatory D01
+One coherent normal production route and authoritative shared timing. Preserve
+approved issue requirements and correct underlying integration defects.
+Mandatory D02
+Protect shared Studio code, guidance and permanent resources during normal
+production. Independent episodes; no dependence on prior episodes or the separate
+2D Studio.
+Mandatory D03
+Use the existing Issue 01 guidance architecture, Issue 10 capability inventory and
+Issue 11 conflict closure. One accountable reviewer; reuse valid evidence.
+Default D04
+Narrative and visual planning precede costly final construction; resolve
+consequential dependencies early. Reuse complete working foundations and
+executable interfaces.
+Default D05
+Automate reliable deterministic operations. Load stage-relevant guidance and
+persist necessary episode decisions without duplicating state.
+Conditional D06
+Use targeted previews, compatible episode-local extensions and recovery when a
+real risk or defect warrants them. Regenerate affected outputs only if unaffected
+validity is proven.
+Discretionary D07
+Select creative scene organization, actions, assets, camera paths, lighting and
+sound within approved requirements. Technical choices belong to the reconstructing
+agent.
+Authority and status
+Owner confirmed that this is a systematic issue and does not require additional preferences. This
+document authorizes planning only; no live changes, new renders, resource benchmarks or
+implementation acceptance are claimed. The eventual master specification coordinates dependency-led
+reconstruction and owner approval.
+AI 3D VIDEO AUTOMATION  /  ISSUE 15
+REVISION 01
+Engineering handoff  |  Planning specification
+2
+ISSUE 15 / 02 / RECONSTRUCTION SPECIFICATION
+Existing architecture and evidence
+H1, the 23 November 2026 production handoff, reports release 3a60cf89903c, 840 verified reusable
+files and 495 historical files. Verify the live release before editing. Do not treat archived paths as
+guaranteed current paths.
+Archived resource
+Responsibility / integration
+AGENTS.md / SKILL.md
+Normal entry and routing to DIRECTING.md; specialist guides on demand.
+scripts/create-episode.py
+Create independent episode and register its composition; locked installation and
+typecheck.
+SCRIPT.md /
+voice-request.json
+Story, visual direction, narrative intent and narration request.
+scripts/voice.mjs
+Audition, review, generate and align; voice/voice.wav and voice/words.json are
+checked inputs.
+direction.json /
+scripts/lock-direction.py
+Source plan and resolved event anchors; write src/direction.json as authoritative
+packet.
+src/studio/episode-set.ts
+Episode-specific geometry, actors, poses, staging and event implementation.
+src/studio/EpisodeScene.t
+sx
+World, camera, focus and effects integration.
+src/studio/DirectedEpisod
+e.tsx
+Picture wrapper; remove spoken captions and unauthorized overlays under Issues
+05/14.
+scripts/directed-audio.py /
+review-episode.py
+Mix/export and review support. Check exact current command contracts before use.
+What was proven and what was not
+H1 pp. 6-10: two fresh copies installed 269 locked npm packages, passed typecheck and listed
+compositions; 21 quarter-resolution moving frames rendered; a deliberate heading was rejected; stale
+props and untouched proof world were rejected. Planning rejects gaps without named developments; a
+longer timed action can pass. These are component tests, not proof of reference-quality production.
+The baggage direction example contains director data only, not rendered story assets. No independent
+model finished a new topic under the latest changes (H1 p.9). The required correction is a complete
+integrated foundation and fresh normal-route proof, not another example that only exercises geometry.
+AI 3D VIDEO AUTOMATION  /  ISSUE 15
+REVISION 01
+Engineering handoff  |  Planning specification
+3
+ISSUE 15 / 03 / RECONSTRUCTION SPECIFICATION
+Investigation areas and boundaries
+ ID / area
+Responsibility
+15-A Architecture
+consistency
+One coherent production route; no unnecessary parallel systems.
+15-B Capability
+integration
+Connect established shared capabilities.
+15-C Creative freedom
+Permit varied stories without changing core architecture.
+15-D Data flow
+Transfer correct state and data between stages.
+15-E Dependency
+ordering
+Resolve prerequisites before dependent work.
+15-F Episode initialization
+Complete usable foundation, registration and isolation.
+15-G Episode state
+Persist necessary decisions and validity information.
+15-H Failure recovery
+Recover locally without unnecessary restart.
+15-I Module interfaces
+Stable, tested contracts between components.
+15-J Planning
+Resolve narrative, visual and technical risks early.
+15-K Production
+automation
+Automate repetitive deterministic tasks.
+15-L Revision
+management
+Invalidate and rebuild affected outputs.
+15-M Scene management
+Connected sets, separate groups and subject continuity.
+15-N Shared Studio
+protection
+Prevent unauthorized permanent changes.
+15-O Stage transitions
+Supply relevant guidance and state at each stage.
+15-P Workflow verification
+Prove fresh end-to-end normal-route production.
+These are investigation areas, not independently confirmed defects. Issue 15 owns shared execution contracts and
+sequencing; it does not duplicate individual capability implementation or Issue 16 acceptance methodology.
+AI 3D VIDEO AUTOMATION  /  ISSUE 15
+REVISION 01
+Engineering handoff  |  Planning specification
+4
+ISSUE 15 / 04 / RECONSTRUCTION SPECIFICATION
+Architecture and normal workflow
+Three layers
+1. Identity: curiosity-driven storytelling, accessible language, second/third person, immersive spatial
+imagery, no captions, editorial overlays or outro material. No separate technical-explainer workflow. 2.
+Stable reusable technical capabilities and resolved guidance. 3. Variable episodes: story, characters,
+locations, actions, paths, materials, effects and endings. Do not turn Layer 3 into fixed scenes.
+Logical stage
+Required output / dependency
+01 Understand request
+Episode flow, audience, scope, significant constraints; resolve only essential
+ambiguities.
+02 Research story
+Relevant sources and narrative outcome; establish the interesting consequence.
+03 Script + visual plan
+Coordinated narration, changes of attention, story events, camera journey,
+interactions and ending.
+04 Select capabilities
+Reuse existing tools and approved assets; identify missing capability and technical
+risks; initialize episode.
+05 Voice and timing
+Audition as needed, assemble and align actual voice; lock source direction against
+checked timing.
+06 Construct + animate
+Build and animate recognizable camera-visible sets, props and characters; apply
+planned events.
+07 Targeted preview
+Resolve meaningful risks with appropriate frame ranges or motion previews; correct
+root causes.
+08 Render + mix
+Render against current lock, assemble sound and music and encode intended MP4.
+09 Review + deliver
+Inspect actual complete result, correct defects, retain verified MP4 outside
+disposable queue and clean intermediates.
+Logical stages are not separate agents or approval gates. Independent tasks can overlap (e.g., modeling
+before voice lock); timing-dependent output must wait for valid resolved inputs. Revisit only affected
+stages after changes. Select exact order from demonstrated dependencies, not a rigid linear checklist.
+AI 3D VIDEO AUTOMATION  /  ISSUE 15
+REVISION 01
+Engineering handoff  |  Planning specification
+5
+ISSUE 15 / 05 / RECONSTRUCTION SPECIFICATION
+Planning, staging and interfaces
+Plan major narrative and visual decisions before final implementation, not every small prop or material.
+Example: invisibility cloak activation, street travel, timer approaching zero and reveal. Know the
+camera-visible coverage, important actions, state changes and needed capabilities before expensive
+construction. Fine details remain creative choices.
+One spoken thought may span multiple visual beats; one physical action may span multiple sentences.
+Use changes of attention rather than fixed scene or shot duration. Preserve the Issue 04 flexible 1-2 s
+preference, not the historical 22-frame example as a mandatory value. Camera motion serves
+information; a stone reveal can reorient and move close to the hand.
+Module
+Contract: input -> output
+Characters
+Identity, design, pose, action, timing -> geometry/artwork, movement and contact
+points.
+Environment
+Location, camera coverage and interactions -> geometry, materials, surfaces and
+landmarks.
+Camera
+Subject, authored path, timing -> position, orientation, projection and focus.
+Lighting
+Scene-specific authored design and timing -> light, shadow and rendering controls.
+Narration
+Script and delivery intent -> selected audio and checked word timing.
+Sound
+Event identities, timing and sound intent -> placed effects and music.
+Renderer
+Scene state, camera, lights, frame -> picture.
+Export
+Valid picture, mix and duration -> encoded MP4.
+Scene management
+Use connected environments where beneficial, separate spatial groups where practical. Support scale
+transitions, consistent landmarks and camera visibility. Separate persistent character identity from
+scene-local instances when useful; preserve proportions, costume and continuity and prevent
+unintended simultaneous duplicates. Avoid unnecessary full-world modeling. Use existing interfaces
+before adding abstraction.
+AI 3D VIDEO AUTOMATION  /  ISSUE 15
+REVISION 01
+Engineering handoff  |  Planning specification
+6
+ISSUE 15 / 06 / RECONSTRUCTION SPECIFICATION
+Authoritative timing and episode
+state
+Preserve Issue 03 Rev03: source direction.json + checked narration WAV/words -> lock-direction.py ->
+src/direction.json -> camera, animation, displays, lighting and audio consumers. No competing clock.
+Existing lock validates named events and timing; actual rendered/audible behavior still requires
+inspection.
+Contract
+Implementation requirement
+Anchor resolution
+Resolve phrase occurrences and signed offsets against checked words; explicit
+fixed-frame anchors remain fixed unless changed.
+Range semantics
+Use defined frame rate, sample rate, rounding and half-open intervals. At 30 fps and
+48 kHz, 1 frame = 1600 samples. Audio may use sample precision.
+Revision propagation
+On retake or plan change, invalidate stale lock and affected outputs. Re-align and
+relock atomically; regenerate dependent picture/mix. Do not use stale data.
+Episode state
+Reuse SCRIPT.md, voice-request.json, direction.json, hashes and receipts where
+adequate. Record source identity, decisions, dependencies, lock validity, outputs
+and unresolved defects; no new database without evidence.
+Ending / loops
+Use same clock for actual audible completion, visible payoff and sound release;
+optional loop matches scene, camera motion and audio boundary. No duplicate
+endpoint frame.
+Dynamic scene state
+Derive actor, prop, display and lighting state from same timeline; use
+frame-addressable deterministic evaluation for out-of-order rendering.
+Revision test
+If a phrase moves from 3.5 s to 4.7 s, its dependent action, camera event and sound should move 1.2 s
+when their anchors remain unchanged. A fixed opening event must stay fixed. Test actual output, not
+only JSON. Select justified tolerances by event and sample/frame resolution. Reuse Issue 03 tests; do not
+create a second timing controller.
+AI 3D VIDEO AUTOMATION  /  ISSUE 15
+REVISION 01
+Engineering handoff  |  Planning specification
+7
+ISSUE 15 / 07 / RECONSTRUCTION SPECIFICATION
+Automation, protection and recovery
+ Responsibility
+Required behavior
+Deterministic operations
+Use verified executable setup, dependency resolution, alignment/locking, rendering,
+encoding, file validation and cleanup. Automate only repetitive operations with a
+demonstrated benefit.
+Creative decisions
+Agent decides script, pacing, staging, camera, acting, lighting and environmental
+appearance. No fixed formula, mandatory effect or unnecessary owner gate.
+Stage guidance
+Load only relevant active rules and capability routes at appropriate stages. Retain
+prior decisions; do not re-read all handoffs or historical research.
+Protected Studio
+Normal agent may create compatible episode-local extensions and recover locally.
+No unauthorized shared edits, global dependency upgrades or permanent asset
+promotion.
+Owner authorization
+Require approval for permanent asset retention, narrator replacement and shared
+release changes. Report genuine unresolved mandatory conflicts; do not guess
+owner intent.
+Failure isolation
+Locate first failing stage and root cause: plan, guidance, interface, state, code or
+runtime. Correct affected portion. Avoid repeat ineffective attempts; continue
+unaffected work if feasible.
+Completion
+Report exact observed result, changes and unresolved defects. If material review
+remains pending, label output technical preview, not final acceptance.
+Storage and efficiency
+Issue 09: independent 3D-owned runtime and voice resources; no hidden 2D fallback or historical
+episode dependencies. Retain verified exports outside disposable projects; editable episode remains
+until owner clears it. Clean disposable intermediates safely; promote assets only with explicit approval.
+Measure actual resource costs and avoid arbitrary token or render limits. Quality first.
+AI 3D VIDEO AUTOMATION  /  ISSUE 15
+REVISION 01
+Engineering handoff  |  Planning specification
+8
+ISSUE 15 / 08 / RECONSTRUCTION SPECIFICATION
+Research and conditional engineering
+ Experiment
+Required investigation / evidence
+E01-E02 Route and
+dependencies
+Trace actual topic-to-MP4 route and consumers; identify competing paths and
+hidden prerequisites.
+E03-E05 Planning,
+interfaces, foundation
+Compare planned actions to real output; integrate reusable working capabilities and
+prove actual application.
+E06-E07 Timing and
+scene management
+Shared clock, revised inputs, connected sets, separate groups, character continuity
+and scale transitions.
+E08-E09 Automation and
+context
+Identify repeated deterministic work and actual stage reads; improve without
+duplicate architecture.
+E10-E12 Revision,
+recovery, protection
+Inject representative failures and revisions in isolated copies. Confirm affected-only
+rebuild, unchanged protected files and no hidden fallback.
+E13 Efficiency
+Measure installation, agent execution, rendering, memory, storage and corrections
+where available; report unavailable usage telemetry.
+E14-E15 Generalization
+and integration
+Fresh contrasting topics through normal entry, final encoded footage; reuse Issue
+16 integrated evidence.
+Conditional decisions
+Finding
+Response
+Works correctly
+Retain. Do not rewrite for theoretical neatness.
+Bypassed or competing
+module
+Trace actual consumer and fix interface, routing or consolidation with compatibility
+proof.
+Plan/clock/recovery failure
+Correct responsible stage or invalidation path; retest affected outputs.
+Restricts creative
+direction
+Generalize necessary interface; preserve mandatory requirements.
+Unnecessary complexity
+Do not introduce it. Reuse existing tools.
+Insufficient evidence
+Preserve working baseline, record unknown, next test and pending acceptance.
+AI 3D VIDEO AUTOMATION  /  ISSUE 15
+REVISION 01
+Engineering handoff  |  Planning specification
+9
+ISSUE 15 / 09 / RECONSTRUCTION SPECIFICATION
+Acceptance, integration and sources
+ Gate
+Required proof
+A01-A02 Entry and
+foundation
+Fresh agent initializes normal production with integrated necessary capabilities.
+A03-A04 Plan and
+compatibility
+Actual scenes, actors, camera, lighting and sound realize intended developments.
+A05-A06 Clock and
+flexibility
+One authoritative timing route; contrasting stories without fixed scene templates.
+A07-A08 Revision and
+recovery
+Correct dependency invalidation; no unnecessary rebuild; affected outputs verified.
+A09-A10 Protection and
+independence
+No shared unauthorized edits, no prior episode or 2D dependency; empty queue
+test.
+A11-A12 Efficiency and
+output
+Measure unnecessary work reduced where demonstrated; complete, reviewed
+encoded MP4 via normal route.
+One accountable reviewer; share component and integrated evidence across Issues 01-18. Use Issue 01
+Rev03 initial and final full-Studio audits and Issue 11 continuous conflict closure. Final audit after all
+authorized changes; correct newly found conflicts, retest affected routes. Issue 16 owns efficient
+acceptance methodology; Issue 18 owns story progression; Issue 17 sound design. Master specification
+coordinates dependency-led order, exact revisions and final owner approval. Producing agents do not
+read all reconstruction PDFs.
+Source register and limitations
+H1: Shorts_Knowledge_Base_Production_Handoff.pdf, physical pp.1-10 (Nov 23 current guide), p.15 (capability mapping).
+I01 Rev03 (guidance, D04/D05, initial/final audits and research protocol); I03 Rev03 pp.3,7-9,12-13 (timing and revision);
+I09 pp.1,4-9 (storage/independence); I10 pp.1,6-10 (working foundation); I11 pp.1,5-8 (conflict closure); I14 p.1 (text
+policy). All are local archived documents. Apply all approved issue requirements, including I02/04-08/12/13; reconcile
+precise supersession in master specification.
+No live filesystem access, current performance measurements, new complete video or runtime tests. The nine-stage model
+and interfaces are proposed engineering decisions, not confirmed live implementation. Delegate every unresolved claim to
+controlled investigation with observed evidence, conditional correction and focused retest. No prior PDF revision is currently
+necessary.

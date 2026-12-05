@@ -1,0 +1,40 @@
+{
+  "originalFrames": 164,
+  "revisedFrames": 194,
+  "newFinalFrame": 193,
+  "changedEndEvent": 193,
+  "sameCheckedRecording": true,
+  "sameCheckedWords": true,
+  "stems": {
+    "voice": {
+      "rate": 48000,
+      "oldFrames": 262400,
+      "newFrames": 310400,
+      "samePcmDuringOldTimeline": false,
+      "nonzeroBytesAfterOldEnd": 0
+    },
+    "music": {
+      "rate": 48000,
+      "oldFrames": 262400,
+      "newFrames": 310400,
+      "samePcmDuringOldTimeline": true,
+      "nonzeroBytesAfterOldEnd": 0
+    },
+    "effects": {
+      "rate": 48000,
+      "oldFrames": 262400,
+      "newFrames": 310400,
+      "samePcmDuringOldTimeline": false,
+      "nonzeroBytesAfterOldEnd": 0
+    },
+    "mix": {
+      "rate": 48000,
+      "oldFrames": 262400,
+      "newFrames": 310400,
+      "samePcmDuringOldTimeline": false,
+      "nonzeroBytesAfterOldEnd": 0
+    }
+  },
+  "oldFailure": "Previous compiler rejected the requested event at frame 193 as outside narration.",
+  "mixInterpretation": "The original checked narration WAV and word file are byte-identical. The mixer pads to the new clock before whole-program loudness measurement; retained and extended mixes have master gains 1.2128938234 and 1.2226774002. The post-master voice/effect samples differ; no byte identity is claimed for stems."
+}

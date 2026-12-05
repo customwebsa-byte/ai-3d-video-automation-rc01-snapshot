@@ -1,0 +1,48 @@
+{
+  "thresholdPixelsPerFrame": 0.05,
+  "outputSize": [
+    540,
+    960
+  ],
+  "scope": "Projected landmark motion at output size; a flag requests editorial review and is not a failure or a retention claim.",
+  "topics": {
+    "scale": {
+      "longestProjectedLowMotion": [
+        705,
+        754
+      ],
+      "seconds": 1.6333333333333333,
+      "narration": "Double a sphere's width while keeping its shape, and its volume grows by a factor of eight.",
+      "focalObject": "Demonstrate cubic scaling",
+      "peakPixelsPerFrame": 148.08531401105108,
+      "framesWithoutComparableVisibleLandmark": 1,
+      "matchedFormerHold": {
+        "frames": [
+          1381,
+          1766
+        ],
+        "maxLandmarkDisplacementPixels": 81.38156176886429
+      },
+      "review": "Readability of the slowest interval and moving hand/markers still needs continuous rendered review."
+    },
+    "mechanism": {
+      "longestProjectedLowMotion": [
+        317,
+        347
+      ],
+      "seconds": 1,
+      "narration": "Pull the piston upward and the chamber gets bigger.",
+      "focalObject": "Expand the chamber and admit air",
+      "peakPixelsPerFrame": 29.290166413916577,
+      "framesWithoutComparableVisibleLandmark": 1,
+      "matchedFormerHold": {
+        "frames": [
+          369,
+          552
+        ],
+        "maxLandmarkDisplacementPixels": 23.019047795814743
+      },
+      "review": "Readability of the slowest interval and moving hand/markers still needs continuous rendered review."
+    }
+  }
+}

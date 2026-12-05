@@ -1,0 +1,35 @@
+{
+  "preparation": "Link exact same-script sources and measure with the existing Studio BS.1770 implementation. Apply fixed gain only when the audition set is assembled.",
+  "comparisonScope": "Two prepared controls. Measure the eventual S2 recording before selecting and verifying the common listening level.",
+  "maximumCandidateTargetLUFS": -20.0,
+  "headroomDBTP": -2.0,
+  "sources": [
+    {
+      "role": "Qwen comparison",
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\revisions\\tonga-pressure-wave\\voice\\voice.wav",
+      "sha256": "a4d9b2b0fe77be9c8723e6dd31eea8f6485bf67026101df9822835ab1adf5456",
+      "sampleRateHz": 48000,
+      "durationSeconds": 49.28,
+      "integratedLUFS": -16.818,
+      "truePeakDBTP": -4.34,
+      "gainForThisDraftTargetDb": -3.182,
+      "predictedLevelMatchedTruePeakDBTP": -7.522
+    },
+    {
+      "role": "Drama 3 connected",
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\drama-tonga-cpu-01\\speech-review-48k.wav",
+      "sha256": "d4930b5c1e414864c5f571ecd0cdecb1d13668a002f4b3c8d8b35f8bd65e97dc",
+      "sampleRateHz": 48000,
+      "durationSeconds": 68.9633,
+      "integratedLUFS": -14.373,
+      "truePeakDBTP": -2.434,
+      "gainForThisDraftTargetDb": -5.627,
+      "predictedLevelMatchedTruePeakDBTP": -8.061
+    }
+  ],
+  "nativeDramaSha256": "750e3999173d5c4274131a6d337f6d3911da06e01464527f49a5781fd5e2e38d",
+  "asrPhraseToReview": [
+    24.16,
+    24.72
+  ]
+}

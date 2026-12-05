@@ -1,0 +1,44 @@
+[
+  {
+    "label": "Plan-01",
+    "case": "mechanism",
+    "script": "Plan-01/SCRIPT.md",
+    "direction": "Plan-01/direction.json",
+    "factNotes": "mechanism-prompt.md"
+  },
+  {
+    "label": "Plan-02",
+    "case": "mechanism",
+    "script": "Plan-02/SCRIPT.md",
+    "direction": "Plan-02/direction.json",
+    "factNotes": "mechanism-prompt.md"
+  },
+  {
+    "label": "Plan-03",
+    "case": "scale",
+    "script": "Plan-03/SCRIPT.md",
+    "direction": "Plan-03/direction.json",
+    "factNotes": "scale-prompt.md"
+  },
+  {
+    "label": "Plan-04",
+    "case": "history",
+    "script": "Plan-04/SCRIPT.md",
+    "direction": "Plan-04/direction.json",
+    "factNotes": "history-prompt.md"
+  },
+  {
+    "label": "Plan-05",
+    "case": "scale",
+    "script": "Plan-05/SCRIPT.md",
+    "direction": "Plan-05/direction.json",
+    "factNotes": "scale-prompt.md"
+  },
+  {
+    "label": "Plan-06",
+    "case": "history",
+    "script": "Plan-06/SCRIPT.md",
+    "direction": "Plan-06/direction.json",
+    "factNotes": "history-prompt.md"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "baseline": "Studio\\exports\\platform-turn-study.mp4",
+  "preview": "evidence\\standing-turn\\arm-shadow-off-preview.mp4",
+  "previewSHA256": "e1245a56ca7a3f437feb6c60e07cad1b304c94e67b1b283f02f628fff8b378b4",
+  "checkedFrames": [
+    101,
+    113
+  ],
+  "sourceFramesInPreview": [
+    99,
+    115
+  ],
+  "unchangedPacketFieldsExceptActorShadow": true,
+  "unchangedActingAndCamera": true,
+  "pictureOnlyPreview": true,
+  "comparison": "arm-shadow-control.jpg",
+  "visualObservation": "Turning off character shadows removed the detached-looking wall shape in both inspected frames. The gap at the top of the right arm remained visible on the character in frame 113.",
+  "shadowDisabledDirectionSha256": "34d6c8c35b240a6ab9f5ea562f472f3c7bb9df618af303b28a5c7dadbebb12a8",
+  "controlPlanSetup": "Copy the original standing-turn direction and set cast.walker.castShadow to false. Use the same set, lock the same checked voice, and render frames 99 through 115 with the regular episode entry.",
+  "temporaryShadowEpisodeCleared": true
+}

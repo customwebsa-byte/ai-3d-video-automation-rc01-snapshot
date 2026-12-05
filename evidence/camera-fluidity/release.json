@@ -1,0 +1,34 @@
+{
+  "record": {
+    "revision": "7a12f11e9953",
+    "files": 950,
+    "manifest": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json"
+  },
+  "verify": {
+    "revision": "7a12f11e9953",
+    "scope": "all",
+    "filesChecked": 950,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "state": "candidate pending evidence and owner review",
+      "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+    }
+  },
+  "changes": [
+    "assets/remotion-starter/direction.example.json",
+    "assets/remotion-starter/direction.story.example.json",
+    "assets/remotion-starter/src/studio/action-camera.ts",
+    "references/production-decisions.md",
+    "references/production-handoff-status.md",
+    "references/production.md",
+    "references/story-direction.md",
+    "scripts/lock-direction.py",
+    "scripts/test-production-handoff.cjs"
+  ],
+  "membersVerified": 35,
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\7a12f11e9953-from-bac9d1e42ab6.zip",
+  "bundleSha256": "d99a1257b885c1f2ad3c2a96ace90d147e9d37a79a7532b80a4eff02a45d842d"
+}

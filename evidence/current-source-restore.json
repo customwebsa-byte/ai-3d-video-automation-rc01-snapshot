@@ -1,0 +1,109 @@
+{
+  "candidate": "72d777eeb059",
+  "stage": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\current-source-restore-08dr_4h3",
+  "scope": "Two-hop source recovery and deterministic source checks. Installed narration models and full production are covered separately.",
+  "firstHop": {
+    "revision": "bac9d1e42ab6",
+    "restored": 948,
+    "fromBundle": 142,
+    "fromBaseline": 806,
+    "destination": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\current-source-restore-08dr_4h3\\base",
+    "historical": {
+      "revision": "c7c9ca5eb670",
+      "files": 495
+    }
+  },
+  "secondHop": {
+    "revision": "72d777eeb059",
+    "restored": 950,
+    "fromBundle": 40,
+    "fromBaseline": 910,
+    "destination": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\current-source-restore-08dr_4h3\\candidate",
+    "historical": {
+      "revision": "c7c9ca5eb670",
+      "files": 495
+    }
+  },
+  "currentVerification": {
+    "revision": "72d777eeb059",
+    "scope": "all",
+    "filesChecked": 950,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "state": "candidate pending evidence and owner review",
+      "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+    }
+  },
+  "historicalVerification": {
+    "revision": "c7c9ca5eb670",
+    "scope": "all",
+    "filesChecked": 495,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "overallGoalComplete": false,
+      "researchAndPreferencesApplied": true,
+      "engineeringRoutesImplemented": true,
+      "recordedTechnicalChecksPass": true,
+      "focalSoundUserApproved": true,
+      "scaleEndingUserConfirmed": true,
+      "fullMixUserReviewed": false,
+      "narrationInvestigation": "Deferred by the user; no model, decoder, generation profile or source voice edited",
+      "physicalPhonePlayback": "Not tested",
+      "publishedRetentionImprovement": "Not measured",
+      "fixturePublicationApproval": false,
+      "fixtureLimit": "Four word-timing packets remain explicitly provisional. The user confirmed the scale ending, and its recognizer-only closing caption was corrected without changing audio. Do not publish these QA fixtures as approved masters."
+    }
+  },
+  "timingRegression": {
+    "scope": "Synthetic silence tests format and atomic lock behavior only; no voice quality claim.",
+    "rejected": [
+      "unknown ending event",
+      "undeclared tail",
+      "departure before arrival",
+      "departure past next beat",
+      "missing departure",
+      "invalid pose",
+      "bad final endpoint",
+      "missing follow actor",
+      "unknown camera mode",
+      "missing event",
+      "spot shadow invalid focus",
+      "spot shadow invalid map size",
+      "missing support actor",
+      "missing rider",
+      "duplicate rider",
+      "changing support yaw"
+    ],
+    "defaultAndLegacyCameraModesAccepted": true,
+    "endingEventRetainsVoiceAndResolvesLastFrame": true,
+    "preservesNamedSpotlightSettings": true,
+    "repeatedLockDeterministic": true,
+    "failedLocksPreservePacket": true,
+    "eventAndPhraseDepartures": true,
+    "openingAndFinal": true,
+    "sharedSupportAccepted": true,
+    "continuousReactionContractAccepted": true,
+    "singleLocationAndContinuousActionAccepted": true,
+    "apostropheAlignedTranscriptAndAnchor": true,
+    "spokenScriptChangesInvalidateLock": true,
+    "punctuationOnlyRevisionsKeepLock": true
+  },
+  "checkedTurnSourceFiles": {
+    "assets/remotion-starter/src/studio/character-action.ts": "604882dd4ac7463cc645ca32928ca022689d1744435d7482514d70980e60e87d",
+    "assets/remotion-starter/src/studio/walking-pose.ts": "a9f54382518640c82edc2289fb2a506133254659b093611b268c0f5a77da5a99",
+    "assets/remotion-starter/src/studio/human-walker.ts": "3093ffc563610dd69c77fcd1b7803f025eb047ab06d5725f102ccfc7aa95605d"
+  },
+  "beforeCleanup": {
+    "F:\\ToolResources\\AI-3D-Video-Automation\\SKILL.md": "f40458bd19fcbcec2c238b33a938e0a50c7d57884826da7947c4afcecaaa3320",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json": "001d0ab3b60238b31f4f51debdb3e48a8afefe7f7febc0991e5a62040e145902",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-turn-study.mp4": "36f3f7556d80615bea7f5b9427687b7ac3aae257937fb83765371b6ac877044f"
+  },
+  "scratchRemoved": true,
+  "baselineCandidateAndHeldExportUnchanged": true
+}

@@ -1,0 +1,561 @@
+[
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Master_Reconstruction_and_Integration_Specification.pdf",
+    "sha256": "c15463c12544d994bd99dfa88cdee08e5b18ad47742a976fce15d3690d6268c4",
+    "pages": 8,
+    "first_page": "AI 3D VIDEO AUTOMATION  /  MASTER SPECIFICATION  /  REV 01\n1\nMASTER SPECIFICATION / 01\nMaster Reconstruction and\nIntegration Specification\nAI 3D Video Automation | Revision 01 | 28 November 2026\nPurpose. Reconstruct the Studio as one reliable, independently operable, code-rendered production\nsystem for curiosity-driven animated Shorts. Implement the eighteen approved issue specifications in a\ntechnical dependency ord",
+    "attachments": [
+      {
+        "name": "Content Credentials",
+        "bytes": 24300,
+        "sha256": "f74832822cbb9e3db9a8c383de4c2c893b9cf619480fc0d936d355b87e9431ca"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_01_Engineering_Handoff_Rev03.pdf",
+    "sha256": "ad1d0576e6859c6268c2427f065856050d1afe9eec11cfe00439afac268a4ad5",
+    "pages": 24,
+    "first_page": "AI-3D-Video-Automation  |  Issue 01  |  Planning handoff\n1\nENGINEERING HANDOFF / MODULE 01 OF 18\nAI-3D-Video-Automation\nAgent Guidance and Token Efficiency\nApproved requirements, source evidence, proposed architecture and implementation\nacceptance plan.\nDocument control\nValue\nPrepared\n24 November 2026\nStatus\nRequirements agreed; engineering implementation pending\nBaseline\n23 November 2026 release 3a60cf89903c (840 re",
+    "attachments": [
+      {
+        "name": "Content Credentials",
+        "bytes": 24300,
+        "sha256": "e29c610072412ccf3c9123e783d4dd418dc125dc73bede07ca7afe5841bec1a3"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_02_Engineering_Handoff.pdf",
+    "sha256": "21869f5c169cd2cf27c6fa9909ce840fe902499e6deccc2a32565881876a712e",
+    "pages": 17,
+    "first_page": "AI-3D-Video-Automation  |  Issue 02  |  Planning handoff\n1\nENGINEERING HANDOFF / MODULE 02 OF 18\nAI-3D-Video-Automation\nAudio Artifacts and Narration Stability\nApproved requirements, evidence, controlled local investigation and implementation acceptance plan.\nDocument control\nValue\nPrepared\n24 November 2026\nStatus\nRequirements agreed; practical investigation and implementation pending\nBaseline\n23 November 2026 releas",
+    "attachments": []
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_03_Engineering_Handoff_Rev03.pdf",
+    "sha256": "de53e338eecc704a406982783fc670e6ff1264484f503cb94eb22d091a001bf7",
+    "pages": 13,
+    "first_page": "AI-3D-Video-Automation  |  Issue 03  |  Planning handoff\n1\nISSUE 03 / 01\nAudio Continuity and\nSynchronization\nAI-3D-Video-Automation | Engineering handoff / Module 03 of 18\nRequirements, documented behavior, targeted investigation, conditional corrections and\nintegration acceptance. Prepared 24 November 2026.\nDocument control\nValue\nStatus\nRequirements agreed for investigation; implementation and listening acceptance\n",
+    "attachments": [
+      {
+        "name": "Content Credentials",
+        "bytes": 24300,
+        "sha256": "d1ad50dd635e255a85ab8c3c1364735fb25c5ec5f8938cce6aa29e38809a5582"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_04_Engineering_Handoff.pdf",
+    "sha256": "15e6a0f773299593a72dc6c5fda07e95458eb52517269c1a4d31b16531ed1392",
+    "pages": 14,
+    "first_page": "ENGINEERING HANDOFF / MODULE 04 OF 18\nCamera Movement and Transitions\nAI-3D-Video-Automation\nApproved creative direction, historical evidence, camera-reference research, technical\ninvestigation and implementation acceptance.\nDocument control\nValue\nPrepared\n26 November 2026\nStatus\nRequirements planning complete; reference measurements and\nengineering acceptance pending\nBaseline\n23 November 2026 release 3a60cf89903c; 8",
+    "attachments": [
+      {
+        "name": "Content Credentials",
+        "bytes": 24300,
+        "sha256": "879496b3f5f4801a78df9ac814517dd8df600d5d28400e4f1bdc7a66532e8167"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_05_Engineering_Handoff.pdf",
+    "sha256": "6a52a02204a5cecb96db0fadf42e5c800c5676798a1fef0fbc9cb0c11b4d1ddd",
+    "pages": 3,
+    "first_page": "AI 3D VIDEO AUTOMATION  /  ISSUE 05  /  REV 01\n1\nIssue 05 / Engineering handoff\nCaption removal\nAI 3D Video Automation | Revision 01 | 26 November 2026\nMandatory outcome: new 3D Studio productions have no spoken captions. Remove the\ncaption production route. Do not replace it with an optional, backup or alternative\ncaption system.\n01 Owner decision and scope\nOwner instruction: \u201cwe shouldn't have anymore captions. No ",
+    "attachments": [
+      {
+        "name": "Content Credentials",
+        "bytes": 24298,
+        "sha256": "444978f25e85365cd0b0c827acbe9154388880a0db5717a55705f9c917a9502e"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_06_Engineering_Handoff.pdf",
+    "sha256": "a2a22a32be6541c37f87ec9159a877b1fdad8b2ba94006f441133724b5ad8b51",
+    "pages": 20,
+    "first_page": "AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01\n1\nISSUE 06 / REVISION 01 \u2022 27 NOVEMBER 2026\nCharacter modeling and animation\nPurpose. Reconstruct a reusable character system for curiosity-driven animated Shorts. Characters\nmust have reference-calibrated artwork, expressive continuous movement, convincing physical\ninteraction and consistent identity across camera angles. The system must support new story-specific\nactio",
+    "attachments": [
+      {
+        "name": "issue06-owner-references.zip",
+        "bytes": 7097116,
+        "sha256": "3404c2ddc529ec45335395074d940092ba8f7611afc72f6e4eb0bb670048ec87",
+        "entries": [
+          "Screenshot 2026-11-26 202056.png",
+          "Screenshot 2026-11-26 202104.png",
+          "Screenshot 2026-11-26 202114.png",
+          "Screenshot 2026-11-26 202118.png",
+          "Screenshot 2026-11-26 202134.png",
+          "Screenshot 2026-11-26 202137.png",
+          "Screenshot 2026-11-26 202143.png",
+          "Screenshot 2026-11-26 202151.png",
+          "Screenshot 2026-11-26 202202.png",
+          "Screenshot 2026-11-26 202217.png",
+          "Screenshot 2026-11-26 202223.png",
+          "Screenshot 2026-11-26 202227.png",
+          "Screenshot 2026-11-26 205453.png",
+          "Screenshot 2026-11-26 205457.png",
+          "Screenshot 2026-11-26 205508.png",
+          "Screenshot 2026-11-26 205514.png",
+          "Screenshot 2026-11-26 205522.png",
+          "Screenshot 2026-11-26 205528.png",
+          "Screenshot 2026-11-26 205543.png",
+          "README.txt"
+        ],
+        "crc_error": null
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_07_Engineering_Handoff.pdf",
+    "sha256": "37139a557deb27353b29fa75d4e93e32b0bf8a15da8b3ead259dc0f8cc2d161a",
+    "pages": 7,
+    "first_page": "AI 3D VIDEO AUTOMATION  /  RECONSTRUCTION SPECIFICATION\n1\nISSUE 07 / 01 \u2022 ENGINEERING HANDOFF\nDepth of field and focal control\nRevision 01 | 27 November 2026 | Planning specification for the reconstructing agent. No live implementation is\nrepresented by this document.\n01 / Owner decision and objective\nKeep environments sharp and readable by default. Apply depth-dependent defocus\nonly when intentionally selected for a",
+    "attachments": [
+      {
+        "name": "Content Credentials",
+        "bytes": 24300,
+        "sha256": "380bc524eb8c0e8429deb4aa9f5d8c0d63f3504a2046a46ed0def5c538874bd2"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_08_Engineering_Handoff.pdf",
+    "sha256": "52ea4caaee8999c5222292b1848607e398feece40d4320c7a8cc266318ae0c71",
+    "pages": 14,
+    "first_page": "AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  REV 01\n1\nISSUE 08 / 01 \u2022 ENGINEERING HANDOFF\nEnvironment composition and\nmodeling detail\nAI 3D Video Automation | Revision 01 | 27 November 2026 | Planning specification; implementation and acceptance\npending.\nObjective: Create convincing, reference-matched 3D worlds that support curiosity-driven storytelling,\ncharacter actions and information-driven camera movement. Use the sm",
+    "attachments": [
+      {
+        "name": "issue08-original-references.zip",
+        "bytes": 7335860,
+        "sha256": "4a314b8e6061118f18d4dcf06424b7122d6d057ce8580add1bbc2420b3648ea8",
+        "entries": [
+          "Screenshot 2026-11-27 144219.png",
+          "Screenshot 2026-11-27 144245.png",
+          "Screenshot 2026-11-27 144254.png",
+          "Screenshot 2026-11-27 144258.png",
+          "Screenshot 2026-11-27 144305.png",
+          "Screenshot 2026-11-27 144331.png",
+          "Screenshot 2026-11-27 144454.png",
+          "Screenshot 2026-11-27 144459.png",
+          "Screenshot 2026-11-27 144513.png",
+          "Screenshot 2026-11-27 144523.png",
+          "Screenshot 2026-11-27 144635.png",
+          "Screenshot 2026-11-27 144640.png",
+          "Screenshot 2026-11-27 144644.png",
+          "SHA256-reference-manifest.txt"
+        ],
+        "crc_error": null
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_09_Engineering_Handoff.pdf",
+    "sha256": "fd6e527aa0a8aacda13852199274d7a4bf00ecc5e976ac6514fe978df4fcc327",
+    "pages": 10,
+    "first_page": "AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF\nREVISION 01\n27 November 2026  |  Planning specification - not an implementation receipt\n1\nISSUE 09 / 01 / DECISION RECORD\nFile Structure and Dependency Management\nIssue 09 | Revision 01 | Reconstruction specification\nPurpose: establish a reliable, independently operable Studio with a simple production route, a\ndisposable episode queue, approved reusable resources and no ",
+    "attachments": [
+      {
+        "name": "Content Credentials",
+        "bytes": 24300,
+        "sha256": "d11e09a2725daae4531bd6ff5577d3c4827767338f4ae717524b6bc6f9e998a2"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_10_Engineering_Handoff.pdf",
+    "sha256": "19ff2ad2877a628426165d6e300b076fc76388eb1e69e5eab7d540fa00a06b8f",
+    "pages": 10,
+    "first_page": "AI 3D VIDEO AUTOMATION / ENGINEERING HANDOFF\nREVISION 01\n28 November 2026 | Planning specification - not implementation evidence\n1\nISSUE 10 / 01 / DECISION RECORD\nGitHub Reference Integration and\nUtilization\nIssue 10 | Revision 01 | Reconstruction specification\nPurpose: preserve and correctly use the valuable executable capabilities, mathematical methods\nand research of the original claude-animated-shorts repository.",
+    "attachments": []
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_11_Engineering_Handoff.pdf",
+    "sha256": "fa4da3347bf69965bc7ab470ee000dd5b16fb4ad739acc9f251bc7dedf7f2517",
+    "pages": 8,
+    "first_page": "AI 3D VIDEO AUTOMATION  /  ENGINEERING HANDOFF\nREVISION 01\n28 November 2026 | Planning specification - not implementation evidence\n1\nISSUE 11 / 01 / DECISION RECORD\nInstruction Conflicts and Hierarchy\nAI 3D Video Automation | Issue 11 of 18 | Revision 01 | 28 November 2026\nPurpose: maintain one coherent set of active requirements. Eliminate conflicting definitions,\nobsolete routes, misleading scope and unnecessary ov",
+    "attachments": [
+      {
+        "name": "Content Credentials",
+        "bytes": 24298,
+        "sha256": "68afc9e03133f2de14e6cad872d2d6c6f260a26b46656666c1b6b56479dad423"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_12_Engineering_Handoff.pdf",
+    "sha256": "9c02f2b1708553defdd0b041970476be5d72e004501d2d1b28a7051f19519085",
+    "pages": 12,
+    "first_page": "AI 3D VIDEO AUTOMATION  /  ISSUE 12  /  REV 01\n1\nENGINEERING SPECIFICATION  \u2022  28 NOVEMBER 2026\nISSUE 12 / 01 \u2022 ENGINEERING HANDOFF\nLighting, Materials and Rendering\nObjective. Achieve reference-matched detailed stylized realism through adjustable, scene-specific lighting\nand rendering. Preserve creative freedom and visual quality. Do not equate higher intensity, more bloom,\nmore geometry or more expensive rendering ",
+    "attachments": [
+      {
+        "name": "Content Credentials",
+        "bytes": 24300,
+        "sha256": "d11f0c36f1912a2cc6f564358af79a90387b57bc5a4af5e3a4f790efbb8d51b5"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_13_Engineering_Handoff.pdf",
+    "sha256": "dfb52ffe2f5b5b33a07d39c09258675dd7cbdad143ccad2a77b9021738e0ba5b",
+    "pages": 9,
+    "first_page": "AI 3D VIDEO AUTOMATION  /  ISSUE 13  /  REV 01\nEngineering handoff  |  Planning specification\n1\nIssue 13 / Engineering handoff\nNarration and Video Endings\nAI 3D Video Automation | Revision 01 | 28 November 2026\n01 Objective and authority\nDeliver the final narrative outcome through clear narration and meaningful imagery; terminate\nnaturally with complete speech and appropriate visual and audio closure. Preserve the\ncu",
+    "attachments": [
+      {
+        "name": "Content Credentials",
+        "bytes": 24300,
+        "sha256": "fcbb3d2bc891d446a3ef1b574fffc277d7d046e3ae8fe70bb71b5fabec07fa04"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_14_Engineering_Handoff.pdf",
+    "sha256": "b744d4191c9d8756b34a32537868c1ceb9f1498149a00cff05554f49f086bb6c",
+    "pages": 7,
+    "first_page": "AI 3D VIDEO AUTOMATION  /  ISSUE 14  /  REV 01\nEngineering handoff  |  Planning specification\n1\nIssue 14 / Engineering handoff\nOn-Screen Text and World-Space\nAnnotations\nAI 3D Video Automation | Revision 01 | 28 November 2026\n01 / Objective and approved decisions\nCommunicate the story through narration, physical action and spatial imagery. Written information is\na supporting tool, not a substitute for a constructed s",
+    "attachments": [
+      {
+        "name": "Content Credentials",
+        "bytes": 24298,
+        "sha256": "be5c5ecf6d0313bb198a56e5d7dc2542fe08b82345004c924485ec9d41b88e1c"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_15_Engineering_Handoff.pdf",
+    "sha256": "0f344146ec31ba0d168ef705d1f7eaced2506d7bb781f38219e952b2cf2258a1",
+    "pages": 9,
+    "first_page": "AI 3D VIDEO AUTOMATION  /  ISSUE 15\nREVISION 01\nEngineering handoff  |  Planning specification\n1\nISSUE 15 / 01 / RECONSTRUCTION SPECIFICATION\nProduction Architecture and Workflow\nAI 3D Video Automation | Issue 15 of 18 | Revision 01 | 28 November 2026\nPurpose: establish a reliable, interconnected production architecture. Let the producing agent direct the\nstory instead of repeatedly solving shared technical implement",
+    "attachments": [
+      {
+        "name": "Content Credentials",
+        "bytes": 24300,
+        "sha256": "18d6a96b834ce0db9cd4b2d24c8b22d6dd705deeb53c346b1831e51a38dfeef4"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_16_Engineering_Handoff.pdf",
+    "sha256": "8907818f52d34f1db42342ea8f9103ffc350ae42cfc3ec321c19e3ca78c7b2cd",
+    "pages": 9,
+    "first_page": "AI 3D VIDEO AUTOMATION  /  ISSUE 16\nREVISION 01\nEngineering handoff  |  28 November 2026  |  Planning specification\n1\nISSUE 16 / 01 / RECONSTRUCTION SPECIFICATION\nQuality assurance and verification\nefficiency\nPurpose: establish reliable, evidence-based verification that detects material technical and\nartistic defects, corrects their root causes, and eliminates demonstrated unnecessary work.\nProduction quality takes p",
+    "attachments": [
+      {
+        "name": "Content Credentials",
+        "bytes": 24300,
+        "sha256": "3541e9903fde1d90d023671f5eedb9ead676f6c57f76ba296f5a7c02e34881d1"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_17_Engineering_Handoff.pdf",
+    "sha256": "9da9d516299779cd2a3c4da3b12e32da4dcf5739ea13e3ad5f1d94d0814ac8d7",
+    "pages": 9,
+    "first_page": "AI 3D VIDEO AUTOMATION  /  ISSUE 17\nREVISION 01\nEngineering handoff  |  Planning specification  |  28 November 2026\n1\nISSUE 17 / REVISION 01 / SECTION 01\nSound Effects and Music\nAI 3D Video Automation | Module 17 of 18 | 28 November 2026\nPurpose: create a professional, event-driven soundtrack that supports curiosity-driven storytelling. Keep\nnarration clear, music subtle but audible, and effects expressive and select",
+    "attachments": [
+      {
+        "name": "Content Credentials",
+        "bytes": 24300,
+        "sha256": "295e1aa774003ebecac8d86ab7ff0ae1889978e26dff612d939854d422f29126"
+      }
+    ]
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_18_Engineering_Handoff.pdf",
+    "sha256": "6fc40709476def2086626ce1bbaf67a901c9b03776af24f167e103fab41a4a6f",
+    "pages": 10,
+    "first_page": "AI 3D VIDEO AUTOMATION  /  ISSUE 18\nREVISION 01\nEngineering handoff  |  Planning specification  |  28 November 2026\n1\nISSUE 18 / REVISION 01 / SECTION 01\nStory Direction, Visual Progression\nand Retention\nAI 3D Video Automation | Module 18 of 18 | 28 November 2026\nPurpose: produce engaging, accessible curiosity-driven storytelling through coordinated narration,\nacting, spatial imagery, camera, lighting and sound. Opti",
+    "attachments": []
+  },
+  {
+    "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\Shorts_Knowledge_Base_Production_Handoff.pdf",
+    "sha256": "f439a0ff7ba4184c98618e6a3f075119adf997334658ee86ecc6878ac29f90ec",
+    "pages": 232,
+    "first_page": "SHORTS PRODUCTION  /  CURRENT REVISION\n1\nCURRENT PRODUCTION GUIDE / 23 NOVEMBER 2026\nCan a fresh chat reproduce the result?\nA new chat in the YouTube workspace can start from one topic and find the live studio. It has a tested path\nthrough directing, timing, picture, narration and review. Consistent reference-quality finished Shorts still need a\nfull fresh-model production trial.\nStart a new chat in the project\n\u201cCrea",
+    "attachments": [
+      {
+        "name": "original-system-report.pdf",
+        "bytes": 543594,
+        "sha256": "0f7282421fb17c87c97ab261e0a6d58130c8cf8481243bb33ea38df331f5e624",
+        "pages": 182
+      },
+      {
+        "name": "shorts-evidence.zip",
+        "bytes": 891781,
+        "sha256": "d3bba6f4fffdd9b5a55052ac1e8a8bd7cd2e45a1a73b244bf86c904cbee5b07b",
+        "entries": [
+          "audit/camera-audit.cjs",
+          "audit/camera.json",
+          "audit/github-tree.json",
+          "audit/parity.json",
+          "audit/parity.py",
+          "investigation/Camera and character quality review.md",
+          "investigation/Character actions and narration investigation.md",
+          "investigation/Implementation audit.md",
+          "kb/AGENTS.md",
+          "kb/SKILL.md",
+          "kb/assets/audio/approved-presets.json",
+          "kb/assets/audio/candidates.json",
+          "kb/assets/remotion-starter/audio/cues.md",
+          "kb/assets/remotion-starter/audio/dsp.py",
+          "kb/assets/remotion-starter/audio/instruments.py",
+          "kb/assets/remotion-starter/audio/mix.py",
+          "kb/assets/remotion-starter/audio/music.py",
+          "kb/assets/remotion-starter/audio/sfx.py",
+          "kb/assets/remotion-starter/audio/sfx_gen.py",
+          "kb/assets/remotion-starter/audio/timeline.py",
+          "kb/assets/remotion-starter/package.json",
+          "kb/assets/remotion-starter/scripts/bridge_shots.py",
+          "kb/assets/remotion-starter/scripts/sbs_sheet.py",
+          "kb/assets/remotion-starter/scripts/short_qa.py",
+          "kb/assets/remotion-starter/src/Root.tsx",
+          "kb/assets/remotion-starter/src/videos/bridge/Bridge.tsx",
+          "kb/assets/remotion-starter/src/videos/bridge/build.ts",
+          "kb/assets/remotion-starter/src/videos/bridge/cardshade.ts",
+          "kb/assets/remotion-starter/src/videos/bridge/cast.ts",
+          "kb/assets/remotion-starter/src/videos/bridge/grade.ts",
+          "kb/assets/remotion-starter/src/videos/bridge/ink.ts",
+          "kb/assets/remotion-starter/src/videos/bridge/lensblur.ts",
+          "kb/assets/remotion-starter/src/videos/bridge/lights.ts",
+          "kb/assets/remotion-starter/src/videos/bridge/paint.ts",
+          "kb/assets/remotion-starter/src/videos/bridge/shade.ts",
+          "kb/assets/remotion-starter/src/videos/bridge/story.ts",
+          "kb/assets/remotion-starter/src/videos/bridge/toon.ts",
+          "kb/assets/remotion-starter/src/videos/bridge/world.ts",
+          "kb/assets/verification/2026-11-22/animatic-cue-qa.json",
+          "kb/assets/verification/2026-11-22/animatic-decode-qa.json",
+          "kb/assets/verification/2026-11-22/approved-effect-integration-qa.json",
+          "kb/assets/verification/2026-11-22/audio-adapter-tests.json",
+          "kb/assets/verification/2026-11-22/audio-animatic-render-receipt.json",
+          "kb/assets/verification/2026-11-22/audio-library-and-score-tests.json",
+          "kb/assets/verification/2026-11-22/camera-profile-qa.json",
+          "kb/assets/verification/2026-11-22/caption-correction-qa.json",
+          "kb/assets/verification/2026-11-22/caption-route-qa.json",
+          "kb/assets/verification/2026-11-22/compact-torso-qa.json",
+          "kb/assets/verification/2026-11-22/decoded-qa.json",
+          "kb/assets/verification/2026-11-22/direction-compiler-tests.json",
+          "kb/assets/verification/2026-11-22/encoded-export-failure-tests.json",
+          "kb/assets/verification/2026-11-22/final-narration-screening.json",
+          "kb/assets/verification/2026-11-22/final-staging-qa.json",
+          "kb/assets/verification/2026-11-22/freeze-detector-regression.md",
+          "kb/assets/verification/2026-11-22/frog-scenery-qa.json",
+          "kb/assets/verification/2026-11-22/full-mix-listening-review.json",
+          "kb/assets/verification/2026-11-22/history-timeline-qa.json",
+          "kb/assets/verification/2026-11-22/hybrid-layer-qa.json",
+          "kb/assets/verification/2026-11-22/listening-review/review.html",
+          "kb/assets/verification/2026-11-22/navigation-qa.json",
+          "kb/assets/verification/2026-11-22/parent-render-receipt.json",
+          "kb/assets/verification/2026-11-22/picture-render-receipt.json",
+          "kb/assets/verification/2026-11-22/production-typecheck.json",
+          "kb/assets/verification/2026-11-22/release-manifest.json",
+          "kb/assets/verification/2026-11-22/render-receipt.json",
+          "kb/assets/verification/2026-11-22/requirements-audit.json",
+          "kb/assets/verification/2026-11-22/review.html",
+          "kb/assets/verification/2026-11-22/scale-camera-qa.json",
+          "kb/assets/verification/2026-11-22/scale-caption-ending-listening-review.json",
+          "kb/assets/verification/2026-11-22/scale-geometry-qa.json",
+          "kb/assets/verification/2026-11-22/score-section-after-qa.json",
+          "kb/assets/verification/2026-11-22/score-section-before-qa.json",
+          "kb/assets/verification/2026-11-22/selected-style-source-qa.json",
+          "kb/assets/verification/2026-11-22/sound-listening-review.json",
+          "kb/assets/verification/2026-11-22/source-inventory.json",
+          "kb/assets/verification/2026-11-22/source-scope-audit.json",
+          "kb/assets/verification/2026-11-22/unusual-ass-builder-proof.ass",
+          "kb/assets/verification/2026-11-22/visual-review.json",
+          "kb/assets/verification/2026-11-22/walking-rig-qa.json",
+          "kb/assets/verification/2026-11-22/windows-qa-compatibility.md",
+          "kb/assets/verification/2026-11-22/world-plan-validation.json",
+          "kb/assets/voice/model-lock.json",
+          "kb/assets/voice/sample-audio-narrator-v1.json",
+          "kb/assets/voice/sampleaudio-fast-short.json",
+          "kb/projects/direction-regression/history/SCRIPT.md",
+          "kb/projects/direction-regression/history/direction.json",
+          "kb/projects/direction-regression/history/index.tsx",
+          "kb/projects/direction-regression/history/src/direction-preview.json",
+          "kb/projects/direction-regression/history/timeline.ts",
+          "kb/projects/direction-regression/mechanism/SCRIPT.md",
+          "kb/projects/direction-regression/mechanism/direction.json",
+          "kb/projects/direction-regression/mechanism/index.tsx",
+          "kb/projects/direction-regression/mechanism/interaction.ts",
+          "kb/projects/direction-regression/mechanism/src/direction-preview.json",
+          "kb/projects/direction-regression/mechanism/timeline.ts",
+          "kb/projects/direction-regression/ocean/SCRIPT.md",
+          "kb/projects/direction-regression/ocean/direction.json",
+          "kb/projects/direction-regression/ocean/index.tsx",
+          "kb/projects/direction-regression/ocean/interaction.ts",
+          "kb/projects/direction-regression/ocean/src/direction-preview.json",
+          "kb/projects/direction-regression/scale/SCRIPT.md",
+          "kb/projects/direction-regression/scale/direction.json",
+          "kb/projects/direction-regression/scale/index.tsx",
+          "kb/projects/direction-regression/scale/interaction.ts",
+          "kb/projects/direction-regression/scale/src/direction-preview.json",
+          "kb/projects/direction-regression/unusual/SCRIPT.md",
+          "kb/projects/direction-regression/unusual/direction.json",
+          "kb/projects/direction-regression/unusual/index.tsx",
+          "kb/projects/direction-regression/unusual/interaction.ts",
+          "kb/projects/direction-regression/unusual/src/direction.json",
+          "kb/projects/tsconfig.shorts.json",
+          "kb/references/audio-direction.md",
+          "kb/references/captions.md",
+          "kb/references/character-actions.md",
+          "kb/references/character-proportion-validation.json",
+          "kb/references/fast-narration-tutorial.md",
+          "kb/references/implementation-verification.md",
+          "kb/references/look-and-review.md",
+          "kb/references/motion-reference-analysis.json",
+          "kb/references/production-decisions.md",
+          "kb/references/production.md",
+          "kb/references/reference-capabilities.json",
+          "kb/references/requirements-verification.md",
+          "kb/references/research/research-provenance.json",
+          "kb/references/research/shorts-direction-research-2026-11-19.md",
+          "kb/references/research/shorts-kb-engineering-specification-2026-11-19.md",
+          "kb/references/story-direction.md",
+          "kb/references/tutorial-analysis.md",
+          "kb/references/upstream/LICENSE",
+          "kb/references/upstream/README.md",
+          "kb/references/upstream/SKILL.md",
+          "kb/references/upstream/references/STYLE_BIBLE.md",
+          "kb/references/upstream/references/reports/CONTEXT.md",
+          "kb/references/upstream/references/reports/characters.md",
+          "kb/references/upstream/references/reports/depth.md",
+          "kb/references/upstream/references/reports/grade.md",
+          "kb/references/upstream/references/reports/lighting.md",
+          "kb/references/upstream/references/reports/motion.md",
+          "kb/references/upstream/references/reports/outlines.md",
+          "kb/references/upstream/references/reports/textures.md",
+          "kb/references/upstream/templates/SCRIPT_example.md",
+          "kb/references/upstream/templates/audio/cues.md",
+          "kb/references/upstream/templates/audio/dsp.py",
+          "kb/references/upstream/templates/audio/instruments.py",
+          "kb/references/upstream/templates/audio/mix.py",
+          "kb/references/upstream/templates/audio/music.py",
+          "kb/references/upstream/templates/audio/sfx.py",
+          "kb/references/upstream/templates/audio/sfx_gen.py",
+          "kb/references/upstream/templates/audio/timeline.py",
+          "kb/references/upstream/templates/bridge/Bridge.tsx",
+          "kb/references/upstream/templates/bridge/build.ts",
+          "kb/references/upstream/templates/bridge/cardshade.ts",
+          "kb/references/upstream/templates/bridge/cast.ts",
+          "kb/references/upstream/templates/bridge/grade.ts",
+          "kb/references/upstream/templates/bridge/ink.ts",
+          "kb/references/upstream/templates/bridge/lensblur.ts",
+          "kb/references/upstream/templates/bridge/lights.ts",
+          "kb/references/upstream/templates/bridge/paint.ts",
+          "kb/references/upstream/templates/bridge/shade.ts",
+          "kb/references/upstream/templates/bridge/story.ts",
+          "kb/references/upstream/templates/bridge/toon.ts",
+          "kb/references/upstream/templates/bridge/world.ts",
+          "kb/references/upstream/templates/sandbox_index_example.tsx",
+          "kb/references/upstream/templates/scripts/bridge-stills.mjs",
+          "kb/references/upstream/templates/scripts/bridge_merge.py",
+          "kb/references/upstream/templates/scripts/bridge_shots.py",
+          "kb/references/upstream/templates/scripts/sbs_sheet.py",
+          "kb/references/upstream/templates/scripts/short_qa.py",
+          "kb/references/validation.md",
+          "kb/references/voice.md",
+          "kb/scripts/action-camera.ts",
+          "kb/scripts/animatic-cues.ts",
+          "kb/scripts/audio-library.py",
+          "kb/scripts/bright-look.ts",
+          "kb/scripts/build-captions.py",
+          "kb/scripts/character-action-proof.tsx",
+          "kb/scripts/character-action.ts",
+          "kb/scripts/directed-audio.py",
+          "kb/scripts/direction-animatic.tsx",
+          "kb/scripts/episode-world.ts",
+          "kb/scripts/human-walker.ts",
+          "kb/scripts/lock-direction.py",
+          "kb/scripts/setup-voice.ps1",
+          "kb/scripts/verify-kb-release.py",
+          "kb/scripts/voice-align.py",
+          "kb/scripts/voice-edit.py",
+          "kb/scripts/voice-review.py",
+          "kb/scripts/voice-takes.py",
+          "kb/scripts/voice.mjs",
+          "kb/scripts/voice_quality.py",
+          "kb/scripts/voice_transcript.py",
+          "kb/scripts/walking-pose.ts",
+          "prior-handoff/Shorts production handoff.html",
+          "prior-handoff/check-camera.mjs",
+          "reference-study/Camera_Continuity_Research_Staged.md",
+          "reference-study/Revision_3_Lessons_Staged.md",
+          "reference-study/Study_and_Confirmation_Plan.md",
+          "supplied-research/Shorts direction research and implementation plan.md",
+          "INDEX.txt"
+        ],
+        "crc_error": null
+      },
+      {
+        "name": "fresh-chat-evidence.zip",
+        "bytes": 12280706,
+        "sha256": "301f10b15449ddccbd17eb0d7c04da95e3f6df74907310cc8eae923b447407a4",
+        "entries": [
+          "studio/SKILL.md",
+          "studio/AGENTS.md",
+          "studio/references/fresh-chat-review.md",
+          "studio/references/story-direction.md",
+          "studio/references/production.md",
+          "studio/references/production-decisions.md",
+          "studio/references/captions.md",
+          "studio/references/fast-narration-tutorial.md",
+          "studio/references/evaluation/README.md",
+          "studio/references/production-handoff-status.md",
+          "studio/references/audio-direction.md",
+          "studio/scripts/create-episode.py",
+          "studio/scripts/lock-direction.py",
+          "studio/scripts/voice-edit.py",
+          "studio/scripts/voice.mjs",
+          "studio/scripts/voice_quality.py",
+          "studio/scripts/review-episode.py",
+          "studio/scripts/test-production-handoff.cjs",
+          "studio/scripts/test-direction-handoff.py",
+          "studio/assets/remotion-starter/DIRECTING.md",
+          "studio/assets/remotion-starter/direction.story.example.json",
+          "studio/assets/remotion-starter/package.json",
+          "studio/assets/remotion-starter/scripts/render-episode.mjs",
+          "studio/assets/remotion-starter/src/studio/action-camera.ts",
+          "studio/assets/remotion-starter/src/studio/DirectedEpisode.tsx",
+          "studio/assets/remotion-starter/src/studio/EpisodeScene.tsx",
+          "studio/assets/verification/fresh-chat-2026-11-23/verification.json",
+          "studio/projects/zombie-ant/src/studio/DirectedEpisode.tsx",
+          "studio/projects/zombie-ant/src/studio/ant-set.ts",
+          "studio/projects/zombie-ant/direction.json",
+          "studio/projects/zombie-ant/voice-request.json",
+          "studio/projects/zombie-ant/out/qa/review.md",
+          "studio/projects/zombie-ant/out/qa/report.md",
+          "studio/projects/zombie-ant/out/production-receipt.json",
+          "studio/projects/zombie-ant/voice/pacing-audit.json",
+          "tests/results.json",
+          "tests/release.json",
+          "tests/probe-pair.jpg",
+          "tests/motion-test.mp4",
+          "tests/wrapper-test.mp4",
+          "tests/negative.log",
+          "tests/verify.py",
+          "tests/wrapper-test.py",
+          "tests/probe.json",
+          "ant-review/listen-01.wav",
+          "ant-review/listen-02.wav",
+          "ant-review/listen-03.wav",
+          "ant-review/listen-04.wav",
+          "ant-review/listen-05.wav",
+          "ant-review/listen-06.wav",
+          "ant-review/listen-07.wav",
+          "ant-review/listen-08.wav",
+          "ant-review/listen-09.wav",
+          "ant-review/listen-10.wav",
+          "ant-review/listen-11.wav",
+          "ant-review/listen-12.wav",
+          "ant-review/picture.jpg",
+          "ant-review/review.json",
+          "workspace/AGENTS.md",
+          "briefs/a69e0165-01ff-4aef-b1cf-1d0a3dcb028a.md",
+          "briefs/5fed7bda-c0c0-45a4-a26b-20f424211e1f.md"
+        ],
+        "crc_error": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "results": [
+    {
+      "topic": "history",
+      "framesChecked": 1868,
+      "positiveCueOnsetsMatchedActualAudioRender": 3,
+      "omittedCueCount": 1
+    },
+    {
+      "topic": "mechanism",
+      "framesChecked": 1709,
+      "positiveCueOnsetsMatchedActualAudioRender": 2,
+      "omittedCueCount": 1
+    },
+    {
+      "topic": "ocean",
+      "framesChecked": 1822,
+      "positiveCueOnsetsMatchedActualAudioRender": 3,
+      "omittedCueCount": 1
+    },
+    {
+      "topic": "unusual",
+      "framesChecked": 1906,
+      "positiveCueOnsetsMatchedActualAudioRender": 0,
+      "omittedCueCount": 1
+    },
+    {
+      "topic": "scale",
+      "framesChecked": 1767,
+      "positiveCueOnsetsMatchedActualAudioRender": 1,
+      "omittedCueCount": 1
+    }
+  ],
+  "absoluteMusicSectionTimingTested": true,
+  "limits": [
+    "Markers represent planned events and arrangement energy, not measured audibility or artistic approval."
+  ]
+}

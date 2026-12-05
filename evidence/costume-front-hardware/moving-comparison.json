@@ -1,0 +1,25 @@
+{
+  "frames": 44,
+  "sourceFrameRange": [
+    64,
+    107
+  ],
+  "fps": 30,
+  "order": [
+    "previous on left",
+    "candidate on right"
+  ],
+  "visuallyInspectedSourceFrames": [
+    65,
+    72,
+    89,
+    104
+  ],
+  "observed": "At both checked rear walking frames the prior front hardware is visible on the back. The candidate conceals it and retains the sash, cap, rear hair and handheld lantern. It shifts the chest hardware toward the visible edge in the front-oblique shot.",
+  "scope": "Matched story preview at 432 by 768. Both variants use the same authored walk, checked voice timing, costume, camera and scene. This verifies one garment layer under movement. Standalone artistic approval and broader fresh production are open.",
+  "pictureSHA256": {
+    "before-moving.mp4": "678823ad0208975ae12f0e315cfdc765cd139edabdc3f9dacde723431d9549af",
+    "after-moving.mp4": "7ac1b85b8d7a97bf14b21223ffd46056be7e11d885b8d0bfc5fa85a3aab6eb0c",
+    "moving-comparison.mp4": "7346b35c2a389aaf43907830294af39fb17052127509898ee6b1fcba78d70db1"
+  }
+}

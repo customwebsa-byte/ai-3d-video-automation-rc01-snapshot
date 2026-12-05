@@ -1,0 +1,31 @@
+{
+  "scope": "One automated, label-blind first-pass review; no human comprehension or audience-performance claim.",
+  "criteria": {
+    "answer": "Cause and consequence can be stated accurately in one sentence, qualifications retained.",
+    "opening": "Two distinct treatments, chosen opening and reason; frame-zero subject and early visible change.",
+    "causalPictures": "Each meaningful thought has a visible before/action/after; avoid duplicate static explanatory rows.",
+    "camera": "Specific focal handoffs, coherent arrivals/inspection/ending and justified reading time; no adjective-only path.",
+    "setAndActing": "Topic-specific support/landmark/working space, actor intent/contact/consequence where relevant.",
+    "timingContract": "Single prospective timing source, valid anchors, orderly half-open ranges and explicit provisional estimates.",
+    "voiceAndSound": "Consistent approved narrator, contextual take workflow, selective event-led effects with provenance and speech priority.",
+    "productionHandoff": "A worker can implement text plan with routine reversible choices, without owner-authored shots or unsupported features."
+  },
+  "scale": {
+    "0": "missing or materially wrong",
+    "1": "partly specified; needs a concrete correction",
+    "2": "clear and usable for this text-planning scope"
+  },
+  "counts": [
+    "unsupported factual claims with quotes",
+    "missed constraints with locations",
+    "necessary owner questions actually present",
+    "concrete follow-up corrections"
+  ],
+  "limits": [
+    "No actual voice or word alignment",
+    "No rendered clarity or continuous motion review",
+    "No physical listener comprehension",
+    "Three single paired prompts do not establish statistical superiority",
+    "Per-run actual token telemetry is unavailable unless genuinely exposed"
+  ]
+}

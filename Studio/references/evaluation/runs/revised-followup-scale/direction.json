@@ -1,0 +1,801 @@
+{
+  "topic": "Earth/Sun diameter versus volume comparison",
+  "fps": 30,
+  "cameraMode": "inspection-v1",
+  "events": {
+    "opening": {
+      "frame": 0
+    },
+    "widthBracket": {
+      "phrase": "across",
+      "occurrence": 1
+    },
+    "rulerComplete": {
+      "phrase": "diameter",
+      "occurrence": 1
+    },
+    "sphereDouble": {
+      "phrase": "Double the diameter"
+    },
+    "eightVolumes": {
+      "phrase": "eight times"
+    },
+    "threeFactors": {
+      "phrase": "three dimensions"
+    },
+    "substitute109": {
+      "phrase": "So take"
+    },
+    "arithmeticResult": {
+      "phrase": "That's one million"
+    },
+    "approximateResult": {
+      "phrase": "approximately one point three million"
+    },
+    "qualifyVolume": {
+      "phrase": "That's a volume comparison"
+    },
+    "illustrativeSpacing": {
+      "phrase": "only illustrative"
+    },
+    "closingComparison": {
+      "phrase": "Keep this same Earth"
+    }
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "Expose two different measurements",
+      "narration": "Compare Earth with the Sun: about a hundred and nine across, but about one point three million by volume. How can both be right?",
+      "camera": {
+        "world": {
+          "pos": [
+            -60,
+            2,
+            8
+          ],
+          "look": [
+            -60,
+            1.4,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "inspectionTarget": "Earth and two number cards",
+        "departure": {
+          "at": {
+            "phrase": "This line counts",
+            "offsetFrames": -22
+          },
+          "pose": {
+            "pos": [
+              -60,
+              2,
+              8
+            ],
+            "look": [
+              -60,
+              1.4,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "holdReason": "Read the two number cards while the width bracket appears"
+      },
+      "worldBoxes": [
+        {
+          "label": "fixed Earth reference",
+          "center": [
+            -60,
+            0.5,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "one-unit generic sphere",
+          "center": [
+            -61,
+            2,
+            1
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "two-unit generic sphere",
+          "center": [
+            -58.5,
+            2.5,
+            1
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "label": "formula stand",
+          "center": [
+            -59.5,
+            3,
+            1
+          ],
+          "size": [
+            5,
+            3,
+            0.15
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "This line counts",
+      "purpose": "Count diameter intervals",
+      "narration": "This line counts Earth widths across the Sun's diameter. It measures one direction, not the space inside.",
+      "camera": {
+        "world": {
+          "pos": [
+            0,
+            55,
+            205
+          ],
+          "look": [
+            0,
+            54.5,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "inspectionTarget": "Sun diameter ruler",
+        "departure": {
+          "at": {
+            "phrase": "To compare volume",
+            "offsetFrames": -22
+          },
+          "pose": {
+            "pos": [
+              0,
+              55,
+              205
+            ],
+            "look": [
+              0,
+              54.5,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "holdReason": "Compare ruler endpoints and the labeled 109 count"
+      },
+      "worldBoxes": [
+        {
+          "label": "fixed Earth reference",
+          "center": [
+            -60,
+            0.5,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "Sun exterior",
+          "center": [
+            0,
+            54.5,
+            0
+          ],
+          "size": [
+            109,
+            109,
+            109
+          ]
+        },
+        {
+          "label": "109-width ruler",
+          "center": [
+            0,
+            54.5,
+            0.6
+          ],
+          "size": [
+            109,
+            0.2,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "To compare volume",
+      "purpose": "Demonstrate sphere doubling",
+      "narration": "To compare volume, watch these similar spheres. Double the diameter, and the volume becomes eight times as large.",
+      "camera": {
+        "world": {
+          "pos": [
+            -60,
+            4,
+            10
+          ],
+          "look": [
+            -59.8,
+            2.5,
+            1
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "inspectionTarget": "generic sphere brackets",
+        "departure": {
+          "at": {
+            "phrase": "That's because",
+            "offsetFrames": -22
+          },
+          "pose": {
+            "pos": [
+              -60,
+              4,
+              10
+            ],
+            "look": [
+              -59.8,
+              2.5,
+              1
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "holdReason": "Compare fixed diameter brackets and the 1 and 8 volume badges",
+        "cut": true
+      },
+      "worldBoxes": [
+        {
+          "label": "fixed Earth reference",
+          "center": [
+            -60,
+            0.5,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "one-unit generic sphere",
+          "center": [
+            -61,
+            2,
+            1
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "two-unit generic sphere",
+          "center": [
+            -58.5,
+            2.5,
+            1
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "label": "formula stand",
+          "center": [
+            -59.5,
+            3,
+            1
+          ],
+          "size": [
+            5,
+            3,
+            0.15
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "That's because",
+      "purpose": "Explain the three-factor rule",
+      "narration": "That's because the diameter scale works in three dimensions. For similar spheres, multiply the diameter ratio by itself, then by itself again.",
+      "camera": {
+        "world": {
+          "pos": [
+            -56,
+            5,
+            9
+          ],
+          "look": [
+            -59.5,
+            3,
+            1
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "inspectionTarget": "three-axis factor diagram",
+        "departure": {
+          "at": {
+            "phrase": "So take",
+            "offsetFrames": -22
+          },
+          "pose": {
+            "pos": [
+              -56,
+              5,
+              9
+            ],
+            "look": [
+              -59.5,
+              3,
+              1
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "holdReason": "Read three factors appearing on dimension guides"
+      },
+      "worldBoxes": [
+        {
+          "label": "fixed Earth reference",
+          "center": [
+            -60,
+            0.5,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "one-unit generic sphere",
+          "center": [
+            -61,
+            2,
+            1
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "two-unit generic sphere",
+          "center": [
+            -58.5,
+            2.5,
+            1
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "label": "formula stand",
+          "center": [
+            -59.5,
+            3,
+            1
+          ],
+          "size": [
+            5,
+            3,
+            0.15
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "So take",
+      "purpose": "Apply the supplied ratio",
+      "narration": "So take a hundred and nine, times a hundred and nine, times a hundred and nine. That's one million, two hundred ninety-five thousand, twenty-nine: approximately one point three million.",
+      "camera": {
+        "world": {
+          "pos": [
+            -59.5,
+            3.4,
+            8
+          ],
+          "look": [
+            -59.5,
+            3,
+            1
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "inspectionTarget": "109 cubed result card",
+        "departure": {
+          "at": {
+            "phrase": "That's a volume comparison",
+            "offsetFrames": -22
+          },
+          "pose": {
+            "pos": [
+              -59.5,
+              3.4,
+              8
+            ],
+            "look": [
+              -59.5,
+              3,
+              1
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "holdReason": "Read and hear the multiplication and approximate result"
+      },
+      "worldBoxes": [
+        {
+          "label": "fixed Earth reference",
+          "center": [
+            -60,
+            0.5,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "one-unit generic sphere",
+          "center": [
+            -61,
+            2,
+            1
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "two-unit generic sphere",
+          "center": [
+            -58.5,
+            2.5,
+            1
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "label": "formula stand",
+          "center": [
+            -59.5,
+            3,
+            1
+          ],
+          "size": [
+            5,
+            3,
+            0.15
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "That's a volume comparison",
+      "purpose": "Bound the interpretation",
+      "narration": "That's a volume comparison, not intact planets packed inside a hollow Sun. And our display spacing is only illustrative.",
+      "camera": {
+        "world": {
+          "pos": [
+            -63,
+            3,
+            12
+          ],
+          "look": [
+            -59.8,
+            2,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "inspectionTarget": "Earth and qualification labels",
+        "departure": {
+          "at": {
+            "phrase": "Keep this same Earth",
+            "offsetFrames": -22
+          },
+          "pose": {
+            "pos": [
+              -63,
+              3,
+              12
+            ],
+            "look": [
+              -59.8,
+              2,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "holdReason": "Read volume and spacing qualifications"
+      },
+      "worldBoxes": [
+        {
+          "label": "fixed Earth reference",
+          "center": [
+            -60,
+            0.5,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "one-unit generic sphere",
+          "center": [
+            -61,
+            2,
+            1
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "two-unit generic sphere",
+          "center": [
+            -58.5,
+            2.5,
+            1
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "label": "formula stand",
+          "center": [
+            -59.5,
+            3,
+            1
+          ],
+          "size": [
+            5,
+            3,
+            0.15
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "Keep this same Earth",
+      "purpose": "Resolve the opening comparison",
+      "narration": "Keep this same Earth as the reference. A hundred and nine compares diameters. About one point three million compares volumes. Same pair, different measurements.",
+      "camera": {
+        "world": {
+          "pos": [
+            -60,
+            3,
+            12
+          ],
+          "look": [
+            -59.5,
+            2.5,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "inspectionTarget": "diameter and volume cards",
+        "departure": {
+          "at": {
+            "end": true
+          },
+          "pose": {
+            "pos": [
+              -60,
+              3,
+              12
+            ],
+            "look": [
+              -59.5,
+              2.5,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "holdReason": "Compare diameter and volume labels with their separate diagrams"
+      },
+      "worldBoxes": [
+        {
+          "label": "fixed Earth reference",
+          "center": [
+            -60,
+            0.5,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "one-unit generic sphere",
+          "center": [
+            -61,
+            2,
+            1
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "two-unit generic sphere",
+          "center": [
+            -58.5,
+            2.5,
+            1
+          ],
+          "size": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "label": "formula stand",
+          "center": [
+            -59.5,
+            3,
+            1
+          ],
+          "size": [
+            5,
+            3,
+            0.15
+          ]
+        }
+      ]
+    }
+  ],
+  "actions": [],
+  "audio": {
+    "cues": [
+      {
+        "id": "width-confirmed",
+        "priority": 2,
+        "purpose": "Confirm the width count",
+        "event": "rulerComplete",
+        "duration": 0.18,
+        "realism": "synthetic",
+        "recipe": {
+          "kind": "ding",
+          "frequency": 440,
+          "brightness": 0.2,
+          "decay": 0.12,
+          "seed": 17
+        },
+        "peakDBFS": -22,
+        "musicDuckDB": -2
+      },
+      {
+        "id": "cube-result",
+        "priority": 2,
+        "purpose": "Support the completed calculation",
+        "event": "arithmeticResult",
+        "duration": 0.24,
+        "realism": "synthetic",
+        "recipe": {
+          "kind": "ding",
+          "frequency": 660,
+          "brightness": 0.2,
+          "decay": 0.18,
+          "seed": 18
+        },
+        "peakDBFS": -20,
+        "musicDuckDB": -3
+      }
+    ],
+    "music": [
+      {
+        "id": "curious-gallery",
+        "purpose": "Curiosity, arithmetic space and closing resolution",
+        "identity": "Gentle major pad pluck and brush procedural candidate",
+        "startFrame": 0,
+        "gainDB": -6,
+        "recipe": {
+          "kind": "score",
+          "tempo": 104,
+          "tonicMidi": 60,
+          "mode": "major",
+          "seed": 19,
+          "peakDBFS": -25,
+          "intensity": [
+            {
+              "event": "opening",
+              "value": 0.25
+            },
+            {
+              "event": "sphereDouble",
+              "value": 0.35
+            },
+            {
+              "event": "substitute109",
+              "value": 0.12
+            },
+            {
+              "event": "closingComparison",
+              "value": 0.4
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

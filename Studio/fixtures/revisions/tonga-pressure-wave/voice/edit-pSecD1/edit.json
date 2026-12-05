@@ -1,0 +1,28 @@
+{
+  "sampleRate": 48000,
+  "frames": 2365440,
+  "endHoldSamples": 0,
+  "placements": [
+    {
+      "file": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\revisions\\tonga-pressure-wave\\voice\\edit-pSecD1\\narration-1004-community.wav",
+      "sha256": "63e8695808cf70984e484fc577e27bca5768868abe77aded301ab6d3993054a7",
+      "sampleRate": 48000,
+      "frames": 2365440,
+      "codesSha256": "147abb5e972e239d1de3361283e593b1c7b5fceac8ee4937551f8297ad2c1875",
+      "id": "narration",
+      "seed": 1004,
+      "sourceStartSampleAt48k": 0,
+      "sourceEndSampleAt48k": 2365440,
+      "startSample": 0,
+      "endSample": 2365440,
+      "activityStartSample": 0,
+      "activityEndSample": 2365440,
+      "measuredGapBeforeMs": null
+    }
+  ],
+  "masterMeasurements": {
+    "peakSafetyGainDb": 0.0
+  },
+  "premasterSha256": "9fbb498f747c0edaa5ff6bb1510678b8842c47ccbf51f6fb54b3b14a09d018b5",
+  "audioSha256": "a4d9b2b0fe77be9c8723e6dd31eea8f6485bf67026101df9822835ab1adf5456"
+}

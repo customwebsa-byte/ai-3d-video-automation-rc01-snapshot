@@ -1,0 +1,35 @@
+{
+  "state": "finished",
+  "scope": "Codec-only compatibility on the same generated checkpoint prefix. Distinct from candidate full audio.",
+  "inputFrameRange": [
+    0,
+    47
+  ],
+  "sourceAcousticSha256": "08b26f8ac856e3dc24666bdec7bd363887022473bb604acc227e8d78f5f2687f",
+  "inputSha256": "9c3678df20b0eb389c19663afa0e2f3c56ed1c6d8adbda954f9cd0a26d707be9",
+  "command": [
+    "E:\\3D-Studio-Reconstruction\\RC01\\fish\\build-vulkan\\s2.exe",
+    "--model",
+    "E:\\3D-Studio-Reconstruction\\RC01\\fish\\s2\\s2-pro-q8_0.gguf",
+    "--decode-acoustic-codes",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\s2-decode-recovery\\vulkan-codec-check\\comparison-prefix.s2c",
+    "--vulkan",
+    "0",
+    "--codec-follow-backend",
+    "--threads",
+    "4",
+    "--no-trim-silence",
+    "--no-dynamic-normalize",
+    "--no-normalize",
+    "--output",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\s2-decode-recovery\\vulkan-codec-check\\vulkan.wav"
+  ],
+  "pid": 23756,
+  "exitCode": 0,
+  "wallSeconds": 385.625,
+  "samples": 98304,
+  "sampleRate": 44100,
+  "channels": 1,
+  "nativeSha256": "1e6ea89734b1f2d1ad512efc3ca6b4575835fe71f76b7e7ebffa1150ef57378d",
+  "reportedVulkanBackend": true
+}

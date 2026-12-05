@@ -1,0 +1,51 @@
+{
+  "preview": true,
+  "seconds": 60.733333333333334,
+  "masterGain": 1.1508060858065705,
+  "integratedLUFS": -15.999999999999602,
+  "truePeakDBTP": -2.52647600225819,
+  "cues": [
+    {
+      "id": "incidental",
+      "omitted": true,
+      "purpose": "Omit decorative motion and irrelevant environment sounds"
+    },
+    {
+      "id": "travel",
+      "frame": 86,
+      "priority": 3,
+      "purpose": "Emphasize the explanatory camera journey",
+      "effectPeakDBFS": -22.994472624968928,
+      "localVoiceRMS": 0.10997804694898589,
+      "listeningReview": "required"
+    },
+    {
+      "id": "teleport",
+      "frame": 10,
+      "priority": 3,
+      "purpose": "Mark fictional teleport, without implying water entry",
+      "effectPeakDBFS": -23.91157093653486,
+      "localVoiceRMS": 0.08691686633763031,
+      "listeningReview": "required"
+    },
+    {
+      "id": "cabin-confirmation",
+      "frame": 1380,
+      "priority": 2,
+      "purpose": "Confirm the visible control operation, not the pressure-hull safety rating",
+      "effectPeakDBFS": -25.98544464945114,
+      "localVoiceRMS": 0.109783222965108,
+      "listeningReview": "required"
+    }
+  ],
+  "attribution": [],
+  "artisticReview": "pending listening",
+  "monoPeakDBFS": -2.5704543780928675,
+  "runId": "056e2059f1f9e500ab8397d4b19c67fe28ca98c741c1a87c24f86040eaf4394a",
+  "files": {
+    "voice.wav": "79b8ca22055cddaabdd903f4b4b40ee636f18f816817f0b33523019f312b69a4",
+    "effects.wav": "b09d434ce421312766f623991225b6454ee4c3c36d283c21869cf6d7d0bdb57d",
+    "music.wav": "38fd17f0b89a420e1b4874c32385433dd71f2f1ac6931246c800f7c6a412250f",
+    "mix.wav": "46167862609dd8a2fbe69093b10137324ebfd6e79ae7ee2e9f91ca0ab4c38cd3"
+  }
+}

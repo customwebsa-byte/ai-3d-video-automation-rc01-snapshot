@@ -1,0 +1,12 @@
+{
+  "poseCount": 105100,
+  "oldRejected": 17373,
+  "newRejected": 0,
+  "maxHeightChangeOnPreviouslyValidPosesMetres": 0,
+  "exactFootCoordinatesPreservedOnPreviouslyValidPoses": true,
+  "fixedReproduction": {
+    "actor": "courier",
+    "distanceMetres": 0.98,
+    "settle": 0.84375
+  }
+}

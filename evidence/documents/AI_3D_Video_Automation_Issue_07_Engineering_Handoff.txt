@@ -1,0 +1,291 @@
+AI 3D VIDEO AUTOMATION  /  RECONSTRUCTION SPECIFICATION
+1
+ISSUE 07 / 01 • ENGINEERING HANDOFF
+Depth of field and focal control
+Revision 01 | 27 November 2026 | Planning specification for the reconstructing agent. No live implementation is
+represented by this document.
+01 / Owner decision and objective
+Keep environments sharp and readable by default. Apply depth-dependent defocus
+only when intentionally selected for a particular shot or visual beat. Excessive blur
+does not equate to better video quality. Preserve the detailed world and use selective focus as a
+creative directing tool, not a permanent cinematic filter.
+Owner clarification: “excessive use of blurring or depth field will not equate better videos and
+we should avoid that.” A deliberately sharp view is a valid artistic result. A renderer that forces
+zero blur against the authored intent is a defect.
+Class
+Production rule
+Mandatory
+Correct depth, focus and rendering; protect relevant actions, scenery and character
+outlines. No blur to hide incomplete modeling.
+Default
+Deep focus; zero blur unless the episode director intentionally selects defocus. Use
+the existing shader first.
+Conditional
+Track a chosen subject or change focal distance when selected. Use
+scale-appropriate depth and transparency treatment.
+Discretionary
+Foreground framing, rack focus and strength selection when they improve a
+specific composition.
+02 / Scope and authority
+Own lens calculation, depth-dependent blur, focal tracking and their rendering integration. Issue
+04 owns camera movement and transition effects; Issue 08 owns environment completeness;
+Issue 12 owns lighting, atmosphere and material rendering; Issue 15 owns shared integration.
+Issue 05 removes spoken captions; do not restore them. Issue 06 character artwork and
+transparency must remain compatible.
+Use Issue 01 Rev03 research and final audit procedure, Issue 03 Rev03 authoritative timing,
+Issue 04 authored camera plan, Issue 05 caption removal and Issue 06 character requirements.
+Do not change protected shared Studio files during normal episode production. No other
+handoff revision is necessary now.
+AI 3D VIDEO AUTOMATION  /  RECONSTRUCTION SPECIFICATION
+2
+ISSUE 07 / 02 • ENGINEERING HANDOFF
+Evidence and existing
+implementation
+Source baseline: production handoff dated 23 November 2026; release 3a60cf89903c. Retained
+archives are evidence of the implementation at that time, not a live installation inspection.
+Evidence
+Finding and implication
+Handoff p.3
+Historical zombie-ant generic renderer set lens.cInf = 0 after aiming
+focus. Sparse scenery and uniform sharpness compounded the weak
+depth. Do not infer that all zero values are wrong.
+Fresh archive:
+EpisodeScene.tsx
+Sets focus from pose.look projected along camera forward; applies
+farBlurAt(frame, packet.plan). This corrects the historical forced-zero
+route at source level.
+Fresh archive:
+action-camera.ts
+farBlurAt returns camera.farBlurPx ?? 0, retains value through
+inspection and eases towards next beat after departure unless cut. This
+is compatible with the new default.
+Upstream Bridge.tsx, lines
+79–83
+dofAt(f) supplies cInf and optional independent focus point. Fallback
+uses camera target. Existing model to evaluate for independent focus.
+Handoff pp.6–7 /
+DIRECTING.md
+0 for geography; try 8–12 px on layered close view. Focus follows look.
+Use as historical candidate, not an obligatory value.
+03 / Investigate the actual route
+Trace the active direction source, lock, camera evaluation, renderer uniforms and encoded
+frames. Confirm which files the current release actually uses. Compare an explicitly sharp beat
+with an explicitly defocused beat using the same geometry and camera. No new parallel lens
+architecture unless the existing route demonstrably cannot satisfy the approved requirements.
+Earlier upstream postprocessing 6.37.2 DepthOfFieldEffect had bokehScale 0.9–2.2 px,
+insufficient for the upstream reference target. Its report identified potential grain, halo and
+foreground-underblur issues when increasing the radius. Retain the current two-pass custom
+lens initially; do not assume old problems persist.
+AI 3D VIDEO AUTOMATION  /  RECONSTRUCTION SPECIFICATION
+3
+ISSUE 07 / 03 • ENGINEERING HANDOFF
+Mathematics and controls
+04 / Depth and circle of confusion
+Focal depth is measured along the view axis, not simply Euclidean distance. With focal point P_f,
+camera position P_c and normalized forward vector v:
+F = (P_f - P_c) dot v
+C(d) = C_inf * (1 - F / max(d, 0.001))
+C < 0: multiply by nearScale. Clamp signed radius to +/- maxCoC. Multiply pixel parameters by
+output height / 1920. Use the magnitude as blur radius. Negative sign identifies foreground;
+positive sign identifies background. At focal depth the ideal CoC is zero.
+Existing lensblur.ts settings
+Value / meaning
+maxCoC
+24 px at 1080 x 1920
+nearScale
+1.2
+PRE
+16 taps; spread 0.287
+MAIN
+64 taps; spread 0.958; 32 extra foreground taps
+Bypass
+cInf < 0.25 returns input color
+Default
+cInf = 0; no lens defocus
+Focus floor
+Generic renderer and upstream bridge clamp to 0.3 world
+units
+05 / Focal target and transition contract
+Use camera look as the baseline target when it is appropriate. If independent focal selection is
+beneficial, extend the existing direction contract with an unambiguous world point or
+actor/object anchor; resolve it at the same frame as camera and scene state. Validate that the
+target exists and has positive view depth. Do not silently focus behind the camera. Use the
+existing locked clock; no separate focal timing authority.
+For continuous transitions, derive focal depth and blur from the authored travel interval. If a
+focus-only transition is selected, interpolate the focal target/depth with a suitable continuous
+curve. Hard cuts may change focus immediately. Test moving targets and avoid oscillation,
+jumps or unintended carryover into a sharp beat. Exact easing and schema choices require
+implementation evidence.
+AI 3D VIDEO AUTOMATION  /  RECONSTRUCTION SPECIFICATION
+4
+ISSUE 07 / 04 • ENGINEERING HANDOFF
+Reference evidence and
+application
+The pinned upstream depth.md reports 539 frames sampled every two seconds from 20 videos
+and 530 non-transition frames. These are historical reference measurements, not a new
+analysis of the owner’s eleven links.
+Shot category
+Samples
+Blur on
+Median estimated radius at 1080p when on
+Close-up
+12
+42%
+12.5 px
+Medium
+121
+21%
+12 px
+Full-body
+131
+18%
+8 px
+Wide
+55
+24%
+5.7 px
+Object insert
+117
+46%
+8.3 px
+Blur-on threshold for background: sigma720 > 1.2; inserts use tile p80 rather than the
+above-head statistic. Listed categories do not exhaust all 530 frames. Radius estimate R1080 ≈
+3 × sigma720 (disc sigma ≈ R/2, resolution scale 1.5). Do not interpret these estimates as exact
+cInf settings. About 20% of sampled frames contained a near foreground object; reported
+foreground sigma720 was 3.7–7.8. Three candidate windows showed no clear within-shot rack
+focus; some whole-frame transition pulses were observed. Do not impose these frequencies or
+techniques as quotas.
+06 / Directing examples (not a fixed shot recipe)
+Story situation
+Intent
+Cloak / city or bridge relocation
+Deep focus for spatial context; optional selective focus on a timer,
+action or reaction.
+Burr / microscope
+Maintain readable 3D hooks, fibers and contact; selective focus only
+if it helps.
+Alien doorway
+Sharp environmental reveal; optional near foliage framing or stone
+emphasis.
+Astronaut communication
+Keep both relevant subjects and their spatial relationship clear.
+Compare suitable reference ranges with approved camera and scene identity. Reject
+incompatible footage or ranges. Do not force all scenes to copy the upstream bridge look. No
+scientific evidence establishes a retention-optimal blur radius or usage frequency.
+AI 3D VIDEO AUTOMATION  /  RECONSTRUCTION SPECIFICATION
+5
+ISSUE 07 / 05 • ENGINEERING HANDOFF
+Integration risks and corrections
+07 / Preserve the existing visual pipeline
+The retained composer orders ink before lens prepass and main pass, followed by bloom and
+grading/tonal treatment. Inspect the actual current pass order before editing. Ink should
+defocus with its surface, not remain uniformly sharp on blurred geometry. Preserve approved
+bright neutral lighting and character construction. Fog, haze and aerial perspective are separate
+cues, owned by Issues 08 and 12.
+Risk
+Required investigation / correction
+Transparent cards or foliage
+Inspect color/depth contribution, alpha cutout, depthWrite/depthTest
+and compositing. Transparent pixels must not create a rectangular
+depth silhouette.
+Translucent cloak or glass
+A single depth buffer may not represent multiple visible depths.
+Compare material/depth strategies or leave the affected view sharp if
+that gives the better result.
+Halos, bleeding, grain
+Isolate ink, lens prepass, lens main and grading; correct the first failing
+stage. Test sharp edges and near objects against bright and dark
+backgrounds.
+Moving focus
+Resolve target transform at render frame; compare projected view
+depth and recorded target. Check character and contact prop
+readability.
+Microscopic or large scale
+Verify scene scale, near/far planes, depth precision and the 0.3 focus
+floor. Prefer separate enlarged 3D scale worlds where appropriate.
+Excessive cost
+Measure actual rendering time, GPU/memory and image quality.
+Improve only a demonstrated bottleneck; quality takes precedence.
+08 / Avoid modeling shortcuts
+Do not use blur to conceal missing roofs, incomplete silhouettes, generic empty surroundings or
+insufficient scene construction. Evaluate the entire intended camera path, including future
+sharp views. Omit only genuinely unneeded geometry. Do not require out-of-view interiors or
+hidden components.
+AI 3D VIDEO AUTOMATION  /  RECONSTRUCTION SPECIFICATION
+6
+ISSUE 07 / 06 • ENGINEERING HANDOFF
+Research and conditional decisions
+One accountable lens reviewer owns investigation, implementation evidence and root-cause
+correction. Reuse existing verification facilities. Follow Issue 01 research protocol: question,
+evidence, method, possible findings, actions, acceptance and unresolved outcome.
+Experiment
+Evidence and action
+E01 Route audit
+Trace active plan to final pixels. If intended blur is overridden, correct the
+consumer. If zero is intentional, retain it.
+E02 Reference suitability
+Obtain authorized moving footage. Measure sharp/soft regions using
+comparable resolution, matched edges and transition masks. If references
+mismatch, exclude them. If inaccessible, report and use rendered
+comparisons.
+E03 Matched scenes
+Compare zero, modest and stronger candidates on the same world,
+camera and action. Start with historical 8–12 px close candidate if
+relevant. Choose zero where detail is more useful.
+E04 Target and movement
+Compare look-based and independent focus; moving subjects, off-center
+subjects, cuts and focus-only handoffs. Integrate independent control only
+if justified.
+E05 Rendering risks
+Test alpha cards, translucent character, foliage, glass, ink, held objects,
+macro and wide environments. Fix actual depth/compositing root cause or
+select sharp treatment when appropriate.
+E06 Cost and fresh episode
+Measure full-resolution cost and compare normal production on an
+independent topic. If agents use blur without purpose, correct directing
+defaults/routing; if they omit selected blur, trace implementation.
+If the existing shader satisfies the tests, retain it. If it cannot meet the desired quality after
+targeted fixes, isolate and compare a supported alternative before proposing a permanent
+change. If results are inconsistent, retain the validated baseline and report the specific
+uncertainty. No replacement based on novelty alone.
+AI 3D VIDEO AUTOMATION  /  RECONSTRUCTION SPECIFICATION
+7
+ISSUE 07 / 07 • ENGINEERING HANDOFF
+Acceptance and source trail
+ Acceptance
+Required evidence
+A01 Default / activation
+Unspecified and intentional zero remain sharp; explicit nonzero settings
+visibly affect the encoded picture.
+A02 Depth / focus
+Correct signed CoC, depth and selected subject; test near, focal and far
+geometry; retain relevant secondary actions.
+A03 Continuity
+Correct focus tracking and transitions, deterministic same-frame output,
+no unintended hunting or pops.
+A04 Integrity
+No unintended card-shaped artifacts, halos, clipping or inappropriate ink
+separation. Verify selected transparency and scale cases.
+A05 Visual direction
+Sharp establishing views and purposeful selective defocus; no blanket
+blur or hiding incomplete scenery.
+A06 Integration
+Fresh topic via normal production; record source/render hashes, authored
+settings, reviewed ranges, findings and corrections. Review encoded
+playback at intended phone scale.
+A07 Preservation
+Approved lighting, character style, audio timing, no captions, historical
+evidence and working capabilities retained. Include affected guidance in
+final Issue 01 audit.
+Source trail / exact archive locations
+Shorts_Knowledge_Base_Production_Handoff.pdf, pp.3, 6–7, 69–71. Embedded shorts-evidence.zip:
+kb/references/upstream/references/reports/depth.md; kb/references/upstream/templates/bridge/Bridge.tsx;
+kb/assets/remotion-starter/src/videos/bridge/lensblur.ts. Embedded fresh-chat-evidence.zip:
+studio/assets/remotion-starter/src/studio/EpisodeScene.tsx; action-camera.ts in same folder;
+studio/assets/remotion-starter/DIRECTING.md. Upstream pinned commit
+e3b817b6afc6cd413466d43f11ba31209e034bbf. Owner discussion 27 Nov 2026.
+Limitations and handoff status
+Archive code and reports inspected; no live Studio inspection, new render, actual
+reference-video analysis, measured retention or GPU benchmark. Exact intensity, focus
+interpolation and transparency strategies remain research tasks. Engineering specification
+complete, implementation and owner acceptance pending.

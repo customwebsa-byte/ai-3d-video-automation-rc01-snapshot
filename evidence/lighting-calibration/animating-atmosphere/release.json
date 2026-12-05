@@ -1,0 +1,14 @@
+{
+  "revision": "8be142426111",
+  "prior": "0a9adecd1f37",
+  "filesVerified": 950,
+  "changes": [
+    "assets/remotion-starter/src/studio/episode-world.ts",
+    "references/production.md",
+    "scripts/lock-direction.py",
+    "scripts/test-direction-handoff.py"
+  ],
+  "bundle": "recovery\\8be142426111-from-bac9d1e42ab6.zip",
+  "bundleMembersVerified": 41,
+  "bundleSha256": "d845b13ef2cfcc39d341216377f538769e885c3868789334508f4b89687b25dd"
+}

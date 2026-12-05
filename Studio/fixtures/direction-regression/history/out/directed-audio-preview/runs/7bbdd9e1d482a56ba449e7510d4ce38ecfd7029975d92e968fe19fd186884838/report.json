@@ -1,0 +1,33 @@
+{
+  "preview": true,
+  "seconds": 62.266666666666666,
+  "masterGain": 1.1573481101690442,
+  "integratedLUFS": -16.000000000000345,
+  "truePeakDBTP": -3.8172801993911993,
+  "cues": [
+    {
+      "id": "incidental",
+      "omitted": true,
+      "purpose": "Omit decorative motion and irrelevant environment sounds"
+    },
+    {
+      "id": "camera-reveal",
+      "frame": 1503,
+      "priority": 2,
+      "purpose": "Support the explanatory pull-back; not a recording of the bridge breaking",
+      "effectPeakDBFS": -24.899238045217473,
+      "localVoiceRMS": 0.09549553777377284,
+      "listeningReview": "required"
+    }
+  ],
+  "attribution": [],
+  "artisticReview": "pending listening",
+  "monoPeakDBFS": -3.8402105526345136,
+  "runId": "7bbdd9e1d482a56ba449e7510d4ce38ecfd7029975d92e968fe19fd186884838",
+  "files": {
+    "voice.wav": "efec21e81dc4ebeccea4f3ef9254e22f3d83ca31add6da409a646da08e8f4f2d",
+    "effects.wav": "4b3b41336aa199008c3c28af8ee5b7c63295ed88df3bd8677c5e5fa504f865e8",
+    "music.wav": "49bf899b568ebece8118a70abb0bdeacc3d4cfec29f1922ad399aae9c07512cb",
+    "mix.wav": "c14686ac1c03bea90de6dc1aad5e1a9d7400c2774242b60673519fd92473c897"
+  }
+}

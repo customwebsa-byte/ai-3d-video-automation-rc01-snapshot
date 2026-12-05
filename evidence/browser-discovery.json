@@ -1,0 +1,8 @@
+{
+  "episode": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\projects\\fresh-browser-proof",
+  "composition": "BrowserProof",
+  "startupLine": "[openBrowser()] Opening browser: gl = angle, executable = F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\.remotion\\chrome-headless-shell\\win64\\chrome-headless-shell-win64\\chrome-headless-shell.exe, enableMultiProcessOnLinux = true",
+  "chromiumDownloads": 0,
+  "episodeChromeExecutables": [],
+  "localNodeModules": true
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "per-user disposable AppContainer provisioning test",
+  "capabilities": [],
+  "createHr": "0x00000000",
+  "getFolderHr": "0x00000000",
+  "dedicatedProfileFolder": true,
+  "folderExists": true,
+  "deleteHr": "0x00000000",
+  "folderRemoved": true
+}

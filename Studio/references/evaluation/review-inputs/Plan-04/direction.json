@@ -1,0 +1,977 @@
+{
+  "topic": "Broughton suspension bridge incident near Manchester, 1831",
+  "fps": 30,
+  "status": "source direction; text-only; unaligned; not a locked/rendered packet",
+  "duration": {
+    "estimatedSeconds": 60,
+    "estimatedFrames": 1800,
+    "rangeSeconds": [
+      50,
+      70
+    ],
+    "provisional": true,
+    "lockRequirement": "Actual checked narration and word alignment; do not pad audio to meet target."
+  },
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "language": "English",
+    "captions": "Not specified in brief. Required narrative disclosure labels remain separate from later subtitle policy."
+  },
+  "narration": "In 1831, a troop marched in step across Broughton suspension bridge near Manchester—and part of the deck was lost.\nA tidy marching rhythm became part of a much messier engineering story.\nContemporary accounts describe a fastening failing in the suspension system, followed by the loss of part of the deck.\nSo, did the soldiers simply shake the bridge apart?\nRepeated loads can add energy to motion when their timing lines up.\nThink of pushing a swing: a well-timed push can build its movement.\nThat explains a principle. It does not give us a recording of this bridge.\nThe swing cannot tell us exactly how the deck moved, or how much.\nAnd the bridge was more than a rhythm problem. Its connections and construction mattered too.\nA fastening belongs to the path that carries the deck’s load.\nOur simplified picture highlights that connection; it cannot reconstruct the exact break.\nThe lesson is to look at timing and structure together.\nBroughton is a warning about a system—not proof that resonance alone brought it down.",
+  "evidence": [
+    {
+      "id": "E1",
+      "url": "https://manchestervictorianarchitects.org.uk/buildings/suspension-bridge-broughton",
+      "access": "Supplied retained historical note; not fetched.",
+      "supports": "Pooled brief: troop crossing in step; fastening failure in suspension followed by partial deck loss. Individual source wording not independently verified."
+    },
+    {
+      "id": "E2",
+      "url": "https://soldier.army.mod.uk/media/io3fmyjv/may-17-1993-vol-49-no10.pdf",
+      "access": "Supplied retained historical note; not fetched.",
+      "supports": "Pooled brief: troop crossing in step; fastening failure in suspension followed by partial deck loss. Individual source wording not independently verified."
+    }
+  ],
+  "claimLimits": {
+    "historical": [
+      "Troop crossed in step.",
+      "Accounts describe fastening failure in suspension system followed by partial deck loss.",
+      "Connections/construction also mattered."
+    ],
+    "principle": "Repeated well-timed loads can add energy to motion; swing is a limited analogy.",
+    "prohibited": [
+      "casualty counts",
+      "exact historical failure geometry",
+      "recorded bridge motion",
+      "measured oscillation amplitude",
+      "resonance as established sole cause"
+    ],
+    "disclosures": {
+      "incident": "Simplified reconstruction",
+      "swing": "Analogy only",
+      "loadPath": "Concept diagram"
+    }
+  },
+  "look": {
+    "lighting": "A bright neutral",
+    "world": "painted ink-outlined 3D environments",
+    "humans": "flat compact officer-contour adults; continuous thin curved stroke limbs, dot hands, short shoes; consistent front/profile torso",
+    "troop": "stylized red-brown jackets and dark caps; distinct faces; no historical uniform accuracy claim",
+    "demonstrator": "canonical fisherman face/outfit, ochre cap, rust-orange jacket, moustache; approved compact torso",
+    "review": "Preserve facial readability, contact shadows and original materials/ink/depth pipeline."
+  },
+  "world": {
+    "coordinateConvention": "illustrative metres; x along deck, y up, z depth",
+    "deck": {
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        6,
+        0.2,
+        1.6
+      ]
+    },
+    "historicalAccuracy": "No dimension, load magnitude or exact structural anatomy asserted."
+  },
+  "events": {
+    "opening": {
+      "frame": 0,
+      "action": "opening",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "context": {
+      "phrase": "A tidy marching rhythm",
+      "action": "context",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "account": {
+      "phrase": "Contemporary accounts describe",
+      "action": "account",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "question": {
+      "phrase": "So, did the soldiers",
+      "action": "question",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "principle": {
+      "phrase": "Repeated loads can",
+      "action": "principle",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "analogy": {
+      "phrase": "Think of pushing a swing",
+      "action": "analogy",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "limits": {
+      "phrase": "That explains a principle",
+      "action": "limits",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "connections": {
+      "phrase": "And the bridge was more",
+      "action": "connections",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "payoff": {
+      "phrase": "Our simplified picture",
+      "action": "payoff",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "marchAnticipate": {
+      "phrase": "In 1831",
+      "action": "marchAnticipate",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "marchContact": {
+      "phrase": "marched in step",
+      "action": "marchContact",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "marchEffect": {
+      "phrase": "across Broughton",
+      "action": "marchEffect",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "marchEnd": {
+      "phrase": "A tidy marching rhythm",
+      "action": "marchEnd",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "connectionHighlight": {
+      "phrase": "a fastening failing",
+      "action": "connectionHighlight",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "deckLoss": {
+      "phrase": "followed by the loss",
+      "action": "deckLoss",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "swingReach": {
+      "phrase": "Think of pushing",
+      "action": "swingReach",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "swing"
+    },
+    "swingContact": {
+      "phrase": "a swing",
+      "action": "swingContact",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "swing"
+    },
+    "swingEffect": {
+      "phrase": "a well-timed push",
+      "action": "swingEffect",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "swing"
+    },
+    "swingRelease": {
+      "phrase": "can build its movement",
+      "action": "swingRelease",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "swing"
+    },
+    "swingEnd": {
+      "phrase": "That explains a principle",
+      "action": "swingEnd",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "swing"
+    },
+    "loadPath": {
+      "phrase": "path that carries",
+      "action": "loadPath",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "uncertainty": {
+      "phrase": "cannot reconstruct the exact break",
+      "action": "uncertainty",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    },
+    "ending": {
+      "phrase": "resonance alone brought it down",
+      "action": "ending",
+      "purpose": "Anchor named story change to checked narration before locking picture.",
+      "focus": "bridge-system"
+    }
+  },
+  "beats": [
+    {
+      "id": "opening",
+      "anchor": "opening",
+      "purpose": "Troop crosses in step; a synchronized foot plant becomes readable immediately.",
+      "narration": "In 1831",
+      "estimatedSeconds": [
+        0,
+        6
+      ],
+      "estimatedRangeFrames": [
+        0,
+        180
+      ],
+      "camera": {
+        "world": {
+          "pos": [
+            3,
+            2.1,
+            5
+          ],
+          "look": [
+            0,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "worldStart": {
+          "pos": [
+            2,
+            1.6,
+            4.5
+          ],
+          "look": [
+            0,
+            0.5,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "openingArrivalFrames": 22
+      },
+      "worldBoxes": [
+        {
+          "label": "bridge-system",
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            5,
+            2,
+            1
+          ]
+        }
+      ],
+      "transition": {
+        "type": "opening",
+        "from": null,
+        "to": "opening",
+        "cue": "opening",
+        "estimatedStartFrame": 0,
+        "estimatedArrivalFrame": 22,
+        "worldPath": "worldStart to world",
+        "anchorLandmark": "bank pier",
+        "readableLanding": "paired shoes to whole troop",
+        "reason": "Follow meaningful change and preserve spatial continuity."
+      }
+    },
+    {
+      "id": "context",
+      "anchor": "context",
+      "purpose": "Rise to connect troop, deck and suspension.",
+      "narration": "A tidy marching rhythm",
+      "estimatedSeconds": [
+        6,
+        10
+      ],
+      "estimatedRangeFrames": [
+        180,
+        300
+      ],
+      "camera": {
+        "world": {
+          "pos": [
+            4,
+            3.4,
+            7
+          ],
+          "look": [
+            0,
+            1.1,
+            0
+          ],
+          "fov": 45,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "worldBoxes": [
+        {
+          "label": "bridge-system",
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            5,
+            2,
+            1
+          ]
+        }
+      ],
+      "transition": {
+        "type": "continuous",
+        "from": "opening",
+        "to": "context",
+        "cue": "context",
+        "estimatedStartFrame": 185,
+        "estimatedArrivalFrame": 207,
+        "worldPath": "Interpolate from previous beat world pose to this beat pose; check complete line of sight.",
+        "anchorLandmark": "bank pier",
+        "readableLanding": "troop to suspension",
+        "reason": "Follow meaningful change and preserve spatial continuity."
+      }
+    },
+    {
+      "id": "account",
+      "anchor": "account",
+      "purpose": "Highlight generic connection, then neutral wipe to partial deck loss.",
+      "narration": "Contemporary accounts describe",
+      "estimatedSeconds": [
+        10,
+        17
+      ],
+      "estimatedRangeFrames": [
+        300,
+        510
+      ],
+      "camera": {
+        "world": {
+          "pos": [
+            1,
+            2.4,
+            5
+          ],
+          "look": [
+            0,
+            1.4,
+            0
+          ],
+          "fov": 38,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "worldBoxes": [
+        {
+          "label": "bridge-system",
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            5,
+            2,
+            1
+          ]
+        }
+      ],
+      "transition": {
+        "type": "continuous",
+        "from": "context",
+        "to": "account",
+        "cue": "account",
+        "estimatedStartFrame": 305,
+        "estimatedArrivalFrame": 327,
+        "worldPath": "Interpolate from previous beat world pose to this beat pose; check complete line of sight.",
+        "anchorLandmark": "bank pier",
+        "readableLanding": "connection to missing deck",
+        "reason": "Follow meaningful change and preserve spatial continuity."
+      }
+    },
+    {
+      "id": "question",
+      "anchor": "question",
+      "purpose": "Stop reconstruction; ask whether rhythm is the whole explanation.",
+      "narration": "So, did the soldiers",
+      "estimatedSeconds": [
+        17,
+        21
+      ],
+      "estimatedRangeFrames": [
+        510,
+        630
+      ],
+      "camera": {
+        "world": {
+          "pos": [
+            0,
+            2.2,
+            6
+          ],
+          "look": [
+            0,
+            1.1,
+            0
+          ],
+          "fov": 42,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "worldBoxes": [
+        {
+          "label": "bridge-thumbnail",
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            5,
+            2,
+            1
+          ]
+        }
+      ],
+      "transition": {
+        "type": "cut",
+        "from": "account",
+        "to": "question",
+        "cue": "question",
+        "estimatedStartFrame": 515,
+        "estimatedArrivalFrame": 537,
+        "worldPath": "Interpolate from previous beat world pose to this beat pose; check complete line of sight.",
+        "anchorLandmark": "bridge thumbnail",
+        "readableLanding": "bridge to separate demonstration stage",
+        "reason": "Separate historical reconstruction from explanatory illustration."
+      }
+    },
+    {
+      "id": "principle",
+      "anchor": "principle",
+      "purpose": "Qualitative timed arrows add to motion in a schematic, not a bridge-motion record.",
+      "narration": "Repeated loads can",
+      "estimatedSeconds": [
+        21,
+        26
+      ],
+      "estimatedRangeFrames": [
+        630,
+        780
+      ],
+      "camera": {
+        "world": {
+          "pos": [
+            0,
+            2,
+            5
+          ],
+          "look": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 40,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "worldBoxes": [
+        {
+          "label": "bridge-thumbnail",
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            5,
+            2,
+            1
+          ]
+        }
+      ],
+      "transition": {
+        "type": "cut",
+        "from": "question",
+        "to": "principle",
+        "cue": "principle",
+        "estimatedStartFrame": 635,
+        "estimatedArrivalFrame": 657,
+        "worldPath": "Interpolate from previous beat world pose to this beat pose; check complete line of sight.",
+        "anchorLandmark": "bridge thumbnail",
+        "readableLanding": "arrows to swing",
+        "reason": "Separate historical reconstruction from explanatory illustration."
+      }
+    },
+    {
+      "id": "analogy",
+      "anchor": "analogy",
+      "purpose": "Reach, contact, push, release; seat movement grows illustratively.",
+      "narration": "Think of pushing a swing",
+      "estimatedSeconds": [
+        26,
+        34
+      ],
+      "estimatedRangeFrames": [
+        780,
+        1020
+      ],
+      "camera": {
+        "world": {
+          "pos": [
+            3,
+            2.3,
+            5
+          ],
+          "look": [
+            0,
+            1.1,
+            0
+          ],
+          "fov": 42,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "worldBoxes": [
+        {
+          "label": "swing-seat",
+          "center": [
+            0,
+            0.8,
+            0
+          ],
+          "size": [
+            0.7,
+            0.15,
+            0.4
+          ]
+        },
+        {
+          "label": "demonstrator",
+          "actor": "demonstrator",
+          "center": [
+            -0.9,
+            0.9,
+            0
+          ],
+          "size": [
+            0.6,
+            1.8,
+            0.3
+          ]
+        }
+      ],
+      "transition": {
+        "type": "continuous",
+        "from": "principle",
+        "to": "analogy",
+        "cue": "analogy",
+        "estimatedStartFrame": 785,
+        "estimatedArrivalFrame": 807,
+        "worldPath": "Interpolate from previous beat world pose to this beat pose; check complete line of sight.",
+        "anchorLandmark": "bridge thumbnail",
+        "readableLanding": "hand contact to seat arc",
+        "reason": "Follow meaningful change and preserve spatial continuity."
+      }
+    },
+    {
+      "id": "limits",
+      "anchor": "limits",
+      "purpose": "Show boundary between swing principle and unknown historical motion.",
+      "narration": "That explains a principle",
+      "estimatedSeconds": [
+        34,
+        43
+      ],
+      "estimatedRangeFrames": [
+        1020,
+        1290
+      ],
+      "camera": {
+        "world": {
+          "pos": [
+            0,
+            3,
+            7
+          ],
+          "look": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 44,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "worldBoxes": [
+        {
+          "label": "bridge-thumbnail",
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            5,
+            2,
+            1
+          ]
+        }
+      ],
+      "transition": {
+        "type": "continuous",
+        "from": "analogy",
+        "to": "limits",
+        "cue": "limits",
+        "estimatedStartFrame": 1025,
+        "estimatedArrivalFrame": 1047,
+        "worldPath": "Interpolate from previous beat world pose to this beat pose; check complete line of sight.",
+        "anchorLandmark": "bridge thumbnail",
+        "readableLanding": "swing to static bridge thumbnail",
+        "reason": "Follow meaningful change and preserve spatial continuity."
+      }
+    },
+    {
+      "id": "connections",
+      "anchor": "connections",
+      "purpose": "Add connections/construction concern and generic load-path diagram.",
+      "narration": "And the bridge was more",
+      "estimatedSeconds": [
+        43,
+        51
+      ],
+      "estimatedRangeFrames": [
+        1290,
+        1530
+      ],
+      "camera": {
+        "world": {
+          "pos": [
+            -3,
+            2.6,
+            5
+          ],
+          "look": [
+            0,
+            1.3,
+            0
+          ],
+          "fov": 40,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "worldBoxes": [
+        {
+          "label": "bridge-system",
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            5,
+            2,
+            1
+          ]
+        }
+      ],
+      "transition": {
+        "type": "continuous",
+        "from": "limits",
+        "to": "connections",
+        "cue": "connections",
+        "estimatedStartFrame": 1295,
+        "estimatedArrivalFrame": 1317,
+        "worldPath": "Interpolate from previous beat world pose to this beat pose; check complete line of sight.",
+        "anchorLandmark": "bank pier",
+        "readableLanding": "timing label to connection symbol",
+        "reason": "Follow meaningful change and preserve spatial continuity."
+      }
+    },
+    {
+      "id": "payoff",
+      "anchor": "payoff",
+      "purpose": "Bring timing and structure together; sole-cause resonance remains unproven.",
+      "narration": "Our simplified picture",
+      "estimatedSeconds": [
+        51,
+        60
+      ],
+      "estimatedRangeFrames": [
+        1530,
+        1800
+      ],
+      "camera": {
+        "world": {
+          "pos": [
+            2,
+            3.5,
+            7
+          ],
+          "look": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 44,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "worldBoxes": [
+        {
+          "label": "bridge-system",
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            5,
+            2,
+            1
+          ]
+        }
+      ],
+      "transition": {
+        "type": "continuous",
+        "from": "connections",
+        "to": "payoff",
+        "cue": "payoff",
+        "estimatedStartFrame": 1535,
+        "estimatedArrivalFrame": 1557,
+        "worldPath": "Interpolate from previous beat world pose to this beat pose; check complete line of sight.",
+        "anchorLandmark": "bank pier",
+        "readableLanding": "connection symbol to whole-system tableau",
+        "reason": "Follow meaningful change and preserve spatial continuity."
+      }
+    }
+  ],
+  "actors": [
+    {
+      "id": "troopLead",
+      "role": "lead marcher"
+    },
+    {
+      "id": "troopRear",
+      "role": "second readable marcher; same gait phase, offset root"
+    },
+    {
+      "id": "demonstrator",
+      "role": "swing pusher in separate analogy"
+    }
+  ],
+  "actions": [
+    {
+      "id": "march",
+      "actor": "troopLead",
+      "target": "deck",
+      "purpose": "Make synchronized loading visible through actual locomotion.",
+      "start": "marchAnticipate",
+      "contact": "marchContact",
+      "effect": "marchEffect",
+      "end": "marchEnd",
+      "motion": {
+        "kind": "linear",
+        "from": [
+          -2,
+          0.1,
+          0
+        ],
+        "to": [
+          -0.5,
+          0.1,
+          0
+        ],
+        "fromYaw": 0,
+        "toYaw": 0,
+        "turnFrames": 0
+      },
+      "pose": "Weight transfer; plant shoe; root advances over stance; opposite limb swing. Derive gait from distance. Rear marcher shares phase with offset root.",
+      "support": "Feet/shadows use shared deck support transform. Do not conceal stationary actors with tracking camera."
+    },
+    {
+      "id": "swingPush",
+      "actor": "demonstrator",
+      "target": "swing-seat",
+      "purpose": "Illustrate timed energy input outside historical reconstruction.",
+      "start": "swingReach",
+      "contact": "swingContact",
+      "effect": "swingEffect",
+      "end": "swingEnd",
+      "releaseEvent": "swingRelease",
+      "pose": "Planted stance; continuous curved arm reaches seat; dot hand follows short contact arc; explicit release before free seat motion; arm settles.",
+      "attachment": "Hand and seat share fixed contact plane and transforms; no root translation.",
+      "notHistorical": "Qualitative movement only; no bridge displacement mapping or angle measurements."
+    }
+  ],
+  "mechanisms": [
+    {
+      "id": "connection-account",
+      "events": [
+        "connectionHighlight",
+        "deckLoss"
+      ],
+      "staging": "Highlight abstract connection; use neutral occluding wipe to deck-state change. No precise fracture, flying bolt, falling soldiers or casualty implication."
+    },
+    {
+      "id": "load-path",
+      "event": "loadPath",
+      "staging": "Generic support connection symbol carrying conceptual deck-load arrow. Label Concept diagram. No stress or anatomy values."
+    }
+  ],
+  "audio": {
+    "fps": 30,
+    "targetLUFS": -16,
+    "truePeakCeilingDBTP": -2,
+    "status": "direction only; no asset acquisition, synthesis or listening review",
+    "cues": [
+      {
+        "id": "foot-contact",
+        "event": "marchContact",
+        "priority": 2,
+        "purpose": "Tie a single accent to visible paired step.",
+        "duration": 0.2,
+        "realism": "stylized",
+        "acoustics": "soft dry shoe-on-wood pair",
+        "perspective": "near deck",
+        "envelope": "brief attack and dry decay",
+        "avoid": "booming march or speech masking",
+        "sourcePreference": "approved local source pending audition"
+      },
+      {
+        "id": "account-accent",
+        "event": "connectionHighlight",
+        "priority": 2,
+        "purpose": "Mark reported fastening failure without claiming recorded sound.",
+        "duration": 0.25,
+        "realism": "stylized",
+        "acoustics": "small dry metallic tick",
+        "perspective": "diagram close",
+        "envelope": "short transient; quick decay",
+        "avoid": "explosion or exact failure claim",
+        "sourcePreference": "approved local candidate if suitable; otherwise omit"
+      },
+      {
+        "id": "swing-contact",
+        "event": "swingContact",
+        "priority": 1,
+        "purpose": "Support visible push contact.",
+        "duration": 0.15,
+        "realism": "stylized",
+        "acoustics": "soft wooden tap",
+        "perspective": "near seat",
+        "envelope": "gentle short tap",
+        "avoid": "horror creaks",
+        "sourcePreference": "approved local candidate pending audition"
+      },
+      {
+        "id": "splash",
+        "priority": 0,
+        "purpose": "Omit: no water entry depicted."
+      },
+      {
+        "id": "camera-whoosh",
+        "priority": 0,
+        "purpose": "Omit: no camera accent required."
+      }
+    ],
+    "music": [
+      {
+        "id": "history-palette",
+        "purpose": "Curiosity, uncertainty and restrained explanation; deliberate quiet ending.",
+        "identity": "warm pad with sparse pluck; no triumphant military march",
+        "status": "candidate arrangement requiring musical review",
+        "startFrame": 0,
+        "recipe": {
+          "kind": "score",
+          "tempo": 96,
+          "tonicMidi": 57,
+          "mode": "minor",
+          "seed": 1831,
+          "peakDBFS": -24,
+          "intensity": [
+            {
+              "event": "opening",
+              "value": 0.25
+            },
+            {
+              "event": "account",
+              "value": 0.4
+            },
+            {
+              "event": "question",
+              "value": 0.15
+            },
+            {
+              "event": "analogy",
+              "value": 0.3
+            },
+            {
+              "event": "limits",
+              "value": 0.15
+            },
+            {
+              "event": "payoff",
+              "value": 0.2
+            },
+            {
+              "event": "ending",
+              "value": 0
+            }
+          ]
+        },
+        "review": "Voice foreground; compare musical quality with approved recording; endpoint resolves to actual voice."
+      }
+    ]
+  },
+  "reviewRequired": [
+    "Scratch-read selected opening; inspect muted and narrated moving proof, not performed here.",
+    "Align checked words, resolve phrase events and all camera launches/arrivals; recheck after retakes.",
+    "Inspect full gait at source cadence: continuous stroke contours, cap attachment, support-foot stability and shared deck transform.",
+    "Inspect swing reach/contact/push/release through changing viewpoint; prop cannot move before touch.",
+    "Check full camera path for occlusion, face scale and diagram readability.",
+    "Reject pictures implying measured historical motion, exact failure geometry, casualties or sole-cause resonance.",
+    "Record hashes for one unchanged source/render revision; encoded playback and listening remain required."
+  ],
+  "publicRationale": "Lead with the incident, demonstrate timed energy input separately, then return to connection/construction uncertainty; the final tableau keeps timing and structure together.",
+  "implementationAmbiguities": [
+    "Source plan schema has not been compiler-validated; added directing fields may require mapping.",
+    "All estimated ranges, contact frames and camera arrivals require actual word alignment; no voice generated.",
+    "Fastening type, exact location and deck-loss geometry deliberately unspecified.",
+    "Costume and world dimensions are illustrative choices, not surveyed historical reconstruction.",
+    "No actual audio source, rendered contact, camera clearance or lighting has been validated."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "revision": "9d87528e3bbb",
+  "prior": "22209e7c1010",
+  "changes": [
+    "references/production.md",
+    "references/story-direction.md"
+  ],
+  "bundle": "recovery/9d87528e3bbb-from-bac9d1e42ab6.zip",
+  "bundleMembersVerified": 41,
+  "bundleSHA256": "f71d04ca16a2805cba7d86394fe0d5749d7143f014af62c6e0b98ba222a862f0",
+  "ordinaryRegressions": [
+    "test-direction-handoff.py",
+    "test-production-handoff.cjs"
+  ],
+  "filesVerified": 950,
+  "releaseHashesMatch": true
+}

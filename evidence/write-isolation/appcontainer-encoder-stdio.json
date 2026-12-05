@@ -1,0 +1,46 @@
+{
+  "method": "Windows AppContainer primary token with no capabilities",
+  "scope": "Disposable child process proof. Does not claim enforcement for the ordinary Studio session.",
+  "reference": "https://learn.microsoft.com/en-us/windows/win32/secauthz/implementing-an-appcontainer",
+  "encoderSHA256": "5d1aa3706022b2f1814993c7108ca689a0a2e6fe9af91ec15dbf0bc05d6d39e4",
+  "encoderInputSHA256": "b50b892856a19c79978415361fe6278c1574aa42ebae3dee1259d46a14579a3f",
+  "isAppContainer": true,
+  "childExit": "0x00000000",
+  "episodeWritable": true,
+  "protectedReadable": true,
+  "protectedWrite": {
+    "denied": true,
+    "winerror": null
+  },
+  "protectedRename": {
+    "denied": true,
+    "winerror": 5
+  },
+  "protectedCreate": {
+    "denied": true,
+    "winerror": null
+  },
+  "ungrantedRead": {
+    "denied": true,
+    "winerror": null
+  },
+  "encoder-regular-file": {
+    "exit": 3221225477,
+    "output": ""
+  },
+  "encoder-anonymous-pipe": {
+    "exit": 3221225477,
+    "output": ""
+  },
+  "encoder-container-socket": {
+    "witnessExit": 0,
+    "trace": "[local-subprocess] diagnostic ready with 24 local pipes\n[local-subprocess] ffmpeg.exe using 3 local streams\n",
+    "exit": 3221225477,
+    "signal": null,
+    "output": ""
+  },
+  "protectedSHA256Unchanged": true,
+  "externalScratchRemoved": true,
+  "profileDeleteStatus": "0x00000000",
+  "profileRemoved": true
+}

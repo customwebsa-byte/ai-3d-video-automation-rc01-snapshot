@@ -1,0 +1,48 @@
+{
+  "ordinarySceneByteIdentical": true,
+  "backend": "angle",
+  "gpuBefore": "1, 1366, 4590",
+  "renderSeconds": 65.18,
+  "args": [
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\Dependencies\\Node\\node.exe",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\remotion-starter\\scripts\\render-episode.mjs",
+    "PickupPlacement",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\pickup-and-placement\\pickup-and-placement.mp4",
+    "--props=src/direction.json",
+    "--frames=0-149",
+    "--scale=0.5",
+    "--image-format=png",
+    "--concurrency=1",
+    "--gl=angle",
+    "--log=verbose"
+  ],
+  "queueScratchRemoved": true,
+  "size": [
+    540,
+    960
+  ],
+  "fps": "30/1",
+  "codec": "h264",
+  "decodedFrames": 150,
+  "frameRange": [
+    0,
+    149
+  ],
+  "sampledFrames": [
+    4,
+    20,
+    21,
+    32,
+    66,
+    92,
+    119,
+    126,
+    131,
+    148
+  ],
+  "contactErrorMetres": {
+    "21": 0.0,
+    "126": 0.0
+  },
+  "sha256": "caaac2f71c4d82fd81fb35d07e49eb14cc5b5b20ccbcb364af7b93ecc1377e3e"
+}

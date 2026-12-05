@@ -1,0 +1,116 @@
+{
+  "verifiedDownload": {
+    "time": "2026-12-02T18:28:53.058468+00:00",
+    "pid": 12108,
+    "state": "verified",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\drama\\drama-3-backbone-8bit-F32-routers-experts-Q4_K_S.gguf",
+    "detail": "d0da72ffdbba62965c92653ed40d0851ccc80f335de02bc7d8a7c61b305c9011"
+  },
+  "pinnedRevision": "060acc8e5d9e5d16baf647c775dfe1a1438f5f35",
+  "expectedBytes": 24665239072,
+  "savedBytesOverBF16Head": 968785952,
+  "new": {
+    "file": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\drama\\drama-3-backbone-8bit-F32-routers-experts-Q4_K_S.gguf",
+    "bytes": 24665239072,
+    "version": 3,
+    "tensors": 1386,
+    "metadata": {
+      "general.architecture": "audiocpp",
+      "general.name": "Drama 3 2026-10-29 Q4_K experts Q8_0 backbone F32 routers full head"
+    },
+    "typeCounts": {
+      "1": 592,
+      "0": 362,
+      "8": 312,
+      "12": 120
+    },
+    "typeCountsByPrefix": {
+      "codec_weights/decoder": {
+        "1": 89
+      },
+      "codec_weights/encoder": {
+        "1": 96
+      },
+      "_audiocpp": {
+        "1": 265,
+        "0": 248,
+        "8": 310,
+        "12": 120
+      },
+      "codec_weights/quantizer": {
+        "1": 119
+      },
+      "model_weights/audio_decoder": {
+        "1": 1
+      },
+      "model_weights/audio_decoder_mtp": {
+        "1": 18,
+        "0": 27
+      },
+      "model_weights/audio_decoder_mtp_shared": {
+        "1": 4,
+        "0": 8
+      },
+      "model_weights/lm_head": {
+        "8": 1
+      },
+      "model_weights/model": {
+        "8": 1,
+        "0": 79
+      }
+    }
+  },
+  "previous": {
+    "file": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\drama\\drama-3-backbone-8bit-F32-routers-BF16-embed-head-experts-Q4_K_S.gguf",
+    "bytes": 25634025024,
+    "version": 3,
+    "tensors": 1386,
+    "metadata": {
+      "general.architecture": "audiocpp",
+      "general.name": "Drama 3 2026-10-29 Q4_K experts Q8_0 backbone F32 routers BF16 embedding and full head"
+    },
+    "typeCounts": {
+      "1": 592,
+      "0": 362,
+      "30": 2,
+      "8": 310,
+      "12": 120
+    },
+    "typeCountsByPrefix": {
+      "codec_weights/decoder": {
+        "1": 89
+      },
+      "codec_weights/encoder": {
+        "1": 96
+      },
+      "_audiocpp": {
+        "1": 265,
+        "0": 248,
+        "8": 310,
+        "12": 120
+      },
+      "codec_weights/quantizer": {
+        "1": 119
+      },
+      "model_weights/audio_decoder": {
+        "1": 1
+      },
+      "model_weights/audio_decoder_mtp": {
+        "1": 18,
+        "0": 27
+      },
+      "model_weights/audio_decoder_mtp_shared": {
+        "1": 4,
+        "0": 8
+      },
+      "model_weights/lm_head": {
+        "30": 1
+      },
+      "model_weights/model": {
+        "30": 1,
+        "0": 79
+      }
+    }
+  },
+  "scope": "Header and verified download only. No native audition or runtime result for this variant."
+}

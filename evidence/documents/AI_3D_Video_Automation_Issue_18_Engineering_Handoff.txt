@@ -1,0 +1,453 @@
+AI 3D VIDEO AUTOMATION  /  ISSUE 18
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+1
+ISSUE 18 / REVISION 01 / SECTION 01
+Story Direction, Visual Progression
+and Retention
+AI 3D Video Automation | Module 18 of 18 | 28 November 2026
+Purpose: produce engaging, accessible curiosity-driven storytelling through coordinated narration,
+acting, spatial imagery, camera, lighting and sound. Optimize the whole story, not isolated effects.
+Production quality takes priority over usage reduction.
+ID / classification
+Approved requirement
+D01 / Mandatory
+Immediate narrative immersion: open inside a meaningful event, action or
+situation. For informational topics, let the event create the reason to explain. No
+introductory title, generic question or preamble as a substitute for immersion.
+D02 / Mandatory
+One production identity; broad audience with younger viewers a primary
+consideration. Second- or third-person narration. Technical Explainer is separate.
+No mandatory category label or introductory disclaimer for imaginative
+premises.
+D03 / Default
+Immersion → development → discovery/complication → payoff. Allow alternatives
+after the immersive opening. Use simple connected spoken language; humor
+only when relevant and accessible.
+D04 / Conditional
+Follow supplied events and outcome; develop intermediate beats when
+beneficial. Scientific depth and imaginative freedom follow the episode brief.
+Verify factual details in planning.
+D05 / Default
+Information-driven camera and meaningful visual progression; balanced
+supporting visual storytelling. Characters act naturally, not merely pose while
+camera moves.
+D06 / Default
+Flexible duration range calibrated from suitable references; story determines
+actual length. No fixed scene count, cut rate, speech speed, twist or effect quota.
+D07 / Mandatory
+No spoken captions, editorial overlays, automatic text billboards or outros. Use
+world-fixed text only when useful. Preserve 3D presentation and approved audio
+policy.
+D08 / Mandatory
+No retention prediction subsystem. Verify actual encoded production; one
+accountable reviewer, root-cause correction and evidence honesty.
+Authority: D01 upgrades the Issue 01 Rev03 opening default to mandatory. This does not mandate one opening shot or
+exact words. Latest owner decisions control; reconcile active routes in the existing final Issue 01/11 audit. This is not
+authorization for live changes.
+AI 3D VIDEO AUTOMATION  /  ISSUE 18
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+2
+ISSUE 18 / REVISION 01 / SECTION 02
+Baseline and root-cause diagnosis
+Inspect the archived and live active production routes. The 23 November 2026 handoff (release
+3a60cf89903c) already calls for a visible action at frame zero, one row per attention change, spatial
+cutaways and recognizable developments. The four-second event-gap check rejects an empty long view
+but permits a timed action. The tests did not prove an independent new finished episode.
+Evidence / risk
+Required disposition
+Zombie-ant incident
+1,513 frames, 13.53 s schematic sequence, presentation-like overlays and
+limited meaningful progression. Pixel change and camera movement were
+inadequate proxies for new information.
+Historical scale video
+Final camera pose unchanged for 12.83 s. Correct scale and visibility did not
+establish artistic success.
+Current directing example
+Baggage route demonstrates timing and attention changes but supplies director
+data, not complete rendered story assets. Do not reuse the topic as a
+compulsory template.
+Upstream bridge production
+Working composition integrates camera, characters, environment and audio.
+Preserve functional techniques; do not impose its specific story or scene pattern.
+Historical defaults
+Reconcile 22-frame travel starting point with later flexible 1–2 s preference, old
+captions with Issue 05, bright-neutral-only guidance with Issue 12 and rigid final
+intonation with Issue 13.
+Trace the causal chain
+For each reproduced problem, trace: owner brief → active guidance actually read → script → directing
+rows → chosen capabilities → implemented action and camera → encoded result → review decision.
+Distinguish wrong content identity, weak writing, incomplete plan, missing capability, bypassed route,
+implementation defect and inadequate review. Correct the first responsible layer, then retest the
+affected result. Do not treat adding another rejection rule as sufficient.
+If the latest guide already states the right principle, determine why it was not followed. Prove
+application through normal production rather than copying test fixtures. Retain useful guards only after
+validating their scope, false positives and actual benefit.
+Source: original production handoff physical pp. 2, 6–9, 17, 23; Issue 01 Rev03 pp. 20–24. Historical evidence, not a live
+audit.
+AI 3D VIDEO AUTOMATION  /  ISSUE 18
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+3
+ISSUE 18 / REVISION 01 / SECTION 03
+Investigation areas
+ Area
+Responsibility
+18-A / Audience accessibility
+Broad audience; simple comprehensible narration.
+18-B / Creative direction
+Flexible story-specific decisions within identity.
+18-C / Curiosity development
+Meaningful discoveries and consequences.
+18-D / Emotional progression
+Coordinated mood, performance and sound.
+18-E / Exposition
+Event-led accessible information.
+18-F / Hook construction
+Mandatory immediate narrative immersion.
+18-G / Information density
+Balance complexity and available viewing time.
+18-H / Narrative continuity
+Understandable event and causal relationships.
+18-I / Narrative structure
+Flexible default; no fixed scene formula.
+18-J / Pacing
+Narrative, visual and acoustic coordination.
+18-K / Retention
+Evidence-based analysis, no prediction subsystem.
+18-L / Script construction
+Natural connected spoken language.
+18-M / Story generalization
+One route across varied topics.
+18-N / Subject progression
+Direct attention toward meaningful changes.
+18-O / Visual communication
+Physical actions and immersive spatial imagery.
+18-P / Visual variety
+Appropriate expressive changes in composition.
+18-Q / Verification
+Complete encoded story and fresh normal-route proof.
+These are investigation areas, not seventeen confirmed faults. Use the least complex implementation
+that demonstrates the intended result. Do not duplicate other issue specifications or introduce a
+separate storytelling engine.
+AI 3D VIDEO AUTOMATION  /  ISSUE 18
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+4
+ISSUE 18 / REVISION 01 / SECTION 04
+Event-led story and language
+Opening and development
+Start inside the premise: “The moment you touched your burger, it turned into solid gold.” Not a
+generic question about gold. A real-world explanation also starts inside an event, then reveals the
+useful information as part of its consequence. Establish the central curiosity and intended outcome
+internally; do not force the viewer to hear a question. Frame zero should already provide meaningful
+visual context or action. The default structure can overlap, repeat or change order after immersion.
+Informational benchmark: emergency location
+ Narration / intent
+Visual direction
+You get injured and call for
+help, but you cannot tell the
+operator where you are.
+Begin at the event; character reaches for phone and attempts to communicate.
+Show the problem without a title.
+Location information from
+your phone can help the
+operator find you.
+Move attention from phone to relevant network or location representation,
+spatially integrated and concise.
+The operator can send help
+towards your location.
+Move to the response scene and show the consequence. Do not force a technical
+lesson about every network component.
+This is a directing example, not emergency advice or a finalized factual script. Verify jurisdiction,
+location technology and limitations; location is not always available or exact and is not exclusively
+based on cell towers. See 911.gov calling FAQ and supplemental location resource on page 10.
+Language and vocal flow
+Prefer ordinary spoken words: carry/move rather than transport when equivalent; “where he was
+supposed to go” rather than “intended destination”; “even though” rather than “despite” when clearer.
+Select the correct emotion, not a blind replacement of fascinated with shocked. Avoid repeated
+dramatic filler and abrupt fragments when they impair connected delivery. “But your body isn’t
+supposed to be down there” illustrates the owner’s preference. Use short emphasis only when natural.
+No compulsory vocabulary list or sentence length.
+Read scripts aloud or audition through Issue 02. Readability formulas may screen text but cannot
+establish spoken comprehension. Candidate Flesch Reading Ease: 206.835 − 1.015(W/S) − 84.6(Y/W),
+where W=words, S=sentences and Y=syllables. No fixed threshold. Preserve meaning, pronunciation,
+emotion and accessibility.
+AI 3D VIDEO AUTOMATION  /  ISSUE 18
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+5
+ISSUE 18 / REVISION 01 / SECTION 05
+Visual progression and coordinated
+pacing
+ Development
+Application
+Subject / perspective
+Reveal a new object, relationship or previously hidden consequence.
+Action / state
+Show a character doing something, a transformation or a physical result.
+Environment / scale
+Move through meaningful connected locations or into a 3D microscopic world.
+Emotion
+Show a reaction, change in confidence or other relevant performance.
+Supporting detail
+Add a pedestrian reaction, ambient activity or unspoken secondary action when
+it enriches the scene without stealing attention.
+Narrative pacing is the rate of meaningful developments; visual pacing is the rate of visible changes;
+acoustic pacing is delivery, pauses and soundtrack progression. Coordinate all three. A camera orbit
+around an inactive character does not constitute new information. A longer action can be engaging
+without a cut. Use the existing 2–3 s development preference and four-second event-gap screen only as
+hypotheses to calibrate; refine or remove misleading restrictions. Camera travel around 1–2 s is a
+flexible artistic starting preference, not a required duration.
+Directing interface
+Use existing SCRIPT.md, directing rows and direction.json, not a competing plan. Record as needed:
+spoken thought, purpose, attention subject, visible before/after, action/contact, environment and
+camera corridor, transition/handoff, emotional intent, sound and timing anchor. A thought can span
+several developments; a continuous action can span thoughts. Lock phrase anchors after narration
+alignment through Issue 03. Plan consequential dependencies before expensive construction.
+Balanced supporting visual storytelling
+Default to meaningful contextual actions when useful: a pedestrian reacts to a floating object; a
+background vehicle passes; a character shifts weight or glances at the event. Do not require a
+secondary action for every beat or force all modules to emphasize the same moment. Establish visibility
+hierarchy, timing and purpose. Background motion may be simpler; preserve scene-specific quiet,
+stillness and the primary reveal. Do not create gratuitous assets or motion to satisfy a count.
+Character continuity and performance are Issue 06/15 responsibilities. Apply actual frame-driven
+acting, persistent identity and story state. Issue 18 directs their use; see page 7 for integrated tests.
+AI 3D VIDEO AUTOMATION  /  ISSUE 18
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+6
+ISSUE 18 / REVISION 01 / SECTION 06
+Benchmark directing sequences
+Use these as examples of transferable principles, not fixed templates or approved final scripts.
+Research factual claims before production. Do not force every topic to use the same transitions.
+Story / beat
+Visual and acoustic direction
+Gold: touch burger
+Start on transformation and reaction; close contact view. Restrained
+transformation sound.
+Gold: discovery
+Pull back into the room as objects change; travel through doorway to bicycle in
+street. Playful subtle score.
+Gold: consequence
+Approach bottle as contents become solid; failed drink, reaction and changed
+view of golden objects. End without summary.
+Frozen frog: onset
+Frost and reduced motion; cold atmosphere and purposeful camera approach.
+Frozen frog: discovery
+Travel through identifiable surface to simplified 3D internal world; represent ice
+and protective sugars with spatial action. Verify biological accuracy.
+Frozen frog: recovery
+Return to exterior through seasonal change; first movement and departure,
+brighter mood and suitable musical resolution.
+Accidental discovery: mold
+Scientist returns to dish; match location through time change, show discovery
+and reaction.
+Accidental discovery: cause
+Move towards dish and reveal clear region around mold in simplified spatial
+representation; avoid a full-screen diagram.
+Accidental discovery:
+outcome
+Transition to relevant medical consequence; concise accessible narration. Verify
+historical claim, avoid implying that one discovery alone completed all
+development.
+Other approved directing patterns
+Invisibility cloak: keep the character partly transparent for viewer recognition; retain identity across
+compact city locations and instance handoffs. Physical timer is world-fixed. A pedestrian reaction may
+add supporting visual storytelling. Microscope: use a motivated scale transition into actual 3D space,
+not a flat insert. Sound waves can exist spatially within the scene without obligatory zoom. Stone
+discovery: change distance and perspective to reveal the stone in the hand, not another unchanged
+frontal composition.
+No obligatory close-up, microscopic view, humor, twist or loop. End on the appropriate result, with brief
+release only as needed. Permit a natural loop or unresolved ending when it benefits the story (Issue 13).
+AI 3D VIDEO AUTOMATION  /  ISSUE 18
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+7
+ISSUE 18 / REVISION 01 / SECTION 07
+Character performance and identity
+integration
+Owner raised two concerns after approving Issue 18: static characters and inconsistent character
+designs/props. These belong to Issue 06 (motion and identity), Issue 15 (state and instances), Issue 01
+(routing) and Issue 16 (verification). Do not reopen artistic requirements or introduce a parallel
+character system. The exact Issue 06 PDF already specifies these behaviors (pp. 5, 8–11, 14).
+Concern
+Required integrated evidence
+Static character despite
+moving camera
+Trace actual production actor calls and frame-driven pose/expression evaluation.
+Inspect full walk, stop, turn, reach, lift, carry, reaction and blink in motion. Do not
+accept camera movement as acting.
+Unnatural movement
+Compare stylized alternating foot support, balanced wraparound, knees/arms,
+natural body approach for unreachable targets and secondary torso/head/arm
+movement. Preserve intentional stillness.
+Appearance drifts
+Use persistent character identity, stable seeded head/torso variation, face,
+costume layer identifiers, material palette and accessories. Reuse the identity at
+every view and handoff, not independently regenerate it per scene.
+Props or wardrobe vanish
+Separate stable design from mutable pose and story state. Maintain shared
+transforms for hand/prop attachment, costume layers, visibility and carried
+items. Author intentional changes explicitly.
+Multiple instances
+Carry identity and relevant state across time/location transitions; activate only
+intended instances; no exposed duplicates.
+Cache freezes motion
+Test random-access deterministic frames and cache keys that include changing
+pose, expression, view and attachment state; correct actual stale cache or
+routing if found.
+Test a previously untested costume and interaction in a fresh story with moving viewpoints. Compare
+front/oblique/profile/rear, consecutive frames, before/after handoff and contact moments. Inspect
+actual encoded motion and expression transitions, not just still sheets or type checking. Use the
+existing Issue 06 A01–A10 evidence and Issue 16 reviewer; no second audit or separate video solely for
+these concerns if shared evidence covers them.
+This is a cross-module integration clarification, not proof of current reliability. Issue 06 already contains the substantive
+requirements; no immediate revision is necessary. Master integration must explicitly trace them to the normal
+production route.
+AI 3D VIDEO AUTOMATION  /  ISSUE 18
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+8
+ISSUE 18 / REVISION 01 / SECTION 08
+Evidence and reference qualification
+ Verified source / result
+Application and limitation
+Gruber et al. (2014)
+Immediate and next-day memory improved for curiosity-related and incidental
+material. Supports curiosity as a learning hypothesis; not Shorts retention.
+Magliano & Zacks (2011)
+Continuity editing and narrative changes relate to event segmentation. Supports
+intelligible event connections; not an optimal cut rate.
+Mayer (2017)
+Reported median learning effects: temporal contiguity d=1.30, coherence d=.70,
+spatial contiguity d=.79, signaling d=.46, redundancy d=.87. Use as hypotheses
+for clear visual communication, not retention percentages or proof that captions
+harm entertainment.
+Coimbra Vieira et al. (2026)
+Duration was a strong completion predictor in controlled and real-world TikTok
+settings. Does not determine best duration for our audience.
+Ribeiro (2026), preprint
+2,597 Shorts, 11 channels, 3 creators; promise-channel subset N=1,734. A
+one-SD difference in share of early loss at 10–20% runtime associated with about
+39% fewer views/day; partial r=-.28, stricter controls -.17. Much of effect from
+two channels; observational, not causal or peer-reviewed proof. Supports testing
+the post-hook development.
+YouTube Help
+Stayed-to-watch, engaged views, average view duration and retention
+dips/spikes are distinct. Engaged views exclude loops. Public views are not
+retention; private analytics needed.
+Public reference verification status
+Opened all eleven supplied Shorts URLs. Two returned page titles only: R-mWVMM-LAs (Why Samurai
+Feared The Flying Thunder) and PLe2Gu3FDuA (An Unstoppable Spear vs an Unbreakable Shield). Nine
+requests were throttled or disabled. Search located How One Cart Stopped an Entire Army
+(i4hYq1oSXTg, Ricks Clips), consistent with the title visible in owner screenshots. Metadata and
+screenshots support candidate identification and selected visual characteristics only; none establishes
+full moving-video suitability or retention. Captions in screenshots are explicitly not an approved feature.
+No new candidate is approved on title alone.
+Reopen lawful accessible video sources; record creator, ID, date, runtime, footage access and exact
+timestamps. Qualify opening, story, wording, 3D spatial presentation, motion, camera, sound and
+endings separately. Exclude incompatible clips or characteristics; do not infer unseen events. If access
+fails, request owner-provided lawful clips or preserve approved baseline and report pending research.
+No claimed verified retention for third-party videos.
+AI 3D VIDEO AUTOMATION  /  ISSUE 18
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+9
+ISSUE 18 / REVISION 01 / SECTION 09
+Research and conditional decisions
+ ID / investigation
+Required evidence
+E01 / Active direction
+Trace actual instructions and consumers; correct conflicts.
+E02 / Historical failure
+Reproduce representative stagnation and presentation defects; locate root
+cause.
+E03 / Reference suitability
+Qualify each clip/trait; exclude unsuitable evidence.
+E04 / Opening
+Compare event-led openings; measure first understandable action and first
+meaningful development.
+E05 / Curiosity
+Annotate principal and developing discoveries; compare post-hook progress.
+E06 / Language
+Compare simple connected spoken scripts, comprehension and delivery.
+E07 / Narration pacing
+Reuse Issue 02/13 F0, articulation, pause and speed auditions.
+E08 / Visual progression
+Time-align subject, action, state, scale and perspective; distinguish movement
+from information.
+E09 / Continuity
+Inspect connected action, time, location and handoffs.
+E10 / Information density
+Compare complexity to available narration and image time.
+E11 / Emotional direction
+Review actual combined face, acting, lighting, music and effects.
+E12 / Flexibility
+Compare varied structures, long meaningful shots and supportive background
+action.
+E13 / Endings
+Reuse Issue 13 outcome and optional loop evidence.
+E14 / Planning
+Trace plan to actual rendered developments; no redundant documents.
+E15 / Generalization
+Fresh independent production on contrasting topics; novel costume/action.
+E16 / Audience evidence
+If authorized analytics available, compare stayed-to-watch, retention, AVD,
+engaged views, comparable durations and topics; record confounds.
+E17 / Integrated acceptance
+Reuse Issue 15/16 fresh route and final review evidence.
+If a finding supports a technique, calibrate a flexible default; if it contradicts a hypothesis, correct the responsible
+guidance or interface. If a long shot is meaningful, permit it; if a gap is stagnant, redesign it. If supporting action
+distracts, reduce it; if it improves the story, retain it. If a detector fails, correct coverage rather than add duplicated
+checks. If analytics are unavailable, record pending empirical retention; do not invent a score. No AI retention prediction
+system.
+AI 3D VIDEO AUTOMATION  /  ISSUE 18
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+10
+ISSUE 18 / REVISION 01 / SECTION 10
+Acceptance, sources and closure
+ Acceptance
+Required proof
+A01–A04
+Curiosity-driven identity, immediate event-led immersion, accessible spoken
+language, second/third person.
+A05–A08
+Developed curiosity, meaningful visual progression, purposeful camera and
+spatial presentation without excluded text.
+A09–A12
+Coordinated emotion, balanced supporting action, natural pace and outcome;
+varied structures and flexible duration.
+A13–A14
+Independent fresh topics through normal entry, actual encoded playback,
+reliable evidence and distinction from predicted retention.
+Use one accountable reviewer and existing Issue 16 acceptance records. Initial full audit, affected-guide
+corrections during dependency-led reconstruction, final Issue 01/11 audit, integrated fresh productions,
+owner approval. No third comprehensive audit. Keep shared Studio protected during ordinary
+production; episode-local recovery allowed. Master specification reconciles authoritative revisions and
+dependencies, not a duplicate production manual.
+Source register
+S1. Original Shorts Knowledge Base Production Handoff.pdf, physical pp. 2, 6–9, 17, 23. Issue 01 Rev03
+pp. 20–24; Issue 06 pp. 5, 8–11, 14. Owner decisions across Issues 01–18; latest Issue 18 discussion
+controls immediate immersion and supporting visual storytelling.
+S2. Gruber et al., Neuron (2014), doi:10.1016/j.neuron.2014.08.060; Magliano & Zacks, Cognitive
+Science (2011), doi:10.1111/j.1551-6709.2011.01202.x; Mayer, JCAL (2017), doi:10.1111/jcal.12197;
+Coimbra Vieira et al., WebSci Companion (2026), doi:10.1145/3795513.3810457; Ribeiro preprint (26
+Oct 2026), doi:10.31235/osf.io/c2evy_v1. Verify methods and scope before extending claims.
+S3. YouTube Help: support.google.com/youtube/answer/9314415 and /12220281. Emergency example:
+911.gov/calling-911/frequently-asked-questions/ and
+911.gov/webinars/2019/using-supplemental-911-location-data-improve-emergency-response/. Prior
+research leads: Rodero doi:10.1080/15213269.2014.1002942; Guo et al.
+doi:10.1145/2556325.2566239; reuse Issue 02/13 evidence.
+S4. Owner reference Shorts IDs: 7dGWuCeZ8Ic, R-mWVMM-LAs, aD73kaL_PtY, e9NoHjAXYIY,
+QlDPMzGmYac, TgyHSIttwdM, 4fp5vMtRZuE, PLe2Gu3FDuA, NCGt1HVsqNs, INOplQumiHA,
+NzyQaEz083Q. https://www.youtube.com/shorts/ followed by ID. Candidate i4hYq1oSXTg. Status on
+page 8.
+Limitations
+No live Studio changes, new renders, continuous reference playback, private retention analytics,
+frame/audio measurements or comprehension trials were performed. The benchmarks and proposed
+methods are planning examples. Full reference suitability and actual reliability remain pending. No prior
+PDF needs immediate revision; mandatory immersion supersedes the older default in the master
+integration and final audit. All 18 individual issues are specified, not implemented.

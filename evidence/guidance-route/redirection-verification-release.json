@@ -1,0 +1,22 @@
+{
+  "revision": "5dadcf389d22",
+  "prior": "d1a536aa2c68",
+  "modifiedPaths": [
+    "assets/remotion-starter/scripts/render-episode.mjs",
+    "references/audio-direction.md",
+    "references/fast-narration-tutorial.md",
+    "references/production.md",
+    "references/story-direction.md",
+    "scripts/review-episode.py"
+  ],
+  "bundle": "recovery/5dadcf389d22-from-bac9d1e42ab6.zip",
+  "bundleMembersVerified": 47,
+  "bundleSHA256": "1e254a8e3739f9d46540c26db0b2d2b7626cb92f892c81c6587bff0bdb00db8d",
+  "filesVerified": 950,
+  "compilerRegression": "redirection-verification-compiler.json",
+  "productionRegression": "redirection-verification-runtime.json",
+  "scope": "Verification and revision guidance increment. Final audit and acceptance remain open.",
+  "renderPathEvidence": "redirection-render-paths.json",
+  "encodedReviewEvidence": "redirection-encoded-review.json",
+  "ownershipEvidence": "redirection-resource-inventory.json"
+}

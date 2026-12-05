@@ -1,0 +1,132 @@
+{
+  "case": "scale",
+  "condition": "revised-followup",
+  "status": "complete_text_artifacts_and_metadata",
+  "guideRoot": "F:\\ToolResources\\AI-3D-Video-Automation",
+  "guideFilesActuallyRead": [
+    "AGENTS.md",
+    "SKILL.md",
+    "references/production-decisions.md",
+    "references/story-direction.md",
+    "assets/remotion-starter/direction.example.json",
+    "references/production.md",
+    "references/audio-direction.md"
+  ],
+  "factualBrief": "references/evaluation/scale-prompt.md",
+  "reasoningEffort": "medium",
+  "model": "inherited parent model / no override",
+  "tokenTelemetry": "unavailable",
+  "sourceInputCounts": {
+    "files": [
+      {
+        "path": "F:\\ToolResources\\AI-3D-Video-Automation\\AGENTS.md",
+        "bytes": 383,
+        "whitespaceWords": 53,
+        "sha256": "88a4c8e1ffe2bcf1a9f7068a7b7631160d9a7d9fa01d152de112a22aac39b626"
+      },
+      {
+        "path": "F:\\ToolResources\\AI-3D-Video-Automation\\SKILL.md",
+        "bytes": 4199,
+        "whitespaceWords": 513,
+        "sha256": "799d98f2eb2735cb944c9913d6b8ab88006e3b357f1a2edd52f443a2042b0485"
+      },
+      {
+        "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\production-decisions.md",
+        "bytes": 6644,
+        "whitespaceWords": 836,
+        "sha256": "30505109c1257209604c59dc7e85fe57d9e774cda5bde353c472f47b127dbd5e"
+      },
+      {
+        "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\story-direction.md",
+        "bytes": 22665,
+        "whitespaceWords": 3240,
+        "sha256": "f226fa31a4090d87a60bba6b2666f6d4c718c0035e867f593b0d2656f7e12bb5"
+      },
+      {
+        "path": "F:\\ToolResources\\AI-3D-Video-Automation\\assets\\remotion-starter\\direction.example.json",
+        "bytes": 5108,
+        "whitespaceWords": 429,
+        "sha256": "c30e6bc222090c732f6fb70edc2c1b51786097a4425f740ab064df0163e9abde"
+      },
+      {
+        "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\production.md",
+        "bytes": 16434,
+        "whitespaceWords": 2234,
+        "sha256": "fb7d865f4e7434a1f1d0dfd6bd56ca025b6e5845d37e669cabd51993f441104b"
+      },
+      {
+        "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\audio-direction.md",
+        "bytes": 11708,
+        "whitespaceWords": 1622,
+        "sha256": "9a6302af12aa643a1d4ea4c6fca2a6ed3f7952ba422dec5694f1a56378ffb7a6"
+      },
+      {
+        "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\evaluation\\scale-prompt.md",
+        "bytes": 1292,
+        "whitespaceWords": 182,
+        "sha256": "1b67c4e16f375ae0bcb8a587d6d67b0656b58e567825add4a395e4d58f503bc5"
+      }
+    ],
+    "totalBytes": 68433,
+    "totalWhitespaceWords": 9109
+  },
+  "sourceOutputCounts": {
+    "files": [
+      {
+        "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\evaluation\\runs\\revised-followup-scale\\SCRIPT.md",
+        "bytes": 9712,
+        "whitespaceWords": 1482,
+        "sha256": "d3adee582feb1ad5fd69f90909672b18ab35b2f477f3212985e9588fab666bdc"
+      },
+      {
+        "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\evaluation\\runs\\revised-followup-scale\\direction.json",
+        "bytes": 17446,
+        "whitespaceWords": 1471,
+        "sha256": "1aebc7a730ec38fec4dd70516e6083f85c4903f1eeee5da9908d585fbb94da23"
+      }
+    ],
+    "totalBytes": 27158,
+    "totalWhitespaceWords": 2953,
+    "metadataExcluded": true,
+    "definition": "UTF-8 file bytes and whitespace-delimited words; source-output totals cover SCRIPT.md and direction.json only."
+  },
+  "narrationWhitespaceWords": 153,
+  "timing": {
+    "firstRecordedUtc": "2026-11-22T20:34:15Z",
+    "initialArtifactsSavedUtc": "2026-11-22T20:37:07.506352Z",
+    "resumedCheckRecordedUtc": "2026-11-23T03:39:17Z",
+    "completedUtc": "2026-11-23T03:39:56.479204+00:00",
+    "recordedSpanSeconds": 25541.479204,
+    "scope": "Partial wall-clock span from first explicit clock reading through metadata preparation. Initial guide read and tool discovery preceded that reading and lack a recorded start. Includes an external service usage interruption and waiting gap; not uninterrupted task time, active compute time or model latency. Exact interruption onset, end and duration unavailable.",
+    "interruption": "Parent reports service usage interruption. Initial artifacts remained saved; resumed validation and metadata completion occurred later. Time between saved artifacts and resumed clock reading must not be interpreted as exact service downtime.",
+    "activeTimeSeconds": null
+  },
+  "checks": {
+    "kind": "JSON parsing and local source-contract assertions only",
+    "results": [
+      "Each source event and beat has exactly one frame/phrase anchor; phrases occur in narration; repeated phrase events have explicit one-based occurrence.",
+      "All beat world/departure poses have finite-dimensional numeric coordinates, valid lens range, positive staging sizes, inspection targets and hold reasons; next-phrase departures use -22 frames and final departure uses end:true.",
+      "All cue and score intensity event references exist; no actor actions or unsupported contact landmarks are authored."
+    ],
+    "productionLockRun": false,
+    "voiceAlignmentAvailable": false,
+    "renderReviewPerformed": false
+  },
+  "corrections": [
+    {
+      "file": "direction.json",
+      "change": "Added occurrence:1 to widthBracket phrase across, which appears twice in the full narration.",
+      "reason": "Routine source-contract correction: repeated phrase anchors require explicit one-based occurrence."
+    }
+  ],
+  "limitations": [
+    "No scratch read, synthesis, alignment, production lock, rendering, browsing, physical phone check, listening approval, audience rating or research performed.",
+    "Wide camera framing and exact phrase-relative timing remain provisional.",
+    "Ruler world position at z=0.6 crosses the opaque Sun bounding volume; implementation must make the ruler a projected/foreground comparison overlay to prevent occlusion. This visual ambiguity was reported rather than changed during resumed source-contract validation.",
+    "At the planned wide camera, a vertical 43-degree lens at distance 205 may crop the 109-unit horizontal ruler in portrait framing. Camera positions require mobile animatic review; no visual pass is claimed."
+  ],
+  "runtimeNotes": [
+    "Unqualified python invocation failed because Windows alias had no interpreter; no artifact was saved by that failed call. Subsequently used the assigned guide Dependencies/VideoAnalysis/python.exe for text writing and source checks."
+  ],
+  "ratings": null
+}

@@ -1,0 +1,22 @@
+{
+  "positiveExport": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\canal-lock-study-cues.mp4",
+  "encodedTrackTypes": [
+    "video",
+    "audio"
+  ],
+  "sourceProof": "../canal-lock/overlay-guard.json",
+  "reusedDomOverlayProof": true,
+  "wrapperSHA256": "33986e4d64ebff0cfd440eefa4b4ae74cd7d351f46be53f11b44981f02182952",
+  "physicalText": "Existing 2 m world-fixed gauge on a depth-tested Three.js mesh",
+  "currentGuide": "Studio/references/production.md#put-useful-lettering-on-the-object",
+  "scope": "Verified existing world-space example and wrapper evidence. Existing coverage is fixed gauge, not all moving decals or independently authored stories.",
+  "remotionCaptionLibrary": {
+    "directDependency": false,
+    "transitiveParents": [
+      "node_modules/@remotion/elevenlabs",
+      "node_modules/@remotion/openai-whisper",
+      "node_modules/@remotion/studio"
+    ],
+    "studioRoute": "No caption generation or presentation call in the ordinary scripts or starter source examined. Preserve the pinned dependency graph."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "script": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+  "approvedSampleASeconds": 4.96,
+  "takes": [
+    {
+      "trial": "s2-f16-vulkan-01",
+      "checkpointSha256": "d404c8bc0cdcb533fddc02a7d53c1a9697d876b927915604080f3c3afcf8996c",
+      "referenceSha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+      "referenceSource": "original approved recording",
+      "durationSeconds": 5.944308390022676,
+      "expectedWords": 22,
+      "recognizedWords": 22,
+      "sameTranscript": true,
+      "recognizedEnding": "stay on the ground.",
+      "lastWordEndSeconds": 5.74,
+      "nativeSha256": "207da89a36315ee6c09bb090294fb632159f108f96b2809827eebcf8d2adcbef",
+      "peakResources": {
+        "systemRamInUseBytes": 17037668352,
+        "processWorkingSetBytes": 7887757312,
+        "processPeakWorkingSetBytes": 7887757312,
+        "processPrivateBytes": 12544864256,
+        "deviceGpuUsedMiB": 4116
+      },
+      "wallSeconds": 166.063,
+      "vulkanLayers": 12,
+      "scratchRemoved": true
+    },
+    {
+      "trial": "s2-f16-vulkan-original-repeat-01",
+      "checkpointSha256": "d404c8bc0cdcb533fddc02a7d53c1a9697d876b927915604080f3c3afcf8996c",
+      "referenceSha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+      "referenceSource": "original approved recording",
+      "durationSeconds": 5.804988662131519,
+      "expectedWords": 22,
+      "recognizedWords": 22,
+      "sameTranscript": true,
+      "recognizedEnding": "stay on the ground.",
+      "lastWordEndSeconds": 5.62,
+      "nativeSha256": "4339b7d6a257ea61452387875e4d95bb7d465158936344ff070ca97b6ba87977",
+      "peakResources": {
+        "systemRamInUseBytes": 16910299136,
+        "processWorkingSetBytes": 7831355392,
+        "processPeakWorkingSetBytes": 7831355392,
+        "processPrivateBytes": 12503330816,
+        "deviceGpuUsedMiB": 4116
+      },
+      "wallSeconds": 86.75,
+      "vulkanLayers": 12,
+      "scratchRemoved": true
+    },
+    {
+      "trial": "s2-f16-vulkan-faster-reference-01",
+      "checkpointSha256": "d404c8bc0cdcb533fddc02a7d53c1a9697d876b927915604080f3c3afcf8996c",
+      "referenceSha256": "93d7cb3307e4fa7dd9ce922768234a1da29e64a6659ffff6e7aaf72944d7af04",
+      "referenceSource": {
+        "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\conditioning\\source00-faster.json",
+        "sha256": "b593b9dddca76301b6ec99c22d7e145e6c3ede881e26aa5fc62442992b11cab9"
+      },
+      "durationSeconds": 6.222947845804988,
+      "expectedWords": 22,
+      "recognizedWords": 22,
+      "sameTranscript": true,
+      "recognizedEnding": "stay on the ground.",
+      "lastWordEndSeconds": 6.02,
+      "nativeSha256": "83e2466bde34b19b55fcf3f7e51419bbc51cbce503b18fab3c4837979a26808d",
+      "peakResources": {
+        "systemRamInUseBytes": 17192964096,
+        "processWorkingSetBytes": 7892062208,
+        "processPeakWorkingSetBytes": 7894208512,
+        "processPrivateBytes": 12583399424,
+        "deviceGpuUsedMiB": 4132
+      },
+      "wallSeconds": 91.125,
+      "vulkanLayers": 12,
+      "scratchRemoved": true
+    }
+  ],
+  "repeatDurationSpreadSeconds": 0.13932,
+  "fasterReferenceDifferenceFromFirstOriginalSeconds": 0.278639,
+  "scope": "Two original-reference runs establish observed variation for this short only. The alternate was longer in this trial. S2 CLI has no numeric seed, so a single changed reference is not a causal estimate. Acoustic quality and connected repeat reliability remain open."
+}

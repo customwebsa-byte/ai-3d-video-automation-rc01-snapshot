@@ -1,0 +1,16 @@
+[
+  {
+    "step": "setup-render-retry",
+    "exitCode": 1,
+    "seconds": 2.344,
+    "argv": [
+      "powershell.exe",
+      "-NoProfile",
+      "-NonInteractive",
+      "-ExecutionPolicy",
+      "Bypass",
+      "-File",
+      "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\scripts\\setup-render.ps1"
+    ]
+  }
+]

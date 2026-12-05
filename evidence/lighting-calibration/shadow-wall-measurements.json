@@ -1,0 +1,497 @@
+{
+  "measure": "Stable shape of the awning shadow on the stall front. Each test shares the same camera, ink, grade, material, set, source, encoding (native PNG) and light angle. Radius is in map texels per installed PCF.",
+  "widths": {
+    "baseline": [
+      28,
+      2048,
+      1.0
+    ],
+    "soft4096": [
+      28,
+      4096,
+      2.0
+    ],
+    "fitted2048": [
+      13,
+      2048,
+      2.0
+    ],
+    "skinny4096": [
+      13,
+      4096,
+      1.25
+    ]
+  },
+  "baseline": {
+    "span": 28,
+    "mapSize": 2048,
+    "radius": 1.0,
+    "metresPerTexel": 0.013671875,
+    "rows": [
+      {
+        "frame": 143,
+        "edgePixels": 175,
+        "rmsAfterLineFitPx": 6.808536725961742
+      },
+      {
+        "frame": 144,
+        "edgePixels": 176,
+        "rmsAfterLineFitPx": 6.847235390479209
+      },
+      {
+        "frame": 145,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 7.147554142860539
+      },
+      {
+        "frame": 146,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 7.051674397846088
+      },
+      {
+        "frame": 147,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 6.791879298659314
+      },
+      {
+        "frame": 148,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 6.172665491374498
+      },
+      {
+        "frame": 149,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 2.736923023981865
+      },
+      {
+        "frame": 150,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 2.5049530512612668
+      },
+      {
+        "frame": 151,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 2.514396170646128
+      },
+      {
+        "frame": 152,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 2.4587323676944903
+      },
+      {
+        "frame": 153,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 2.498723448695744
+      },
+      {
+        "frame": 154,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 2.517770830974506
+      },
+      {
+        "frame": 155,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 2.4764285239980177
+      },
+      {
+        "frame": 156,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 2.9582386709215753
+      },
+      {
+        "frame": 157,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 2.3974892557039285
+      },
+      {
+        "frame": 158,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 2.968664412671079
+      },
+      {
+        "frame": 159,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 2.5246136749171644
+      },
+      {
+        "frame": 160,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 2.4722925900224997
+      },
+      {
+        "frame": 161,
+        "edgePixels": 168,
+        "rmsAfterLineFitPx": 2.4260255299926397
+      },
+      {
+        "frame": 162,
+        "edgePixels": 144,
+        "rmsAfterLineFitPx": 2.4062412862874263
+      },
+      {
+        "frame": 163,
+        "edgePixels": 100,
+        "rmsAfterLineFitPx": 2.3010264071027944
+      }
+    ],
+    "frame153": {
+      "frame": 153,
+      "edgePixels": 177,
+      "rmsAfterLineFitPx": 2.498723448695744
+    }
+  },
+  "soft4096": {
+    "span": 28,
+    "mapSize": 4096,
+    "radius": 2.0,
+    "metresPerTexel": 0.0068359375,
+    "rows": [
+      {
+        "frame": 143,
+        "edgePixels": 175,
+        "rmsAfterLineFitPx": 7.380844216920334
+      },
+      {
+        "frame": 144,
+        "edgePixels": 176,
+        "rmsAfterLineFitPx": 6.73417494312799
+      },
+      {
+        "frame": 145,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 7.009667086387291
+      },
+      {
+        "frame": 146,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 6.6367070549263785
+      },
+      {
+        "frame": 147,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 5.920528262992674
+      },
+      {
+        "frame": 148,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 5.863849311667968
+      },
+      {
+        "frame": 149,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 2.00132187205209
+      },
+      {
+        "frame": 150,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.6707533806510313
+      },
+      {
+        "frame": 151,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.748816115982406
+      },
+      {
+        "frame": 152,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.7000966921553364
+      },
+      {
+        "frame": 153,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.6341461844825205
+      },
+      {
+        "frame": 154,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.6409792006356891
+      },
+      {
+        "frame": 155,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.6103011741785467
+      },
+      {
+        "frame": 156,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.5881699946156715
+      },
+      {
+        "frame": 157,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.6579087006582935
+      },
+      {
+        "frame": 158,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 2.5068875729234392
+      },
+      {
+        "frame": 159,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.8774595389711943
+      },
+      {
+        "frame": 160,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.8560854368118866
+      },
+      {
+        "frame": 161,
+        "edgePixels": 171,
+        "rmsAfterLineFitPx": 1.7670082651270345
+      },
+      {
+        "frame": 162,
+        "edgePixels": 140,
+        "rmsAfterLineFitPx": 1.9258140707311018
+      },
+      {
+        "frame": 163,
+        "edgePixels": 100,
+        "rmsAfterLineFitPx": 1.9259166297893322
+      }
+    ],
+    "frame153": {
+      "frame": 153,
+      "edgePixels": 177,
+      "rmsAfterLineFitPx": 1.6341461844825205
+    }
+  },
+  "fitted2048": {
+    "span": 13,
+    "mapSize": 2048,
+    "radius": 2.0,
+    "metresPerTexel": 0.00634765625,
+    "rows": [
+      {
+        "frame": 143,
+        "edgePixels": 174,
+        "rmsAfterLineFitPx": 6.277638150224366
+      },
+      {
+        "frame": 144,
+        "edgePixels": 176,
+        "rmsAfterLineFitPx": 6.33406145981148
+      },
+      {
+        "frame": 145,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 6.701756423302774
+      },
+      {
+        "frame": 146,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 6.224956986002397
+      },
+      {
+        "frame": 147,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 6.1802390717734355
+      },
+      {
+        "frame": 148,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 5.57951756916059
+      },
+      {
+        "frame": 149,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.9671761217871568
+      },
+      {
+        "frame": 150,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.649514468734986
+      },
+      {
+        "frame": 151,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.7354172782809258
+      },
+      {
+        "frame": 152,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.7081087740376815
+      },
+      {
+        "frame": 153,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.5943126151170852
+      },
+      {
+        "frame": 154,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.572897630675094
+      },
+      {
+        "frame": 155,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.5574169584322575
+      },
+      {
+        "frame": 156,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.5514032663560755
+      },
+      {
+        "frame": 157,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.6328364191702243
+      },
+      {
+        "frame": 158,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.6499557901485136
+      },
+      {
+        "frame": 159,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.732478598989912
+      },
+      {
+        "frame": 160,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.6913421112324711
+      },
+      {
+        "frame": 161,
+        "edgePixels": 175,
+        "rmsAfterLineFitPx": 1.633848575667895
+      },
+      {
+        "frame": 162,
+        "edgePixels": 137,
+        "rmsAfterLineFitPx": 1.7741787122390813
+      },
+      {
+        "frame": 163,
+        "edgePixels": 103,
+        "rmsAfterLineFitPx": 1.8767941067316893
+      }
+    ],
+    "frame153": {
+      "frame": 153,
+      "edgePixels": 177,
+      "rmsAfterLineFitPx": 1.5943126151170852
+    }
+  },
+  "skinny4096": {
+    "span": 13,
+    "mapSize": 4096,
+    "radius": 1.25,
+    "metresPerTexel": 0.003173828125,
+    "rows": [
+      {
+        "frame": 143,
+        "edgePixels": 175,
+        "rmsAfterLineFitPx": 6.379426406851589
+      },
+      {
+        "frame": 144,
+        "edgePixels": 176,
+        "rmsAfterLineFitPx": 6.437656557231613
+      },
+      {
+        "frame": 145,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 6.76635661388662
+      },
+      {
+        "frame": 146,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 6.332142584532037
+      },
+      {
+        "frame": 147,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 6.173168114523268
+      },
+      {
+        "frame": 148,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 4.937891502872241
+      },
+      {
+        "frame": 149,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.6395633691712308
+      },
+      {
+        "frame": 150,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.3272847617088477
+      },
+      {
+        "frame": 151,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.3954403372396147
+      },
+      {
+        "frame": 152,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.2977405952430618
+      },
+      {
+        "frame": 153,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.2485124355966604
+      },
+      {
+        "frame": 154,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.2637790811520297
+      },
+      {
+        "frame": 155,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.2349946652695496
+      },
+      {
+        "frame": 156,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.2333612648127832
+      },
+      {
+        "frame": 157,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.2913821123156892
+      },
+      {
+        "frame": 158,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 2.155267466578821
+      },
+      {
+        "frame": 159,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.4121807878396506
+      },
+      {
+        "frame": 160,
+        "edgePixels": 177,
+        "rmsAfterLineFitPx": 1.574526553948411
+      },
+      {
+        "frame": 161,
+        "edgePixels": 175,
+        "rmsAfterLineFitPx": 1.4611862329340242
+      },
+      {
+        "frame": 162,
+        "edgePixels": 138,
+        "rmsAfterLineFitPx": 1.5487896132756196
+      },
+      {
+        "frame": 163,
+        "edgePixels": 103,
+        "rmsAfterLineFitPx": 1.7105454821856194
+      }
+    ],
+    "frame153": {
+      "frame": 153,
+      "edgePixels": 177,
+      "rmsAfterLineFitPx": 1.2485124355966604
+    }
+  }
+}

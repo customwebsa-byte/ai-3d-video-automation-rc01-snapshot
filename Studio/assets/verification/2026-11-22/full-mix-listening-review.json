@@ -1,0 +1,9 @@
+{
+  "accepted": false,
+  "status": "Awaiting user listening feedback; no approval inferred",
+  "scope": "Complete encoded ocean mix, voice intelligibility and music throughout",
+  "audioPath": "assets/verification/2026-11-22/ocean-encoded-mix-review.wav",
+  "audioSha256": "82fe7d09ed3d08967c428905a5c448875387e667e28714a695d15d66bcb3a782",
+  "specificFocalSoundApproval": "sound-listening-review.json",
+  "physicalPhonePlayback": "not observed"
+}

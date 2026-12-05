@@ -1,0 +1,33 @@
+{
+  "preview": true,
+  "seconds": 58.9,
+  "masterGain": 1.1667298079880788,
+  "integratedLUFS": -15.999999999999929,
+  "truePeakDBTP": -2.439856624844054,
+  "cues": [
+    {
+      "id": "incidental",
+      "omitted": true,
+      "purpose": "Omit decorative motion and irrelevant environment sounds"
+    },
+    {
+      "id": "travel",
+      "frame": 20,
+      "priority": 3,
+      "purpose": "Align the whoosh with the actual 22-frame main pullback, rather than its arrival key",
+      "effectPeakDBFS": -22.994472624968928,
+      "localVoiceRMS": 0.07955544299564454,
+      "listeningReview": "required"
+    }
+  ],
+  "attribution": [],
+  "artisticReview": "pending listening",
+  "monoPeakDBFS": -2.5037594691098306,
+  "runId": "1ffe8c233f09c9b2931e856a80c1c60fb2ae8a4587206149d5112afd5cf30441",
+  "files": {
+    "voice.wav": "07701327e669a4dedf2ae3433d4981f4eba7846425ee954d059b230d451d0408",
+    "effects.wav": "2c4f6018af04d9ce450ca9b39d0349c8b3aae8c0ee928ac219f73f27706b7167",
+    "music.wav": "42b2bbec082e4aad868cf513d7d1f1d5eaa3bdb191ace80ae3ae9133bbbac6f8",
+    "mix.wav": "8f106bedc0487e9f85881fabca323e31b5f0b24c1e70d8444039dc248d4778cc"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "QwenTTS": {
+    "executable": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\Dependencies\\QwenTTS\\python.exe",
+    "seconds": 1.015,
+    "exitCode": 0,
+    "packages": {
+      "qwen-tts": "0.1.1",
+      "torch": "2.8.0+cu126",
+      "transformers": "4.57.3",
+      "soundfile": "0.14.0"
+    },
+    "error": ""
+  },
+  "VideoAnalysis": {
+    "executable": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\Dependencies\\VideoAnalysis\\python.exe",
+    "seconds": 0.547,
+    "exitCode": 0,
+    "packages": {
+      "faster-whisper": "1.2.1"
+    },
+    "error": ""
+  }
+}

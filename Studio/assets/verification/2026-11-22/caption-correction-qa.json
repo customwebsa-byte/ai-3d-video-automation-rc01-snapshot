@@ -1,0 +1,23 @@
+{
+  "changedCaptionGroups": [
+    41,
+    42,
+    43
+  ],
+  "firstChangedCaptionFrame": 1673,
+  "firstChangedDecodedPixelFrame": 39,
+  "decodedFramesCompared": 1767,
+  "allEarlierDecodedFramesIdentical": false,
+  "earlierDifferentEncodedFrameCount": 77,
+  "largestEarlierEncodedMAD8bit": 0.0813329475308642,
+  "largestUpperPictureMAD8bit": 0.08397552523283518,
+  "outsideLowerCaptionRegionDifferenceCount": 49,
+  "comparisonLimit": "A fresh WebGL/H.264 render can differ in encoded pixels outside the caption. World/source controls and all timing/plan/audio values are checked separately; inspect the actual render rather than claiming complete encoded identity.",
+  "timingPlanAudioAndShotsUnchanged": true,
+  "sourceNarrationUnchanged": true,
+  "rawRecognizerAuditPreserved": true,
+  "mixUnchanged": true,
+  "userEvidence": "scale-caption-ending-listening-review.json",
+  "visualReview": "Actual-size before/after frame 1762, ending sheet 1650\u20131766 and whole-video overview inspected; unsupported text removed, selected scale scene preserved.",
+  "fullMixListeningStillOpen": true
+}

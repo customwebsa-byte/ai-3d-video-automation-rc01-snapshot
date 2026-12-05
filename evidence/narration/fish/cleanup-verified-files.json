@@ -1,0 +1,164 @@
+[
+  {
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-bac9d1e42ab6\\assets\\voice\\runtime\\00_Project_Control\\Experiments\\2026-11-08-image-first-shorts\\voice-audition-01\\Qwen-Natural\\Decoder48\\model.safetensors",
+    "bytes": 577704698,
+    "sha256": "3d669668df0923e2765c82c06e2d32605bca5c1a0b665d52c5ae07ee1544b536",
+    "keptCopy": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\assets\\voice\\runtime\\00_Project_Control\\Experiments\\2026-11-08-image-first-shorts\\voice-audition-01\\Qwen-Natural\\Decoder48\\model.safetensors"
+  },
+  {
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-7b5982a43449\\assets\\voice\\runtime\\00_Project_Control\\Experiments\\2026-11-08-image-first-shorts\\voice-audition-01\\Qwen-Natural\\Decoder48\\model.safetensors",
+    "bytes": 577704698,
+    "sha256": "3d669668df0923e2765c82c06e2d32605bca5c1a0b665d52c5ae07ee1544b536",
+    "keptCopy": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\assets\\voice\\runtime\\00_Project_Control\\Experiments\\2026-11-08-image-first-shorts\\voice-audition-01\\Qwen-Natural\\Decoder48\\model.safetensors"
+  },
+  {
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-bac9d1e42ab6\\fixtures\\revisions\\tonga-pressure-wave\\out\\tonga-pressure-wave-revised.mp4",
+    "bytes": 40463226,
+    "sha256": "387ff87c8867f1eef0b58d739208080470c4f1c5687af23f201b66e99e0c4c77",
+    "keptCopy": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\fixtures\\revisions\\tonga-pressure-wave\\out\\tonga-pressure-wave-revised.mp4"
+  },
+  {
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-7b5982a43449\\fixtures\\revisions\\tonga-pressure-wave\\out\\tonga-pressure-wave-revised.mp4",
+    "bytes": 40463226,
+    "sha256": "387ff87c8867f1eef0b58d739208080470c4f1c5687af23f201b66e99e0c4c77",
+    "keptCopy": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\fixtures\\revisions\\tonga-pressure-wave\\out\\tonga-pressure-wave-revised.mp4"
+  },
+  {
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-bac9d1e42ab6\\archives\\c7c9ca5eb670\\projects\\revisions\\tonga-pressure-wave\\out\\tonga-pressure-wave-revised.mp4",
+    "bytes": 40463226,
+    "sha256": "387ff87c8867f1eef0b58d739208080470c4f1c5687af23f201b66e99e0c4c77",
+    "keptCopy": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\archives\\c7c9ca5eb670\\projects\\revisions\\tonga-pressure-wave\\out\\tonga-pressure-wave-revised.mp4"
+  },
+  {
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-7b5982a43449\\archives\\c7c9ca5eb670\\projects\\revisions\\tonga-pressure-wave\\out\\tonga-pressure-wave-revised.mp4",
+    "bytes": 40463226,
+    "sha256": "387ff87c8867f1eef0b58d739208080470c4f1c5687af23f201b66e99e0c4c77",
+    "keptCopy": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\archives\\c7c9ca5eb670\\projects\\revisions\\tonga-pressure-wave\\out\\tonga-pressure-wave-revised.mp4"
+  },
+  {
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-bac9d1e42ab6\\archives\\c7c9ca5eb670\\projects\\direction-regression\\history\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4",
+    "bytes": 40130366,
+    "sha256": "4c90961e7ed1401c222a641bee1e2083a79b15be3510eb43c912ea9413e11538",
+    "keptCopy": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\archives\\c7c9ca5eb670\\projects\\direction-regression\\history\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4"
+  },
+  {
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-7b5982a43449\\archives\\c7c9ca5eb670\\projects\\direction-regression\\history\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4",
+    "bytes": 40130366,
+    "sha256": "4c90961e7ed1401c222a641bee1e2083a79b15be3510eb43c912ea9413e11538",
+    "keptCopy": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\archives\\c7c9ca5eb670\\projects\\direction-regression\\history\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4"
+  },
+  {
+    "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\cleanup-current-01\\exports\\lantern-revised.mp4",
+    "bytes": 6646192,
+    "sha256": "147f7c726307a4975bb595de09423aff2f90a2200bb53cc39000d0c0f23f1f3f",
+    "keptCopy": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\lantern-revised.mp4"
+  },
+  {
+    "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\cleanup-current-02\\exports\\platform-contact-planted.mp4",
+    "bytes": 6965186,
+    "sha256": "8e1e756249d749cf573ef5aa8569d5f3f72a1bd5465eb62dc0dff853de9efd4f",
+    "keptCopy": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-contact-planted.mp4"
+  },
+  {
+    "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation\\integrity-probe\\python\\python312.dll",
+    "bytes": 6945272,
+    "sha256": "9a0e3435aaa680d868150f87ab3e388ad2eebc22f87e036155c7b4eda8cd2120",
+    "keptCopy": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\voice\\python-bootstrap\\python312.dll"
+  },
+  {
+    "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation\\integrity-probe\\python\\libcrypto-3.dll",
+    "bytes": 5231472,
+    "sha256": "ccfffddcd3defb8d899026298af9af43bc186130f8483d77e97c93233d5f27d7",
+    "keptCopy": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\voice\\python-bootstrap\\libcrypto-3.dll"
+  },
+  {
+    "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation\\integrity-probe\\python\\python312.zip",
+    "bytes": 3835482,
+    "sha256": "fb131c0ef7e35cc5250a74c8cd18744bf4115fb8163710711f3758d7df3d1f88",
+    "keptCopy": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\voice\\python-bootstrap\\python312.zip"
+  },
+  {
+    "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation\\integrity-probe\\python\\pip.pyz",
+    "bytes": 1891753,
+    "sha256": "be510f6d23d345eeabdd3eec2599a3ca2df3cbc98c4afbe2631561ca12e744d7",
+    "keptCopy": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\voice\\python-bootstrap\\pip.pyz"
+  },
+  {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\audiocpp-gguf\\ab1452d14ca45635\\.gitattributes",
+    "bytes": 1570,
+    "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+    "purpose": "Recreated from retained checkpoint metadata. If unique, LICENSE had a preserved verified copy."
+  },
+  {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\audiocpp-gguf\\ab1452d14ca45635\\chat_template.jinja",
+    "bytes": 7756,
+    "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+    "purpose": "Recreated from retained checkpoint metadata. If unique, LICENSE had a preserved verified copy."
+  },
+  {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\audiocpp-gguf\\ab1452d14ca45635\\config.json",
+    "bytes": 5534,
+    "sha256": "aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111",
+    "purpose": "Recreated from retained checkpoint metadata. If unique, LICENSE had a preserved verified copy."
+  },
+  {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\audiocpp-gguf\\ab1452d14ca45635\\LICENSE",
+    "bytes": 19685,
+    "sha256": "733a32442087acbda12ecafe8e71eb8ee5890c89b50ce7ac4ea3777faa3c823e",
+    "purpose": "Recreated from retained checkpoint metadata. If unique, LICENSE had a preserved verified copy."
+  },
+  {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\audiocpp-gguf\\ab1452d14ca45635\\model.safetensors.index.json",
+    "bytes": 6880196,
+    "sha256": "a8e9aca4e9fddca51f03fad63f52c82c470e98e28b6b0b1b1562dbe6456b50bb",
+    "purpose": "Recreated from retained checkpoint metadata. If unique, LICENSE had a preserved verified copy."
+  },
+  {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\audiocpp-gguf\\ab1452d14ca45635\\README.md",
+    "bytes": 7996,
+    "sha256": "6d147e079b87e0b9bb4e1c899f75da3e658754933457a3ca753ca9912d1f5e10",
+    "purpose": "Recreated from retained checkpoint metadata. If unique, LICENSE had a preserved verified copy."
+  },
+  {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\audiocpp-gguf\\ab1452d14ca45635\\special_tokens_map.json",
+    "bytes": 102779,
+    "sha256": "08aed9e321dc05275ac68cf883bfa96006b3fc09ff5cccadf262b6bce0873adb",
+    "purpose": "Recreated from retained checkpoint metadata. If unique, LICENSE had a preserved verified copy."
+  },
+  {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\audiocpp-gguf\\ab1452d14ca45635\\tokenizer.json",
+    "bytes": 20791070,
+    "sha256": "0e9b9db76b2f0389b04b6ef057a2ac3b89100b7e96f2dd7034d19580a09654d6",
+    "purpose": "Recreated from retained checkpoint metadata. If unique, LICENSE had a preserved verified copy."
+  },
+  {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\audiocpp-gguf\\ab1452d14ca45635\\tokenizer_config.json",
+    "bytes": 103580,
+    "sha256": "00e800279d8436c324b924e97872c7eacd2b19406aa0fe71eeb557b4cd53aa3e",
+    "purpose": "Recreated from retained checkpoint metadata. If unique, LICENSE had a preserved verified copy."
+  },
+  {
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\build-vulkan\\ggml\\src\\ggml-vulkan\\CMakeFiles\\ggml-vulkan.dir\\mul_mm.comp.cpp.obj",
+    "bytes": 34244290,
+    "sha256": "9c02a9d5a6797bd09ae114a27b69c0d03c06fd2f9ce53a3c77676b4b1bff7ddc",
+    "purpose": "Compiled intermediate. Final Vulkan binary retained."
+  },
+  {
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\build-vulkan\\ggml\\src\\ggml-vulkan\\CMakeFiles\\ggml-vulkan.dir\\mul_mm_cm2.comp.cpp.obj",
+    "bytes": 7229262,
+    "sha256": "330ba5392c7eac4479b707292d8a4503c49cbc19012bbf6cbe4ed25a6f713b23",
+    "purpose": "Compiled intermediate. Final Vulkan binary retained."
+  },
+  {
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\build-vulkan\\ggml\\src\\ggml-vulkan\\CMakeFiles\\ggml-vulkan.dir\\mul_mat_vec.comp.cpp.obj",
+    "bytes": 3036237,
+    "sha256": "bd446f352e674b56303548b94f0cdb1ad8559c5c3aadcc112762bffc82fb7edb",
+    "purpose": "Compiled intermediate. Final Vulkan binary retained."
+  },
+  {
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\build-vulkan\\ggml\\src\\ggml-vulkan\\CMakeFiles\\ggml-vulkan.dir\\mul_mat_vecq.comp.cpp.obj",
+    "bytes": 2859982,
+    "sha256": "8ad1fd45434750bb2844352c6183f6f98a0229b4adc12b6a9bdd46306d622331",
+    "purpose": "Compiled intermediate. Final Vulkan binary retained."
+  }
+]

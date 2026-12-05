@@ -1,0 +1,31 @@
+{
+  "candidate": "22209e7c1010",
+  "export": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\paper-bridge-colors.mp4",
+  "artifactSHA256": "d15aa639aed03edc084deb53209bff9b74f656102ddab562454a82aa1368c48a",
+  "frames": 323,
+  "decodedPictureMatchesCurrentRender": true,
+  "checkedNarrationWordCount": 36,
+  "sameNarrationAndEventFramesAcrossRetakes": true,
+  "decodedAudioSamplesPerChannel": 516768,
+  "encodedToPCMCorrelation": 0.9999295544599407,
+  "musicSilenceFramesHalfOpen": [
+    176,
+    249
+  ],
+  "audioCueFrames": {
+    "bench-touch": 125,
+    "left-drop": 235,
+    "right-drop": 243
+  },
+  "cameraBeatFrames": [
+    0,
+    54,
+    180
+  ],
+  "hardCutFrames": [
+    180
+  ],
+  "loudnessLUFS": -16.01297509611801,
+  "maximumTruePeakDBTP": -3.8327059469916187,
+  "scope": "Ordinary-entry engineering production during reconstruction. Visual frame review and numerical soundtrack verification completed. Listening balance, owner art approval and formal fresh-production gates remain open."
+}

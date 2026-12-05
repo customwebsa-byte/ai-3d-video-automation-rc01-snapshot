@@ -1,0 +1,13 @@
+{
+  "client": "codex-cli 0.173.0-alpha.4.1",
+  "profile": "explicit local workspace profile",
+  "exitCode": 1,
+  "output": "windows sandbox failed: app runtime provisioning service is unavailable; refusing helper fallback",
+  "service": {
+    "Name": "CodexSandboxService.OpenAI.Codex",
+    "State": "Running",
+    "StartMode": "Auto"
+  },
+  "markerReturned": false,
+  "scratchRemoved": true
+}

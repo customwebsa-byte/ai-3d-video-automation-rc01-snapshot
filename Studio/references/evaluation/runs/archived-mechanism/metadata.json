@@ -1,0 +1,81 @@
+{
+  "inputWhitespaceWords": 9280.0,
+  "model": "inherited parent model, no override",
+  "outputBytes": 51961.0,
+  "inputFiles": [
+    {
+      "path": "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/AGENTS.md",
+      "whitespaceWords": 94,
+      "bytes": 705
+    },
+    {
+      "path": "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/SKILL.md",
+      "whitespaceWords": 1035,
+      "bytes": 7708
+    },
+    {
+      "path": "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/story-direction.md",
+      "whitespaceWords": 2549,
+      "bytes": 17594
+    },
+    {
+      "path": "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/character-actions.md",
+      "whitespaceWords": 1970,
+      "bytes": 13367
+    },
+    {
+      "path": "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/audio-direction.md",
+      "whitespaceWords": 1622,
+      "bytes": 11774
+    },
+    {
+      "path": "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/look-and-review.md",
+      "whitespaceWords": 1785,
+      "bytes": 12618
+    },
+    {
+      "path": "F:/ToolResources/AI-3D-Video-Automation/references/evaluation/mechanism-prompt.md",
+      "whitespaceWords": 225,
+      "bytes": 1582
+    }
+  ],
+  "case": "mechanism",
+  "guideFilesActuallyRead": [
+    "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/AGENTS.md",
+    "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/SKILL.md",
+    "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/story-direction.md",
+    "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/character-actions.md",
+    "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/audio-direction.md",
+    "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670/references/look-and-review.md"
+  ],
+  "implementationAmbiguities": [
+    "Compiler schema not inspected: mechanism-only actor declarations, generic action contact semantics and supplemental state/staging fields need validation.",
+    "Incoming camera travel/delay semantics need reconciliation with estimated arrival-at-beat-onset fields.",
+    "Phrase anchors and fixed end event are provisional until voice alignment."
+  ],
+  "inputBytes": 65348.0,
+  "outputMetricScope": "SCRIPT.md and direction.json; excludes self-referential metadata",
+  "timeScope": "Recorded authoring interval; guide reads preceded this timestamp and their start was not captured.",
+  "outputFiles": [
+    {
+      "path": "F:/ToolResources/AI-3D-Video-Automation/references/evaluation/runs/archived-mechanism/SCRIPT.md",
+      "whitespaceWords": 2046,
+      "bytes": 13500
+    },
+    {
+      "path": "F:/ToolResources/AI-3D-Video-Automation/references/evaluation/runs/archived-mechanism/direction.json",
+      "whitespaceWords": 3395,
+      "bytes": 38461
+    }
+  ],
+  "guideRoot": "F:/ToolResources/AI-3D-Video-Automation/archives/c7c9ca5eb670",
+  "ratings": "not produced",
+  "outputWhitespaceWords": 5441.0,
+  "condition": "archived",
+  "factualBrief": "F:/ToolResources/AI-3D-Video-Automation/references/evaluation/mechanism-prompt.md",
+  "executionNote": "Initial Python authoring attempt failed because python resolved to unavailable Windows Store alias; no outputs created by that attempt. Powershell authored final files.",
+  "utcStart": "2026-11-22T20:20:02.1255328Z",
+  "actualTokenTelemetry": "unavailable",
+  "utcEnd": "2026-11-22T20:23:36.9815214Z",
+  "reasoningEffort": "medium"
+}

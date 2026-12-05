@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "profile": "sampleaudio-fast-short",
+  "maxAudioSeconds": 24,
+  "segments": [
+    {
+      "id": "passage",
+      "text": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+      "seeds": [
+        1004,
+        1005,
+        1006
+      ],
+      "takeSeed": 1004
+    }
+  ]
+}

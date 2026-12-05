@@ -1,0 +1,62 @@
+{
+  "sourceDirectionUnchanged": true,
+  "staleRenderRejected": true,
+  "staleMuxRejected": true,
+  "old": {
+    "export": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\score-retake-before.mp4",
+    "exportSHA256": "a6bfbb2ed62d7b884bb6a77a260dd4fd95b0c0ec376917ec6392a3fa76d582d5",
+    "frames": 164,
+    "frameHashesMatchRender": true,
+    "voiceSHA256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a",
+    "wordsSHA256": "651e7d511a13c0bb80ba300ca883e16b30b11a682015f8ca9b7633787eef8f9e",
+    "cameraHandoffFrame": 69,
+    "shadowHighFrame": 97,
+    "sections": [
+      [
+        5,
+        67
+      ],
+      [
+        101,
+        164
+      ]
+    ],
+    "mutedStemSamples": [
+      107200,
+      161600
+    ],
+    "decodedSamplesPerChannel": 262368,
+    "encodedResidualToScoreCorrelation": 0.9832772367751965,
+    "integratedLUFS": -16.021922971973847,
+    "nativeMixDirectory": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\projects\\score-retake-proof\\out\\directed-audio\\runs\\b8e61f2009c71675e4292dd0d0b8b2f6b030c511e75df030f0444d0e698fabff"
+  },
+  "retake": {
+    "export": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\score-retake-after.mp4",
+    "exportSHA256": "e5802cd0c6a0921785ddbcd6fe30343d960ae502d9fbcf4463a4acd0f8976d41",
+    "frames": 149,
+    "frameHashesMatchRender": true,
+    "voiceSHA256": "b35157bf94e407c48ce7b9ab3e9fa0cd3945f735880d55760958d918246a9551",
+    "wordsSHA256": "1253b0476abd250f45ce3c4dcec25ac2cd808a83b8091b59d4b7c2f096906073",
+    "cameraHandoffFrame": 67,
+    "shadowHighFrame": 91,
+    "sections": [
+      [
+        5,
+        65
+      ],
+      [
+        95,
+        149
+      ]
+    ],
+    "mutedStemSamples": [
+      104000,
+      152000
+    ],
+    "decodedSamplesPerChannel": 238368,
+    "encodedResidualToScoreCorrelation": 0.9845557628022771,
+    "integratedLUFS": -16.018130320859015,
+    "nativeMixDirectory": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\projects\\score-retake-proof\\out\\directed-audio\\runs\\16e4b0a7c9ee5767271f899d22f86b0ca2091d8ba6621d7dcc4b74e580178029"
+  },
+  "scope": "Matched authored program and visibly changed event timing. Exact silence applies to the source music stem. Encoded score presence is a signal measurement. Perceptual balance requires listening."
+}

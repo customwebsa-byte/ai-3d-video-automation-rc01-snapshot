@@ -1,0 +1,3204 @@
+{
+  "reviewDate": "2026-11-22",
+  "fileCount": 98,
+  "allOriginalFilesVerified": true,
+  "allActiveCounterpartsExist": true,
+  "runtimeAcceptanceComplete": false,
+  "implementationCoverageComplete": true,
+  "statusMeaning": "The historical status fields describe the 22 November snapshot. Current producer roles are in currentRouting, with source verification and its limits in currentRouteAudit. Specific runtime results and acceptance need their own evidence.",
+  "files": [
+    {
+      "sourcePath": "LICENSE",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/LICENSE",
+      "originalGitBlobSha1": "4b9fa4c5f3a33ee73c5f96437252b6191a04cba6",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "MIT notice",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/LICENSE",
+      "activeSha256": "149873c6b307af64dba0f9606b491e971a7d4d5efc6816d828ea82e9f4ce91b5",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/implementation-verification.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "upstream license",
+        "lookup": "references/upstream/LICENSE"
+      }
+    },
+    {
+      "sourcePath": "README.md",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/README.md",
+      "originalGitBlobSha1": "422d67078b3ec0447547569cc040e8b787298762",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Setup and architecture",
+      "capabilities": [
+        "Claude Animated Shorts",
+        "What's inside",
+        "Install",
+        "Notes",
+        "License"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/README.md",
+      "activeSha256": "b731eedd203dc68251fea289fc37ccfe8cf0cb6b79d049b977917b985839ca6a",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": "references/production.md",
+      "behavioralEvidence": [
+        "fixtures/direction-regression"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "historical setup",
+        "lookup": "SKILL.md; scripts/setup-render.ps1"
+      }
+    },
+    {
+      "sourcePath": "SKILL.md",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/SKILL.md",
+      "originalGitBlobSha1": "c4564b54b081293e4d12d8ad0439bd38491258bb",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Reference production instructions",
+      "capabilities": [
+        "Cartoon 3D story short (three.js + Remotion)",
+        "Pipeline",
+        "Final look values (bridge after 4 verifier rounds; all in `templates/bridge/`)",
+        "Look targets (measured from the reference; see references/reports/)",
+        "Look-match loop (how the bridge look was reached; reuse for any \"make it look like X\" pass)",
+        "Gotchas",
+        "Readability traps the verifier caught (check every new prop/shot for these)"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/SKILL.md",
+      "activeSha256": "288b71077113f14060ed003aec62813f71e46a6102e310ac06b586bab0ce3085",
+      "classification": "superseded",
+      "disposition": "superseded",
+      "adaptedProductionPath": "SKILL.md",
+      "behavioralEvidence": [
+        "references/production-decisions.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "superseded instructions",
+        "lookup": "SKILL.md"
+      }
+    },
+    {
+      "sourcePath": "references/STYLE_BIBLE.md",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/STYLE_BIBLE.md",
+      "originalGitBlobSha1": "09a9d8df987ad723324579feff1dde03ccfa0710",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Measured visual and narrative guide",
+      "capabilities": [
+        "the reference channel style bible (study of latest 20 shorts, 2026-10-30)",
+        "Format",
+        "Script formula (20/20 follow it)",
+        "Picture",
+        "Camera / editing (measured)",
+        "Effects"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/references/STYLE_BIBLE.md",
+      "activeSha256": "2c9a52d8cc06f6f78d7a6ee3a19b7d792303f07b5100138f781656c418f890fd",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short01_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short01_0060.jpg",
+      "originalGitBlobSha1": "3f584ca3b94d6520054c4b4f83e38353ed682af4",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short01_0060.jpg",
+      "activeSha256": "258939744921e35553d796b2459ab50390f7f6ab8f0209f10fdc31e1b31499a4",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short01_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short01_0180.jpg",
+      "originalGitBlobSha1": "1c8cffeb3d099aa390642fe9a73374ce91b6f3a0",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short01_0180.jpg",
+      "activeSha256": "db7c91ff7537f2628fd35d3eac1c974c8ed1cd993d91b717b37932073c73f90b",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short02_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short02_0060.jpg",
+      "originalGitBlobSha1": "54f12e6ff84f7f6a25d69eb33e14ef9771999e24",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short02_0060.jpg",
+      "activeSha256": "62dba6e82a915493930da582bd185420726d8cf8a141fe1d5689412968b8f967",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short02_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short02_0180.jpg",
+      "originalGitBlobSha1": "c8692f67e41486d48135c82a64ef151dd21e59f5",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short02_0180.jpg",
+      "activeSha256": "9491e399ad87d146f3ef9d817f64b17d331a97ebfbf867bbcbb980a9489c23ff",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short03_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short03_0060.jpg",
+      "originalGitBlobSha1": "6ee48766d97fda2b50d564dca8b858e1ec58ef71",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short03_0060.jpg",
+      "activeSha256": "e4390341a97984e55f0a3ee4ad493af88359778f5cf74c5e030486bc04b7eb79",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short03_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short03_0180.jpg",
+      "originalGitBlobSha1": "edfa5366548d2f21b54114c5f23c4dd0aec77aa9",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short03_0180.jpg",
+      "activeSha256": "04870630f2a1f88dd5ad803dce681f06ec6f42653e00a1377dd2a3e0755e5c48",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short04_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short04_0060.jpg",
+      "originalGitBlobSha1": "a4e2ffa590af8359d6734413511a1ad90bc9373f",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short04_0060.jpg",
+      "activeSha256": "d6dcc0a1acce0adf4a0fa7edf96061612b295d9c30b5b251db9f7bf155fefc50",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short04_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short04_0180.jpg",
+      "originalGitBlobSha1": "4d2d7f3765016c6d5982b6b26215674db39fa855",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short04_0180.jpg",
+      "activeSha256": "ec121d887fdceb602ecfde3f42136c71844ef1d39798af6d019516a24a36ea6d",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short05_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short05_0060.jpg",
+      "originalGitBlobSha1": "4070ae6f74215b02cd9104e961034a9f9c23d3be",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short05_0060.jpg",
+      "activeSha256": "62d17736ea10cbc7eeeb86b2921b8860dcb89d9a650fc9bde1b95f3975402b69",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short05_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short05_0180.jpg",
+      "originalGitBlobSha1": "b71089800a39cbf2416ee1b28f5e0dfc76476dd0",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short05_0180.jpg",
+      "activeSha256": "66daa3a124fa32c5e2b88860d791bf9825255c08a3f02e1d09394f81e58c599a",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short06_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short06_0060.jpg",
+      "originalGitBlobSha1": "54f5b6adcf6ca98c303a8c8f881bfbee4ff89e2d",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short06_0060.jpg",
+      "activeSha256": "7cd9502a6278cf4f2bed2a688998036ee591528a3ca71af008a9099d6b9058d7",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short06_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short06_0180.jpg",
+      "originalGitBlobSha1": "9afa386dfb000e3ea1db0b61605a19ea9609d559",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short06_0180.jpg",
+      "activeSha256": "ff1574c52e47f49cad07fc71e29ea5553820c8265000b3f3103348a29a2896e4",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short07_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short07_0060.jpg",
+      "originalGitBlobSha1": "a4c96e65f7135d5805f385c734bab983e420ba30",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short07_0060.jpg",
+      "activeSha256": "ca85eb536aee98e7ea091679b3c15cd65a66cf8c7f7ae966f0b067581a43aa36",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short07_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short07_0180.jpg",
+      "originalGitBlobSha1": "51469a73242607f8132742050e81a0dadc52c257",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short07_0180.jpg",
+      "activeSha256": "a3e200f231712a64790a616c8a3ae044a7cab8e0035f623b104e0dea127f17bf",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short08_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short08_0060.jpg",
+      "originalGitBlobSha1": "fe783b98a508c05b8028eca92bf34887d90028f1",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short08_0060.jpg",
+      "activeSha256": "2e20387c21fedc81f42954917f6e5b143c866efa9e06bac9411811b1954eb5ca",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short08_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short08_0180.jpg",
+      "originalGitBlobSha1": "1941cca75cebe5512dd234b65fc03ae1e4a8fe32",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short08_0180.jpg",
+      "activeSha256": "e455266d08c73c9e3d145f815837dd22ce6f07aff9600a943134c5c7532f0a11",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short09_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short09_0060.jpg",
+      "originalGitBlobSha1": "b21bf0c27f8d00c1da65313db2ccce5a5975529c",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short09_0060.jpg",
+      "activeSha256": "903b782b5a0bbe41537a2b475c8277ee2a6a8acd6b0368867a945148067ede76",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short09_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short09_0180.jpg",
+      "originalGitBlobSha1": "996d5f2b8c599fe491f893c3fa3c5169268825bf",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short09_0180.jpg",
+      "activeSha256": "665124d53868accf4a379b14a0a1a3fe845819f732b3ca1d72c6c9809a3d34c5",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short10_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short10_0060.jpg",
+      "originalGitBlobSha1": "0543dd544a9a9a199510dc724bdf6c6d3630d0be",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short10_0060.jpg",
+      "activeSha256": "ee23aec3983ebc1a100a8040334fd670c8674644e4ca3771095c8e3865a1bd2a",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short10_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short10_0180.jpg",
+      "originalGitBlobSha1": "8a147a41f35c237f349ecafe5ae1a593b34c34d1",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short10_0180.jpg",
+      "activeSha256": "b2e5b066a141158476819fa85d1226584b0d5d21027f188be9c8f870236af29b",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short11_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short11_0060.jpg",
+      "originalGitBlobSha1": "2fce6675269f330bf62b639cfa679a8aae72c756",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short11_0060.jpg",
+      "activeSha256": "e5d36b18109a11c3cadf67a89af951b62eb74209d269cc5232cefb5a6ce1b559",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short11_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short11_0180.jpg",
+      "originalGitBlobSha1": "c132489afecb5d4040e640c6115a5f9df3958c9b",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short11_0180.jpg",
+      "activeSha256": "0c6a408c36aec98a28916101cb8e2ee14efffb3d6858db6b73eb25a89529bdd9",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short12_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short12_0060.jpg",
+      "originalGitBlobSha1": "587f5c57eb8476ac3f1ddcee3795761d8273c189",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short12_0060.jpg",
+      "activeSha256": "6765fcdc00e8e6307050a27d05b9138e9be155963ad8ba5f1b137a094c62fb1e",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short12_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short12_0180.jpg",
+      "originalGitBlobSha1": "38337a9c145933ed88fbfb84cc0dcc0dae2cd04a",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short12_0180.jpg",
+      "activeSha256": "c04e2e63dcfaf3b1290224f00851adb10f0e53d1ece4d7e9c48e7812ca7bf4c5",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short13_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short13_0060.jpg",
+      "originalGitBlobSha1": "9ec5862f0ebf1183f57fcd287957f3c1c189f917",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short13_0060.jpg",
+      "activeSha256": "a592cca22f4f9532491a32de02a67f6522452d89802a12e064942bb522cb4546",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short13_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short13_0180.jpg",
+      "originalGitBlobSha1": "07a9925948906d30ec3621aaeba34ff3e9db1647",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short13_0180.jpg",
+      "activeSha256": "2be3d5e0a2388f7fb27b6a34fda27c34cdbd6015df2e8760735ddb6e9a82d45b",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short14_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short14_0060.jpg",
+      "originalGitBlobSha1": "c67de7a865747f1b3424b6ddacae14c776c98df2",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short14_0060.jpg",
+      "activeSha256": "3b80a25c05faa477b804dc896c4979a2e2d107268545233069827ad4733a2727",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short14_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short14_0180.jpg",
+      "originalGitBlobSha1": "c72cb9b2819c42dae8fb5fca0e5306106f211c79",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short14_0180.jpg",
+      "activeSha256": "3634b21befee6208864251e84e36d31849119944f5b513d0f181aacd735754bd",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short15_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short15_0060.jpg",
+      "originalGitBlobSha1": "b7d86c01b808480cfa9db81cf80bfb66277f66c6",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short15_0060.jpg",
+      "activeSha256": "c3ce2b2055ecf17c76b243a5e6440c0c9863243312fb33ae675dab9f7a31e72b",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short16_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short16_0060.jpg",
+      "originalGitBlobSha1": "02e0efde4cf0dba486ac09763fb05f49afd61cc9",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short16_0060.jpg",
+      "activeSha256": "3241d2f743639577152e9c895272dc1ada4486fdfea97446444e294c7bdf4b75",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short16_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short16_0180.jpg",
+      "originalGitBlobSha1": "b2653a62fe679e35238cc072bcb2331d11bc7cf5",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short16_0180.jpg",
+      "activeSha256": "e58d92b0ed6fa9c6247583854dca635949967587c1a3bb6f9292a2b15c71da5d",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short17_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short17_0060.jpg",
+      "originalGitBlobSha1": "bd6da97da262a01a8f6d52db793efaf0402a3962",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short17_0060.jpg",
+      "activeSha256": "107f33717a9f85a632cbbc1afcd54cedd35f0eb2fadb68ffdc15f2b5cd06b601",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short18_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short18_0060.jpg",
+      "originalGitBlobSha1": "fa73a99ee6685e4b26f3108d9f6afac3922794cd",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short18_0060.jpg",
+      "activeSha256": "d1775ae274434ac8b64195cba14e3199a64debe86d8c5f49c5de8526b21ab0b0",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short18_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short18_0180.jpg",
+      "originalGitBlobSha1": "b77175490ee853b71241a31c6ad8e6065a1d33a8",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short18_0180.jpg",
+      "activeSha256": "c3955996741c62eed9ec6347c4e146955d5785482a148cdd82ab63a5445003b6",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short19_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short19_0060.jpg",
+      "originalGitBlobSha1": "8eeff09f56f73a6b4b26bc1c33590ef9fc82f6a5",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short19_0060.jpg",
+      "activeSha256": "bd603e40756c5a965b530a19eb5c367284808b6295a4fe304d83cd8b8a560890",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short19_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short19_0180.jpg",
+      "originalGitBlobSha1": "7932975d96137355be9ec365248a173a8202f84b",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short19_0180.jpg",
+      "activeSha256": "a06920dcb88dbd0548a702c6d00520f95fc3e0e29f4d43109fffe2c03d1771c9",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short20_0060.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short20_0060.jpg",
+      "originalGitBlobSha1": "0b8690e3fd2a8e179efd260b5b38c44bb811cd63",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short20_0060.jpg",
+      "activeSha256": "dd5884b43c6ba1e36803ade47ea6acfbff0af3fffd3d918c286f64e9ba2a549f",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/frames/short20_0180.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/frames/short20_0180.jpg",
+      "originalGitBlobSha1": "88db302d854d2ab765c23239b1c029773c9106d0",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study source frame",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/frames/short20_0180.jpg",
+      "activeSha256": "37f77563cfdea3a377c8756b6971acaf662474c620fdf5ef191f1dc1bba2dcd9",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/reports/CONTEXT.md",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/reports/CONTEXT.md",
+      "originalGitBlobSha1": "051808dd4f6552b6c56c273e7d1b88d28423829a",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Measured CONTEXT analysis",
+      "capabilities": [
+        "Look-match study: shared context for every agent (read fully before starting)",
+        "Goal",
+        "Reference material (private study only: never upload, publish or send any of it anywhere)",
+        "Our current frames (state before this pass)",
+        "Our stack (so recommendations are implementable)",
+        "Deliverable (each agent)"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/references/reports/CONTEXT.md",
+      "activeSha256": "f87e1a3eb4b57ca8d17820c9e20b03cf0dfd44ebd8d2e424091d48dec2b809af",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/reports/characters.md",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/reports/characters.md",
+      "originalGitBlobSha1": "a10425e7456c00718dd4cf701bc94824285fdc7b",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Measured characters analysis",
+      "capabilities": [
+        "Characters: how the reference builds its 2D cast vs. our bridge cast",
+        "1. Measurements",
+        "1.1 Head contour",
+        "1.2 Outline (ink)",
+        "1.3 Face colour and shading (front heads; on-screen values)",
+        "1.4 Features (÷ W; y measured from the head centre, + = down)",
+        "1.5 Bodies",
+        "1.6 The gap in plain words",
+        "2. Drawing spec for our cast (600×1000 design units, soles at y=975)",
+        "2.1 Builds",
+        "2.2 Head contour (`blobPts` / `headBlob`)",
+        "2.3 Line weights (u = 1% of W ≈ 2.36 units for adults)",
+        "2.4 Colours",
+        "2.5 Face library",
+        "2.6 Body construction, front view",
+        "2.7 Side view (`bodySide`)",
+        "2.8 Shading layer",
+        "2.9 Fitting the cast into the rules",
+        "3. Implementation recipe (TypeScript, toon.ts style)",
+        "INK",
+        "SKINS",
+        "mul",
+        "mix",
+        "blobPts",
+        "headBlob",
+        "thickAngle",
+        "faceV2",
+        "bodyFrontV2",
+        "4. Top 5 changes, ranked by visual impact",
+        "5. Files"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/references/reports/characters.md",
+      "activeSha256": "731cb195bd36586fc240ed0b0aeee1bd3e989330865234ca9e0d3506e73c5bf5",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/reports/depth.md",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/reports/depth.md",
+      "originalGitBlobSha1": "e159ef59ec665aee75f496a9aac701184af8f88d",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Measured depth analysis",
+      "capabilities": [
+        "Depth cues, glow and framing: reference vs ours",
+        "0. The gap in one table",
+        "1. Depth of field",
+        "1.1 Method",
+        "1.2 How often and how strong (all 530 non-transition frames)",
+        "1.3 Measured examples (sigma720, p30 of each box)",
+        "1.4 How blur grows behind the subject",
+        "1.5 Rack focus",
+        "1.6 Why ours shows nothing (code)",
+        "2. Atmosphere",
+        "2.1 Method",
+        "2.2 Results",
+        "2.3 What this means",
+        "3. Bloom and glow",
+        "3.1 Method",
+        "3.2 Calibrating the mipmap bloom (numpy port of MipmapBlurPass)",
+        "4. Composition",
+        "4.1 Shot mix and framing (reference)",
+        "4.2 Camera height",
+        "4.3 Ours vs targets (from CAMS geometry; feet and head projected for a character at the look point)",
+        "4.4 FOV",
+        "5. Gaps ranked by visual impact (top 5)",
+        "6. Recipe (our stack: three 0.175, postprocessing 6.37.2, @react-three/postprocessing 3.0.4)",
+        "6.1 New file `src/videos/bridge/lensblur.ts`: thin-lens DOF, single gather pass",
+        "LensBlurEffect",
+        "6.2 `Bridge.tsx` (replaces the `dof` lines)",
+        "6.3 `story.ts`: a DOF table next to CAMS (same `f`/`dur` as the camera entries, so blur ramps with camera moves)",
+        "DOF",
+        "dofAt",
+        "6.4 Bloom: glow only where light is emitted",
+        "6.5 Fog and sky (`world.ts` + the `LIGHTS` table)",
+        "6.6 Composition rules for CAMS",
+        "7. Files"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/references/reports/depth.md",
+      "activeSha256": "9cca36b5cbd5b96c093a109a6b8175fbe241fef03c890fe28b512c7972cb50b4",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/reports/grade.md",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/reports/grade.md",
+      "originalGitBlobSha1": "c1a686770f35f096d6d5fe73d3e0ddba5041fe2b",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Measured grade analysis",
+      "capabilities": [
+        "Grade: colour and tone, reference vs ours",
+        "0. The gap in plain words",
+        "1. Method",
+        "2. Measured tables",
+        "2b. Per-video consistency (day frames)",
+        "2c. Per-hue lit colour (pooled pixels; brightest 30 % of the S > 0.25 pixels in each 30° hue bin)",
+        "2d. Lit vs shadow on the same material",
+        "3. Side-by-sides and sheets",
+        "4. The fitted grade",
+        "5. Implementation recipe (our stack)",
+        "6. What a grade cannot fix: targets for the lighting and texture work",
+        "7. Top 5 changes, ranked by visual impact"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/references/reports/grade.md",
+      "activeSha256": "d3dead85ef6a995841023df41643e26dbe2b4eeec99961e1cedc91c776d06ceb",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/reports/lighting.md",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/reports/lighting.md",
+      "originalGitBlobSha1": "3bbe884dd4e4dbd4b4014ccd652b32732542cf5b",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Measured lighting analysis",
+      "capabilities": [
+        "Lighting: reference vs ours",
+        "0. The gap in one table",
+        "1. Method (short)",
+        "2. Key light: direction and elevation",
+        "3. Shadow colour on the same surface",
+        "4. Shadow edges, contact and AO",
+        "5. Characters (flat cards) under scene light",
+        "6. Local lights, glow, specular, rim, haze",
+        "7. Grade numbers that come from the lighting (`grade_*.csv`)",
+        "8. Comparison crops",
+        "9. Recipe for our stack (three 0.175, postprocessing 6.37.2)",
+        "9.1 `lights.ts`: full replacement",
+        "LIGHTS",
+        "9.2 New file `src/videos/bridge/shade.ts`: two-tone world shading + card shading",
+        "TONE",
+        "CHAR",
+        "LFB",
+        "twoTone",
+        "cardShade",
+        "9.3 `build.ts`: apply it everywhere the world gets a material",
+        "9.4 `world.ts`: rig, sun per shot, uniforms, blobs",
+        "9.5 `cast.ts`: Actor material",
+        "9.6 Shadow-map settings",
+        "9.7 AO",
+        "9.8 Calibration loop (first render after implementing)",
+        "10. Top 5 changes ranked by visual impact",
+        "11. Files"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/references/reports/lighting.md",
+      "activeSha256": "3746f3ad3a61cfbe23190a32d8d335faf9b40d089e28900e8ce132c3235ea0c2",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/reports/motion.md",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/reports/motion.md",
+      "originalGitBlobSha1": "ba256d4852bf38fc9e27aed0728426ca6c586fa3",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Measured motion analysis",
+      "capabilities": [
+        "Motion: reference vs ours (camera grammar + character animation)",
+        "0. Verdict",
+        "1. Method (scripts in `references/motion/scripts/`)",
+        "2. Camera",
+        "2.1 Reference vs ours",
+        "2.2 Our key moves (`story.ts` CAMS)",
+        "3. Character animation",
+        "4. Files",
+        "5. Implementation recipe",
+        "5.1 `story.ts`: camera",
+        "glide",
+        "camAt",
+        "keyEnd",
+        "5.2 `toon.ts`: body mechanics",
+        "5.3 `cast.ts`: cast behaviour",
+        "5.4 `Bridge.tsx`: whip blur (optional, at most one whip)",
+        "WhipBlur",
+        "6. Top 5 changes, ranked by visual impact",
+        "7. Limits"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/references/reports/motion.md",
+      "activeSha256": "2b81f2b465f79682fb4cc2086123a7c8a39263ba521c83b671de1fad4ca9891f",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/reports/outlines.md",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/reports/outlines.md",
+      "originalGitBlobSha1": "8b5973a3d231a9ba6fa8807fbab0552617d29cd8",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Measured outlines analysis",
+      "capabilities": [
+        "Outlines (black ink lines on the 3D world): reference vs ours",
+        "1. The gap in one paragraph",
+        "2. Measurements",
+        "2.1 Reference, per edge type (66 scans, 8 videos with scans + 6 more in the first pass)",
+        "2.2 Ours, same scans (20 scans on c_1042, c_1050, c_1075, c_140, c_1340, c_1450, c_1800, b_470)",
+        "2.3 Whole frames (all 20 reference videos, one frame every 3 s ≈ 357 frames; 39 of our b_/c_ stills; 540x960 scale)",
+        "3. Technique decision",
+        "4. Why ours shows almost none (old `ink.ts` + `Bridge.tsx`)",
+        "5. Recipe for our stack (postprocessing 6.37.2, three 0.175, R3F postprocessing 3.0.4)",
+        "5.1 Replace `src/videos/bridge/ink.ts` with `recipe/ink.ts`",
+        "5.2 `Bridge.tsx` (`Inner`), the only wiring change",
+        "5.3 Layers: keep camera-facing cards, sky and smoke out of the ink",
+        "5.4 Tuning and debugging (live: `fx.ink.set({...})`; view: `fx.ink.debug = 1` mask, `2` world normals)",
+        "5.5 Painted texture lines (yes, needed, in `paint.ts`, not in the post pass)",
+        "6. Comparison images (all in `references/outlines/`)",
+        "7. Top 5 changes by visual impact",
+        "Appendix: full `recipe/ink.ts` (drop-in replacement for `src/videos/bridge/ink.ts`)",
+        "NOINK",
+        "InkPass"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/references/reports/outlines.md",
+      "activeSha256": "d1579ab083a44bc6eb01bfc24f84a32f1de594aa6086072ec018c1f5c6dd87f6",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/reports/textures.md",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/reports/textures.md",
+      "originalGitBlobSha1": "5c609147a68a484c11843fa2418d6b0845c4e7b2",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Measured textures analysis",
+      "capabilities": [
+        "Textures: reference surface painting vs ours, and how to paint ours procedurally",
+        "0. Bottom line",
+        "1. Method",
+        "2. Files to look at",
+        "3. Measurements, reference vs ours",
+        "3.1 Deck planks (wooden planks / decks)",
+        "3.2 Wood walls, hulls, side beams",
+        "3.3 Stone, brick, cobbles, slabs",
+        "3.4 Plaster facades, windows, shutters",
+        "3.5 Roofs",
+        "3.6 Grass",
+        "3.7 Sand and dirt roads",
+        "3.8 Rocks",
+        "3.9 Metal and iron",
+        "3.10 Painted lines vs geometry ink (all at 1080p)",
+        "3.11 Water",
+        "3.12 Sky gradients (row medians over clean sky; `data/sky.json`, `side/sky_strips.png`)",
+        "3.13 Clouds (`data/clouds.json`)",
+        "4. Texel density",
+        "5. Implementation recipe (our stack: three.js 0.175, Lambert materials, CanvasTexture via `ctex`)",
+        "5.1 Parameters at a glance",
+        "5.2 `world.ts` changes (file and lines as of this study)",
+        "5.3 `build.ts` changes",
+        "5.4 Shot-level rules (for whoever tunes lights)",
+        "5.5 Acceptance checks after the first render (re-run `scripts/measure_patches.py` / `water.py` / `sky.py` on the new stills)",
+        "5.6 Prototype check (CPU preview, `proto/views_inline.html`, 540x960, 4x4 supersampled)",
+        "6. Top 5 changes, ranked by visual impact",
+        "7. Caveats",
+        "Appendix: `proto/paint_recipe.ts` (type-checked with `tsc --strict`; in reel-kit import `ctex` / `rng` from `./paint`)",
+        "planksHD",
+        "beamHD",
+        "stoneHD",
+        "cobbleHD",
+        "roofHD",
+        "grassHD",
+        "facadeHD",
+        "waterMarks",
+        "waterNear",
+        "waterFar",
+        "CLOUD_DAY",
+        "CLOUD_GOLD",
+        "cloudHD",
+        "chainHD",
+        "SKY",
+        "skyAt"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/references/reports/textures.md",
+      "activeSha256": "84ab50a9ce005195c153ca741756ef6d8e2dc57c91707902dfdd7aeb4e7a5b99",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short01_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short01_sheet.jpg",
+      "originalGitBlobSha1": "4f6245701a7e0b102ebcf5b71c2b1a03229e4c8b",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short01_sheet.jpg",
+      "activeSha256": "bf43ee790079cea80789096db6ec533c9049a6f63fe3fcf04b4be83e8e7d059e",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short02_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short02_sheet.jpg",
+      "originalGitBlobSha1": "c875113a805e6dd2124cea202b51355d30f78468",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short02_sheet.jpg",
+      "activeSha256": "b948f39146abda707c33adf7977e635417e7b38092b64791f4dd23065556572d",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short03_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short03_sheet.jpg",
+      "originalGitBlobSha1": "93743e613ad7883f62629675dd16fde71fb19604",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short03_sheet.jpg",
+      "activeSha256": "a26030a68ce59b8e09b67effa7dbfc72817264ed7f07a75f0ea9d3a4a24f9fc3",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short04_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short04_sheet.jpg",
+      "originalGitBlobSha1": "b864d486048014b8622b4b79b072f1ff480da8c4",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short04_sheet.jpg",
+      "activeSha256": "3e59dbdf1f68862a668991aa5cc5262232f28d2f5f724c2a3ea2506949f1ce8e",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short05_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short05_sheet.jpg",
+      "originalGitBlobSha1": "9a85ff9236d5c2a64f377e402512423f58ac30ba",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short05_sheet.jpg",
+      "activeSha256": "4fe5acca3dec20a70cd382a9b316e3ba24447ff6fcd68eeeb595f190f7e36ef7",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short06_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short06_sheet.jpg",
+      "originalGitBlobSha1": "578c6a4b868e0529e91adb11c9f9e95fd62c799e",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short06_sheet.jpg",
+      "activeSha256": "3eaddf75cdeafda5435cb086b83c9857dbbc2b88f175cb83a3f2bcba86201a98",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short07_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short07_sheet.jpg",
+      "originalGitBlobSha1": "39b860a8ad3d42d75bdb0c876e81962b8ea7b12b",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short07_sheet.jpg",
+      "activeSha256": "39fefd3131bc0e0035c082bc303b056f84ee2c3c6de6a2b692285e08ad0d5416",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short08_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short08_sheet.jpg",
+      "originalGitBlobSha1": "830458b2d80725d72c5e0960774ba8a3b9fad273",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short08_sheet.jpg",
+      "activeSha256": "b1708b955dba5a4b858aebcbce256968006f5206e09a3a1993454b16bc021e86",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short09_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short09_sheet.jpg",
+      "originalGitBlobSha1": "db297ba25daed47d67c6109544c3d8be1ff11821",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short09_sheet.jpg",
+      "activeSha256": "9c3a154849ef18263f16b803e2d2f73670249a9e366a04c4009329ce8339cd0c",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short10_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short10_sheet.jpg",
+      "originalGitBlobSha1": "d54fcbec1b20e0c68d2ae8c6632d37cedd9b0f0e",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short10_sheet.jpg",
+      "activeSha256": "c15e95b9bd920ae4ea1df39c1dc8a9557daf6a309ce40df78e8f98da88bdcb6f",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short11_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short11_sheet.jpg",
+      "originalGitBlobSha1": "a8acb8e26c6d91956c58f2348d7d6f58836e357b",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short11_sheet.jpg",
+      "activeSha256": "9f8df409104b695fa573d478c4e6a6cbb91c08a4281548500c8bce11bb480aad",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short12_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short12_sheet.jpg",
+      "originalGitBlobSha1": "7e0ef8c460e1266fa74a6f8ef49a03676b130333",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short12_sheet.jpg",
+      "activeSha256": "7274de55c7789d6db9ef5736cef67b07f58f5154fc8fd280c86704b1d75abc62",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short13_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short13_sheet.jpg",
+      "originalGitBlobSha1": "53275de690ae92fc4908e7ba0c7671ecd18a718b",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short13_sheet.jpg",
+      "activeSha256": "46918da534dae5fc5d68bca6071295a9e281108a7ddc705466e586913fa5f23e",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short14_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short14_sheet.jpg",
+      "originalGitBlobSha1": "32f91991edf15b3eb33a4fc5256c995a94cd1b5a",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short14_sheet.jpg",
+      "activeSha256": "8843f6b80f9383115d6f07bb979c79abf50584eb0cdc9b02bfa62e6929b60564",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short15_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short15_sheet.jpg",
+      "originalGitBlobSha1": "a531f0f928f3221b252984b2298117be5778429f",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short15_sheet.jpg",
+      "activeSha256": "4b55ccbc4ba0fb6cc67da82510e8fc14125ee8fbe6463e8b7417d3cdcb0b29c7",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short16_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short16_sheet.jpg",
+      "originalGitBlobSha1": "7cefa910a373be96998fd947b378bd5d6a246a63",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short16_sheet.jpg",
+      "activeSha256": "9017067a0a0d339ecc1d129a04b8249665eaf587cf3cc76291b157e01c2d0210",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short17_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short17_sheet.jpg",
+      "originalGitBlobSha1": "fb6592bf3552ccf9c7b2f45685326e4163b7874b",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short17_sheet.jpg",
+      "activeSha256": "e06ba638e97665fc88b5d3cabbeb65e7717bbfd08534692e9cc5a586c5285a21",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short18_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short18_sheet.jpg",
+      "originalGitBlobSha1": "df5ca325b424dcd395248cbb4b1e6090896704d8",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short18_sheet.jpg",
+      "activeSha256": "ff8937617184db9c492d11b218f8a85e685b7ca2159e63d8077ac55b7e819112",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short19_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short19_sheet.jpg",
+      "originalGitBlobSha1": "772ee337ba0c09869c686d0e3422041c865e9f33",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short19_sheet.jpg",
+      "activeSha256": "ff3160202d5f3e57723c0e165cefc95af32a1c93b96c6c12157f826c849a55ba",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "references/sheets/short20_sheet.jpg",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/references/sheets/short20_sheet.jpg",
+      "originalGitBlobSha1": "9ca742d285275e361fb594d1662c97460c3a6fca",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Style-study contact sheet",
+      "capabilities": [],
+      "dependencies": [],
+      "license": "Study-only imagery",
+      "activePath": "references/upstream/references/sheets/short20_sheet.jpg",
+      "activeSha256": "2b98da9443c978b3215269abfb3365f644e9cbec8fa3b42c9dd830909f7eaada",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/research/research-provenance.json",
+        "references/look-and-review.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "optional source study",
+        "lookup": "references/upstream/"
+      }
+    },
+    {
+      "sourcePath": "templates/SCRIPT_example.md",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/SCRIPT_example.md",
+      "originalGitBlobSha1": "3cf4837dcae20f08157bb6ea9c6c543929eccf07",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Example fact/script/timing structure",
+      "capabilities": [
+        "\"The Bridge That Fell for a Song\" — original script v1 (2026-10-30)"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/templates/SCRIPT_example.md",
+      "activeSha256": "96cebdcdb3f690b882045b0d4c389b9dea885c93dbe7591f9815b00db6c09644",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": "references/production.md",
+      "behavioralEvidence": [
+        "fixtures/direction-regression"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "legacy example",
+        "lookup": "assets/remotion-starter/DIRECTING.md; scripts/create-episode.py"
+      }
+    },
+    {
+      "sourcePath": "templates/audio/cues.md",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/audio/cues.md",
+      "originalGitBlobSha1": "e544e32d0384a3818419504ef5d46ccbd6038db5",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "cues audio component",
+      "capabilities": [
+        "The Bridge That Fell for a Song - soundtrack cue sheet",
+        "Files",
+        "Master loudness (own BS.1770-4 meter)",
+        "Voice on top: per-section loudness (LUFS, integrated per stem, at mix gain)",
+        "Music map (original march, Bb major, 120 bpm: quarter note = footfall)",
+        "SFX events"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/audio/cues.md",
+      "activeSha256": "2f95e83ccc22dd260589d866a9daefe0322dd8642e356b76b50854c319915daf",
+      "classification": "present",
+      "disposition": "example-specific",
+      "adaptedProductionPath": "scripts/directed-audio.py",
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json",
+        "references/audio-direction.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "legacy sound example",
+        "lookup": "retained shared starter; ordinary audio uses scripts/directed-audio.py"
+      }
+    },
+    {
+      "sourcePath": "templates/audio/dsp.py",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/audio/dsp.py",
+      "originalGitBlobSha1": "dda3e1679e55add078a4a83683da6cdc7d950459",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "dsp audio component",
+      "capabilities": [
+        "Own small DSP kit for \"The Bridge That Fell for a Song\" soundtrack (numpy + scipy only, no third-party audio code):",
+        "filters, noise colours, envelopes, STFT spectral shaping, modal / additive helpers, stereo placement,",
+        "synthetic reverb impulse responses, BS.1770-4 loudness (integrated / momentary / short-term / LRA), true peak,",
+        "16/24-bit WAV read/write.",
+        "ns",
+        "tt",
+        "dbg",
+        "rng",
+        "---------------------------------------------------------------- filters",
+        "_sos",
+        "lp",
+        "hp",
+        "bp",
+        "biquad",
+        "peq",
+        "shelf",
+        "reson",
+        "resbank",
+        "---------------------------------------------------------------- noise",
+        "colored",
+        "smooth_noise",
+        "---------------------------------------------------------------- envelopes / shaping",
+        "ramp",
+        "fades",
+        "curve",
+        "shape",
+        "phase",
+        "modal",
+        "impulse_train",
+        "---------------------------------------------------------------- stereo",
+        "pan",
+        "st",
+        "place",
+        "widen",
+        "---------------------------------------------------------------- reverb",
+        "make_ir",
+        "convolve_st",
+        "---------------------------------------------------------------- loudness (ITU-R BS.1770-4 / EBU R128)",
+        "kfilt",
+        "_blocks",
+        "integrated",
+        "momentary",
+        "momentary_max",
+        "short_term",
+        "lra",
+        "true_peak",
+        "norm_to",
+        "---------------------------------------------------------------- wav io",
+        "read_wav",
+        "write_wav"
+      ],
+      "dependencies": [
+        "import wave",
+        "import numpy as np",
+        "from scipy import signal"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/audio/dsp.py",
+      "activeSha256": "25784142a093af19fea1a0f72d7018ae85e88eb7803cd9a257a5edd3636a8f0f",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": "scripts/directed-audio.py",
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/approved-effect-integration-qa.json",
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "ordinary shared tool",
+        "lookup": "scripts/directed-audio.py"
+      }
+    },
+    {
+      "sourcePath": "templates/audio/instruments.py",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/audio/instruments.py",
+      "originalGitBlobSha1": "0fea5875bb5aef25ea150d11f71d7572dacce659",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "instruments audio component",
+      "capabilities": [
+        "Synthesized instruments for the original march (all own additive / modal synthesis):",
+        "brass (tuba, after-beat horns, stabs), glockenspiel, vibraphone, music box, fife, human whistle (phrase-level with",
+        "portamento, scoops, vibrato, breath), field snare (strokes, flams, buzz rolls), clash cymbal, triangle, timpani,",
+        "warm pad, plucked strings, brushes.",
+        "m2f",
+        "_env",
+        "---------------------------------------------------------------- brass",
+        "brass",
+        "---------------------------------------------------------------- mallets / bells",
+        "glock",
+        "vibes",
+        "musicbox",
+        "triangle",
+        "---------------------------------------------------------------- winds",
+        "fife",
+        "whistle",
+        "---------------------------------------------------------------- drums",
+        "snare",
+        "snare_roll",
+        "cymbal",
+        "timpani",
+        "brush",
+        "---------------------------------------------------------------- strings / pads",
+        "pluck",
+        "pad"
+      ],
+      "dependencies": [
+        "import numpy as np",
+        "from scipy import signal",
+        "from dsp import SR, TAU, ns, tt, rng, lp, hp, bp, reson, peq, colored, smooth_noise, ramp, fades, shape, phase, modal"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/audio/instruments.py",
+      "activeSha256": "13d881f66c591377caab5736d4a9120029a29de0d32db5fca81cd31308d3cca0",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": "scripts/directed-audio.py",
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/approved-effect-integration-qa.json",
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "ordinary shared tool",
+        "lookup": "scripts/directed-audio.py"
+      }
+    },
+    {
+      "sourcePath": "templates/audio/mix.py",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/audio/mix.py",
+      "originalGitBlobSha1": "998054a32da0dd50309cc22e3b835a38bf38304b",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "mix audio component",
+      "capabilities": [
+        "Final mix of \"The Bridge That Fell for a Song\": the voice (gain only) + original march score (ducked under speech,",
+        "per-section level automation relative to the voice) + synthesized SFX stem. Master gain to -15 LUFS integrated,",
+        "own 4x-oversampled look-ahead limiter for <= -1 dBTP, exactly 67.500 s / 48 kHz / stereo / 24-bit.",
+        "Writes mix.wav + stem_voice/music/sfx.wav (at mix gain, pre-limiter), cues.md (every SFX event, music map,",
+        "loudness report). Rendered stems are cached in _cache/ so a crash never costs a full re-render.",
+        "music level per section, LU relative to the voice in that section (after ducking); \"+3 dB music\" standard",
+        "(user standard: bed -10 instead of the old -13; sway/swing deliberately softer and warmer, rule/tourists leave room",
+        "for the hammer blows and the strolling footsteps)",
+        "music rides (start, end, dB): keep the quiet sentence-final words on top; the band blooms again in the gap after them",
+        "report sections = shots",
+        "log",
+        "cached",
+        "================================================================ voice",
+        "load_voice",
+        "speech_spans",
+        "duck_db",
+        "================================================================ music level automation",
+        "section_db",
+        "================================================================ limiter",
+        "limiter",
+        "================================================================ report helpers",
+        "lufs",
+        "section_table",
+        "ffmpeg_ebur",
+        "================================================================ main",
+        "main",
+        "write_cues"
+      ],
+      "dependencies": [
+        "import os",
+        "import sys",
+        "import time",
+        "import json",
+        "import subprocess",
+        "import numpy as np",
+        "from scipy import ndimage, signal",
+        "from dsp import (SR, ns, st, dbg, read_wav, write_wav, integrated, momentary, momentary_max, short_term, lra, true_peak, fades)",
+        "import timeline as T",
+        "import music",
+        "import music",
+        "import sfx"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/audio/mix.py",
+      "activeSha256": "25887c49f8a8e3c98d6a57abf75b71aa6586f93d40687f52d488cb457eb7391e",
+      "classification": "present",
+      "disposition": "example-specific",
+      "adaptedProductionPath": "scripts/directed-audio.py",
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json",
+        "references/audio-direction.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "legacy sound example",
+        "lookup": "retained shared starter; ordinary audio uses scripts/directed-audio.py"
+      }
+    },
+    {
+      "sourcePath": "templates/audio/music.py",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/audio/music.py",
+      "originalGitBlobSha1": "cfc7e0601edc5fe1365fc3a58b54ff5f824dedab",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "music audio component",
+      "capabilities": [
+        "Original light comedic military march for the bridge short, composed and synthesized here (Bb major, 120 bpm:",
+        "one quarter note = one footfall, the beat grid t = k * 0.5 s is the soldiers' step grid in every marching shot).",
+        "Sections follow the picture: hook tutti + whistlers | story march (band) | whistler solo -> column chorus -> nervous",
+        "falter | tension climb, dead stop on \"Then,\" | (silence through the snap, the drop and the deadpan joke) |",
+        "warm sway (84 bpm = the bridge's 0.7 Hz sway) | music-box waltz locked to the swing pushes | golden march + whistlers |",
+        "rule stabs on the hammer blows | lazy swung tourist version ending on \"tourists\".",
+        "theme A: (bar, beat, length in quarters, midi)  - whistle / fife register",
+        "where each section of the music sits (used for the cue sheet and the level automation)",
+        "swingb",
+        "theme",
+        "Band",
+        "_r",
+        "oompah",
+        "snare_bar",
+        "roll",
+        "melody",
+        "chorus",
+        "build",
+        "render"
+      ],
+      "dependencies": [
+        "import numpy as np",
+        "from dsp import SR, ns, rng, pan, place, fades, dbg, make_ir, convolve_st, integrated, lp, hp",
+        "import instruments as I",
+        "import timeline as T"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/audio/music.py",
+      "activeSha256": "46b54f2996cfed0bdae327644993b43944f67bb9046a4bec18832fd4d63879ed",
+      "classification": "present",
+      "disposition": "example-specific",
+      "adaptedProductionPath": "scripts/directed-audio.py",
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json",
+        "references/audio-direction.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "legacy sound example",
+        "lookup": "retained shared starter; ordinary audio uses scripts/directed-audio.py"
+      }
+    },
+    {
+      "sourcePath": "templates/audio/sfx.py",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/audio/sfx.py",
+      "originalGitBlobSha1": "521ea47298e1af80dc05a26a1b05ad5a6d0de202",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "sfx audio component",
+      "capabilities": [
+        "Every sound effect + ambience bed of the bridge short as a cue list timed to the picture (timeline.py), rendered",
+        "into one stereo SFX stem. Levels follow the user's standard mix: each EVENT has a \"naive\" level (LU relative to the",
+        "voice stem, measured as the event's max momentary loudness) and is placed SFX_DB = -6 dB under it; ambience BEDS",
+        "(integrated loudness) are not reduced. Distance to the camera adds gain, a low-pass and more valley reverb.",
+        "Cue",
+        "cues",
+        "================================================================ helpers for composite cues",
+        "_cut",
+        "_env",
+        "_golden",
+        "_flash",
+        "_murmur",
+        "_cheer",
+        "_bounces",
+        "_scuffle",
+        "_whoas",
+        "_splashes",
+        "_oofs",
+        "_groans",
+        "_debris",
+        "================================================================ render",
+        "render"
+      ],
+      "dependencies": [
+        "import math",
+        "import numpy as np",
+        "from dsp import (SR, ns, tt, rng, dbg, lp, hp, bp, peq, shelf, pan, st, place, fades, widen, make_ir, convolve_st,",
+        "import sfx_gen as G",
+        "import timeline as T"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/audio/sfx.py",
+      "activeSha256": "bf6ac4dccf8137014e96668f8a64275d4516cba3c3ee27a3316632465d2b50b9",
+      "classification": "present",
+      "disposition": "example-specific",
+      "adaptedProductionPath": "scripts/directed-audio.py",
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json",
+        "references/audio-direction.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "legacy sound example",
+        "lookup": "retained shared starter; ordinary audio uses scripts/directed-audio.py"
+      }
+    },
+    {
+      "sourcePath": "templates/audio/sfx_gen.py",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/audio/sfx_gen.py",
+      "originalGitBlobSha1": "298c878787d891aa9c7aa39328eba731117b4b73",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "sfx_gen audio component",
+      "capabilities": [
+        "Procedural sound effects for the bridge short (own numpy synthesis): marching boots on planks, deck flex + plank",
+        "creaks, chain rattle and groan, bolt strain, metal snap/ping, chain whip, timber tearing, wood crack, big splash,",
+        "droplets, river water, formant-synthesized crowd voices (oofs, whoa, murmur, hurrah) + applause, birds, crickets,",
+        "breeze, swing squeaks, pushes, hammer on a sign, strolling footsteps, whooshes.",
+        "_place_mono",
+        "================================================================ creak engine (stick-slip friction)",
+        "stick_slip",
+        "creak",
+        "clink",
+        "rattle",
+        "================================================================ marching boots",
+        "boot",
+        "column_stomp",
+        "deck_flex",
+        "chain_groan",
+        "================================================================ metal / bolt",
+        "bolt_strain",
+        "bolt_snap",
+        "whoosh",
+        "chain_whip",
+        "================================================================ timber + water",
+        "timber_tear",
+        "wood_crack",
+        "bubbles",
+        "splash_big",
+        "water_bed",
+        "================================================================ formant voices",
+        "vox",
+        "_track",
+        "vowel_track",
+        "oof",
+        "whoa",
+        "babble",
+        "hurrah",
+        "applause",
+        "================================================================ nature",
+        "bird_chirps",
+        "crickets",
+        "breeze",
+        "flag_flutter",
+        "================================================================ park, sign, tourists",
+        "swing_squeak",
+        "push_thump",
+        "hammer_hit",
+        "stroll_step"
+      ],
+      "dependencies": [
+        "import numpy as np",
+        "from scipy import signal",
+        "from dsp import (SR, TAU, ns, tt, rng, lp, hp, bp, reson, resbank, peq, colored, smooth_noise, ramp, fades, shape,"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/audio/sfx_gen.py",
+      "activeSha256": "c300d89d1716525e625c566b55703f186f84acaea49cbcc5fb1ee9eddabef179",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": "scripts/directed-audio.py",
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/approved-effect-integration-qa.json",
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "ordinary shared tool",
+        "lookup": "scripts/directed-audio.py"
+      }
+    },
+    {
+      "sourcePath": "templates/audio/timeline.py",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/audio/timeline.py",
+      "originalGitBlobSha1": "255edcb3375b41cda9fc44e4c77edbf9fc299e13",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "timeline audio component",
+      "capabilities": [
+        "Picture timeline mirrored (read-only) from your Remotion project/src/videos/bridge/story.ts + cast.ts so every sound lands on",
+        "the frame: shots, story time tau per shot, march phase (footfalls at tau = k * 0.5 s), bounce amp(), stomp(),",
+        "snap / drop / water, swing pushes, hammer hits, tourists' own stroll phases, and the camera's distance to the column.",
+        "id: (first frame, end frame, light, crowd)",
+        "shot_t",
+        "shot_at",
+        "tau_of",
+        "_lin",
+        "amp",
+        "stomp",
+        "hh",
+        "easeout",
+        "camera -> marching column distance (m) per shot, from the camera keys in story.ts (frame, move frames, metres)",
+        "column_distance",
+        "dist_fx",
+        "footfalls",
+        "tourist_steps",
+        "tourist_cam",
+        "swing_amp_deg",
+        "words"
+      ],
+      "dependencies": [
+        "import math",
+        "import numpy as np",
+        "import json"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/audio/timeline.py",
+      "activeSha256": "8c32670212ee73aa984a0f0fee9641c4c038532c68dd58d34f40890409f03c0f",
+      "classification": "present",
+      "disposition": "example-specific",
+      "adaptedProductionPath": "scripts/directed-audio.py",
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json",
+        "references/audio-direction.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "legacy sound example",
+        "lookup": "retained shared starter; ordinary audio uses scripts/directed-audio.py"
+      }
+    },
+    {
+      "sourcePath": "templates/bridge/Bridge.tsx",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/bridge/Bridge.tsx",
+      "originalGitBlobSha1": "a487a69d7e16c1bbac226473f410887e43101240",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Bridge scene/render component",
+      "capabilities": [
+        "BRIDGE_FRAMES",
+        "BridgeShort"
+      ],
+      "dependencies": [
+        "import React, { useEffect, useMemo, useState } from \"react\";",
+        "import * as THREE from \"three\";",
+        "import { AbsoluteFill, continueRender, delayRender, getInputProps, useCurrentFrame } from \"remotion\";",
+        "import { ThreeCanvas } from \"@remotion/three\";",
+        "import { useThree } from \"@react-three/fiber\";",
+        "import { EffectComposer } from \"@react-three/postprocessing\";",
+        "import { BlendFunction, BloomEffect, ToneMappingEffect, ToneMappingMode } from \"postprocessing\";",
+        "import { World, loadKit } from \"./world\";",
+        "import { InkPass, noInkFallback } from \"./ink\";",
+        "import { LensBlur, GrainEffect } from \"./lensblur\";",
+        "import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from \"./grade\";",
+        "import { Kit } from \"./build\";",
+        "import { TOTAL, FLASH_AT, SHOTS, layersAt, dofAt } from \"./story\";"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/src/videos/bridge/Bridge.tsx",
+      "activeSha256": "835007abd5ad9b1ee5f76ed5ce1c64dc9a10558efa590369d70e506be8651d2f",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "legacy composition",
+        "lookup": "assets/remotion-starter/src/Root.tsx; registered outside story-short-v1"
+      }
+    },
+    {
+      "sourcePath": "templates/bridge/build.ts",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/bridge/build.ts",
+      "originalGitBlobSha1": "83a60bd586044ad15b1b6a8f086c0c8d039d7b79",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "build scene/render component",
+      "capabilities": [
+        "V",
+        "lam",
+        "quad",
+        "tri",
+        "boxGeo",
+        "Batch",
+        "Strand",
+        "prop",
+        "kitClone",
+        "house",
+        "flagTex",
+        "buildTown"
+      ],
+      "dependencies": [
+        "import * as THREE from \"three\";",
+        "import { mergeGeometries } from \"three/examples/jsm/utils/BufferGeometryUtils.js\";",
+        "import { D0 } from \"./story\";",
+        "import { brick, rng, ctex, rep, facadeHD, roofHD, stoneHD } from \"./paint\";",
+        "import { twoTone } from \"./shade\";"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/src/videos/bridge/build.ts",
+      "activeSha256": "123661159440d3f80a279b858e944d375c11565dfe4444867e9e2aff857f130d",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "ordinary geometry and optional constructors",
+        "lookup": "assets/remotion-starter/src/studio/set-layout.ts; references/production.md"
+      }
+    },
+    {
+      "sourcePath": "templates/bridge/cardshade.ts",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/bridge/cardshade.ts",
+      "originalGitBlobSha1": "5b861648c8da53e88a8fdbc5759ca082260e2dfd",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "cardshade scene/render component",
+      "capabilities": [
+        "GRAD_K",
+        "GRAD_KB",
+        "TINT_K",
+        "CARD_K",
+        "cardShade",
+        "blobMaterial"
+      ],
+      "dependencies": [
+        "import * as THREE from \"three\";",
+        "import { LFB, CHAR } from \"./shade\";"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/src/videos/bridge/cardshade.ts",
+      "activeSha256": "1fd5ac260f6b3bd9870c02de0b9ba1048feac7e371d64ba71c41332ecc0797f9",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "ordinary renderer",
+        "lookup": "assets/remotion-starter/src/studio/episode-world.ts; human-walker.ts; foot-contact.ts"
+      }
+    },
+    {
+      "sourcePath": "templates/bridge/cast.ts",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/bridge/cast.ts",
+      "originalGitBlobSha1": "f540a1e1d851d9a18713d5c224b36441cad561c9",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "cast scene/render component",
+      "capabilities": [
+        "Pool",
+        "SU",
+        "SU_SWING",
+        "Actor",
+        "Fx",
+        "HITS",
+        "SIGN_AT",
+        "SWING_T",
+        "swingAmp",
+        "swingAngle",
+        "stage",
+        "snapFx",
+        "splashFx",
+        "creakFx"
+      ],
+      "dependencies": [
+        "import * as THREE from \"three\";",
+        "import {",
+        "import {",
+        "import { LIGHTS } from \"./lights\";",
+        "import { NOINK } from \"./ink\";",
+        "import { cardShade, blobMaterial, CARD_K } from \"./cardshade\";"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/src/videos/bridge/cast.ts",
+      "activeSha256": "263810c8382b7bd5221032fdb58a0a2b3079b0d655e2c02d7eef370b192e8a9b",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "ordinary actor foundations and legacy action examples",
+        "lookup": "assets/remotion-starter/src/studio/human-walker.ts; Actor/Pool and scale"
+      }
+    },
+    {
+      "sourcePath": "templates/bridge/grade.ts",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/bridge/grade.ts",
+      "originalGitBlobSha1": "9d7386dccc65a6844cda07bdac48141560ba0f2a",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "grade scene/render component",
+      "capabilities": [
+        "tintRGB",
+        "KX",
+        "monoTangents",
+        "GRADE_DAY",
+        "GRADE_GOLDEN",
+        "GradeEffect",
+        "GRADE_DAY2",
+        "GRADE_GOLDEN2",
+        "GRADES",
+        "GRADE_STRENGTH",
+        "gradeFor"
+      ],
+      "dependencies": [
+        "import { Effect, BlendFunction } from \"postprocessing\";",
+        "import { Uniform, Vector3, Vector2 } from \"three\";"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/src/videos/bridge/grade.ts",
+      "activeSha256": "7990d14890fd5b3c1a9eeca025dcd182bc80b354088deb24259bd8ad665a8460",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "ordinary renderer",
+        "lookup": "assets/remotion-starter/src/studio/EpisodeScene.tsx"
+      }
+    },
+    {
+      "sourcePath": "templates/bridge/ink.ts",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/bridge/ink.ts",
+      "originalGitBlobSha1": "a169e9cc052aaab8f4e96f6cf6ebf6495746d355",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "ink scene/render component",
+      "capabilities": [
+        "NOINK",
+        "InkPass",
+        "noInkFallback"
+      ],
+      "dependencies": [
+        "import * as THREE from \"three\";",
+        "import { Pass } from \"postprocessing\";"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/src/videos/bridge/ink.ts",
+      "activeSha256": "081e2312e270db2e155dc27f12918bf2f33c8afdc6fad2d64ac5c21a01052e90",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "ordinary renderer",
+        "lookup": "assets/remotion-starter/src/studio/EpisodeScene.tsx; author-selected layer masks"
+      }
+    },
+    {
+      "sourcePath": "templates/bridge/lensblur.ts",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/bridge/lensblur.ts",
+      "originalGitBlobSha1": "277acf65187be0f2be2e7cb0af349fd4a3f52196",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "lensblur scene/render component",
+      "capabilities": [
+        "LensBlurEffect",
+        "LensBlur",
+        "GrainEffect"
+      ],
+      "dependencies": [
+        "import { Effect, EffectAttribute, BlendFunction } from \"postprocessing\";",
+        "import { Uniform } from \"three\";"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/src/videos/bridge/lensblur.ts",
+      "activeSha256": "9127af79670739c43126c603ee1afd42b25b4f79881d9a77d4656b2de50c769b",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "ordinary renderer; authored selective defocus",
+        "lookup": "assets/remotion-starter/src/studio/EpisodeScene.tsx; default sharp"
+      }
+    },
+    {
+      "sourcePath": "templates/bridge/lights.ts",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/bridge/lights.ts",
+      "originalGitBlobSha1": "524e477afd5abec7853028a4565c164a78503b73",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "lights scene/render component",
+      "capabilities": [
+        "LIGHTS",
+        "LOOK"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/src/videos/bridge/lights.ts",
+      "activeSha256": "3680bf5d46f243e6989eb883e48d7e4d83d985e855e68a3a89dfb299f026b935",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "ordinary renderer defaults",
+        "lookup": "assets/remotion-starter/src/studio/episode-world.ts"
+      }
+    },
+    {
+      "sourcePath": "templates/bridge/paint.ts",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/bridge/paint.ts",
+      "originalGitBlobSha1": "2634aa20663299b3c2fdee4d2094ef5c9c0f50be",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "paint scene/render component",
+      "capabilities": [
+        "rng",
+        "ctex",
+        "rep",
+        "jit",
+        "grass",
+        "cobble",
+        "stone",
+        "planks",
+        "beam",
+        "water",
+        "bed",
+        "roof",
+        "brick",
+        "chainTex",
+        "facade",
+        "planksHD",
+        "beamHD",
+        "stoneHD",
+        "cobbleHD",
+        "roofHD",
+        "grassHD",
+        "facadeHD",
+        "waterMarks",
+        "waterNear",
+        "waterFar",
+        "CLOUD_DAY",
+        "CLOUD_GOLD",
+        "cloudHD",
+        "chainHD"
+      ],
+      "dependencies": [
+        "import * as THREE from \"three\";"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/src/videos/bridge/paint.ts",
+      "activeSha256": "87fd1869dda4d535a6e3c3dd8c72cacd95c090050fbf5b65eb9a2abcea61a745",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "ordinary material foundation and optional maps",
+        "lookup": "assets/remotion-starter/src/studio/set-layout.ts; references/production.md"
+      }
+    },
+    {
+      "sourcePath": "templates/bridge/shade.ts",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/bridge/shade.ts",
+      "originalGitBlobSha1": "2866d9abda2334cac511807219a67979f7ad7d7a",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "shade scene/render component",
+      "capabilities": [
+        "TONE",
+        "CHAR",
+        "LFB",
+        "twoTone",
+        "untone"
+      ],
+      "dependencies": [
+        "import * as THREE from \"three\";"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/src/videos/bridge/shade.ts",
+      "activeSha256": "8ae15854315c3e365dbb181e8d85570e19fe2655069e3dc6c76c2412a51c41a5",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "ordinary renderer",
+        "lookup": "assets/remotion-starter/src/studio/episode-world.ts"
+      }
+    },
+    {
+      "sourcePath": "templates/bridge/story.ts",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/bridge/story.ts",
+      "originalGitBlobSha1": "1d999ebfe6e3ea0805e5a77d4ab0274e56696227",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "story scene/render component",
+      "capabilities": [
+        "FPS",
+        "TOTAL",
+        "D0",
+        "HALF",
+        "FILES",
+        "ROW_GAP",
+        "COUNT",
+        "PARK",
+        "clamp01",
+        "smooth",
+        "easeOut",
+        "front",
+        "marchPhase",
+        "SNAP",
+        "amp",
+        "stomp",
+        "shapeZ",
+        "dropW",
+        "dropU",
+        "DROP_H",
+        "deckY",
+        "SHOTS",
+        "XFADE",
+        "FLASH_AT",
+        "shotAt",
+        "layersAt",
+        "bridgeState",
+        "glide",
+        "ANCHOR",
+        "snapEnd",
+        "kickAt",
+        "camAt",
+        "keyEnd",
+        "DOF",
+        "dofAt",
+        "focusAt",
+        "FOREGROUND"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/src/videos/bridge/story.ts",
+      "activeSha256": "1f6f46068fb983856dcdde2d292e12370ee225258eca4a6e3e1e1d67b74db781",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": "scripts/action-camera.ts",
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json",
+        "assets/verification/2026-11-22/history-timeline-qa.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "legacy clock",
+        "lookup": "assets/remotion-starter/src/studio/action-camera.ts; packet drives ordinary camera"
+      }
+    },
+    {
+      "sourcePath": "templates/bridge/toon.ts",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/bridge/toon.ts",
+      "originalGitBlobSha1": "69a82595dc4113dc1778be130e31bba053876bc1",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "toon scene/render component",
+      "capabilities": [
+        "INK",
+        "SKIN",
+        "mul",
+        "shade",
+        "mix",
+        "RIFLEMAN",
+        "OFFICER",
+        "KID",
+        "PARENT",
+        "SKINS",
+        "soldier",
+        "townsfolk",
+        "Pen",
+        "blobPts",
+        "headBlob",
+        "thickAngle",
+        "bodyFront",
+        "bodySide",
+        "swingKid",
+        "fxNote",
+        "fxBurst",
+        "fxSplash",
+        "fxPuff",
+        "fxStars",
+        "fxCreak",
+        "fxRing",
+        "fxSign",
+        "fxCloud",
+        "fxShadow",
+        "fxContact",
+        "fxPlank",
+        "fxDrum",
+        "fxBlob"
+      ],
+      "dependencies": [],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/src/videos/bridge/toon.ts",
+      "activeSha256": "3e7339890ce841566ff58d2dd265dd9dcaf58ff5aae6190a1c7775863d47d3ac",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": "scripts/human-walker.ts",
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json",
+        "assets/verification/2026-11-22/walking-rig-qa.json",
+        "assets/verification/2026-11-22/compact-torso-qa.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "ordinary illustrated body and limbs",
+        "lookup": "assets/remotion-starter/src/studio/human-walker.ts"
+      }
+    },
+    {
+      "sourcePath": "templates/bridge/world.ts",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/bridge/world.ts",
+      "originalGitBlobSha1": "8a1a433902f6e39a8ca01e1b1f5f4c1f3ca5cfdf",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "world scene/render component",
+      "capabilities": [
+        "loadKit",
+        "chainY",
+        "BOLT",
+        "World",
+        "quadUp",
+        "wallQuad"
+      ],
+      "dependencies": [
+        "import * as THREE from \"three\";",
+        "import { GLTFLoader } from \"three/examples/jsm/loaders/GLTFLoader.js\";",
+        "import { staticFile } from \"remotion\";",
+        "import { Batch, Strand, boxGeo, V, lam, buildTown, flagTex, Kit, Ray, kitClone } from \"./build\";",
+        "import { beam, bed, rep, ctex, planksHD, beamHD, stoneHD, cobbleHD, grassHD, chainHD, waterNear, waterFar, cloudHD } from \"./paint\";",
+        "import { Pen, fxSign } from \"./toon\";",
+        "import { LIGHTS, LOOK, LightPreset } from \"./lights\";",
+        "import { TONE, CHAR, LFB, twoTone, untone } from \"./shade\";",
+        "import { NOINK } from \"./ink\";",
+        "import { Pool, Actor, Fx, stage, snapFx, splashFx, creakFx, SIGN_AT, SU_SWING } from \"./cast\";",
+        "import { FPS, D0, SHOTS, PARK, ANCHOR, SNAP, camAt, bridgeState, deckY, dropW, shapeZ, snapEnd, front, BridgeState, V3, smooth, FOREGROUND, ShotDef } from \"./story\";"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/src/videos/bridge/world.ts",
+      "activeSha256": "30e76897f04e47a6e2295b78a5a5f3caca391771549b9c32dfa55f98603fccab",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "legacy world",
+        "lookup": "assets/remotion-starter/src/studio/episode-world.ts; ordinary environment"
+      }
+    },
+    {
+      "sourcePath": "templates/sandbox_index_example.tsx",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/sandbox_index_example.tsx",
+      "originalGitBlobSha1": "87d8d357a38144746442a4f684b5f0b87e892e1e",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "Isolated composition entry",
+      "capabilities": [],
+      "dependencies": [
+        "import React from \"react\";",
+        "import { Composition, registerRoot } from \"remotion\";",
+        "import { BridgeShort, BRIDGE_FRAMES } from \"../../videos/bridge_world/Bridge\";"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/templates/sandbox_index_example.tsx",
+      "activeSha256": "dad6982c22295676582b23aa38995fc816fd2c9c18b810c1edb7f99304c19986",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": "references/production.md",
+      "behavioralEvidence": [
+        "fixtures/direction-regression"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "legacy example",
+        "lookup": "assets/remotion-starter/src/Root.tsx"
+      }
+    },
+    {
+      "sourcePath": "templates/scripts/bridge-stills.mjs",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/scripts/bridge-stills.mjs",
+      "originalGitBlobSha1": "09df2a07b60822b16a14376703bc392d14eadd0f",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "bridge-stills production utility",
+      "capabilities": [],
+      "dependencies": [
+        "import fs from \"node:fs\";",
+        "import { bundle } from \"@remotion/bundler\";",
+        "import { renderStill, selectComposition } from \"@remotion/renderer\";",
+        "import path from \"node:path\";"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/templates/scripts/bridge-stills.mjs",
+      "activeSha256": "ddbd9d6db73273e29b77cd944d99bf77d2bfaede0135a06693203fa546f8030c",
+      "classification": "present",
+      "disposition": "example-specific",
+      "adaptedProductionPath": "references/production.md",
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "engineering or legacy example",
+        "lookup": "references/fixtures.md; ordinary review uses scripts/review-episode.py"
+      }
+    },
+    {
+      "sourcePath": "templates/scripts/bridge_merge.py",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/scripts/bridge_merge.py",
+      "originalGitBlobSha1": "0d2160131c8c15c10755624dcac1f52f27b3862c",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "bridge_merge production utility",
+      "capabilities": [
+        "Merge the four look sandboxes back into the main bridge folder, by owned files.",
+        "Backs up main first (backup/bridge_<time>/), copies each sandbox's owned files, reports which owned files are",
+        "missing or unchanged. Usage: python scripts/bridge_merge.py [cam,world,char,post]"
+      ],
+      "dependencies": [
+        "import os, shutil, sys, time, filecmp"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "references/upstream/templates/scripts/bridge_merge.py",
+      "activeSha256": "d9a7223eb1a0f0711b153b539dbfd9afb14567b14c8ecd66e2e5278146b49a1f",
+      "classification": "present",
+      "disposition": "example-specific",
+      "adaptedProductionPath": "references/production.md",
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/render-receipt.json"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "engineering or legacy example",
+        "lookup": "references/fixtures.md; ordinary review uses scripts/review-episode.py"
+      }
+    },
+    {
+      "sourcePath": "templates/scripts/bridge_shots.py",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/scripts/bridge_shots.py",
+      "originalGitBlobSha1": "54ecdeb1ecc666619517ea8f5e358d8f6b4b6ba6",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "bridge_shots production utility",
+      "capabilities": [
+        "Writes out/bridge/shots.json (shot frame ranges, crossfade windows, flash) from story.ts for scripts/short_qa.py.",
+        "planned hard cuts inside shots, and 7-frame flip kicks (SNAP / DROP1 / hammer blows)"
+      ],
+      "dependencies": [
+        "import json, re, sys"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/scripts/bridge_shots.py",
+      "activeSha256": "2965397e1e570a36f0bc990ff291f491a54f707aad88ee2541dad91258a30eff",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/implementation-verification.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "engineering or legacy example",
+        "lookup": "references/fixtures.md; ordinary review uses scripts/review-episode.py"
+      }
+    },
+    {
+      "sourcePath": "templates/scripts/sbs_sheet.py",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/scripts/sbs_sheet.py",
+      "originalGitBlobSha1": "cbdfe7b2958713eb5c41bf8da08bbf22c30acc0b",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "sbs_sheet production utility",
+      "capabilities": [
+        "Side-by-side review sheet: row 1 = our frames, row 2 = reference frames, all scaled to the same height.",
+        "Usage: python scripts/sbs_sheet.py out.jpg --ours a.jpg b.jpg ... --ref r1.jpg r2.jpg ... [--h 640]",
+        "row"
+      ],
+      "dependencies": [
+        "import sys",
+        "from PIL import Image"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/scripts/sbs_sheet.py",
+      "activeSha256": "1f5f38d2cb307dee63e72384696b10f43c4b82adf50e7ffe9ddbceab22aa3d4d",
+      "classification": "present",
+      "disposition": "original present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "references/implementation-verification.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "engineering or legacy example",
+        "lookup": "references/fixtures.md; ordinary review uses scripts/review-episode.py"
+      }
+    },
+    {
+      "sourcePath": "templates/scripts/short_qa.py",
+      "sourceRevision": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "originalPath": "references/upstream/templates/scripts/short_qa.py",
+      "originalGitBlobSha1": "0158afe2fb6dd884815fa4a6a35260176f9522ba",
+      "originalMatchesPinnedAfterNewlineNormalization": true,
+      "purpose": "short_qa production utility",
+      "capabilities": [
+        "Frame-by-frame QA of a rendered vertical short (every frame at 30 fps): specs, loudness, per-frame luma / saturation /",
+        "motion, black-white-frozen-pop detection (ignoring planned flashes and crossfades), per-shot colour stats and 2 s",
+        "contact sheets (60 frames each, frame numbers burned in for the reviewer only).",
+        "Usage: python scripts/short_qa.py <video.mp4> <outdir> [shots.json]",
+        "  shots.json: [{\"id\":1,\"a\":0,\"b\":130}, ...] plus optional {\"flash\":[130,134], \"xfade\":[[1131,1137], ...]}",
+        "2 s contact sheets, 10 x 6 frames of 108x192 each"
+      ],
+      "dependencies": [
+        "import json, os, subprocess, sys",
+        "import numpy as np",
+        "from PIL import Image, ImageDraw"
+      ],
+      "license": "MIT; preserve LICENSE",
+      "activePath": "assets/remotion-starter/scripts/short_qa.py",
+      "activeSha256": "aaede4386f7c7c77cbe0f614caddc2e02b8002c0b01d5e971ee79013ecafaf06",
+      "classification": "equivalent",
+      "disposition": "equivalent present",
+      "adaptedProductionPath": null,
+      "behavioralEvidence": [
+        "assets/verification/2026-11-22/windows-qa-compatibility.md",
+        "assets/verification/2026-11-22/freeze-detector-regression.md"
+      ],
+      "acceptanceLimit": "Original file presence is verified; runtime/artistic acceptance is governed by the cited report, not inferred for every original example.",
+      "currentRouting": {
+        "role": "engineering or legacy example",
+        "lookup": "references/fixtures.md; ordinary review uses scripts/review-episode.py"
+      }
+    }
+  ],
+  "currentRouteAudit": {
+    "baseline": "5dadcf389d22",
+    "pinnedGitBlobChecks": {
+      "exact": 58,
+      "lineEndingEquivalent": 40
+    },
+    "normalEntry": "SKILL.md",
+    "scope": "Current paths, imports, and downstream entry roles. Original disposition and reporting fields retain their prior historical context. Runtime evidence and acceptance still require the specific cited proof."
+  }
+}

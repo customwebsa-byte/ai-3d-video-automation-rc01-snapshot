@@ -1,0 +1,667 @@
+{
+  "topic": "Earth/Sun diameter versus volume",
+  "fps": 30,
+  "status": "Text-only provisional source; not timing-locked or compiler-validated",
+  "estimatedDurationSeconds": 64,
+  "estimatedFrames": 1920,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "language": "English",
+    "captions": "Not requested; factual diagram labels only"
+  },
+  "evidence": {
+    "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+    "basis": "Supplied factual notes only; no browsing",
+    "diameterRatioApprox": 109,
+    "derivedCube": 1295029,
+    "volumeRatioApprox": "1.3 million",
+    "limits": [
+      "Not a literal intact-planet packing claim",
+      "Display spacing is illustrative, not orbital separation",
+      "Integer arithmetic derives from an approximate diameter ratio"
+    ]
+  },
+  "look": {
+    "lighting": "A bright neutral",
+    "world": "Painted inked 3D science gallery",
+    "cameraBaselineTravelFrames": 22,
+    "cast": []
+  },
+  "geometry": {
+    "earthHero": {
+      "id": "earth-hero",
+      "center": [
+        1,
+        -60,
+        0
+      ],
+      "radius": 0.5,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "invariant": "Same geometry, world position and identifying texture at every frame",
+      "appearance": "Blue sphere, ochre continent, white curl"
+    },
+    "sun": {
+      "center": [
+        55,
+        0,
+        0
+      ],
+      "radius": 54.5,
+      "solid": true
+    },
+    "ruler": {
+      "start": [
+        0.5,
+        -60,
+        0
+      ],
+      "end": [
+        109.5,
+        -60,
+        0
+      ],
+      "slots": 109,
+      "slotWidth": 1,
+      "labels": "First unit, grouped indexes, endpoint 109",
+      "meaning": "One-dimensional Earth-width steps"
+    },
+    "genericSpheres": [
+      {
+        "center": [
+          126,
+          -60,
+          0
+        ],
+        "radius": 0.5
+      },
+      {
+        "center": [
+          130,
+          -60,
+          0
+        ],
+        "radius": 1
+      }
+    ],
+    "dimensionGuides": "Three perpendicular diameter guides; factor products as overlays; no packed planets",
+    "farViewReadability": "Earth locator line and grouped tick indexes; never enlarge Earth in the main world"
+  },
+  "events": {
+    "start": {
+      "frame": 0
+    },
+    "openingLaunch": {
+      "phrase": "109 Earths across",
+      "occurrence": 1
+    },
+    "openingArrival": {
+      "phrase": "109 Earths across",
+      "occurrence": 1,
+      "offsetFrames": 22
+    },
+    "unit": {
+      "phrase": "Start with this Earth marker",
+      "occurrence": 1
+    },
+    "ruler": {
+      "phrase": "Now follow a ruler",
+      "occurrence": 1
+    },
+    "rulerArrival": {
+      "phrase": "Now follow a ruler",
+      "occurrence": 1,
+      "offsetFrames": 22
+    },
+    "length": {
+      "phrase": "That is a length comparison",
+      "occurrence": 1
+    },
+    "double": {
+      "phrase": "Here's the switch",
+      "occurrence": 1
+    },
+    "dimensions": {
+      "phrase": "Why eight",
+      "occurrence": 1
+    },
+    "width": {
+      "phrase": "twice the width",
+      "occurrence": 1
+    },
+    "height": {
+      "phrase": "twice the height",
+      "occurrence": 1
+    },
+    "depth": {
+      "phrase": "twice the depth",
+      "occurrence": 1
+    },
+    "cube": {
+      "phrase": "Now apply the same rule",
+      "occurrence": 1
+    },
+    "result": {
+      "phrase": "The arithmetic gives",
+      "occurrence": 1
+    },
+    "limits": {
+      "phrase": "That is a comparison of volumes",
+      "occurrence": 1
+    },
+    "payoff": {
+      "phrase": "Come back to our original Earth",
+      "occurrence": 1
+    },
+    "returnLaunch": {
+      "phrase": "One Sun, two different measurements",
+      "occurrence": 1
+    },
+    "returnArrival": {
+      "phrase": "One Sun, two different measurements",
+      "occurrence": 1,
+      "offsetFrames": 22
+    }
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "anchor": "start",
+      "purpose": "Establish two different comparisons",
+      "narration": "The Sun is about 109 Earths across—but about 1.3 million Earth volumes. How can both comparisons be right?",
+      "estimatedRange": [
+        0,
+        150
+      ],
+      "focus": "Earth to ruler to two quantity cards",
+      "camera": {
+        "world": {
+          "pos": [
+            55,
+            0,
+            190
+          ],
+          "look": [
+            55,
+            -10,
+            0
+          ],
+          "fov": 48,
+          "roll": 0
+        },
+        "worldStart": {
+          "pos": [
+            1,
+            -60,
+            5
+          ],
+          "look": [
+            1,
+            -60,
+            0
+          ],
+          "fov": 42,
+          "roll": 0
+        },
+        "openingArrivalFrames": 22,
+        "travelFrames": 22,
+        "delayFrames": 0
+      },
+      "staging": "Begin close on Earth; launch on openingLaunch, arrive on openingArrival; show separate VOLUME card on million",
+      "cameraImplementation": "Delay first travel until openingLaunch; do not treat openingArrivalFrames as frame 22 from the start. Implement phrase-resolved keys in story.ts."
+    },
+    {
+      "id": "unit",
+      "anchor": "unit",
+      "purpose": "Fix the Earth-width unit",
+      "narration": "Start with this Earth marker. Its width stays fixed.",
+      "estimatedRange": [
+        150,
+        240
+      ],
+      "focus": "earth-hero and first ruler slot",
+      "camera": {
+        "world": {
+          "pos": [
+            4,
+            -57,
+            15
+          ],
+          "look": [
+            1,
+            -60,
+            0
+          ],
+          "fov": 42,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 0
+      },
+      "staging": "Highlight identifying continent and the unit-width slot without changing geometry"
+    },
+    {
+      "id": "ruler",
+      "anchor": "ruler",
+      "purpose": "Measure one diameter",
+      "narration": "Now follow a ruler across the Sun's diameter: 109 Earth-width steps, from one side to the other.",
+      "estimatedRange": [
+        240,
+        405
+      ],
+      "focus": "Measurement cursor and endpoint 109",
+      "camera": {
+        "world": {
+          "pos": [
+            55,
+            -20,
+            190
+          ],
+          "look": [
+            55,
+            -20,
+            0
+          ],
+          "fov": 48,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 0
+      },
+      "staging": "Cursor progresses along grouped tick indexes; reveal full bracket corresponding to Sun x diameter. Settle near-frontally before numeric comparison."
+    },
+    {
+      "id": "length",
+      "anchor": "length",
+      "purpose": "Distinguish length from volume",
+      "narration": "That is a length comparison. It tells you how wide, not how much volume.",
+      "estimatedRange": [
+        405,
+        540
+      ],
+      "focus": "ONE LENGTH label then neighboring sphere stand",
+      "camera": {
+        "world": {
+          "pos": [
+            125,
+            -40,
+            25
+          ],
+          "look": [
+            128,
+            -59,
+            0
+          ],
+          "fov": 46,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 0
+      },
+      "staging": "Display ONE LENGTH before departing ruler; keep Earth fixed offscreen"
+    },
+    {
+      "id": "double",
+      "anchor": "double",
+      "purpose": "Demonstrate small-factor similar-sphere scaling",
+      "narration": "Here's the switch. Compare two similar spheres, and make one twice the diameter. Its volume becomes eight times as large.",
+      "estimatedRange": [
+        540,
+        720
+      ],
+      "focus": "Two generic similar spheres and 2× / 8× labels",
+      "camera": {
+        "world": {
+          "pos": [
+            128,
+            -57,
+            12
+          ],
+          "look": [
+            128,
+            -60,
+            0
+          ],
+          "fov": 42,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 0
+      },
+      "staging": "Reveal the larger generic sphere and labels at their phrases; no Earth scaling or sphere packing"
+    },
+    {
+      "id": "dimensions",
+      "anchor": "dimensions",
+      "purpose": "Expose all three scale factors",
+      "narration": "Why eight? The scale change acts in three dimensions: twice the width, twice the height, and twice the depth. Two times two times two makes eight.",
+      "estimatedRange": [
+        720,
+        930
+      ],
+      "focus": "Width, height, depth guides then 2 × 2 × 2 = 8",
+      "camera": {
+        "world": {
+          "pos": [
+            135,
+            -56,
+            10
+          ],
+          "look": [
+            130,
+            -60,
+            0
+          ],
+          "fov": 42,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 0
+      },
+      "staging": "Reveal each perpendicular diameter guide on width/height/depth event; settle for product. Guides explain scaling, not rectangular sphere shape."
+    },
+    {
+      "id": "cube",
+      "anchor": "cube",
+      "purpose": "Apply the demonstrated operation to 109",
+      "narration": "Now apply the same rule to the Sun comparison. The diameter factor is about 109. Cube that factor: 109 times 109 times 109.",
+      "estimatedRange": [
+        930,
+        1170
+      ],
+      "focus": "Sun with three perpendicular 109 diameter guides",
+      "camera": {
+        "world": {
+          "pos": [
+            155,
+            60,
+            235
+          ],
+          "look": [
+            55,
+            0,
+            0
+          ],
+          "fov": 48,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 0
+      },
+      "staging": "Return through coherent gallery space with ruler endpoint as landmark; reveal factor for each dimension then product"
+    },
+    {
+      "id": "result",
+      "anchor": "result",
+      "purpose": "Separate arithmetic integer from rounded volume ratio",
+      "narration": "The arithmetic gives 1,295,029—about 1.3 million.",
+      "estimatedRange": [
+        1170,
+        1260
+      ],
+      "focus": "1,295,029 then APPROX 1.3 MILLION VOLUMES",
+      "camera": {
+        "world": {
+          "pos": [
+            55,
+            0,
+            185
+          ],
+          "look": [
+            55,
+            0,
+            0
+          ],
+          "fov": 48,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 0
+      },
+      "staging": "Settle frontally before large overlay; mark approximate comparison explicitly"
+    },
+    {
+      "id": "limits",
+      "anchor": "limits",
+      "purpose": "Exclude packing and orbital-distance interpretations",
+      "narration": "That is a comparison of volumes. It is not a promise that you could pack that many intact planets inside a hollow Sun. And the spacing in this drawing is only for the demonstration.",
+      "estimatedRange": [
+        1260,
+        1530
+      ],
+      "focus": "VOLUME COMPARISON and ILLUSTRATIVE SPACING badges",
+      "camera": {
+        "world": {
+          "pos": [
+            64,
+            -20,
+            185
+          ],
+          "look": [
+            55,
+            -8,
+            0
+          ],
+          "fov": 48,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 0
+      },
+      "staging": "Cross out a separate abstract packing icon; never show hollow Sun or actual planets packed inside it"
+    },
+    {
+      "id": "payoff",
+      "anchor": "payoff",
+      "purpose": "Close the unchanged-marker loop and answer the opening",
+      "narration": "Come back to our original Earth. The marker never grew; the camera changed our view. One Sun, two different measurements: about 109 times the diameter, and about 1.3 million times the volume. Same comparison, three dimensions.",
+      "estimatedRange": [
+        1530,
+        1920
+      ],
+      "focus": "Original Earth then two distinct quantity cards",
+      "camera": {
+        "world": {
+          "pos": [
+            55,
+            0,
+            210
+          ],
+          "look": [
+            55,
+            -8,
+            0
+          ],
+          "fov": 48,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 0
+      },
+      "staging": "First return close to Earth to identify same continent; pull back at returnLaunch and settle at returnArrival",
+      "cameraImplementation": "Add intermediate Earth-close camera key before returnLaunch; endpoint pose alone does not encode the full move"
+    }
+  ],
+  "worldBoxes": [
+    {
+      "label": "Sun diagram",
+      "center": [
+        55,
+        0,
+        0
+      ],
+      "size": [
+        109,
+        109,
+        109
+      ]
+    },
+    {
+      "label": "earth-hero",
+      "center": [
+        1,
+        -60,
+        0
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "label": "109-slot ruler",
+      "center": [
+        55,
+        -60,
+        0
+      ],
+      "size": [
+        109,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "label": "Generic small sphere",
+      "center": [
+        126,
+        -60,
+        0
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "label": "Generic double sphere",
+      "center": [
+        130,
+        -60,
+        0
+      ],
+      "size": [
+        2,
+        2,
+        2
+      ]
+    }
+  ],
+  "actions": [],
+  "transitions": {
+    "type": "Linked continuous world-space travel; no authored cuts",
+    "pathRequirement": "Preserve a recognizable landmark until next subject reads; check collisions and perspective; settle before detailed labels",
+    "withinBeatChanges": "Author the opening delay, first ONE LENGTH label, three guides and final close-return/pullback with phrase-resolved story.ts keys"
+  },
+  "audio": {
+    "fps": 30,
+    "targetLUFS": -16,
+    "cues": [
+      {
+        "id": "ruler-travel",
+        "priority": 1,
+        "purpose": "Underline launch through 22-frame travel",
+        "event": "ruler",
+        "duration": 0.7333333333,
+        "realism": "synthetic",
+        "peakDBFS": -25,
+        "recipe": {
+          "kind": "whoosh",
+          "seed": 13
+        }
+      },
+      {
+        "id": "diameter-confirm",
+        "priority": 2,
+        "purpose": "Confirm arrival at completed diameter comparison",
+        "event": "rulerArrival",
+        "duration": 0.35,
+        "realism": "synthetic",
+        "peakDBFS": -23,
+        "recipe": {
+          "kind": "ding",
+          "frequency": 660,
+          "seed": 14
+        }
+      },
+      {
+        "id": "volume-confirm",
+        "priority": 2,
+        "purpose": "Mark resolved volume arithmetic",
+        "event": "result",
+        "duration": 0.4,
+        "realism": "synthetic",
+        "peakDBFS": -23,
+        "recipe": {
+          "kind": "ding",
+          "frequency": 880,
+          "seed": 15
+        }
+      }
+    ],
+    "music": [
+      {
+        "id": "scale-score",
+        "purpose": "Curiosity, three-factor development and resolved payoff",
+        "identity": "One light pluck/pad palette",
+        "startFrame": 0,
+        "recipe": {
+          "kind": "score",
+          "tempo": 112,
+          "tonicMidi": 60,
+          "mode": "major",
+          "seed": 31,
+          "peakDBFS": -27,
+          "intensity": [
+            {
+              "event": "start",
+              "value": 0.15
+            },
+            {
+              "event": "ruler",
+              "value": 0.3
+            },
+            {
+              "event": "dimensions",
+              "value": 0.5
+            },
+            {
+              "event": "result",
+              "value": 0.3
+            },
+            {
+              "event": "limits",
+              "value": 0.15
+            },
+            {
+              "event": "payoff",
+              "value": 0.25
+            }
+          ]
+        }
+      }
+    ],
+    "acceptance": "Candidates only; no synthesis, listening or approval. Review provenance, identity, speech masking and encoded mix before production."
+  },
+  "timingContract": {
+    "anchors": "Exact narration phrases; onset, occurrence one unless specified",
+    "ranges": "Zero-based half-open estimates only",
+    "sync": "Resolve final corrected words, then retime picture, camera and audio together; reveal at onset or up to three frames ahead",
+    "prerequisites": "Reviewed 50–70-second 48 kHz PCM16 mono voice and ordered corrected word timings",
+    "sourceOnly": true
+  },
+  "implementationAmbiguities": [
+    "No formal source schema or compiler was inspected. Custom geometry, global worldBoxes and staging fields need adapter implementation and compiler validation.",
+    "Delayed opening and final within-beat close/pullback require additional phrase-resolved camera keys; one endpoint pose per beat does not encode every path.",
+    "Estimated beat ranges are not actual read timing; the final long sentence needs alignment and possible redistribution within 50–70 seconds.",
+    "Bounding boxes are staging proxies and do not establish label readability, sphere appearance, fine clearance or actual material acceptance.",
+    "Narration duration, perspective landings, Earth locator readability, camera interpolation and audio quality remain untested."
+  ],
+  "publicRationale": "Show the one-dimensional ruler first, explain cubic scaling with a small generic-sphere example, apply that operation to 109 and return to the unchanged Earth."
+}

@@ -1,0 +1,523 @@
+ENGINEERING HANDOFF / MODULE 04 OF 18
+Camera Movement and Transitions
+AI-3D-Video-Automation
+Approved creative direction, historical evidence, camera-reference research, technical
+investigation and implementation acceptance.
+Document control
+Value
+Prepared
+26 November 2026
+Status
+Requirements planning complete; reference measurements and
+engineering acceptance pending
+Baseline
+23 November 2026 release 3a60cf89903c; 840 reusable files verified
+Operator
+Reconstructing agent with live Studio access and permission for
+authorized engineering
+Authority
+Owner-approved preferences govern; engineer selects techniques and
+presents evidence before permanent promotion
+Primary objective
+Produce expressive, readable, information-driven camera motion in curiosity-driven animated
+Shorts. The camera must support changes in action, attention, location, state and scale. Do not
+use repetitive slow pans, zooms or a flat explanatory panel as a substitute for meaningful
+progression.
+Preferred main movement / transition: approximately 1–2 seconds (30–60 frames at 30 fps). This
+is provisional and flexible, not a timing gate. Research and rendered comparisons may support
+other durations.
+Read before implementation
+Issue 01 Rev03 governs the project identity, four rule classes, research protocol and final audit. Issue 03 governs
+timing execution. Issue 18 owns story decisions; Issue 15 owns shared planning and scene management. See
+page 2 for navigation.
+AI-3D-Video-Automation  |  Issue 04  |  Planning handoff
+1
+ISSUE 04 / 02
+Reader guide and scope
+ Pages
+Contents
+03–04
+Historical incidents and current camera architecture
+05–06
+Owner requirements and technical investigation areas 04-A–P
+07–08
+Reference inventory, suitability review and conditional research
+09–10
+Spatial transitions, scene planning, approved directing benchmarks
+11
+External models and environment construction interface
+12–13
+Focused implementation, acceptance, and evidence requirements
+14
+Owner decision record and source index
+Scope boundary
+Issue 04 owns the execution of camera movement, framing, path, tracking and transitions. Issue
+18 owns why and when the audience learns something; Issue 15 owns the authored scene and
+camera contract. Do not force camera changes to occur at every sentence, every physical object
+or every numerical interval.
+Technical Explainer is a separate project. The current Studio is a curiosity-driven storytelling
+system for a broad audience with a younger emphasis. Prefer natural, simple visual
+explanations. Do not expand the camera system into a universal technical visualization platform.
+Evidence classes
+Historical measured evidence: H1, pp. 2–9, 17–18, 22, 36. Owner observations: recent slow pans,
+repetitive angles and abrupt full-screen graph. Approved preferences: listed on p. 5. Research
+hypotheses: actual reference motion, missing live capabilities and optimal profiles. These must
+not be reported as verified implementation.
+The live Studio has not been opened or changed in this planning session. The supplied PDF records a previous
+release, not proof of current local state. Use one accountable reviewer, existing deterministic checks and the
+smallest useful investigation.
+AI-3D-Video-Automation  |  Issue 04  |  Planning handoff
+2
+ISSUE 04 / 03
+Historical failures — measured
+evidence
+ Fixture
+Unchanged adjacent camera poses
+Longest unchanged
+run
+Mechanism
+1,411 / 1,708 (82.6%)
+6.10 s
+Ocean
+1,524 / 1,821 (83.7%)
+6.70 s
+History
+840 / 1,867 (45.0%)
+4.37 s
+Wood frog
+1,511 / 1,905 (79.3%)
+8.60 s
+Scale
+1,550 / 1,766 (87.8%)
+12.83 s
+H1 p.17: these are historical exact-pose statistics, not frozen-image statistics. Animation and
+captions may change while the camera holds. Earlier tests proved speed variation and
+preview/render agreement, not the distribution or editorial value of movement.
+Recent zombie-ant incident (H1 pp.2–3)
+1,513 frames at 30 fps; eight authored camera beats at 0, 164, 390, 576, 762, 970, 1168, 1359,
+end-exclusive 1513. Beat lengths 5.13–7.53 s. The tissue schematic occupied 25.40–38.93 s
+(13.53 s). Front-facing tissue, plate and screen legend read like a slide. Sparse recurring exterior
+and one side silhouette limited progression. Pixel change flagged only two near-static intervals;
+small pans, captions or pulses could still pass.
+Other documented failures
+Ocean (H1 p.18): “teleported” at 0.50 s; location changed at 4.13 s (3.63 s later). This was an
+authored anchor delay, not a broken clock. Frog (H1 p.22): camera entered a trunk; 153 frames
+flagged before moving the tree, zero after; reported minimum clearance 0.793 m. This fixes that
+specimen only. Owner described recent “zombie frog” footage; do not silently identify it with the
+separately documented ant or wood-frog fixture.
+AI-3D-Video-Automation  |  Issue 04  |  Planning handoff
+3
+ISSUE 04 / 04
+Existing architecture and root causes
+Preserve and inspect existing implementation
+Three.js / React Three Fiber / Remotion; shared camera and timing functions. Inspect
+scripts/action-camera.ts, cameraFromPlan, directedCamera, followActor, mechanismCamera or
+equivalent live adapter, EpisodeWorld.update, starter DIRECTING.md, source direction.json,
+locked src/direction.json, story.ts, EpisodeScene.tsx and preview/production routes. Confirm
+paths and actual consumers before changes.
+Documented behavior
+Required investigation
+Historical hold insertion
+Previous pose inserted near next arrival (typically 5 + 22 frames); final
+pose repeated. Pump also had independent hold logic. Identical
+endpoints cannot move via different easing.
+Current arrival / inspection /
+departure
+H1 pp.7,17,36: authored departure pose/time, interpolation to next
+arrival, optional orbit, final endpoint. Verify actual live application and no
+legacy regression.
+Camera pose
+pos, look, vertical fov, roll; travelFrames, departure, inspectionPath,
+followActor. Check coordinate spaces, timing, field of view and valid finite
+values.
+Shared timing
+Named events and checked narration anchors; lock and consumer
+contract under Issue 03. Resolve launch, fastest travel, arrival and
+contact separately.
+Preview and real world
+Perspective worldBoxes for staging; actual scene must match camera
+path, visibility, geometry and actions. Proxy or valid packet is not final
+picture proof.
+H1 p.1 reports a fresh installed copy, moving-camera render, plan compilation and incident
+review. H1 p.9 records specific tests, not an independently completed new-topic Short. Do not
+report reference-quality camera behavior as established.
+AI-3D-Video-Automation  |  Issue 04  |  Planning handoff
+4
+ISSUE 04 / 05
+Owner-approved camera
+requirements
+ ID / class
+Requirement
+C01 Mandatory
+Preserve approved visual identity, real executable camera route, correct
+timeline, subject readability and no unintended solid-geometry
+penetration.
+C02 Default
+Information-driven camera direction: each meaningful move reveals,
+emphasizes or advances action, state, location, scale, relationship,
+reaction or discovery. Avoid trivial motion and unjustified idle intervals.
+C03 Default
+Brisk expressive main moves and transitions around 1–2 s; adapt where
+the scene needs faster or longer motion. Earlier 22-frame (~0.73 s)
+reference remains historical comparison, not a competing rule.
+C04 Default
+Prefer coherent continuous spatial handoffs; use motivated cuts when
+better for time, location, contrast or clarity. No mandatory cut cadence.
+C05 Default
+Maintain immersive spatial presentation; avoid full-screen flat
+graphs/slides as a substitute for action. A textured plane is not sufficient
+by itself. Preserve approved 2.5D characters and spoken captions.
+C06 Conditional
+Use genuine 3D macro/micro and large-scale scenes, staged handoffs or
+cutaways when they serve the story; avoid unnecessary component
+highlighting or deep technical lessons.
+C07 Conditional
+A stable composition is permitted when the action itself advances the
+story or the viewer needs to read a result.
+C08 Discretionary
+Choose combined crane, orbit, tracking, pan, tilt, dolly, zoom and other
+episode-specific methods. Do not require all techniques or a new physical
+subject on every move.
+Existing 2–3 s visual-development review prompt and >4 s event check are diagnostic aids, not automatic cut or
+movement timers. Test whether they help the approved content identity; do not create fake progress to satisfy a
+compiler.
+AI-3D-Video-Automation  |  Issue 04  |  Planning handoff
+5
+ISSUE 04 / 06
+Investigation register 04-A–P
+ ID
+Investigation / corrective direction
+04-A Acceleration
+Compare easing/velocity profiles, launch and settle; tune only after
+rendered evidence.
+04-B Collision
+Sweep near plane and path through actual visible geometry; correct
+route or set.
+04-C Composition
+Check focal framing, readable silhouette, depth and phone-size visibility
+throughout motion.
+04-D Inspection
+Use justified settle, arc, reframe or follow; avoid long redundant
+inspection.
+04-E Continuity
+Check pose/velocity continuity, deliberate cuts, boundary frames and
+follow-space transforms.
+04-F Variety
+Compare meaningful combinations of moves across episodes; avoid
+repetitive single-angle pans.
+04-G Path
+Author intentional destination, intermediate route and final
+consequence; avoid obstacle and subject loss.
+04-H Tracking
+Keep moving focal subject readable; release follow when attention
+changes.
+04-I Transitions
+Verify spatial, matched, threshold, time-compressed and motivated-cut
+paths.
+04-J FOV
+Separate camera translation from optical zoom; avoid unintended
+distortion.
+04-K Integration
+Trace real parameter flow from plan to preview and production; repair
+bypasses.
+04-L Distribution
+Assess longest low-information periods using actual footage, not pixel
+change alone.
+04-M References
+Analyze and qualify the 11 supplied clips; reject unsuitable ranges.
+04-N Scale
+Test coherent world-scale handoffs with real spatial geometry.
+04-O Spatial
+Keep recognizable anchors, motion direction and destination across
+handoffs.
+04-P Visibility
+Verify subject/occluder/frustum and scenery completeness across actual
+travel.
+AI-3D-Video-Automation  |  Issue 04  |  Planning handoff
+6
+ISSUE 04 / 07
+Camera references — required
+investigation
+Owner supplied these 11 links specifically for camera motion. The planning session did not
+obtain playable footage; no timing, velocity, cuts or other visual measurement was made. Obtain
+authorized copies or accessible playback, record exact clip identity, source cadence and
+inspected ranges. Do not infer movement from titles or thumbnails.
+Reference
+Source / status
+01
+https://www.youtube.com/shorts/7dGWuCeZ8Ic — pending
+02
+https://www.youtube.com/shorts/R-mWVMM-LAs — pending
+03
+https://www.youtube.com/shorts/aD73kaL_PtY — pending
+04
+https://www.youtube.com/shorts/e9NoHjAXYIY — pending
+05
+https://www.youtube.com/shorts/QlDPMzGmYac — pending
+06
+https://www.youtube.com/shorts/TgyHSIttwdM — pending
+07
+https://www.youtube.com/shorts/4fp5vMtRZuE — pending
+08
+https://www.youtube.com/shorts/PLe2Gu3FDuA — pending
+09
+https://www.youtube.com/shorts/NCGt1HVsqNs — pending
+10
+https://www.youtube.com/shorts/INOplQumiHA — pending
+11
+https://www.youtube.com/shorts/NzyQaEz083Q — pending
+Suitability must precede adoption
+Compare each clip and timestamped segment with C01–C08 and the five approved direction
+benchmarks. Record what matches and what conflicts. Retain only suitable movements or
+ranges; exclude mismatched references from active instructions. If no usable footage is
+available, mark pending and ask for accessible copies or compare rendered alternatives. The
+owner has delegated this research, not approved blind imitation.
+AI-3D-Video-Automation  |  Issue 04  |  Planning handoff
+7
+ISSUE 04 / 08
+Research method and conditional
+actions
+Review at source cadence. Annotate shot boundaries, focus changes, camera launch/arrival,
+visible subject, action, scale, direction and any justified settle. Separate actual camera motion
+from actor motion, subtitles and effects. Use tracked background landmarks, optical flow or
+similarity fit outside caption masks to estimate screen-space motion; record thresholds,
+resolution, fps, coverage and uncertainty. Do not claim exact 3D camera paths from flattened
+footage.
+Finding
+Engineering response
+Consistent suitable profiles
+Extract representative durations, motion curves and movement
+combinations; implement/test defaults against examples.
+Topic-dependent profiles
+Use conditional selection and preserve creative freedom; do not average
+unlike moves into one rule.
+Mostly low-value drift or
+static shots
+Exclude those ranges unless action carries the story. Do not copy
+undesirable behavior.
+Good visual intent, wrong
+timing or poor staging
+Route planning issue to 18, scene issue to 15/08, clock to 03; repair the
+responsible layer.
+Different timing beats 1–2 s
+Compare matched rendered paths, explain benefit and propose refined
+default; no arbitrary duration gate.
+Missing or bypassed
+capability
+Use existing route if possible; correct integration or add the smallest
+compatible extension in isolated engineering.
+No significant benefit /
+already works
+Keep current implementation and revise only inaccurate guidance.
+Unresolved / conflicting
+evidence
+Keep working baseline, record exact blocker, next test and limitations;
+pitch alternatives before promotion.
+Historical upstream analysis (H1 pp.5,36): 32,337 frames / 20 shorts, median per-video ~65% move, 24% drift,
+10% hold, characteristic 23-frame glides. These sample-specific detector estimates are not comparable to
+exact-pose audits and are not new measurements of the 11 clips.
+AI-3D-Video-Automation  |  Issue 04  |  Planning handoff
+8
+ISSUE 04 / 09
+Scene and camera contract
+Plan information, not motion quotas
+For each visual beat identify the incoming and outgoing focus, action/state change, location,
+intended viewpoint, what the audience should discover, transition, and any reason for a hold.
+One spoken thought can contain several beats; one meaningful action can span several
+sentences. Time from actual selected narration under Issue 03. Use the current
+stage.zone/move/change/handoff or equivalent contract rather than inventing a competing
+planner.
+Spatial and temporal handoffs
+Construct only the visible geometry needed along the camera corridor, but complete it
+contextually. Design connected sets or separate local scene groups with a matched physical
+anchor, appropriate occlusion and coordinated visibility. A brisk pull-out and push-in can move
+attention to the next location without following the character the entire journey.
+Permit consistent instances of the same character at successive locations for time compression;
+manage active intervals, visibility, identity, clothing, props and state so duplicate characters are
+not unintentionally visible. Do not require an entire continuous walking animation. Distinguish a
+temporal ellipsis from a literal real-time journey.
+Scale handoffs
+Build separate normal-scale, macro and microscopic 3D representations when necessary. Align
+orientation, apparent scale, feature position, motion and lighting across the change. Use an
+identifiable surface, microscope, doorway or other motivated anchor; mask or blend the handoff
+if useful. Do not require physically simultaneous scales or model unseen internals. Destination
+geometry must support parallax, occlusion, perspective and actual contact when visible.
+All examples are optional episode techniques. A user-provided detailed flow takes priority over an automatically
+invented scene. Keep independent episode construction and the shared Studio protected.
+AI-3D-Video-Automation  |  Issue 04  |  Planning handoff
+9
+ISSUE 04 / 10
+Five approved directing benchmarks
+ Benchmark
+Approved intent / camera and scene technique
+Invisibility cloak
+Timer → transformation (reduced opacity, not full disappearance) →
+street/reflection → near car and retreat → restaurant/door → countdown
+and crowd reaction. Detailed connected city; camera may leave
+character, use destination instance or compress travel.
+London Bridge
+Original bridge → smooth geographical handoff to Arizona site →
+dismantling and numbered stone → transport → rebuilding → visitors and
+desert result. Match physical anchors; no full-screen map required.
+Dog / invention
+Walk, burrs and reaction → microscope → magnify into actual 3D
+hooks/fibers → return to inventor → fabric trials and ordinary applications.
+Science brief; not technical component inspection.
+Door to another planet
+Bedroom → doorway threshold → alien forest → upward-looking crane
+emphasizing height → creatures/moons → river/stone → shrinking portal
+→ escape → glowing stone payoff. Coherent connected scene groups.
+Astronaut
+Two astronauts and unheard call → Earth speaking scene with spatial
+sound waves in air (no macro zoom required) → return to space → radio
+communication and response. Simple illustrative wave effects in world
+space; avoid flat lesson slides.
+These are approved conceptual direction benchmarks, not fixed scenes or proven rendered
+outputs. Use selected examples for practical tests or equivalent episodes. Historical and science
+details of production scripts require appropriate research. The owner does not intend the
+freezing-frog subject as a current content benchmark.
+Example of spatial completeness
+A tight street set should include contextually expected visible details: coherent roofs and
+facades, curbs, benches, trees, trash cans, drain covers and other relevant fixtures. The
+examples are not a mandatory object list. Build for the actual planned camera corridor; preserve
+the approved stylized rendering.
+AI-3D-Video-Automation  |  Issue 04  |  Planning handoff
+10
+ISSUE 04 / 11
+External models — interface with
+Issues 08, 09, 15
+Owner permits sourcing freely usable premade props/models when needed, with cleanup after
+production. Three.js official GLTFLoader supports glTF/GLB; other loaders support formats such
+as OBJ and FBX. Prefer self-contained GLB when practical. Verify the installed version and local
+Remotion render path before assuming import support.
+Stage
+Required action
+Select
+Prefer reusable existing or procedural components where suitable. Seek
+licensed external geometry when it improves visible quality or avoids
+unnecessary modeling effort.
+Rights
+Check item-level license for intended commercial video use, necessary
+adaptation and attribution. Prefer CC0 or clearly suitable licenses; reject
+incompatible, uncertain or unauthorized sources. Record author, URL,
+license, version/hash and changes.
+Isolate
+Download to episode-specific temporary location on approved storage,
+not shared core. Use local files; inspect archives, textures, missing
+dependencies, and no untrusted executable scripts.
+Integrate
+Normalize transforms, scale, material palette, UV/texture handling,
+shadows and geometry. Test load, render, bounds, camera clearance and
+performance at actual viewing distance.
+Clean up
+After successful render and validation delete temporary downloads,
+duplicate caches and intermediate conversions. Retain necessary
+episode-local used asset or a verified reproducible restoration path, plus
+license/provenance. Do not delete shared assets or break editable
+episodes.
+Source: https://threejs.org/docs/pages/GLTFLoader.html ;
+https://threejs.org/manual/pages/loading-3d-models.html ; https://polyhaven.com/license ;
+https://creativecommons.org/share-your-work/use-remix/cc-licenses/ (checked 26 Nov 2026). No actual model
+downloaded or import test performed.
+AI-3D-Video-Automation  |  Issue 04  |  Planning handoff
+11
+ISSUE 04 / 12
+Implementation sequence and
+focused tests
+ Test / phase
+Required evidence
+T1 Live baseline
+Inspect actual source and current release, reproduce relevant historical
+probe or use valid existing evidence. Trace normal route, actual camera
+consumer and plan.
+T2 Reference review
+Qualify all 11 clips or document inability. Annotated usable ranges,
+measurements with units, uncertainty and conditional conclusions.
+T3 Motion comparison
+Matched short scene, same actions and endpoints; compare baseline
+22-frame move, 1–2 s candidate and justified alternatives. Review actual
+playback, not only endpoint poses.
+T4 Paths and handoffs
+Exercise continuous traversal, subject handoff, moving character,
+motivated cut, short interval, final beat, follow/world conversion and
+random-access frame order. Verify actual collision, occlusion, focus and
+geometry.
+T5 Spatial scale / ellipsis
+Test a real 3D macro/micro or threshold handoff and a time-compressed
+destination actor instance; no flat panel substitution or accidental
+duplicate.
+T6 Normal route
+Fresh representative curiosity-driven episode, authored 3D scenes,
+labeled moving bounding-box animatic before final geometry, then
+actual scene render. Check final encoded picture and sound.
+T7 Correct and preserve
+Fix responsible plan, guide or code, retest affected routes and legacy
+behavior. No duplicate controller, reviewer or mandatory motion quota.
+Reuse valid evidence and shared integration tests with Issues 03, 08, 15, 16 and 18. Do not
+repeat a complete render or separate review for every category when the same test covers
+several. Preserve prior releases and approved visual/audio identity.
+AI-3D-Video-Automation  |  Issue 04  |  Planning handoff
+12
+ISSUE 04 / 13
+Acceptance and reporting
+ Gate
+Acceptance criterion
+A01 Intent
+Every representative beat has a meaningful visual purpose; unjustified
+long low-information intervals and repetitive micro-pans are corrected or
+explicitly justified.
+A02 Motion
+Rendered movements have expressive, readable launch, travel and
+arrival; duration choices support the story. 1–2 s is a flexible preference,
+not a pass/fail threshold.
+A03 Continuity
+Camera, actor, destination and physical action remain spatially and
+temporally coherent; unintended collisions, lost targets and duplicate
+actors are absent.
+A04 3D presentation
+Meaningful depth and geometry, spatial transitions where suitable, no
+unnecessary full-screen flat slides. Preserve 2.5D characters and
+captions.
+A05 Integration
+Actual preview and normal production use correct plan, event timing,
+camera functions and geometry; no silent fallback.
+A06 References
+Suitable ranges adopted, unsuitable ones rejected, measurement
+limitations explicit. Practical rendered samples substantiate claims.
+A07 Generalization
+Representative contrasting curiosity-driven topics use the same reusable
+foundation and independently authored scenes.
+A08 Change control
+One accountable reviewer; report baseline, changed paths, evidence,
+unresolved issues, alternatives and proposed release. Final Issue 01
+audit after all improvements; owner approval before promotion.
+Retention is not proven by movement metrics. Review actual encoded footage at intended phone scale, then use
+comparable publication analytics only if available. If no footage or no successful demonstration, report pending
+acceptance and preserve the best working baseline.
+AI-3D-Video-Automation  |  Issue 04  |  Planning handoff
+13
+ISSUE 04 / 14
+Owner record and source index
+Relevant owner statements (verbatim extracts)
+“The next issue is with the lack of camera movement variety.”
+“information-driven camera direction” ... “I believe that is exactly what we are asking for”
+“We wanna make it 3D as much as possible”
+“we could also just have multiple” [instances of the same character]
+“if required we could say that the agent that is creating the video would be able to look for free
+to use models that they will delete after creating the video.”
+“I want transitions and camera movements to only be around 1-2 seconds but that doesn't mean
+that it is a strict requirement”
+Source index and related specifications
+H1: Shorts_Knowledge_Base_Production_Handoff.pdf, 232 pages. Current 23 Nov revision
+pp.1–10; historical field guide pp.11–50; relevant physical PDF pages 2–3, 5–7, 9, 17–18, 22, 36.
+H2: YouTube_Shorts_Knowledge_Base_Conversation_and_System_Report_2026-11-22.pdf, 182
+pages. Upstream: https://github.com/mromidev/claude-animated-shorts pinned
+e3b817b6afc6cd413466d43f11ba31209e034bbf (retained source). Reference clips p.7; asset
+sources p.11. Issue 01 Rev03, Issue 02, Issue 03 latest revision. Related 06 character, 07 lens,
+08 scenery, 09 files, 10 upstream, 12 materials, 15 architecture, 16 QA, 18 direction.
+Limitations
+No live Studio edits, imports, actual reference playback measurements, camera demonstrations, phone review
+or retention tests performed here. The approved direction and test plan are complete; engineering acceptance
+remains open.
+AI-3D-Video-Automation  |  Issue 04  |  Planning handoff
+14

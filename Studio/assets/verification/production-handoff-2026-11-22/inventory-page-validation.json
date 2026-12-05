@@ -1,0 +1,3301 @@
+{
+  "printedInventoryEqualsBaselineIgnoringPDFWhitespace": true,
+  "records": 98,
+  "originalGitBlobsVerified": 98,
+  "activeAndAdaptedPathsChecked": true,
+  "pages": [
+    {
+      "page": 76,
+      "records": [
+        {
+          "source": "LICENSE",
+          "purpose": "MIT notice",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "README.md",
+          "purpose": "Setup and architecture",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "Claude Animated Shorts",
+            "What's inside",
+            "Install",
+            "Notes",
+            "License"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 77,
+      "records": [
+        {
+          "source": "README.md",
+          "purpose": "Setup and architecture",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "Claude Animated Shorts",
+            "What's inside",
+            "Install",
+            "Notes",
+            "License"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "SKILL.md",
+          "purpose": "Reference production instructions",
+          "disposition": "superseded",
+          "capabilities": [
+            "Cartoon 3D story short (three.js + Remotion)",
+            "Pipeline",
+            "Final look values (bridge after 4 verifier rounds; all in `templates/bridge/`)",
+            "Look targets (measured from the reference; see references/reports/)",
+            "Look-match loop (how the bridge look was reached; reuse for any \"make it look like X\" pass)",
+            "Gotchas",
+            "Readability traps the verifier caught (check every new prop/shot for these)"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 78,
+      "records": [
+        {
+          "source": "SKILL.md",
+          "purpose": "Reference production instructions",
+          "disposition": "superseded",
+          "capabilities": [
+            "Cartoon 3D story short (three.js + Remotion)",
+            "Pipeline",
+            "Final look values (bridge after 4 verifier rounds; all in `templates/bridge/`)",
+            "Look targets (measured from the reference; see references/reports/)",
+            "Look-match loop (how the bridge look was reached; reuse for any \"make it look like X\" pass)",
+            "Gotchas",
+            "Readability traps the verifier caught (check every new prop/shot for these)"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "references/STYLE_BIBLE.md",
+          "purpose": "Measured visual and narrative guide",
+          "disposition": "original present",
+          "capabilities": [
+            "the reference channel style bible (study of latest 20 shorts, 2026-10-30)",
+            "Format",
+            "Script formula (20/20 follow it)",
+            "Picture",
+            "Camera / editing (measured)",
+            "Effects"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "references/frames/short01_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 79,
+      "records": [
+        {
+          "source": "references/frames/short01_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short01_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short02_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 80,
+      "records": [
+        {
+          "source": "references/frames/short02_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short02_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short03_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 81,
+      "records": [
+        {
+          "source": "references/frames/short03_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short03_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short04_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 82,
+      "records": [
+        {
+          "source": "references/frames/short04_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short04_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 83,
+      "records": [
+        {
+          "source": "references/frames/short05_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short05_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 84,
+      "records": [
+        {
+          "source": "references/frames/short05_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short06_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short06_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 85,
+      "records": [
+        {
+          "source": "references/frames/short06_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short07_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short07_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 86,
+      "records": [
+        {
+          "source": "references/frames/short07_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short08_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short08_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 87,
+      "records": [
+        {
+          "source": "references/frames/short08_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short09_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short09_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 88,
+      "records": [
+        {
+          "source": "references/frames/short09_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short10_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short10_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 89,
+      "records": [
+        {
+          "source": "references/frames/short10_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short11_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short11_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 90,
+      "records": [
+        {
+          "source": "references/frames/short11_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short12_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short12_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 91,
+      "records": [
+        {
+          "source": "references/frames/short12_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short13_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short13_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 92,
+      "records": [
+        {
+          "source": "references/frames/short13_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short14_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short14_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 93,
+      "records": [
+        {
+          "source": "references/frames/short14_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short15_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 94,
+      "records": [
+        {
+          "source": "references/frames/short16_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short16_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 95,
+      "records": [
+        {
+          "source": "references/frames/short16_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short17_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short18_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 96,
+      "records": [
+        {
+          "source": "references/frames/short18_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short18_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short19_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 97,
+      "records": [
+        {
+          "source": "references/frames/short19_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short19_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short20_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 98,
+      "records": [
+        {
+          "source": "references/frames/short20_0060.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/frames/short20_0180.jpg",
+          "purpose": "Style-study source frame",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/reports/CONTEXT.md",
+          "purpose": "Measured CONTEXT analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Look-match study: shared context for every agent (read fully before starting)",
+            "Goal",
+            "Reference material (private study only: never upload, publish or send any of it anywhere)",
+            "Our current frames (state before this pass)",
+            "Our stack (so recommendations are implementable)",
+            "Deliverable (each agent)"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 99,
+      "records": [
+        {
+          "source": "references/reports/CONTEXT.md",
+          "purpose": "Measured CONTEXT analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Look-match study: shared context for every agent (read fully before starting)",
+            "Goal",
+            "Reference material (private study only: never upload, publish or send any of it anywhere)",
+            "Our current frames (state before this pass)",
+            "Our stack (so recommendations are implementable)",
+            "Deliverable (each agent)"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "references/reports/characters.md",
+          "purpose": "Measured characters analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Characters: how the reference builds its 2D cast vs. our bridge cast",
+            "1. Measurements",
+            "1.1 Head contour",
+            "1.2 Outline (ink)",
+            "1.3 Face colour and shading (front heads; on-screen values)",
+            "1.4 Features (\u00f7 W; y measured from the head centre, + = down)",
+            "1.5 Bodies",
+            "1.6 The gap in plain words",
+            "2. Drawing spec for our cast (600\u00d71000 design units, soles at y=975)",
+            "2.1 Builds",
+            "2.2 Head contour (`blobPts` / `headBlob`)",
+            "2.3 Line weights (u = 1% of W \u2248 2.36 units for adults)",
+            "2.4 Colours",
+            "2.5 Face library",
+            "2.6 Body construction, front view",
+            "2.7 Side view (`bodySide`)",
+            "2.8 Shading layer",
+            "2.9 Fitting the cast into the rules",
+            "3. Implementation recipe (TypeScript, toon.ts style)",
+            "INK",
+            "SKINS",
+            "mul",
+            "mix",
+            "blobPts",
+            "headBlob",
+            "thickAngle",
+            "faceV2",
+            "bodyFrontV2",
+            "4. Top 5 changes, ranked by visual impact",
+            "5. Files"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 100,
+      "records": [
+        {
+          "source": "references/reports/characters.md",
+          "purpose": "Measured characters analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Characters: how the reference builds its 2D cast vs. our bridge cast",
+            "1. Measurements",
+            "1.1 Head contour",
+            "1.2 Outline (ink)",
+            "1.3 Face colour and shading (front heads; on-screen values)",
+            "1.4 Features (\u00f7 W; y measured from the head centre, + = down)",
+            "1.5 Bodies",
+            "1.6 The gap in plain words",
+            "2. Drawing spec for our cast (600\u00d71000 design units, soles at y=975)",
+            "2.1 Builds",
+            "2.2 Head contour (`blobPts` / `headBlob`)",
+            "2.3 Line weights (u = 1% of W \u2248 2.36 units for adults)",
+            "2.4 Colours",
+            "2.5 Face library",
+            "2.6 Body construction, front view",
+            "2.7 Side view (`bodySide`)",
+            "2.8 Shading layer",
+            "2.9 Fitting the cast into the rules",
+            "3. Implementation recipe (TypeScript, toon.ts style)",
+            "INK",
+            "SKINS",
+            "mul",
+            "mix",
+            "blobPts",
+            "headBlob",
+            "thickAngle",
+            "faceV2",
+            "bodyFrontV2",
+            "4. Top 5 changes, ranked by visual impact",
+            "5. Files"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "references/reports/depth.md",
+          "purpose": "Measured depth analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Depth cues, glow and framing: reference vs ours",
+            "0. The gap in one table",
+            "1. Depth of field",
+            "1.1 Method",
+            "1.2 How often and how strong (all 530 non-transition frames)",
+            "1.3 Measured examples (sigma720, p30 of each box)",
+            "1.4 How blur grows behind the subject",
+            "1.5 Rack focus",
+            "1.6 Why ours shows nothing (code)",
+            "2. Atmosphere",
+            "2.1 Method",
+            "2.2 Results",
+            "2.3 What this means",
+            "3. Bloom and glow",
+            "3.1 Method",
+            "3.2 Calibrating the mipmap bloom (numpy port of MipmapBlurPass)",
+            "4. Composition",
+            "4.1 Shot mix and framing (reference)",
+            "4.2 Camera height",
+            "4.3 Ours vs targets (from CAMS geometry; feet and head projected for a character at the look point)",
+            "4.4 FOV",
+            "5. Gaps ranked by visual impact (top 5)",
+            "6. Recipe (our stack: three 0.175, postprocessing 6.37.2, @react-three/postprocessing 3.0.4)",
+            "6.1 New file `src/videos/bridge/lensblur.ts`: thin-lens DOF, single gather pass",
+            "LensBlurEffect",
+            "6.2 `Bridge.tsx` (replaces the `dof` lines)",
+            "6.3 `story.ts`: a DOF table next to CAMS (same `f`/`dur` as the camera entries, so blur ramps with camera moves)",
+            "DOF",
+            "dofAt",
+            "6.4 Bloom: glow only where light is emitted",
+            "6.5 Fog and sky (`world.ts` + the `LIGHTS` table)",
+            "6.6 Composition rules for CAMS",
+            "7. Files"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 101,
+      "records": [
+        {
+          "source": "references/reports/depth.md",
+          "purpose": "Measured depth analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Depth cues, glow and framing: reference vs ours",
+            "0. The gap in one table",
+            "1. Depth of field",
+            "1.1 Method",
+            "1.2 How often and how strong (all 530 non-transition frames)",
+            "1.3 Measured examples (sigma720, p30 of each box)",
+            "1.4 How blur grows behind the subject",
+            "1.5 Rack focus",
+            "1.6 Why ours shows nothing (code)",
+            "2. Atmosphere",
+            "2.1 Method",
+            "2.2 Results",
+            "2.3 What this means",
+            "3. Bloom and glow",
+            "3.1 Method",
+            "3.2 Calibrating the mipmap bloom (numpy port of MipmapBlurPass)",
+            "4. Composition",
+            "4.1 Shot mix and framing (reference)",
+            "4.2 Camera height",
+            "4.3 Ours vs targets (from CAMS geometry; feet and head projected for a character at the look point)",
+            "4.4 FOV",
+            "5. Gaps ranked by visual impact (top 5)",
+            "6. Recipe (our stack: three 0.175, postprocessing 6.37.2, @react-three/postprocessing 3.0.4)",
+            "6.1 New file `src/videos/bridge/lensblur.ts`: thin-lens DOF, single gather pass",
+            "LensBlurEffect",
+            "6.2 `Bridge.tsx` (replaces the `dof` lines)",
+            "6.3 `story.ts`: a DOF table next to CAMS (same `f`/`dur` as the camera entries, so blur ramps with camera moves)",
+            "DOF",
+            "dofAt",
+            "6.4 Bloom: glow only where light is emitted",
+            "6.5 Fog and sky (`world.ts` + the `LIGHTS` table)",
+            "6.6 Composition rules for CAMS",
+            "7. Files"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 102,
+      "records": [
+        {
+          "source": "references/reports/grade.md",
+          "purpose": "Measured grade analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Grade: colour and tone, reference vs ours",
+            "0. The gap in plain words",
+            "1. Method",
+            "2. Measured tables",
+            "2b. Per-video consistency (day frames)",
+            "2c. Per-hue lit colour (pooled pixels; brightest 30 % of the S > 0.25 pixels in each 30\u00b0 hue bin)",
+            "2d. Lit vs shadow on the same material",
+            "3. Side-by-sides and sheets",
+            "4. The fitted grade",
+            "5. Implementation recipe (our stack)",
+            "6. What a grade cannot fix: targets for the lighting and texture work",
+            "7. Top 5 changes, ranked by visual impact"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "references/reports/lighting.md",
+          "purpose": "Measured lighting analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Lighting: reference vs ours",
+            "0. The gap in one table",
+            "1. Method (short)",
+            "2. Key light: direction and elevation",
+            "3. Shadow colour on the same surface",
+            "4. Shadow edges, contact and AO",
+            "5. Characters (flat cards) under scene light",
+            "6. Local lights, glow, specular, rim, haze",
+            "7. Grade numbers that come from the lighting (`grade_*.csv`)",
+            "8. Comparison crops",
+            "9. Recipe for our stack (three 0.175, postprocessing 6.37.2)",
+            "9.1 `lights.ts`: full replacement",
+            "LIGHTS",
+            "9.2 New file `src/videos/bridge/shade.ts`: two-tone world shading + card shading",
+            "TONE",
+            "CHAR",
+            "LFB",
+            "twoTone",
+            "cardShade",
+            "9.3 `build.ts`: apply it everywhere the world gets a material",
+            "9.4 `world.ts`: rig, sun per shot, uniforms, blobs",
+            "9.5 `cast.ts`: Actor material",
+            "9.6 Shadow-map settings",
+            "9.7 AO",
+            "9.8 Calibration loop (first render after implementing)",
+            "10. Top 5 changes ranked by visual impact",
+            "11. Files"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 103,
+      "records": [
+        {
+          "source": "references/reports/lighting.md",
+          "purpose": "Measured lighting analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Lighting: reference vs ours",
+            "0. The gap in one table",
+            "1. Method (short)",
+            "2. Key light: direction and elevation",
+            "3. Shadow colour on the same surface",
+            "4. Shadow edges, contact and AO",
+            "5. Characters (flat cards) under scene light",
+            "6. Local lights, glow, specular, rim, haze",
+            "7. Grade numbers that come from the lighting (`grade_*.csv`)",
+            "8. Comparison crops",
+            "9. Recipe for our stack (three 0.175, postprocessing 6.37.2)",
+            "9.1 `lights.ts`: full replacement",
+            "LIGHTS",
+            "9.2 New file `src/videos/bridge/shade.ts`: two-tone world shading + card shading",
+            "TONE",
+            "CHAR",
+            "LFB",
+            "twoTone",
+            "cardShade",
+            "9.3 `build.ts`: apply it everywhere the world gets a material",
+            "9.4 `world.ts`: rig, sun per shot, uniforms, blobs",
+            "9.5 `cast.ts`: Actor material",
+            "9.6 Shadow-map settings",
+            "9.7 AO",
+            "9.8 Calibration loop (first render after implementing)",
+            "10. Top 5 changes ranked by visual impact",
+            "11. Files"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 104,
+      "records": [
+        {
+          "source": "references/reports/lighting.md",
+          "purpose": "Measured lighting analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Lighting: reference vs ours",
+            "0. The gap in one table",
+            "1. Method (short)",
+            "2. Key light: direction and elevation",
+            "3. Shadow colour on the same surface",
+            "4. Shadow edges, contact and AO",
+            "5. Characters (flat cards) under scene light",
+            "6. Local lights, glow, specular, rim, haze",
+            "7. Grade numbers that come from the lighting (`grade_*.csv`)",
+            "8. Comparison crops",
+            "9. Recipe for our stack (three 0.175, postprocessing 6.37.2)",
+            "9.1 `lights.ts`: full replacement",
+            "LIGHTS",
+            "9.2 New file `src/videos/bridge/shade.ts`: two-tone world shading + card shading",
+            "TONE",
+            "CHAR",
+            "LFB",
+            "twoTone",
+            "cardShade",
+            "9.3 `build.ts`: apply it everywhere the world gets a material",
+            "9.4 `world.ts`: rig, sun per shot, uniforms, blobs",
+            "9.5 `cast.ts`: Actor material",
+            "9.6 Shadow-map settings",
+            "9.7 AO",
+            "9.8 Calibration loop (first render after implementing)",
+            "10. Top 5 changes ranked by visual impact",
+            "11. Files"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "references/reports/motion.md",
+          "purpose": "Measured motion analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Motion: reference vs ours (camera grammar + character animation)",
+            "0. Verdict",
+            "1. Method (scripts in `references/motion/scripts/`)",
+            "2. Camera",
+            "2.1 Reference vs ours",
+            "2.2 Our key moves (`story.ts` CAMS)",
+            "3. Character animation",
+            "4. Files",
+            "5. Implementation recipe",
+            "5.1 `story.ts`: camera",
+            "glide",
+            "camAt",
+            "keyEnd",
+            "5.2 `toon.ts`: body mechanics",
+            "5.3 `cast.ts`: cast behaviour",
+            "5.4 `Bridge.tsx`: whip blur (optional, at most one whip)",
+            "WhipBlur",
+            "6. Top 5 changes, ranked by visual impact",
+            "7. Limits"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 105,
+      "records": [
+        {
+          "source": "references/reports/motion.md",
+          "purpose": "Measured motion analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Motion: reference vs ours (camera grammar + character animation)",
+            "0. Verdict",
+            "1. Method (scripts in `references/motion/scripts/`)",
+            "2. Camera",
+            "2.1 Reference vs ours",
+            "2.2 Our key moves (`story.ts` CAMS)",
+            "3. Character animation",
+            "4. Files",
+            "5. Implementation recipe",
+            "5.1 `story.ts`: camera",
+            "glide",
+            "camAt",
+            "keyEnd",
+            "5.2 `toon.ts`: body mechanics",
+            "5.3 `cast.ts`: cast behaviour",
+            "5.4 `Bridge.tsx`: whip blur (optional, at most one whip)",
+            "WhipBlur",
+            "6. Top 5 changes, ranked by visual impact",
+            "7. Limits"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "references/reports/outlines.md",
+          "purpose": "Measured outlines analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Outlines (black ink lines on the 3D world): reference vs ours",
+            "1. The gap in one paragraph",
+            "2. Measurements",
+            "2.1 Reference, per edge type (66 scans, 8 videos with scans + 6 more in the first pass)",
+            "2.2 Ours, same scans (20 scans on c_1042, c_1050, c_1075, c_140, c_1340, c_1450, c_1800, b_470)",
+            "2.3 Whole frames (all 20 reference videos, one frame every 3 s \u2248 357 frames; 39 of our b_/c_ stills; 540x960 scale)",
+            "3. Technique decision",
+            "4. Why ours shows almost none (old `ink.ts` + `Bridge.tsx`)",
+            "5. Recipe for our stack (postprocessing 6.37.2, three 0.175, R3F postprocessing 3.0.4)",
+            "5.1 Replace `src/videos/bridge/ink.ts` with `recipe/ink.ts`",
+            "5.2 `Bridge.tsx` (`Inner`), the only wiring change",
+            "5.3 Layers: keep camera-facing cards, sky and smoke out of the ink",
+            "5.4 Tuning and debugging (live: `fx.ink.set({...})`; view: `fx.ink.debug = 1` mask, `2` world normals)",
+            "5.5 Painted texture lines (yes, needed, in `paint.ts`, not in the post pass)",
+            "6. Comparison images (all in `references/outlines/`)",
+            "7. Top 5 changes by visual impact",
+            "Appendix: full `recipe/ink.ts` (drop-in replacement for `src/videos/bridge/ink.ts`)",
+            "NOINK",
+            "InkPass"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 106,
+      "records": [
+        {
+          "source": "references/reports/outlines.md",
+          "purpose": "Measured outlines analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Outlines (black ink lines on the 3D world): reference vs ours",
+            "1. The gap in one paragraph",
+            "2. Measurements",
+            "2.1 Reference, per edge type (66 scans, 8 videos with scans + 6 more in the first pass)",
+            "2.2 Ours, same scans (20 scans on c_1042, c_1050, c_1075, c_140, c_1340, c_1450, c_1800, b_470)",
+            "2.3 Whole frames (all 20 reference videos, one frame every 3 s \u2248 357 frames; 39 of our b_/c_ stills; 540x960 scale)",
+            "3. Technique decision",
+            "4. Why ours shows almost none (old `ink.ts` + `Bridge.tsx`)",
+            "5. Recipe for our stack (postprocessing 6.37.2, three 0.175, R3F postprocessing 3.0.4)",
+            "5.1 Replace `src/videos/bridge/ink.ts` with `recipe/ink.ts`",
+            "5.2 `Bridge.tsx` (`Inner`), the only wiring change",
+            "5.3 Layers: keep camera-facing cards, sky and smoke out of the ink",
+            "5.4 Tuning and debugging (live: `fx.ink.set({...})`; view: `fx.ink.debug = 1` mask, `2` world normals)",
+            "5.5 Painted texture lines (yes, needed, in `paint.ts`, not in the post pass)",
+            "6. Comparison images (all in `references/outlines/`)",
+            "7. Top 5 changes by visual impact",
+            "Appendix: full `recipe/ink.ts` (drop-in replacement for `src/videos/bridge/ink.ts`)",
+            "NOINK",
+            "InkPass"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "references/reports/textures.md",
+          "purpose": "Measured textures analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Textures: reference surface painting vs ours, and how to paint ours procedurally",
+            "0. Bottom line",
+            "1. Method",
+            "2. Files to look at",
+            "3. Measurements, reference vs ours",
+            "3.1 Deck planks (wooden planks / decks)",
+            "3.2 Wood walls, hulls, side beams",
+            "3.3 Stone, brick, cobbles, slabs",
+            "3.4 Plaster facades, windows, shutters",
+            "3.5 Roofs",
+            "3.6 Grass",
+            "3.7 Sand and dirt roads",
+            "3.8 Rocks",
+            "3.9 Metal and iron",
+            "3.10 Painted lines vs geometry ink (all at 1080p)",
+            "3.11 Water",
+            "3.12 Sky gradients (row medians over clean sky; `data/sky.json`, `side/sky_strips.png`)",
+            "3.13 Clouds (`data/clouds.json`)",
+            "4. Texel density",
+            "5. Implementation recipe (our stack: three.js 0.175, Lambert materials, CanvasTexture via `ctex`)",
+            "5.1 Parameters at a glance",
+            "5.2 `world.ts` changes (file and lines as of this study)",
+            "5.3 `build.ts` changes",
+            "5.4 Shot-level rules (for whoever tunes lights)",
+            "5.5 Acceptance checks after the first render (re-run `scripts/measure_patches.py` / `water.py` / `sky.py` on the new stills)",
+            "5.6 Prototype check (CPU preview, `proto/views_inline.html`, 540x960, 4x4 supersampled)",
+            "6. Top 5 changes, ranked by visual impact",
+            "7. Caveats",
+            "Appendix: `proto/paint_recipe.ts` (type-checked with `tsc --strict`; in reel-kit import `ctex` / `rng` from `./paint`)",
+            "planksHD",
+            "beamHD",
+            "stoneHD",
+            "cobbleHD",
+            "roofHD",
+            "grassHD",
+            "facadeHD",
+            "waterMarks",
+            "waterNear",
+            "waterFar",
+            "CLOUD_DAY",
+            "CLOUD_GOLD",
+            "cloudHD",
+            "chainHD",
+            "SKY",
+            "skyAt"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 107,
+      "records": [
+        {
+          "source": "references/reports/textures.md",
+          "purpose": "Measured textures analysis",
+          "disposition": "original present",
+          "capabilities": [
+            "Textures: reference surface painting vs ours, and how to paint ours procedurally",
+            "0. Bottom line",
+            "1. Method",
+            "2. Files to look at",
+            "3. Measurements, reference vs ours",
+            "3.1 Deck planks (wooden planks / decks)",
+            "3.2 Wood walls, hulls, side beams",
+            "3.3 Stone, brick, cobbles, slabs",
+            "3.4 Plaster facades, windows, shutters",
+            "3.5 Roofs",
+            "3.6 Grass",
+            "3.7 Sand and dirt roads",
+            "3.8 Rocks",
+            "3.9 Metal and iron",
+            "3.10 Painted lines vs geometry ink (all at 1080p)",
+            "3.11 Water",
+            "3.12 Sky gradients (row medians over clean sky; `data/sky.json`, `side/sky_strips.png`)",
+            "3.13 Clouds (`data/clouds.json`)",
+            "4. Texel density",
+            "5. Implementation recipe (our stack: three.js 0.175, Lambert materials, CanvasTexture via `ctex`)",
+            "5.1 Parameters at a glance",
+            "5.2 `world.ts` changes (file and lines as of this study)",
+            "5.3 `build.ts` changes",
+            "5.4 Shot-level rules (for whoever tunes lights)",
+            "5.5 Acceptance checks after the first render (re-run `scripts/measure_patches.py` / `water.py` / `sky.py` on the new stills)",
+            "5.6 Prototype check (CPU preview, `proto/views_inline.html`, 540x960, 4x4 supersampled)",
+            "6. Top 5 changes, ranked by visual impact",
+            "7. Caveats",
+            "Appendix: `proto/paint_recipe.ts` (type-checked with `tsc --strict`; in reel-kit import `ctex` / `rng` from `./paint`)",
+            "planksHD",
+            "beamHD",
+            "stoneHD",
+            "cobbleHD",
+            "roofHD",
+            "grassHD",
+            "facadeHD",
+            "waterMarks",
+            "waterNear",
+            "waterFar",
+            "CLOUD_DAY",
+            "CLOUD_GOLD",
+            "cloudHD",
+            "chainHD",
+            "SKY",
+            "skyAt"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "references/sheets/short01_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 108,
+      "records": [
+        {
+          "source": "references/sheets/short01_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short02_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short03_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 109,
+      "records": [
+        {
+          "source": "references/sheets/short03_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short04_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short05_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 110,
+      "records": [
+        {
+          "source": "references/sheets/short05_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short06_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short07_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 111,
+      "records": [
+        {
+          "source": "references/sheets/short07_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short08_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short09_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 112,
+      "records": [
+        {
+          "source": "references/sheets/short09_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short10_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short11_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 113,
+      "records": [
+        {
+          "source": "references/sheets/short11_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short12_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short13_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 114,
+      "records": [
+        {
+          "source": "references/sheets/short13_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short14_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 115,
+      "records": [
+        {
+          "source": "references/sheets/short15_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short16_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 116,
+      "records": [
+        {
+          "source": "references/sheets/short16_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short17_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short18_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 117,
+      "records": [
+        {
+          "source": "references/sheets/short18_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short19_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "references/sheets/short20_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        }
+      ]
+    },
+    {
+      "page": 118,
+      "records": [
+        {
+          "source": "references/sheets/short20_sheet.jpg",
+          "purpose": "Style-study contact sheet",
+          "disposition": "original present",
+          "capabilities": [],
+          "dependencies": [],
+          "license": "Study-only imagery"
+        },
+        {
+          "source": "templates/SCRIPT_example.md",
+          "purpose": "Example fact/script/timing structure",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "\"The Bridge That Fell for a Song\" \u2014 original script v1 (2026-10-30)"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/audio/cues.md",
+          "purpose": "cues audio component",
+          "disposition": "example-specific",
+          "capabilities": [
+            "The Bridge That Fell for a Song - soundtrack cue sheet",
+            "Files",
+            "Master loudness (own BS.1770-4 meter)",
+            "Voice on top: per-section loudness (LUFS, integrated per stem, at mix gain)",
+            "Music map (original march, Bb major, 120 bpm: quarter note = footfall)",
+            "SFX events"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 119,
+      "records": [
+        {
+          "source": "templates/audio/cues.md",
+          "purpose": "cues audio component",
+          "disposition": "example-specific",
+          "capabilities": [
+            "The Bridge That Fell for a Song - soundtrack cue sheet",
+            "Files",
+            "Master loudness (own BS.1770-4 meter)",
+            "Voice on top: per-section loudness (LUFS, integrated per stem, at mix gain)",
+            "Music map (original march, Bb major, 120 bpm: quarter note = footfall)",
+            "SFX events"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/audio/dsp.py",
+          "purpose": "dsp audio component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "Own small DSP kit for \"The Bridge That Fell for a Song\" soundtrack (numpy + scipy only, no third-party audio code):",
+            "filters, noise colours, envelopes, STFT spectral shaping, modal / additive helpers, stereo placement,",
+            "synthetic reverb impulse responses, BS.1770-4 loudness (integrated / momentary / short-term / LRA), true peak,",
+            "16/24-bit WAV read/write.",
+            "ns",
+            "tt",
+            "dbg",
+            "rng",
+            "---------------------------------------------------------------- filters",
+            "_sos",
+            "lp",
+            "hp",
+            "bp",
+            "biquad",
+            "peq",
+            "shelf",
+            "reson",
+            "resbank",
+            "---------------------------------------------------------------- noise",
+            "colored",
+            "smooth_noise",
+            "---------------------------------------------------------------- envelopes / shaping",
+            "ramp",
+            "fades",
+            "curve",
+            "shape",
+            "phase",
+            "modal",
+            "impulse_train",
+            "---------------------------------------------------------------- stereo",
+            "pan",
+            "st",
+            "place",
+            "widen",
+            "---------------------------------------------------------------- reverb",
+            "make_ir",
+            "convolve_st",
+            "---------------------------------------------------------------- loudness (ITU-R BS.1770-4 / EBU R128)",
+            "kfilt",
+            "_blocks",
+            "integrated",
+            "momentary",
+            "momentary_max",
+            "short_term",
+            "lra",
+            "true_peak",
+            "norm_to",
+            "---------------------------------------------------------------- wav io",
+            "read_wav",
+            "write_wav"
+          ],
+          "dependencies": [
+            "import wave",
+            "import numpy as np",
+            "from scipy import signal"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 120,
+      "records": [
+        {
+          "source": "templates/audio/dsp.py",
+          "purpose": "dsp audio component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "Own small DSP kit for \"The Bridge That Fell for a Song\" soundtrack (numpy + scipy only, no third-party audio code):",
+            "filters, noise colours, envelopes, STFT spectral shaping, modal / additive helpers, stereo placement,",
+            "synthetic reverb impulse responses, BS.1770-4 loudness (integrated / momentary / short-term / LRA), true peak,",
+            "16/24-bit WAV read/write.",
+            "ns",
+            "tt",
+            "dbg",
+            "rng",
+            "---------------------------------------------------------------- filters",
+            "_sos",
+            "lp",
+            "hp",
+            "bp",
+            "biquad",
+            "peq",
+            "shelf",
+            "reson",
+            "resbank",
+            "---------------------------------------------------------------- noise",
+            "colored",
+            "smooth_noise",
+            "---------------------------------------------------------------- envelopes / shaping",
+            "ramp",
+            "fades",
+            "curve",
+            "shape",
+            "phase",
+            "modal",
+            "impulse_train",
+            "---------------------------------------------------------------- stereo",
+            "pan",
+            "st",
+            "place",
+            "widen",
+            "---------------------------------------------------------------- reverb",
+            "make_ir",
+            "convolve_st",
+            "---------------------------------------------------------------- loudness (ITU-R BS.1770-4 / EBU R128)",
+            "kfilt",
+            "_blocks",
+            "integrated",
+            "momentary",
+            "momentary_max",
+            "short_term",
+            "lra",
+            "true_peak",
+            "norm_to",
+            "---------------------------------------------------------------- wav io",
+            "read_wav",
+            "write_wav"
+          ],
+          "dependencies": [
+            "import wave",
+            "import numpy as np",
+            "from scipy import signal"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 121,
+      "records": [
+        {
+          "source": "templates/audio/dsp.py",
+          "purpose": "dsp audio component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "Own small DSP kit for \"The Bridge That Fell for a Song\" soundtrack (numpy + scipy only, no third-party audio code):",
+            "filters, noise colours, envelopes, STFT spectral shaping, modal / additive helpers, stereo placement,",
+            "synthetic reverb impulse responses, BS.1770-4 loudness (integrated / momentary / short-term / LRA), true peak,",
+            "16/24-bit WAV read/write.",
+            "ns",
+            "tt",
+            "dbg",
+            "rng",
+            "---------------------------------------------------------------- filters",
+            "_sos",
+            "lp",
+            "hp",
+            "bp",
+            "biquad",
+            "peq",
+            "shelf",
+            "reson",
+            "resbank",
+            "---------------------------------------------------------------- noise",
+            "colored",
+            "smooth_noise",
+            "---------------------------------------------------------------- envelopes / shaping",
+            "ramp",
+            "fades",
+            "curve",
+            "shape",
+            "phase",
+            "modal",
+            "impulse_train",
+            "---------------------------------------------------------------- stereo",
+            "pan",
+            "st",
+            "place",
+            "widen",
+            "---------------------------------------------------------------- reverb",
+            "make_ir",
+            "convolve_st",
+            "---------------------------------------------------------------- loudness (ITU-R BS.1770-4 / EBU R128)",
+            "kfilt",
+            "_blocks",
+            "integrated",
+            "momentary",
+            "momentary_max",
+            "short_term",
+            "lra",
+            "true_peak",
+            "norm_to",
+            "---------------------------------------------------------------- wav io",
+            "read_wav",
+            "write_wav"
+          ],
+          "dependencies": [
+            "import wave",
+            "import numpy as np",
+            "from scipy import signal"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/audio/instruments.py",
+          "purpose": "instruments audio component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "Synthesized instruments for the original march (all own additive / modal synthesis):",
+            "brass (tuba, after-beat horns, stabs), glockenspiel, vibraphone, music box, fife, human whistle (phrase-level with",
+            "portamento, scoops, vibrato, breath), field snare (strokes, flams, buzz rolls), clash cymbal, triangle, timpani,",
+            "warm pad, plucked strings, brushes.",
+            "m2f",
+            "_env",
+            "---------------------------------------------------------------- brass",
+            "brass",
+            "---------------------------------------------------------------- mallets / bells",
+            "glock",
+            "vibes",
+            "musicbox",
+            "triangle",
+            "---------------------------------------------------------------- winds",
+            "fife",
+            "whistle",
+            "---------------------------------------------------------------- drums",
+            "snare",
+            "snare_roll",
+            "cymbal",
+            "timpani",
+            "brush",
+            "---------------------------------------------------------------- strings / pads",
+            "pluck",
+            "pad"
+          ],
+          "dependencies": [
+            "import numpy as np",
+            "from scipy import signal",
+            "from dsp import SR, TAU, ns, tt, rng, lp, hp, bp, reson, peq, colored, smooth_noise, ramp, fades, shape, phase, modal"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 122,
+      "records": [
+        {
+          "source": "templates/audio/instruments.py",
+          "purpose": "instruments audio component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "Synthesized instruments for the original march (all own additive / modal synthesis):",
+            "brass (tuba, after-beat horns, stabs), glockenspiel, vibraphone, music box, fife, human whistle (phrase-level with",
+            "portamento, scoops, vibrato, breath), field snare (strokes, flams, buzz rolls), clash cymbal, triangle, timpani,",
+            "warm pad, plucked strings, brushes.",
+            "m2f",
+            "_env",
+            "---------------------------------------------------------------- brass",
+            "brass",
+            "---------------------------------------------------------------- mallets / bells",
+            "glock",
+            "vibes",
+            "musicbox",
+            "triangle",
+            "---------------------------------------------------------------- winds",
+            "fife",
+            "whistle",
+            "---------------------------------------------------------------- drums",
+            "snare",
+            "snare_roll",
+            "cymbal",
+            "timpani",
+            "brush",
+            "---------------------------------------------------------------- strings / pads",
+            "pluck",
+            "pad"
+          ],
+          "dependencies": [
+            "import numpy as np",
+            "from scipy import signal",
+            "from dsp import SR, TAU, ns, tt, rng, lp, hp, bp, reson, peq, colored, smooth_noise, ramp, fades, shape, phase, modal"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/audio/mix.py",
+          "purpose": "mix audio component",
+          "disposition": "example-specific",
+          "capabilities": [
+            "Final mix of \"The Bridge That Fell for a Song\": the voice (gain only) + original march score (ducked under speech,",
+            "per-section level automation relative to the voice) + synthesized SFX stem. Master gain to -15 LUFS integrated,",
+            "own 4x-oversampled look-ahead limiter for <= -1 dBTP, exactly 67.500 s / 48 kHz / stereo / 24-bit.",
+            "Writes mix.wav + stem_voice/music/sfx.wav (at mix gain, pre-limiter), cues.md (every SFX event, music map,",
+            "loudness report). Rendered stems are cached in _cache/ so a crash never costs a full re-render.",
+            "music level per section, LU relative to the voice in that section (after ducking); \"+3 dB music\" standard",
+            "(user standard: bed -10 instead of the old -13; sway/swing deliberately softer and warmer, rule/tourists leave room",
+            "for the hammer blows and the strolling footsteps)",
+            "music rides (start, end, dB): keep the quiet sentence-final words on top; the band blooms again in the gap after them",
+            "report sections = shots",
+            "log",
+            "cached",
+            "================================================================ voice",
+            "load_voice",
+            "speech_spans",
+            "duck_db",
+            "================================================================ music level automation",
+            "section_db",
+            "================================================================ limiter",
+            "limiter",
+            "================================================================ report helpers",
+            "lufs",
+            "section_table",
+            "ffmpeg_ebur",
+            "================================================================ main",
+            "main",
+            "write_cues"
+          ],
+          "dependencies": [
+            "import os",
+            "import sys",
+            "import time",
+            "import json",
+            "import subprocess",
+            "import numpy as np",
+            "from scipy import ndimage, signal",
+            "from dsp import (SR, ns, st, dbg, read_wav, write_wav, integrated, momentary, momentary_max, short_term, lra, true_peak, fades)",
+            "import timeline as T",
+            "import music",
+            "import music",
+            "import sfx"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 123,
+      "records": [
+        {
+          "source": "templates/audio/mix.py",
+          "purpose": "mix audio component",
+          "disposition": "example-specific",
+          "capabilities": [
+            "Final mix of \"The Bridge That Fell for a Song\": the voice (gain only) + original march score (ducked under speech,",
+            "per-section level automation relative to the voice) + synthesized SFX stem. Master gain to -15 LUFS integrated,",
+            "own 4x-oversampled look-ahead limiter for <= -1 dBTP, exactly 67.500 s / 48 kHz / stereo / 24-bit.",
+            "Writes mix.wav + stem_voice/music/sfx.wav (at mix gain, pre-limiter), cues.md (every SFX event, music map,",
+            "loudness report). Rendered stems are cached in _cache/ so a crash never costs a full re-render.",
+            "music level per section, LU relative to the voice in that section (after ducking); \"+3 dB music\" standard",
+            "(user standard: bed -10 instead of the old -13; sway/swing deliberately softer and warmer, rule/tourists leave room",
+            "for the hammer blows and the strolling footsteps)",
+            "music rides (start, end, dB): keep the quiet sentence-final words on top; the band blooms again in the gap after them",
+            "report sections = shots",
+            "log",
+            "cached",
+            "================================================================ voice",
+            "load_voice",
+            "speech_spans",
+            "duck_db",
+            "================================================================ music level automation",
+            "section_db",
+            "================================================================ limiter",
+            "limiter",
+            "================================================================ report helpers",
+            "lufs",
+            "section_table",
+            "ffmpeg_ebur",
+            "================================================================ main",
+            "main",
+            "write_cues"
+          ],
+          "dependencies": [
+            "import os",
+            "import sys",
+            "import time",
+            "import json",
+            "import subprocess",
+            "import numpy as np",
+            "from scipy import ndimage, signal",
+            "from dsp import (SR, ns, st, dbg, read_wav, write_wav, integrated, momentary, momentary_max, short_term, lra, true_peak, fades)",
+            "import timeline as T",
+            "import music",
+            "import music",
+            "import sfx"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/audio/music.py",
+          "purpose": "music audio component",
+          "disposition": "example-specific",
+          "capabilities": [
+            "Original light comedic military march for the bridge short, composed and synthesized here (Bb major, 120 bpm:",
+            "one quarter note = one footfall, the beat grid t = k * 0.5 s is the soldiers' step grid in every marching shot).",
+            "Sections follow the picture: hook tutti + whistlers | story march (band) | whistler solo -> column chorus -> nervous",
+            "falter | tension climb, dead stop on \"Then,\" | (silence through the snap, the drop and the deadpan joke) |",
+            "warm sway (84 bpm = the bridge's 0.7 Hz sway) | music-box waltz locked to the swing pushes | golden march + whistlers |",
+            "rule stabs on the hammer blows | lazy swung tourist version ending on \"tourists\".",
+            "theme A: (bar, beat, length in quarters, midi)  - whistle / fife register",
+            "where each section of the music sits (used for the cue sheet and the level automation)",
+            "swingb",
+            "theme",
+            "Band",
+            "_r",
+            "oompah",
+            "snare_bar",
+            "roll",
+            "melody",
+            "chorus",
+            "build",
+            "render"
+          ],
+          "dependencies": [
+            "import numpy as np",
+            "from dsp import SR, ns, rng, pan, place, fades, dbg, make_ir, convolve_st, integrated, lp, hp",
+            "import instruments as I",
+            "import timeline as T"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 124,
+      "records": [
+        {
+          "source": "templates/audio/music.py",
+          "purpose": "music audio component",
+          "disposition": "example-specific",
+          "capabilities": [
+            "Original light comedic military march for the bridge short, composed and synthesized here (Bb major, 120 bpm:",
+            "one quarter note = one footfall, the beat grid t = k * 0.5 s is the soldiers' step grid in every marching shot).",
+            "Sections follow the picture: hook tutti + whistlers | story march (band) | whistler solo -> column chorus -> nervous",
+            "falter | tension climb, dead stop on \"Then,\" | (silence through the snap, the drop and the deadpan joke) |",
+            "warm sway (84 bpm = the bridge's 0.7 Hz sway) | music-box waltz locked to the swing pushes | golden march + whistlers |",
+            "rule stabs on the hammer blows | lazy swung tourist version ending on \"tourists\".",
+            "theme A: (bar, beat, length in quarters, midi)  - whistle / fife register",
+            "where each section of the music sits (used for the cue sheet and the level automation)",
+            "swingb",
+            "theme",
+            "Band",
+            "_r",
+            "oompah",
+            "snare_bar",
+            "roll",
+            "melody",
+            "chorus",
+            "build",
+            "render"
+          ],
+          "dependencies": [
+            "import numpy as np",
+            "from dsp import SR, ns, rng, pan, place, fades, dbg, make_ir, convolve_st, integrated, lp, hp",
+            "import instruments as I",
+            "import timeline as T"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 125,
+      "records": [
+        {
+          "source": "templates/audio/music.py",
+          "purpose": "music audio component",
+          "disposition": "example-specific",
+          "capabilities": [
+            "Original light comedic military march for the bridge short, composed and synthesized here (Bb major, 120 bpm:",
+            "one quarter note = one footfall, the beat grid t = k * 0.5 s is the soldiers' step grid in every marching shot).",
+            "Sections follow the picture: hook tutti + whistlers | story march (band) | whistler solo -> column chorus -> nervous",
+            "falter | tension climb, dead stop on \"Then,\" | (silence through the snap, the drop and the deadpan joke) |",
+            "warm sway (84 bpm = the bridge's 0.7 Hz sway) | music-box waltz locked to the swing pushes | golden march + whistlers |",
+            "rule stabs on the hammer blows | lazy swung tourist version ending on \"tourists\".",
+            "theme A: (bar, beat, length in quarters, midi)  - whistle / fife register",
+            "where each section of the music sits (used for the cue sheet and the level automation)",
+            "swingb",
+            "theme",
+            "Band",
+            "_r",
+            "oompah",
+            "snare_bar",
+            "roll",
+            "melody",
+            "chorus",
+            "build",
+            "render"
+          ],
+          "dependencies": [
+            "import numpy as np",
+            "from dsp import SR, ns, rng, pan, place, fades, dbg, make_ir, convolve_st, integrated, lp, hp",
+            "import instruments as I",
+            "import timeline as T"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/audio/sfx.py",
+          "purpose": "sfx audio component",
+          "disposition": "example-specific",
+          "capabilities": [
+            "Every sound effect + ambience bed of the bridge short as a cue list timed to the picture (timeline.py), rendered",
+            "into one stereo SFX stem. Levels follow the user's standard mix: each EVENT has a \"naive\" level (LU relative to the",
+            "voice stem, measured as the event's max momentary loudness) and is placed SFX_DB = -6 dB under it; ambience BEDS",
+            "(integrated loudness) are not reduced. Distance to the camera adds gain, a low-pass and more valley reverb.",
+            "Cue",
+            "cues",
+            "================================================================ helpers for composite cues",
+            "_cut",
+            "_env",
+            "_golden",
+            "_flash",
+            "_murmur",
+            "_cheer",
+            "_bounces",
+            "_scuffle",
+            "_whoas",
+            "_splashes",
+            "_oofs",
+            "_groans",
+            "_debris",
+            "================================================================ render",
+            "render"
+          ],
+          "dependencies": [
+            "import math",
+            "import numpy as np",
+            "from dsp import (SR, ns, tt, rng, dbg, lp, hp, bp, peq, shelf, pan, st, place, fades, widen, make_ir, convolve_st,",
+            "import sfx_gen as G",
+            "import timeline as T"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 126,
+      "records": [
+        {
+          "source": "templates/audio/sfx.py",
+          "purpose": "sfx audio component",
+          "disposition": "example-specific",
+          "capabilities": [
+            "Every sound effect + ambience bed of the bridge short as a cue list timed to the picture (timeline.py), rendered",
+            "into one stereo SFX stem. Levels follow the user's standard mix: each EVENT has a \"naive\" level (LU relative to the",
+            "voice stem, measured as the event's max momentary loudness) and is placed SFX_DB = -6 dB under it; ambience BEDS",
+            "(integrated loudness) are not reduced. Distance to the camera adds gain, a low-pass and more valley reverb.",
+            "Cue",
+            "cues",
+            "================================================================ helpers for composite cues",
+            "_cut",
+            "_env",
+            "_golden",
+            "_flash",
+            "_murmur",
+            "_cheer",
+            "_bounces",
+            "_scuffle",
+            "_whoas",
+            "_splashes",
+            "_oofs",
+            "_groans",
+            "_debris",
+            "================================================================ render",
+            "render"
+          ],
+          "dependencies": [
+            "import math",
+            "import numpy as np",
+            "from dsp import (SR, ns, tt, rng, dbg, lp, hp, bp, peq, shelf, pan, st, place, fades, widen, make_ir, convolve_st,",
+            "import sfx_gen as G",
+            "import timeline as T"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/audio/sfx_gen.py",
+          "purpose": "sfx_gen audio component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "Procedural sound effects for the bridge short (own numpy synthesis): marching boots on planks, deck flex + plank",
+            "creaks, chain rattle and groan, bolt strain, metal snap/ping, chain whip, timber tearing, wood crack, big splash,",
+            "droplets, river water, formant-synthesized crowd voices (oofs, whoa, murmur, hurrah) + applause, birds, crickets,",
+            "breeze, swing squeaks, pushes, hammer on a sign, strolling footsteps, whooshes.",
+            "_place_mono",
+            "================================================================ creak engine (stick-slip friction)",
+            "stick_slip",
+            "creak",
+            "clink",
+            "rattle",
+            "================================================================ marching boots",
+            "boot",
+            "column_stomp",
+            "deck_flex",
+            "chain_groan",
+            "================================================================ metal / bolt",
+            "bolt_strain",
+            "bolt_snap",
+            "whoosh",
+            "chain_whip",
+            "================================================================ timber + water",
+            "timber_tear",
+            "wood_crack",
+            "bubbles",
+            "splash_big",
+            "water_bed",
+            "================================================================ formant voices",
+            "vox",
+            "_track",
+            "vowel_track",
+            "oof",
+            "whoa",
+            "babble",
+            "hurrah",
+            "applause",
+            "================================================================ nature",
+            "bird_chirps",
+            "crickets",
+            "breeze",
+            "flag_flutter",
+            "================================================================ park, sign, tourists",
+            "swing_squeak",
+            "push_thump",
+            "hammer_hit",
+            "stroll_step"
+          ],
+          "dependencies": [
+            "import numpy as np",
+            "from scipy import signal",
+            "from dsp import (SR, TAU, ns, tt, rng, lp, hp, bp, reson, resbank, peq, colored, smooth_noise, ramp, fades, shape,"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 127,
+      "records": [
+        {
+          "source": "templates/audio/sfx_gen.py",
+          "purpose": "sfx_gen audio component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "Procedural sound effects for the bridge short (own numpy synthesis): marching boots on planks, deck flex + plank",
+            "creaks, chain rattle and groan, bolt strain, metal snap/ping, chain whip, timber tearing, wood crack, big splash,",
+            "droplets, river water, formant-synthesized crowd voices (oofs, whoa, murmur, hurrah) + applause, birds, crickets,",
+            "breeze, swing squeaks, pushes, hammer on a sign, strolling footsteps, whooshes.",
+            "_place_mono",
+            "================================================================ creak engine (stick-slip friction)",
+            "stick_slip",
+            "creak",
+            "clink",
+            "rattle",
+            "================================================================ marching boots",
+            "boot",
+            "column_stomp",
+            "deck_flex",
+            "chain_groan",
+            "================================================================ metal / bolt",
+            "bolt_strain",
+            "bolt_snap",
+            "whoosh",
+            "chain_whip",
+            "================================================================ timber + water",
+            "timber_tear",
+            "wood_crack",
+            "bubbles",
+            "splash_big",
+            "water_bed",
+            "================================================================ formant voices",
+            "vox",
+            "_track",
+            "vowel_track",
+            "oof",
+            "whoa",
+            "babble",
+            "hurrah",
+            "applause",
+            "================================================================ nature",
+            "bird_chirps",
+            "crickets",
+            "breeze",
+            "flag_flutter",
+            "================================================================ park, sign, tourists",
+            "swing_squeak",
+            "push_thump",
+            "hammer_hit",
+            "stroll_step"
+          ],
+          "dependencies": [
+            "import numpy as np",
+            "from scipy import signal",
+            "from dsp import (SR, TAU, ns, tt, rng, lp, hp, bp, reson, resbank, peq, colored, smooth_noise, ramp, fades, shape,"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 128,
+      "records": [
+        {
+          "source": "templates/audio/sfx_gen.py",
+          "purpose": "sfx_gen audio component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "Procedural sound effects for the bridge short (own numpy synthesis): marching boots on planks, deck flex + plank",
+            "creaks, chain rattle and groan, bolt strain, metal snap/ping, chain whip, timber tearing, wood crack, big splash,",
+            "droplets, river water, formant-synthesized crowd voices (oofs, whoa, murmur, hurrah) + applause, birds, crickets,",
+            "breeze, swing squeaks, pushes, hammer on a sign, strolling footsteps, whooshes.",
+            "_place_mono",
+            "================================================================ creak engine (stick-slip friction)",
+            "stick_slip",
+            "creak",
+            "clink",
+            "rattle",
+            "================================================================ marching boots",
+            "boot",
+            "column_stomp",
+            "deck_flex",
+            "chain_groan",
+            "================================================================ metal / bolt",
+            "bolt_strain",
+            "bolt_snap",
+            "whoosh",
+            "chain_whip",
+            "================================================================ timber + water",
+            "timber_tear",
+            "wood_crack",
+            "bubbles",
+            "splash_big",
+            "water_bed",
+            "================================================================ formant voices",
+            "vox",
+            "_track",
+            "vowel_track",
+            "oof",
+            "whoa",
+            "babble",
+            "hurrah",
+            "applause",
+            "================================================================ nature",
+            "bird_chirps",
+            "crickets",
+            "breeze",
+            "flag_flutter",
+            "================================================================ park, sign, tourists",
+            "swing_squeak",
+            "push_thump",
+            "hammer_hit",
+            "stroll_step"
+          ],
+          "dependencies": [
+            "import numpy as np",
+            "from scipy import signal",
+            "from dsp import (SR, TAU, ns, tt, rng, lp, hp, bp, reson, resbank, peq, colored, smooth_noise, ramp, fades, shape,"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/audio/timeline.py",
+          "purpose": "timeline audio component",
+          "disposition": "example-specific",
+          "capabilities": [
+            "Picture timeline mirrored (read-only) from your Remotion project/src/videos/bridge/story.ts + cast.ts so every sound lands on",
+            "the frame: shots, story time tau per shot, march phase (footfalls at tau = k * 0.5 s), bounce amp(), stomp(),",
+            "snap / drop / water, swing pushes, hammer hits, tourists' own stroll phases, and the camera's distance to the column.",
+            "id: (first frame, end frame, light, crowd)",
+            "shot_t",
+            "shot_at",
+            "tau_of",
+            "_lin",
+            "amp",
+            "stomp",
+            "hh",
+            "easeout",
+            "camera -> marching column distance (m) per shot, from the camera keys in story.ts (frame, move frames, metres)",
+            "column_distance",
+            "dist_fx",
+            "footfalls",
+            "tourist_steps",
+            "tourist_cam",
+            "swing_amp_deg",
+            "words"
+          ],
+          "dependencies": [
+            "import math",
+            "import numpy as np",
+            "import json"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 129,
+      "records": [
+        {
+          "source": "templates/audio/timeline.py",
+          "purpose": "timeline audio component",
+          "disposition": "example-specific",
+          "capabilities": [
+            "Picture timeline mirrored (read-only) from your Remotion project/src/videos/bridge/story.ts + cast.ts so every sound lands on",
+            "the frame: shots, story time tau per shot, march phase (footfalls at tau = k * 0.5 s), bounce amp(), stomp(),",
+            "snap / drop / water, swing pushes, hammer hits, tourists' own stroll phases, and the camera's distance to the column.",
+            "id: (first frame, end frame, light, crowd)",
+            "shot_t",
+            "shot_at",
+            "tau_of",
+            "_lin",
+            "amp",
+            "stomp",
+            "hh",
+            "easeout",
+            "camera -> marching column distance (m) per shot, from the camera keys in story.ts (frame, move frames, metres)",
+            "column_distance",
+            "dist_fx",
+            "footfalls",
+            "tourist_steps",
+            "tourist_cam",
+            "swing_amp_deg",
+            "words"
+          ],
+          "dependencies": [
+            "import math",
+            "import numpy as np",
+            "import json"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/bridge/Bridge.tsx",
+          "purpose": "Bridge scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "BRIDGE_FRAMES",
+            "BridgeShort"
+          ],
+          "dependencies": [
+            "import React, { useEffect, useMemo, useState } from \"react\";",
+            "import * as THREE from \"three\";",
+            "import { AbsoluteFill, continueRender, delayRender, getInputProps, useCurrentFrame } from \"remotion\";",
+            "import { ThreeCanvas } from \"@remotion/three\";",
+            "import { useThree } from \"@react-three/fiber\";",
+            "import { EffectComposer } from \"@react-three/postprocessing\";",
+            "import { BlendFunction, BloomEffect, ToneMappingEffect, ToneMappingMode } from \"postprocessing\";",
+            "import { World, loadKit } from \"./world\";",
+            "import { InkPass, noInkFallback } from \"./ink\";",
+            "import { LensBlur, GrainEffect } from \"./lensblur\";",
+            "import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from \"./grade\";",
+            "import { Kit } from \"./build\";",
+            "import { TOTAL, FLASH_AT, SHOTS, layersAt, dofAt } from \"./story\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 130,
+      "records": [
+        {
+          "source": "templates/bridge/Bridge.tsx",
+          "purpose": "Bridge scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "BRIDGE_FRAMES",
+            "BridgeShort"
+          ],
+          "dependencies": [
+            "import React, { useEffect, useMemo, useState } from \"react\";",
+            "import * as THREE from \"three\";",
+            "import { AbsoluteFill, continueRender, delayRender, getInputProps, useCurrentFrame } from \"remotion\";",
+            "import { ThreeCanvas } from \"@remotion/three\";",
+            "import { useThree } from \"@react-three/fiber\";",
+            "import { EffectComposer } from \"@react-three/postprocessing\";",
+            "import { BlendFunction, BloomEffect, ToneMappingEffect, ToneMappingMode } from \"postprocessing\";",
+            "import { World, loadKit } from \"./world\";",
+            "import { InkPass, noInkFallback } from \"./ink\";",
+            "import { LensBlur, GrainEffect } from \"./lensblur\";",
+            "import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from \"./grade\";",
+            "import { Kit } from \"./build\";",
+            "import { TOTAL, FLASH_AT, SHOTS, layersAt, dofAt } from \"./story\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/bridge/build.ts",
+          "purpose": "build scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "V",
+            "lam",
+            "quad",
+            "tri",
+            "boxGeo",
+            "Batch",
+            "Strand",
+            "prop",
+            "kitClone",
+            "house",
+            "flagTex",
+            "buildTown"
+          ],
+          "dependencies": [
+            "import * as THREE from \"three\";",
+            "import { mergeGeometries } from \"three/examples/jsm/utils/BufferGeometryUtils.js\";",
+            "import { D0 } from \"./story\";",
+            "import { brick, rng, ctex, rep, facadeHD, roofHD, stoneHD } from \"./paint\";",
+            "import { twoTone } from \"./shade\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 131,
+      "records": [
+        {
+          "source": "templates/bridge/build.ts",
+          "purpose": "build scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "V",
+            "lam",
+            "quad",
+            "tri",
+            "boxGeo",
+            "Batch",
+            "Strand",
+            "prop",
+            "kitClone",
+            "house",
+            "flagTex",
+            "buildTown"
+          ],
+          "dependencies": [
+            "import * as THREE from \"three\";",
+            "import { mergeGeometries } from \"three/examples/jsm/utils/BufferGeometryUtils.js\";",
+            "import { D0 } from \"./story\";",
+            "import { brick, rng, ctex, rep, facadeHD, roofHD, stoneHD } from \"./paint\";",
+            "import { twoTone } from \"./shade\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/bridge/cardshade.ts",
+          "purpose": "cardshade scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "GRAD_K",
+            "GRAD_KB",
+            "TINT_K",
+            "CARD_K",
+            "cardShade",
+            "blobMaterial"
+          ],
+          "dependencies": [
+            "import * as THREE from \"three\";",
+            "import { LFB, CHAR } from \"./shade\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/bridge/cast.ts",
+          "purpose": "cast scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "Pool",
+            "SU",
+            "SU_SWING",
+            "Actor",
+            "Fx",
+            "HITS",
+            "SIGN_AT",
+            "SWING_T",
+            "swingAmp",
+            "swingAngle",
+            "stage",
+            "snapFx",
+            "splashFx",
+            "creakFx"
+          ],
+          "dependencies": [
+            "import * as THREE from \"three\";",
+            "import {",
+            "import {",
+            "import { LIGHTS } from \"./lights\";",
+            "import { NOINK } from \"./ink\";",
+            "import { cardShade, blobMaterial, CARD_K } from \"./cardshade\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 132,
+      "records": [
+        {
+          "source": "templates/bridge/cast.ts",
+          "purpose": "cast scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "Pool",
+            "SU",
+            "SU_SWING",
+            "Actor",
+            "Fx",
+            "HITS",
+            "SIGN_AT",
+            "SWING_T",
+            "swingAmp",
+            "swingAngle",
+            "stage",
+            "snapFx",
+            "splashFx",
+            "creakFx"
+          ],
+          "dependencies": [
+            "import * as THREE from \"three\";",
+            "import {",
+            "import {",
+            "import { LIGHTS } from \"./lights\";",
+            "import { NOINK } from \"./ink\";",
+            "import { cardShade, blobMaterial, CARD_K } from \"./cardshade\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/bridge/grade.ts",
+          "purpose": "grade scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "tintRGB",
+            "KX",
+            "monoTangents",
+            "GRADE_DAY",
+            "GRADE_GOLDEN",
+            "GradeEffect",
+            "GRADE_DAY2",
+            "GRADE_GOLDEN2",
+            "GRADES",
+            "GRADE_STRENGTH",
+            "gradeFor"
+          ],
+          "dependencies": [
+            "import { Effect, BlendFunction } from \"postprocessing\";",
+            "import { Uniform, Vector3, Vector2 } from \"three\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 133,
+      "records": [
+        {
+          "source": "templates/bridge/grade.ts",
+          "purpose": "grade scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "tintRGB",
+            "KX",
+            "monoTangents",
+            "GRADE_DAY",
+            "GRADE_GOLDEN",
+            "GradeEffect",
+            "GRADE_DAY2",
+            "GRADE_GOLDEN2",
+            "GRADES",
+            "GRADE_STRENGTH",
+            "gradeFor"
+          ],
+          "dependencies": [
+            "import { Effect, BlendFunction } from \"postprocessing\";",
+            "import { Uniform, Vector3, Vector2 } from \"three\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/bridge/ink.ts",
+          "purpose": "ink scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "NOINK",
+            "InkPass",
+            "noInkFallback"
+          ],
+          "dependencies": [
+            "import * as THREE from \"three\";",
+            "import { Pass } from \"postprocessing\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 134,
+      "records": [
+        {
+          "source": "templates/bridge/ink.ts",
+          "purpose": "ink scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "NOINK",
+            "InkPass",
+            "noInkFallback"
+          ],
+          "dependencies": [
+            "import * as THREE from \"three\";",
+            "import { Pass } from \"postprocessing\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/bridge/lensblur.ts",
+          "purpose": "lensblur scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "LensBlurEffect",
+            "LensBlur",
+            "GrainEffect"
+          ],
+          "dependencies": [
+            "import { Effect, EffectAttribute, BlendFunction } from \"postprocessing\";",
+            "import { Uniform } from \"three\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 135,
+      "records": [
+        {
+          "source": "templates/bridge/lights.ts",
+          "purpose": "lights scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "LIGHTS",
+            "LOOK"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/bridge/paint.ts",
+          "purpose": "paint scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "rng",
+            "ctex",
+            "rep",
+            "jit",
+            "grass",
+            "cobble",
+            "stone",
+            "planks",
+            "beam",
+            "water",
+            "bed",
+            "roof",
+            "brick",
+            "chainTex",
+            "facade",
+            "planksHD",
+            "beamHD",
+            "stoneHD",
+            "cobbleHD",
+            "roofHD",
+            "grassHD",
+            "facadeHD",
+            "waterMarks",
+            "waterNear",
+            "waterFar",
+            "CLOUD_DAY",
+            "CLOUD_GOLD",
+            "cloudHD",
+            "chainHD"
+          ],
+          "dependencies": [
+            "import * as THREE from \"three\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 136,
+      "records": [
+        {
+          "source": "templates/bridge/paint.ts",
+          "purpose": "paint scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "rng",
+            "ctex",
+            "rep",
+            "jit",
+            "grass",
+            "cobble",
+            "stone",
+            "planks",
+            "beam",
+            "water",
+            "bed",
+            "roof",
+            "brick",
+            "chainTex",
+            "facade",
+            "planksHD",
+            "beamHD",
+            "stoneHD",
+            "cobbleHD",
+            "roofHD",
+            "grassHD",
+            "facadeHD",
+            "waterMarks",
+            "waterNear",
+            "waterFar",
+            "CLOUD_DAY",
+            "CLOUD_GOLD",
+            "cloudHD",
+            "chainHD"
+          ],
+          "dependencies": [
+            "import * as THREE from \"three\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/bridge/shade.ts",
+          "purpose": "shade scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "TONE",
+            "CHAR",
+            "LFB",
+            "twoTone",
+            "untone"
+          ],
+          "dependencies": [
+            "import * as THREE from \"three\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 137,
+      "records": [
+        {
+          "source": "templates/bridge/shade.ts",
+          "purpose": "shade scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "TONE",
+            "CHAR",
+            "LFB",
+            "twoTone",
+            "untone"
+          ],
+          "dependencies": [
+            "import * as THREE from \"three\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/bridge/story.ts",
+          "purpose": "story scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "FPS",
+            "TOTAL",
+            "D0",
+            "HALF",
+            "FILES",
+            "ROW_GAP",
+            "COUNT",
+            "PARK",
+            "clamp01",
+            "smooth",
+            "easeOut",
+            "front",
+            "marchPhase",
+            "SNAP",
+            "amp",
+            "stomp",
+            "shapeZ",
+            "dropW",
+            "dropU",
+            "DROP_H",
+            "deckY",
+            "SHOTS",
+            "XFADE",
+            "FLASH_AT",
+            "shotAt",
+            "layersAt",
+            "bridgeState",
+            "glide",
+            "ANCHOR",
+            "snapEnd",
+            "kickAt",
+            "camAt",
+            "keyEnd",
+            "DOF",
+            "dofAt",
+            "focusAt",
+            "FOREGROUND"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 138,
+      "records": [
+        {
+          "source": "templates/bridge/story.ts",
+          "purpose": "story scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "FPS",
+            "TOTAL",
+            "D0",
+            "HALF",
+            "FILES",
+            "ROW_GAP",
+            "COUNT",
+            "PARK",
+            "clamp01",
+            "smooth",
+            "easeOut",
+            "front",
+            "marchPhase",
+            "SNAP",
+            "amp",
+            "stomp",
+            "shapeZ",
+            "dropW",
+            "dropU",
+            "DROP_H",
+            "deckY",
+            "SHOTS",
+            "XFADE",
+            "FLASH_AT",
+            "shotAt",
+            "layersAt",
+            "bridgeState",
+            "glide",
+            "ANCHOR",
+            "snapEnd",
+            "kickAt",
+            "camAt",
+            "keyEnd",
+            "DOF",
+            "dofAt",
+            "focusAt",
+            "FOREGROUND"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/bridge/toon.ts",
+          "purpose": "toon scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "INK",
+            "SKIN",
+            "mul",
+            "shade",
+            "mix",
+            "RIFLEMAN",
+            "OFFICER",
+            "KID",
+            "PARENT",
+            "SKINS",
+            "soldier",
+            "townsfolk",
+            "Pen",
+            "blobPts",
+            "headBlob",
+            "thickAngle",
+            "bodyFront",
+            "bodySide",
+            "swingKid",
+            "fxNote",
+            "fxBurst",
+            "fxSplash",
+            "fxPuff",
+            "fxStars",
+            "fxCreak",
+            "fxRing",
+            "fxSign",
+            "fxCloud",
+            "fxShadow",
+            "fxContact",
+            "fxPlank",
+            "fxDrum",
+            "fxBlob"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 139,
+      "records": [
+        {
+          "source": "templates/bridge/toon.ts",
+          "purpose": "toon scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "INK",
+            "SKIN",
+            "mul",
+            "shade",
+            "mix",
+            "RIFLEMAN",
+            "OFFICER",
+            "KID",
+            "PARENT",
+            "SKINS",
+            "soldier",
+            "townsfolk",
+            "Pen",
+            "blobPts",
+            "headBlob",
+            "thickAngle",
+            "bodyFront",
+            "bodySide",
+            "swingKid",
+            "fxNote",
+            "fxBurst",
+            "fxSplash",
+            "fxPuff",
+            "fxStars",
+            "fxCreak",
+            "fxRing",
+            "fxSign",
+            "fxCloud",
+            "fxShadow",
+            "fxContact",
+            "fxPlank",
+            "fxDrum",
+            "fxBlob"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 140,
+      "records": [
+        {
+          "source": "templates/bridge/toon.ts",
+          "purpose": "toon scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "INK",
+            "SKIN",
+            "mul",
+            "shade",
+            "mix",
+            "RIFLEMAN",
+            "OFFICER",
+            "KID",
+            "PARENT",
+            "SKINS",
+            "soldier",
+            "townsfolk",
+            "Pen",
+            "blobPts",
+            "headBlob",
+            "thickAngle",
+            "bodyFront",
+            "bodySide",
+            "swingKid",
+            "fxNote",
+            "fxBurst",
+            "fxSplash",
+            "fxPuff",
+            "fxStars",
+            "fxCreak",
+            "fxRing",
+            "fxSign",
+            "fxCloud",
+            "fxShadow",
+            "fxContact",
+            "fxPlank",
+            "fxDrum",
+            "fxBlob"
+          ],
+          "dependencies": [],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/bridge/world.ts",
+          "purpose": "world scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "loadKit",
+            "chainY",
+            "BOLT",
+            "World",
+            "quadUp",
+            "wallQuad"
+          ],
+          "dependencies": [
+            "import * as THREE from \"three\";",
+            "import { GLTFLoader } from \"three/examples/jsm/loaders/GLTFLoader.js\";",
+            "import { staticFile } from \"remotion\";",
+            "import { Batch, Strand, boxGeo, V, lam, buildTown, flagTex, Kit, Ray, kitClone } from \"./build\";",
+            "import { beam, bed, rep, ctex, planksHD, beamHD, stoneHD, cobbleHD, grassHD, chainHD, waterNear, waterFar, cloudHD } from \"./paint\";",
+            "import { Pen, fxSign } from \"./toon\";",
+            "import { LIGHTS, LOOK, LightPreset } from \"./lights\";",
+            "import { TONE, CHAR, LFB, twoTone, untone } from \"./shade\";",
+            "import { NOINK } from \"./ink\";",
+            "import { Pool, Actor, Fx, stage, snapFx, splashFx, creakFx, SIGN_AT, SU_SWING } from \"./cast\";",
+            "import { FPS, D0, SHOTS, PARK, ANCHOR, SNAP, camAt, bridgeState, deckY, dropW, shapeZ, snapEnd, front, BridgeState, V3, smooth, FOREGROUND, ShotDef } from \"./story\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 141,
+      "records": [
+        {
+          "source": "templates/bridge/world.ts",
+          "purpose": "world scene/render component",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "loadKit",
+            "chainY",
+            "BOLT",
+            "World",
+            "quadUp",
+            "wallQuad"
+          ],
+          "dependencies": [
+            "import * as THREE from \"three\";",
+            "import { GLTFLoader } from \"three/examples/jsm/loaders/GLTFLoader.js\";",
+            "import { staticFile } from \"remotion\";",
+            "import { Batch, Strand, boxGeo, V, lam, buildTown, flagTex, Kit, Ray, kitClone } from \"./build\";",
+            "import { beam, bed, rep, ctex, planksHD, beamHD, stoneHD, cobbleHD, grassHD, chainHD, waterNear, waterFar, cloudHD } from \"./paint\";",
+            "import { Pen, fxSign } from \"./toon\";",
+            "import { LIGHTS, LOOK, LightPreset } from \"./lights\";",
+            "import { TONE, CHAR, LFB, twoTone, untone } from \"./shade\";",
+            "import { NOINK } from \"./ink\";",
+            "import { Pool, Actor, Fx, stage, snapFx, splashFx, creakFx, SIGN_AT, SU_SWING } from \"./cast\";",
+            "import { FPS, D0, SHOTS, PARK, ANCHOR, SNAP, camAt, bridgeState, deckY, dropW, shapeZ, snapEnd, front, BridgeState, V3, smooth, FOREGROUND, ShotDef } from \"./story\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/sandbox_index_example.tsx",
+          "purpose": "Isolated composition entry",
+          "disposition": "equivalent present",
+          "capabilities": [],
+          "dependencies": [
+            "import React from \"react\";",
+            "import { Composition, registerRoot } from \"remotion\";",
+            "import { BridgeShort, BRIDGE_FRAMES } from \"../../videos/bridge_world/Bridge\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/scripts/bridge-stills.mjs",
+          "purpose": "bridge-stills production utility",
+          "disposition": "example-specific",
+          "capabilities": [],
+          "dependencies": [
+            "import fs from \"node:fs\";",
+            "import { bundle } from \"@remotion/bundler\";",
+            "import { renderStill, selectComposition } from \"@remotion/renderer\";",
+            "import path from \"node:path\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 142,
+      "records": [
+        {
+          "source": "templates/scripts/bridge-stills.mjs",
+          "purpose": "bridge-stills production utility",
+          "disposition": "example-specific",
+          "capabilities": [],
+          "dependencies": [
+            "import fs from \"node:fs\";",
+            "import { bundle } from \"@remotion/bundler\";",
+            "import { renderStill, selectComposition } from \"@remotion/renderer\";",
+            "import path from \"node:path\";"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/scripts/bridge_merge.py",
+          "purpose": "bridge_merge production utility",
+          "disposition": "example-specific",
+          "capabilities": [
+            "Merge the four look sandboxes back into the main bridge folder, by owned files.",
+            "Backs up main first (backup/bridge_<time>/), copies each sandbox's owned files, reports which owned files are",
+            "missing or unchanged. Usage: python scripts/bridge_merge.py [cam,world,char,post]"
+          ],
+          "dependencies": [
+            "import os, shutil, sys, time, filecmp"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 143,
+      "records": [
+        {
+          "source": "templates/scripts/bridge_merge.py",
+          "purpose": "bridge_merge production utility",
+          "disposition": "example-specific",
+          "capabilities": [
+            "Merge the four look sandboxes back into the main bridge folder, by owned files.",
+            "Backs up main first (backup/bridge_<time>/), copies each sandbox's owned files, reports which owned files are",
+            "missing or unchanged. Usage: python scripts/bridge_merge.py [cam,world,char,post]"
+          ],
+          "dependencies": [
+            "import os, shutil, sys, time, filecmp"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/scripts/bridge_shots.py",
+          "purpose": "bridge_shots production utility",
+          "disposition": "original present",
+          "capabilities": [
+            "Writes out/bridge/shots.json (shot frame ranges, crossfade windows, flash) from story.ts for scripts/short_qa.py.",
+            "planned hard cuts inside shots, and 7-frame flip kicks (SNAP / DROP1 / hammer blows)"
+          ],
+          "dependencies": [
+            "import json, re, sys"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/scripts/sbs_sheet.py",
+          "purpose": "sbs_sheet production utility",
+          "disposition": "original present",
+          "capabilities": [
+            "Side-by-side review sheet: row 1 = our frames, row 2 = reference frames, all scaled to the same height.",
+            "Usage: python scripts/sbs_sheet.py out.jpg --ours a.jpg b.jpg ... --ref r1.jpg r2.jpg ... [--h 640]",
+            "row"
+          ],
+          "dependencies": [
+            "import sys",
+            "from PIL import Image"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 144,
+      "records": [
+        {
+          "source": "templates/scripts/sbs_sheet.py",
+          "purpose": "sbs_sheet production utility",
+          "disposition": "original present",
+          "capabilities": [
+            "Side-by-side review sheet: row 1 = our frames, row 2 = reference frames, all scaled to the same height.",
+            "Usage: python scripts/sbs_sheet.py out.jpg --ours a.jpg b.jpg ... --ref r1.jpg r2.jpg ... [--h 640]",
+            "row"
+          ],
+          "dependencies": [
+            "import sys",
+            "from PIL import Image"
+          ],
+          "license": "MIT; preserve LICENSE"
+        },
+        {
+          "source": "templates/scripts/short_qa.py",
+          "purpose": "short_qa production utility",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "Frame-by-frame QA of a rendered vertical short (every frame at 30 fps): specs, loudness, per-frame luma / saturation /",
+            "motion, black-white-frozen-pop detection (ignoring planned flashes and crossfades), per-shot colour stats and 2 s",
+            "contact sheets (60 frames each, frame numbers burned in for the reviewer only).",
+            "Usage: python scripts/short_qa.py <video.mp4> <outdir> [shots.json]",
+            "  shots.json: [{\"id\":1,\"a\":0,\"b\":130}, ...] plus optional {\"flash\":[130,134], \"xfade\":[[1131,1137], ...]}",
+            "2 s contact sheets, 10 x 6 frames of 108x192 each"
+          ],
+          "dependencies": [
+            "import json, os, subprocess, sys",
+            "import numpy as np",
+            "from PIL import Image, ImageDraw"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    },
+    {
+      "page": 145,
+      "records": [
+        {
+          "source": "templates/scripts/short_qa.py",
+          "purpose": "short_qa production utility",
+          "disposition": "equivalent present",
+          "capabilities": [
+            "Frame-by-frame QA of a rendered vertical short (every frame at 30 fps): specs, loudness, per-frame luma / saturation /",
+            "motion, black-white-frozen-pop detection (ignoring planned flashes and crossfades), per-shot colour stats and 2 s",
+            "contact sheets (60 frames each, frame numbers burned in for the reviewer only).",
+            "Usage: python scripts/short_qa.py <video.mp4> <outdir> [shots.json]",
+            "  shots.json: [{\"id\":1,\"a\":0,\"b\":130}, ...] plus optional {\"flash\":[130,134], \"xfade\":[[1131,1137], ...]}",
+            "2 s contact sheets, 10 x 6 frames of 108x192 each"
+          ],
+          "dependencies": [
+            "import json, os, subprocess, sys",
+            "import numpy as np",
+            "from PIL import Image, ImageDraw"
+          ],
+          "license": "MIT; preserve LICENSE"
+        }
+      ]
+    }
+  ]
+}

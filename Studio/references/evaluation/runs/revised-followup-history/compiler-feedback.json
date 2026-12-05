@@ -1,0 +1,47 @@
+{
+  "case": "history",
+  "condition": "revised-followup",
+  "iteration": 1,
+  "timestampUTC": "2026-11-23T03:41:47.373282+00:00",
+  "initialCompilerFeedback": {
+    "status": "rejected",
+    "message": "World staging box follows an actor without authored motion",
+    "source": "Compiler feedback supplied by parent; independently reproduced by actual compiler prefix with synthetic contract-only inputs"
+  },
+  "preservedInitialArtifacts": "before-schema-correction/ (reported preserved by parent; not modified)",
+  "corrections": [
+    {
+      "jsonPointer": "/beats/2/worldBoxes/1/actor",
+      "before": "demonstrator",
+      "after": "field removed",
+      "reason": "Demonstrator root is planted; center remains explicit world coordinates. Hand/seat contact actions do not author root motion."
+    },
+    {
+      "jsonPointer": "/beats/3/worldBoxes/1/actor",
+      "before": "demonstrator",
+      "after": "field removed",
+      "reason": "Demonstrator root is planted; center remains explicit world coordinates. Hand/seat contact actions do not author root motion."
+    },
+    {
+      "jsonPointer": "/beats/4/worldBoxes/1/actor",
+      "before": "demonstrator",
+      "after": "field removed",
+      "reason": "Demonstrator root is planted; center remains explicit world coordinates. Hand/seat contact actions do not author root motion."
+    }
+  ],
+  "narrationAndFactsChanged": false,
+  "scriptSha256Unchanged": "06aaece34d767b388b3dc95c10f50baa60019567b1d3e86d46c5d88b14d1c9a5",
+  "contractTest": {
+    "method": "AST-executed unmodified lock() body prefix from scripts/lock-direction.py through line preceding caption_spec; returns success instead of generating captions/packet. read() supplied source plus synthetic word times. wave.open supplied synthetic 60-second 48kHz mono PCM16 header in memory. No audio file generated.",
+    "syntheticData": "Intended words distributed evenly inside each provisional beat range across 60 seconds; fabricated test timing, not observed voice alignment.",
+    "initialSourceResult": {
+      "passed": false,
+      "exception": "ValueError",
+      "message": "World staging box follows an actor without authored motion"
+    },
+    "correctedSourceResult": {
+      "passed": true
+    },
+    "scope": "Compiler source/camera/action/reference validation through audio cue checks only. No full lock, actual words, narration, captions, media or deterministic rendered preview is claimed."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "rejected": [
+    "shape",
+    "unequal radius",
+    "opposite endpoint",
+    "same endpoint"
+  ],
+  "linearMatchesOriginalPacket": true,
+  "failedLocksPreservePacket": true,
+  "queueScratchRemoved": true
+}

@@ -1,0 +1,89 @@
+{
+  "revision": "b4e8bc8ab08d",
+  "checkedFiles": 950,
+  "sourceDelta": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\b4e8bc8ab08d-from-bac9d1e42ab6.zip",
+  "bundleHash": "847012dc6d546c5817e2a9f5ab79e726298852da05048a7f2151678a0d5110e0",
+  "bundleEntriesVerified": 21,
+  "sourceAndDirection": [
+    "direction.json",
+    "SCRIPT.md",
+    "src/direction.json",
+    "src/studio/episode-set.ts",
+    "src/studio/EpisodeScene.tsx",
+    "voice/words.json",
+    "voice/speech-audit.json"
+  ],
+  "ordinaryExport": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\market-daylight-shared.mp4",
+  "exportQA": {
+    "artifactSha256": "8055d2eecc230a8018c19f5e51e3aad521eac3cc09d6cc55c016964afa565ade",
+    "exporterSha256": "8575f70636cf655c7a7a50b0a44e45a7faabad0cd559db943ef400be441e10eb",
+    "pictureSha256": "d50b161b31524e2efceb68bd5ca574b78e9f390a889d1a1c4f2f0828522247d4",
+    "mixSha256": "b915265201f9489ebce0a21f8ef9558452d145362b67f87743404295dcaa0f42",
+    "attribution": [],
+    "encodedPeakCeilingDBTP": -2.0,
+    "encodedPeakPass": true,
+    "exportGainDB": 0.0,
+    "attempts": [
+      {
+        "gainDB": 0.0,
+        "truePeakDBTP": -4.942903709920866,
+        "integratedLUFS": -16.013553500133675
+      }
+    ],
+    "video": {
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "r_frame_rate": "30/1",
+      "duration": "6.666667",
+      "nb_read_packets": "200",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "decodedAudioSeconds": 6.677333333333333,
+    "decodedAudioVideoDifferenceSeconds": 0.010666333333333,
+    "artisticReview": "pending listening",
+    "narratorSettingsChanged": false
+  },
+  "purpose": "G2 combined market visual treatment, standard direction and renderer with a shared fabric color map. Baseline installed Studio and durable outputs preserved.",
+  "comparison": "Previous same-treatment export used a local copy of the weave generator. The same seed and parameters now run in the retained paint factory.",
+  "measuredRepeatLumaCodeDifference": {
+    "mean": 0.5648162977430554,
+    "maxFrameMean": 0.7686067708333333,
+    "frames": 200
+  },
+  "referenceComparison": "daylight-encoded-comparison.jpg",
+  "runCost": {
+    "scope": "Same treatment immediately before shared extraction. Single production-length run. Machine and GPU data include concurrent desktop processes.",
+    "wallSeconds": 43.42,
+    "peakDeviceMiB": 5567,
+    "peakSystemUsedMiB": 18800
+  },
+  "remaining": "Contrast and character practicality, spot/alpha shadow resolution, wider surface and prop generalization. G3/G4, listening and approval are still pending.",
+  "trialSettings": {
+    "preset": "day",
+    "sunPosition": [
+      -4.5,
+      5.6,
+      4.8
+    ],
+    "target": [
+      0.3,
+      0.65,
+      -0.8
+    ],
+    "keyIntensity": 2.55,
+    "fillIntensity": 1.18,
+    "fillColor": "#def0ff",
+    "groundColor": "#f4ddba",
+    "bloom": 0.12,
+    "sunShadow": {
+      "span": 28,
+      "mapSize": 4096,
+      "filterRadius": 2
+    },
+    "keyColor": "#fff8ed",
+    "gradeAmount": 0.75
+  }
+}

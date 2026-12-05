@@ -1,0 +1,65 @@
+[
+  {
+    "id": "passage",
+    "seed": 1004,
+    "codes": "passage-1004.npy",
+    "codesSha256": "e8ca626ad61049c088ffaba8baba0e77491715feacf3062bdd37d3212e2c9c18",
+    "name": "passage-1004",
+    "audio": {
+      "native": {
+        "file": "passage-1004-native.wav",
+        "sha256": "007bb25f7ed8ea784ab6581923a89fdc6771898acfd0a8261109c3e9fe7019d5",
+        "sampleRate": 24000,
+        "frames": 130560
+      },
+      "community": {
+        "file": "passage-1004-community.wav",
+        "sha256": "277bfda056df472ca89e286a8fb3c7e449e02840a17770fcb14c177e433e323c",
+        "sampleRate": 48000,
+        "frames": 261120
+      }
+    }
+  },
+  {
+    "id": "passage",
+    "seed": 1005,
+    "codes": "passage-1005.npy",
+    "codesSha256": "c5f1b40faa92f1d91275ddf7375c46eef6252dc7abdee4a898c61e848333302e",
+    "name": "passage-1005",
+    "audio": {
+      "native": {
+        "file": "passage-1005-native.wav",
+        "sha256": "bf8f7e24e6c02763846cb35695c1045673d2ffaa1f8d8bf46fbfe9521329ff5d",
+        "sampleRate": 24000,
+        "frames": 126720
+      },
+      "community": {
+        "file": "passage-1005-community.wav",
+        "sha256": "77abda7c7aad209fab7b60375ebe3d0d7c8dd24b90ce7c1cab4ec297fed3a646",
+        "sampleRate": 48000,
+        "frames": 253440
+      }
+    }
+  },
+  {
+    "id": "passage",
+    "seed": 1006,
+    "codes": "passage-1006.npy",
+    "codesSha256": "b1bb85ae995f47c58202d16ece2211924153e17dc643374964eeccdf72c17eac",
+    "name": "passage-1006",
+    "audio": {
+      "native": {
+        "file": "passage-1006-native.wav",
+        "sha256": "e008e831bf99723a466be0d62069ba04d45197577b247e04927b970ad7557f0e",
+        "sampleRate": 24000,
+        "frames": 119040
+      },
+      "community": {
+        "file": "passage-1006-community.wav",
+        "sha256": "81093d9a1532ba4d2036545ce79fd7700816797a690b8fdda858cda057d92b16",
+        "sampleRate": 48000,
+        "frames": 238080
+      }
+    }
+  }
+]

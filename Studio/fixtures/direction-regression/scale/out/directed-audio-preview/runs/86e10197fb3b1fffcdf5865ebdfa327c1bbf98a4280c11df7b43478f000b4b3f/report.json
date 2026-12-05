@@ -1,0 +1,33 @@
+{
+  "preview": true,
+  "seconds": 58.9,
+  "masterGain": 1.1667619686434838,
+  "integratedLUFS": -16.000000000000252,
+  "truePeakDBTP": -2.4396172034701706,
+  "cues": [
+    {
+      "id": "incidental",
+      "omitted": true,
+      "purpose": "Omit decorative motion and irrelevant environment sounds"
+    },
+    {
+      "id": "travel",
+      "frame": 42,
+      "priority": 3,
+      "purpose": "Emphasize the explanatory camera journey",
+      "effectPeakDBFS": -22.994472624968928,
+      "localVoiceRMS": 0.0988051872838734,
+      "listeningReview": "required"
+    }
+  ],
+  "attribution": [],
+  "artisticReview": "pending listening",
+  "monoPeakDBFS": -2.503520047735948,
+  "runId": "86e10197fb3b1fffcdf5865ebdfa327c1bbf98a4280c11df7b43478f000b4b3f",
+  "files": {
+    "voice.wav": "1a82fb2de6b8936caff6ac904358e801bb3ac2bd92893be5f8932b89658b35d3",
+    "effects.wav": "dede8724e3437a9ea0ffb1ab4efe048a755d14223a2818859358f8a186c3f8e2",
+    "music.wav": "93f0e516407d4e7427bc04c49db39d4715328b82e22e6d4b4291025563510fce",
+    "mix.wav": "2c7cafbddf4ec0efd3579ffb355cb34ed4ce30a2f5b56167e9151982b6255449"
+  }
+}

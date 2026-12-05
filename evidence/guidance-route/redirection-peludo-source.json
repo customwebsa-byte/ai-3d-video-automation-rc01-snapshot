@@ -1,0 +1,18 @@
+{
+  "id": "audio-2d27a32313ab2b26260d",
+  "convertedBytesMatch": true,
+  "sha256": "2d27a32313ab2b26260da301cf83bf12533768a024967143cd8cc4b4ef004654",
+  "localWave": {
+    "channels": 1,
+    "frames": 122631,
+    "sampleRate": 48000
+  },
+  "governingApproval": "Issue 17 section 04 and Master specification storage decision",
+  "sourcePage": "https://opengameart.org/content/water-splash-and-sand-footsteps",
+  "sourceObservation": "Provider's indexed item lists Peludo and CC0. Direct page access was blocked.",
+  "archivedOriginalFilename": "splash1_0.wav",
+  "indexedFilename": "splash1.wav",
+  "originalDownloadRechecked": false,
+  "listeningPerformed": false,
+  "registryPromotion": "pending exact source verification and accepted listening"
+}

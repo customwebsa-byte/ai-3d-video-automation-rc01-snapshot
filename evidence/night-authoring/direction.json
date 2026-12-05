@@ -1,0 +1,252 @@
+{
+  "topic": "The platform shadow",
+  "cameraMode": "inspection-v1",
+  "fps": 30,
+  "events": {
+    "start": {
+      "frame": 0
+    },
+    "contact": {
+      "frame": 1
+    },
+    "effect": {
+      "frame": 94
+    },
+    "end": {
+      "frame": 100
+    },
+    "shadowStarts": {
+      "phrase": "Then her shadow"
+    },
+    "shadowHigh": {
+      "phrase": "the wall"
+    },
+    "notice": {
+      "frame": 89
+    },
+    "press": {
+      "frame": 108
+    },
+    "letGo": {
+      "frame": 125
+    },
+    "settled": {
+      "frame": 145
+    }
+  },
+  "cast": {
+    "walker": {
+      "outfit": {
+        "jacket": "#177d79",
+        "pants": "#493e50",
+        "boots": "#302b32",
+        "hat": "cap",
+        "cap": "#c26943",
+        "sash": "#dbaf72",
+        "skin": "#f7eade",
+        "cloth": "ribbed"
+      },
+      "seed": 32,
+      "reach": {
+        "side": 1,
+        "target": [
+          1.81,
+          1.08,
+          0.27
+        ],
+        "start": "notice",
+        "contact": "press",
+        "release": "letGo",
+        "end": "settled"
+      },
+      "reaction": {
+        "start": "shadowStarts",
+        "peak": "press",
+        "end": "settled"
+      }
+    }
+  },
+  "lighting": {
+    "sky": "#222a3b",
+    "fog": "#283547",
+    "keyColor": "#9eb7df",
+    "fillColor": "#7189a9",
+    "groundColor": "#393e50",
+    "characterTint": "#96abc1",
+    "sunPosition": [
+      -3,
+      4,
+      2
+    ],
+    "target": [
+      1,
+      0.85,
+      -1
+    ],
+    "keyIntensity": 0.4,
+    "fillIntensity": 0.6,
+    "bloom": 0.07,
+    "changes": [
+      {
+        "start": "notice",
+        "end": "press",
+        "keyIntensity": 0.12,
+        "fillIntensity": 0.26,
+        "bloom": 0.13,
+        "characterExposure": 0.36
+      }
+    ],
+    "practicals": {
+      "platformLamp": {
+        "intensity": 6,
+        "color": "#ffca7d"
+      }
+    },
+    "characterExposure": 0.57
+  },
+  "actions": [
+    {
+      "actor": "walker",
+      "target": "platform",
+      "purpose": "carry the lantern",
+      "start": "start",
+      "contact": "contact",
+      "effect": "effect",
+      "end": "end",
+      "motion": {
+        "kind": "linear",
+        "from": [
+          -1.7,
+          0,
+          0
+        ],
+        "to": [
+          1.4,
+          0,
+          0
+        ],
+        "fromYaw": 0,
+        "toYaw": 0
+      }
+    }
+  ],
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "The light swings as she crosses the platform.",
+      "narration": "The light swings as she crosses the platform.",
+      "stage": {
+        "zone": "platform",
+        "move": "parallel track",
+        "change": "The light swings as she crosses the platform.",
+        "handoff": "lantern in moving hand"
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            0.18,
+            1.25,
+            3.7
+          ],
+          "look": [
+            0,
+            1.0,
+            0
+          ],
+          "fov": 38,
+          "roll": 0
+        },
+        "inspectionTarget": "hand and lantern",
+        "departure": {
+          "at": {
+            "phrase": "Then her shadow",
+            "offsetFrames": -5
+          },
+          "pose": {
+            "pos": [
+              0.35,
+              1.23,
+              3.65
+            ],
+            "look": [
+              0.08,
+              1.01,
+              0
+            ],
+            "fov": 38,
+            "roll": 0
+          }
+        },
+        "cut": false,
+        "followActor": "walker"
+      }
+    },
+    {
+      "purpose": "Then her shadow climbs the wall.",
+      "narration": "Then her shadow climbs the wall.",
+      "stage": {
+        "zone": "platform",
+        "move": "parallel track",
+        "change": "Then her shadow climbs the wall.",
+        "handoff": "lantern in moving hand"
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            1.5,
+            1.23,
+            3.9
+          ],
+          "look": [
+            -0.05,
+            1.04,
+            -0.25
+          ],
+          "fov": 44,
+          "roll": 0
+        },
+        "inspectionTarget": "hand and lantern",
+        "departure": {
+          "at": {
+            "end": true
+          },
+          "pose": {
+            "pos": [
+              0.55,
+              1.4,
+              4.05
+            ],
+            "look": [
+              0.06,
+              1.36,
+              -0.58
+            ],
+            "fov": 44,
+            "roll": 0
+          }
+        },
+        "cut": true,
+        "followActor": "walker"
+      },
+      "phrase": "Then her shadow"
+    }
+  ],
+  "audio": {
+    "cues": [
+      {
+        "id": "contact",
+        "priority": 2,
+        "event": "press",
+        "duration": 0.15,
+        "peakDBFS": -28,
+        "purpose": "The station button clicks under the free hand.",
+        "recipe": {
+          "kind": "ding",
+          "frequency": 720,
+          "decay": 34
+        }
+      }
+    ],
+    "music": []
+  }
+}

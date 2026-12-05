@@ -1,0 +1,18 @@
+{
+  "method": "Decoded AAC mono mean, Hann-window spectrum and RMS after the entire checked narration WAV ended at 4.135 seconds.",
+  "rate": 48000,
+  "measurements": [
+    {
+      "startSec": 4.15,
+      "endSec": 4.35,
+      "rmsDBFS": -50.45600529576626,
+      "strongestHz": 740
+    },
+    {
+      "startSec": 4.95,
+      "endSec": 5.15,
+      "rmsDBFS": -60.32460335273403,
+      "strongestHz": 740
+    }
+  ]
+}

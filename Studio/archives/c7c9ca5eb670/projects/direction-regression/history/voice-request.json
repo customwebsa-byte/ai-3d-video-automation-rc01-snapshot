@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "profile": "sampleaudio-fast-short",
+  "maxAudioSeconds": 70,
+  "segments": [
+    {
+      "id": "narration",
+      "text": "A line of marching soldiers crosses a suspension bridge, and their ordinary footsteps become a serious problem. This happened at Broughton, near Manchester, in eighteen thirty one. The bridge carried its deck beneath iron chains. Watch how a load on the deck reaches those chains and their connections. The soldiers were crossing together, so many footfalls arrived in a repeated rhythm. A bridge can move under a changing load. If repeated pushes arrive at a favorable point in its motion, they can increase that movement. A playground swing gives us a simple demonstration. One push adds a little energy. Another well timed push adds more. That comparison helps explain the loading, but it does not tell the whole story of this bridge. Its connections and construction also mattered. Contemporary accounts describe the failure of a fastening in the suspension system, followed by the fall of part of the deck. A small component sat on the route carrying a much larger load. When that connection failed, the load no longer had its intended path. The animation follows the chain into the failed connection, then pulls back to reveal the consequence for the deck. We are showing a simplified reconstruction, not a frame accurate recording of the accident. The important lesson is the combination of repeated loading and vulnerable structure. An impressive bridge still depends on the details that join its parts.",
+      "delivery": "Continuous clear and brisk narration. Preserve consonants and connected clauses. Stress the meaningful contrast and payoff without dramatic gaps.",
+      "seeds": [
+        1004
+      ],
+      "takeSeed": 1004
+    }
+  ]
+}

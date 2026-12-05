@@ -1,0 +1,46 @@
+[
+  {
+    "step": "recovered-voice-check",
+    "command": [
+      "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\Dependencies\\Node\\node.exe",
+      "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\scripts\\voice.mjs",
+      "check"
+    ],
+    "cwd": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51",
+    "exitCode": 0,
+    "seconds": 81.079
+  },
+  {
+    "step": "recovered-typecheck",
+    "command": [
+      "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\Dependencies\\Node\\node.exe",
+      "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\node_modules\\typescript\\bin\\tsc",
+      "--noEmit"
+    ],
+    "cwd": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\projects\\rain-window-recovered",
+    "exitCode": 0,
+    "seconds": 141.343
+  },
+  {
+    "step": "recovered-entry",
+    "command": [
+      "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\Dependencies\\Node\\node.exe",
+      "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\projects\\rain-window-recovered\\scripts\\render-episode.mjs",
+      "--compositions"
+    ],
+    "cwd": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\projects\\rain-window-recovered",
+    "exitCode": 0,
+    "seconds": 120.266
+  },
+  {
+    "step": "recovered-direction-regression",
+    "command": [
+      "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\Dependencies\\QwenTTS\\python.exe",
+      "-B",
+      "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\scripts\\test-direction-handoff.py"
+    ],
+    "cwd": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51",
+    "exitCode": 0,
+    "seconds": 2.766
+  }
+]

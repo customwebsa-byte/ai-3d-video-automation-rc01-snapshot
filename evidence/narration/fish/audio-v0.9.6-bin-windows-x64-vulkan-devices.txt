@@ -1,0 +1,7 @@
+audio.cpp 0.9.6
+git: 04a37f2e 2026-11-21
+build: Release, msvc 19.44.35230.0, Windows AMD64
+backends: cpu,vulkan
+{"schema_version":1,"devices":[{"backend":"vulkan","registry":"Vulkan","index":0,"name":"Vulkan0","description":"NVIDIA GeForce RTX 2060","type":"gpu","pci_bus_id":"0000:01:00.0","memory":{"free_bytes":5634629632,"total_bytes":6468665344},"caps":{"async":true,"host_buffer":true,"buffer_from_host_ptr":false,"events":true}},{"backend":"cpu","registry":"CPU","index":0,"name":"CPU","description":"Intel(R) Core(TM) i5-9400F CPU @ 2.90GHz","type":"cpu","pci_bus_id":null,"memory":{"free_bytes":18363486208,"total_bytes":34294042624},"caps":{"async":false,"host_buffer":false,"buffer_from_host_ptr":true,"events":false}}]}
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = NVIDIA GeForce RTX 2060 (NVIDIA) | uma: 0 | fp16: 1 | bf16: 1 | warp size: 32 | shared memory: 49152 | int dot: 1 | matrix cores: NV_coopmat2

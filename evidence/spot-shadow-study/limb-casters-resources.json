@@ -1,0 +1,114 @@
+{
+  "returnCode": 0,
+  "seconds": 20.98,
+  "samples": [
+    {
+      "elapsed": 0.12,
+      "wholeGpuMiB": 4673,
+      "gpuLoadPct": 54,
+      "wholeSystemMiB": 16300
+    },
+    {
+      "elapsed": 1.23,
+      "wholeGpuMiB": 4673,
+      "gpuLoadPct": 48,
+      "wholeSystemMiB": 16387
+    },
+    {
+      "elapsed": 2.52,
+      "wholeGpuMiB": 4673,
+      "gpuLoadPct": 52,
+      "wholeSystemMiB": 16464
+    },
+    {
+      "elapsed": 3.61,
+      "wholeGpuMiB": 4685,
+      "gpuLoadPct": 50,
+      "wholeSystemMiB": 16958
+    },
+    {
+      "elapsed": 4.72,
+      "wholeGpuMiB": 4685,
+      "gpuLoadPct": 52,
+      "wholeSystemMiB": 17065
+    },
+    {
+      "elapsed": 6.36,
+      "wholeGpuMiB": 4685,
+      "gpuLoadPct": 52,
+      "wholeSystemMiB": 17198
+    },
+    {
+      "elapsed": 7.48,
+      "wholeGpuMiB": 4685,
+      "gpuLoadPct": 49,
+      "wholeSystemMiB": 17377
+    },
+    {
+      "elapsed": 8.59,
+      "wholeGpuMiB": 4685,
+      "gpuLoadPct": 53,
+      "wholeSystemMiB": 17586
+    },
+    {
+      "elapsed": 9.95,
+      "wholeGpuMiB": 4687,
+      "gpuLoadPct": 52,
+      "wholeSystemMiB": 17120
+    },
+    {
+      "elapsed": 11.92,
+      "wholeGpuMiB": 4715,
+      "gpuLoadPct": 51,
+      "wholeSystemMiB": 17175
+    },
+    {
+      "elapsed": 13.09,
+      "wholeGpuMiB": 5081,
+      "gpuLoadPct": 47,
+      "wholeSystemMiB": 17283
+    },
+    {
+      "elapsed": 14.19,
+      "wholeGpuMiB": 5336,
+      "gpuLoadPct": 50,
+      "wholeSystemMiB": 17219
+    },
+    {
+      "elapsed": 15.28,
+      "wholeGpuMiB": 5502,
+      "gpuLoadPct": 52,
+      "wholeSystemMiB": 17278
+    },
+    {
+      "elapsed": 16.42,
+      "wholeGpuMiB": 5502,
+      "gpuLoadPct": 57,
+      "wholeSystemMiB": 17115
+    },
+    {
+      "elapsed": 17.59,
+      "wholeGpuMiB": 5502,
+      "gpuLoadPct": 56,
+      "wholeSystemMiB": 17121
+    },
+    {
+      "elapsed": 18.7,
+      "wholeGpuMiB": 5502,
+      "gpuLoadPct": 54,
+      "wholeSystemMiB": 17182
+    },
+    {
+      "elapsed": 19.83,
+      "wholeGpuMiB": 5502,
+      "gpuLoadPct": 56,
+      "wholeSystemMiB": 17104
+    },
+    {
+      "elapsed": 20.94,
+      "wholeGpuMiB": 4673,
+      "gpuLoadPct": 55,
+      "wholeSystemMiB": 16825
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "s2": {
+    "trial": "s2-q8-tonga-vulkan-02",
+    "wallSecondsFromRun": 393.828,
+    "generationPeaks": {
+      "systemRamInUseBytes": 18333966336,
+      "processWorkingSetBytes": 3712643072,
+      "processPeakWorkingSetBytes": 3726299136,
+      "processPrivateBytes": 8209539072,
+      "deviceGpuUsedMiB": 5220
+    },
+    "codecOnlyWallSeconds": 2642.468,
+    "scope": "Hardware and time measurements. Listening judgment pending.",
+    "reportedTimingLines": [
+      "[Metrics] Init: tokenizer=1414.490700 ms, model=571.506600 ms, codec=2483.014300 ms (CPU), total=4471.273600 ms, max_rss=0.000000 MB",
+      "[Metrics] Generate: prefill=805.839 ms, loop=371857 ms, total=372666 ms, avg=290.06 ms/frame"
+    ]
+  },
+  "drama": {
+    "trial": "drama-tonga-cpu-01",
+    "wallSecondsFromRun": 1695.219,
+    "generationPeaks": {
+      "systemRamInUseBytes": 34277036032,
+      "processWorkingSetBytes": 25917345792,
+      "processPeakWorkingSetBytes": 25930567680,
+      "processPrivateBytes": 16330981376,
+      "deviceGpuUsedMiB": 2270
+    },
+    "codecOnlyWallSeconds": null,
+    "scope": "Hardware and time measurements. Listening judgment pending.",
+    "reportedTimingLines": [
+      "[TIMING ts=20261202-160219] drama3_backbone.offload_prefill.persistent_buffer_mb 12.446380615234375",
+      "[TIMING ts=20261202-161158] drama3.offload_prefill_routed_rows 124480",
+      "[TIMING ts=20261202-161707] drama3.backbone_prefill_ms 579537.4039",
+      "[TIMING ts=20261202-161707] drama3.tower_prefill_ms 8527.2183",
+      "[TIMING ts=20261202-162230] drama3.backbone_prefill_ms 55721.7496",
+      "[TIMING ts=20261202-162230] drama3.tower_prefill_ms 15213.2939",
+      "[TIMING ts=20261202-162436] drama3.backbone_prefill_ms 21878.7439",
+      "[TIMING ts=20261202-162436] drama3.tower_prefill_ms 27215.6907"
+    ]
+  }
+}

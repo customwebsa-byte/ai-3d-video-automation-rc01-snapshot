@@ -1,0 +1,23 @@
+{
+  "sourceSha256": "780c3d6254e18821df5535f86187e9366a7c0d95bec4a83d73b4a66487e19bd5",
+  "quietThresholdDbfs": -49,
+  "reviewGapMs": 280,
+  "longestInternalQuietMs": 100,
+  "leadingQuietMs": 5,
+  "trailingQuietMs": 135,
+  "editorialEndHoldMs": 0,
+  "joins": [],
+  "quietGapsForReview": [],
+  "voicedPulsesForReview": [
+    {
+      "startSeconds": 26.155,
+      "endSeconds": 26.245,
+      "peakRmsDbfs": -14.12,
+      "wordBefore": "floor,",
+      "wordAfter": "pressure",
+      "overlappingWords": [
+        "the"
+      ]
+    }
+  ]
+}

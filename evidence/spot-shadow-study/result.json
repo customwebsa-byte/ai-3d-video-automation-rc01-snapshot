@@ -1,0 +1,157 @@
+{
+  "candidate": "7b5982a43449",
+  "verifiedFiles": 950,
+  "sourceChanges": [
+    "assets/remotion-starter/src/studio/episode-world.ts",
+    "assets/remotion-starter/src/studio/human-walker.ts",
+    "references/production.md",
+    "scripts/lock-direction.py",
+    "scripts/test-direction-handoff.py"
+  ],
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\7b5982a43449-from-bac9d1e42ab6.zip",
+  "bundleSHA256": "d7b8814e42d134ca58789449b8b0c78eecf7418f286d57793ae390bd0e0fc0f0",
+  "measuredConditions": {
+    "existing": {
+      "medianPx": 1.7186209439307945,
+      "seconds": 38.2,
+      "gpuFirstSampleMiB": 4673,
+      "wholeGpuPeakMiB": 5361
+    },
+    "dense": {
+      "medianPx": 1.0359000014079123,
+      "seconds": 19.3,
+      "gpuFirstSampleMiB": 4673,
+      "wholeGpuPeakMiB": 5390
+    },
+    "fitted": {
+      "medianPx": 0.572852193932107,
+      "seconds": 16.2,
+      "gpuFirstSampleMiB": 4673,
+      "wholeGpuPeakMiB": 5393
+    },
+    "fine": {
+      "medianPx": 0.6143007775080248,
+      "seconds": 18.33,
+      "gpuFirstSampleMiB": 4673,
+      "wholeGpuPeakMiB": 5502
+    }
+  },
+  "fullOptInSettings": {
+    "mapSize": 2048,
+    "focus": 0.7,
+    "filterRadius": 1.8
+  },
+  "matchedCoverageFrames": 21,
+  "largestCoverageComparePctBrighterByTenCodes": 0.32609953703703703,
+  "finalLogWallSecondsApprox": 30.56,
+  "limbCastersCutTrial": {
+    "seconds": 20.98,
+    "scope": "33 frames. GPU/memory samples include desktop applications and bundler activity."
+  },
+  "ordinaryFinal": {
+    "film": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-shadow-refined.mp4",
+    "hash": "d038458ebddd7b6c8bb766cd7db1b5dbc19f166aed69b43b05966c0262aa1955",
+    "decodedFrames": 164,
+    "oldFilm": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-local-lantern.mp4",
+    "sameMixSHA256": "68fe746a3da9497a36f6d7ea8b02494604fd5d0901ec729a85d842bbf3b7109d",
+    "matchingObservationFrames": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      88,
+      94,
+      102,
+      108,
+      114,
+      124,
+      138,
+      150
+    ],
+    "observationFields": [
+      "hand",
+      "contacts",
+      "reachError",
+      "pitch",
+      "feet",
+      "reaction",
+      "target"
+    ],
+    "targetErrors": {
+      "0": 3.5830682082283443,
+      "8": 3.2459734678857477,
+      "16": 2.8579793534769773,
+      "24": 2.6918559669568034,
+      "32": 2.5664364965830426,
+      "88": 0.7383802685877336,
+      "94": 0.5795297592015395,
+      "102": 0.1647412694418632,
+      "108": 0,
+      "114": 0,
+      "124": 0,
+      "138": 0.5020543334084956,
+      "150": 0.6998425794880678
+    },
+    "nativeShadowProof": "map-crops-108.png",
+    "encodedMovingCompare": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\spot-shadow-study\\encoded-shadow-comparison.mp4",
+    "scope": "Existing and revised films decoded in full. Short muted comparison extracted from their locked 83–115 window. Observations compare existing production contact diagnostics."
+  },
+  "exportQA": {
+    "artifactSha256": "d038458ebddd7b6c8bb766cd7db1b5dbc19f166aed69b43b05966c0262aa1955",
+    "exporterSha256": "8575f70636cf655c7a7a50b0a44e45a7faabad0cd559db943ef400be441e10eb",
+    "pictureSha256": "cb734386b37b84eb3c47bc15282bf7346a8cf25356f34959a749792b123926ad",
+    "mixSha256": "68fe746a3da9497a36f6d7ea8b02494604fd5d0901ec729a85d842bbf3b7109d",
+    "attribution": [],
+    "encodedPeakCeilingDBTP": -2.0,
+    "encodedPeakPass": true,
+    "exportGainDB": 0.0,
+    "attempts": [
+      {
+        "gainDB": 0.0,
+        "truePeakDBTP": -3.825285035618115,
+        "integratedLUFS": -16.015129587916636
+      }
+    ],
+    "video": {
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "r_frame_rate": "30/1",
+      "duration": "5.466667",
+      "nb_read_packets": "164",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "decodedAudioSeconds": 5.482666666666667,
+    "decodedAudioVideoDifferenceSeconds": 0.015999666666666634,
+    "artisticReview": "pending listening",
+    "narratorSettingsChanged": false
+  },
+  "savedEpisodeSources": {
+    "direction.json": "f2a3d92115346e90cd14f9d455ae43270f96a82ccc1760272dbec631fd32cffc",
+    "SCRIPT.md": "1ad1afc9c79abf0ad5e51f4014637a97544a0e25147a7b43b79afe544b8d795a",
+    "src/direction.json": "8c18cd85e93bb2b42e03e6475504dba193ecf27f2bc18d8e1113c892e1880eb0",
+    "src/studio/episode-set.ts": "485ac4130ab9bbe221a1e0998919db735b826f373cfc71152b702906bf781fcb",
+    "src/studio/EpisodeScene.tsx": "33683c852912b9d926b3a0b55ca0b9ab28d897d75ed54c89bd98eb9697287767",
+    "voice/words.json": "651e7d511a13c0bb80ba300ca883e16b30b11a682015f8ca9b7633787eef8f9e",
+    "voice/speech-audit.json": "d4cf5c7a5b22cd37835805bb9dc333d6dd02c570a669d4976c178a833ac69981"
+  },
+  "role": "G2 refinement of a matched moving spotlight and optional walking shadow. Contact policy verified in its existing case. Broader shadow-caster coverage, local direction, listening and fresh production remain open.",
+  "sourceRestore": {
+    "revision": "7b5982a43449",
+    "restored": 950,
+    "fromBundle": 24,
+    "fromBaseline": 926,
+    "destination": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-7b5982a43449",
+    "historical": {
+      "revision": "c7c9ca5eb670",
+      "files": 495
+    },
+    "baselineRevision": "fa8fd93c3a1b",
+    "bundleSHA256": "d7b8814e42d134ca58789449b8b0c78eecf7418f286d57793ae390bd0e0fc0f0",
+    "scope": "Recovered source and manifest-covered artifacts into a fresh E: directory. Existing installation, 2D resources, models and runtime remain separate. This check did not rerun installer or runtime."
+  },
+  "recoveredDirectionRegression": "recovered-direction-regression.json"
+}

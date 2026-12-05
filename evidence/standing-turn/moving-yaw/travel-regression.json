@@ -1,0 +1,58 @@
+{
+  "straight": {
+    "preserved": true,
+    "pairs": 0,
+    "maxPlantM": 0,
+    "maxFootMoveM": 0,
+    "maxLegErrorM": 2.220446049250313e-16
+  },
+  "turnInPlace": {
+    "preserved": true,
+    "pairs": 0,
+    "maxPlantM": 0,
+    "maxFootMoveM": 0,
+    "maxLegErrorM": 1.6653345369377348e-16
+  },
+  "alignedThenTurn": {
+    "preserved": true,
+    "pairs": 0,
+    "maxPlantM": 0,
+    "maxFootMoveM": 0,
+    "maxLegErrorM": 2.220446049250313e-16
+  },
+  "moderate": {
+    "preserved": false,
+    "pairs": 835,
+    "maxPlantM": 6.684427777288335e-16,
+    "maxFootMoveM": 0.11097597262358865,
+    "maxLegErrorM": 1.6653345369377348e-16
+  },
+  "rightAngle": {
+    "preserved": false,
+    "pairs": 835,
+    "maxPlantM": 4.476263617875441e-16,
+    "maxFootMoveM": 0.09284191447793688,
+    "maxLegErrorM": 1.6653345369377348e-16
+  },
+  "supported": {
+    "preserved": false,
+    "pairs": 835,
+    "maxPlantM": 6.684427777288335e-16,
+    "maxFootMoveM": 0.10342403356794418,
+    "maxLegErrorM": 1.6653345369377348e-16
+  },
+  "translatingCorner": {
+    "preserved": false,
+    "pairs": 835,
+    "maxPlantM": 4.440892098500626e-16,
+    "maxFootMoveM": 0.11316591457141059,
+    "maxLegErrorM": 1.6653345369377348e-16
+  },
+  "settleIntoTurn": {
+    "preserved": false,
+    "pairs": 745,
+    "maxPlantM": 6.667118051786499e-16,
+    "maxFootMoveM": 0.11097597262358865,
+    "maxLegErrorM": 1.6653345369377348e-16
+  }
+}

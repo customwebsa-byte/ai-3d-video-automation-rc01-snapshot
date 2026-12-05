@@ -1,0 +1,383 @@
+[
+  {
+    "label": "DRW",
+    "path": "C:\\Users\\USER\\Downloads\\Why the Second Draw Always Wins [LC8hYwUZ-kU].mkv",
+    "size": 29628504,
+    "videoCodec": "vp9",
+    "sizePx": [
+      1080,
+      1920
+    ],
+    "sourceRate": "15301/510",
+    "frames": [
+      {
+        "ptsSeconds": 26.2,
+        "near30fpsFrame": 786,
+        "meanYCode": 119.96478855902777,
+        "p95YCode": 183.18619999999999
+      },
+      {
+        "ptsSeconds": 26.234,
+        "near30fpsFrame": 787,
+        "meanYCode": 118.70891827083332,
+        "p95YCode": 183.04333999999997
+      },
+      {
+        "ptsSeconds": 26.267,
+        "near30fpsFrame": 788,
+        "meanYCode": 117.9220003125,
+        "p95YCode": 182.8922
+      },
+      {
+        "ptsSeconds": 26.3,
+        "near30fpsFrame": 789,
+        "meanYCode": 117.46942367361112,
+        "p95YCode": 182.6816899999998
+      },
+      {
+        "ptsSeconds": 26.334,
+        "near30fpsFrame": 790,
+        "meanYCode": 117.0161754409722,
+        "p95YCode": 182.66971999999996
+      },
+      {
+        "ptsSeconds": 26.367,
+        "near30fpsFrame": 791,
+        "meanYCode": 116.95412790625001,
+        "p95YCode": 182.6796
+      },
+      {
+        "ptsSeconds": 26.4,
+        "near30fpsFrame": 792,
+        "meanYCode": 117.01402832291666,
+        "p95YCode": 182.6796
+      },
+      {
+        "ptsSeconds": 26.434,
+        "near30fpsFrame": 793,
+        "meanYCode": 117.13702265625,
+        "p95YCode": 182.68168999999995
+      },
+      {
+        "ptsSeconds": 26.467,
+        "near30fpsFrame": 794,
+        "meanYCode": 117.09013056597222,
+        "p95YCode": 182.41199999999998
+      },
+      {
+        "ptsSeconds": 26.5,
+        "near30fpsFrame": 795,
+        "meanYCode": 117.33570657638887,
+        "p95YCode": 182.41199999999998
+      },
+      {
+        "ptsSeconds": 26.534,
+        "near30fpsFrame": 796,
+        "meanYCode": 117.69836291666667,
+        "p95YCode": 182.32805999999997
+      },
+      {
+        "ptsSeconds": 26.567,
+        "near30fpsFrame": 797,
+        "meanYCode": 118.28687275,
+        "p95YCode": 182.2532
+      },
+      {
+        "ptsSeconds": 26.6,
+        "near30fpsFrame": 798,
+        "meanYCode": 118.95674745486112,
+        "p95YCode": 182.2624
+      },
+      {
+        "ptsSeconds": 26.634,
+        "near30fpsFrame": 799,
+        "meanYCode": 120.03102440277777,
+        "p95YCode": 182.41199999999998
+      },
+      {
+        "ptsSeconds": 26.667,
+        "near30fpsFrame": 800,
+        "meanYCode": 121.42506142708334,
+        "p95YCode": 182.8922
+      },
+      {
+        "ptsSeconds": 26.7,
+        "near30fpsFrame": 801,
+        "meanYCode": 122.90445219097222,
+        "p95YCode": 183.04985999999997
+      },
+      {
+        "ptsSeconds": 26.734,
+        "near30fpsFrame": 802,
+        "meanYCode": 124.21682799305555,
+        "p95YCode": 183.33059999999998
+      },
+      {
+        "ptsSeconds": 26.767,
+        "near30fpsFrame": 803,
+        "meanYCode": 126.05411436458331,
+        "p95YCode": 183.17299999999997
+      },
+      {
+        "ptsSeconds": 26.8,
+        "near30fpsFrame": 804,
+        "meanYCode": 126.95246650694443,
+        "p95YCode": 180.9896
+      }
+    ]
+  },
+  {
+    "label": "GRV",
+    "path": "C:\\Users\\USER\\Downloads\\What the Grave Bell Really Meant [GM9UKnZ6JFw].mkv",
+    "size": 34942812,
+    "videoCodec": "vp9",
+    "sizePx": [
+      1080,
+      1920
+    ],
+    "sourceRate": "29731/991",
+    "frames": [
+      {
+        "ptsSeconds": 24.2,
+        "near30fpsFrame": 726,
+        "meanYCode": 132.8900095659722,
+        "p95YCode": 198.07899999999998
+      },
+      {
+        "ptsSeconds": 24.233,
+        "near30fpsFrame": 727,
+        "meanYCode": 133.01538451388888,
+        "p95YCode": 198.4358
+      },
+      {
+        "ptsSeconds": 24.266,
+        "near30fpsFrame": 728,
+        "meanYCode": 133.05151144791665,
+        "p95YCode": 198.30349999999996
+      },
+      {
+        "ptsSeconds": 24.3,
+        "near30fpsFrame": 729,
+        "meanYCode": 133.18786924652778,
+        "p95YCode": 198.13919999999996
+      },
+      {
+        "ptsSeconds": 24.333,
+        "near30fpsFrame": 730,
+        "meanYCode": 133.2106845486111,
+        "p95YCode": 198.19437999999997
+      },
+      {
+        "ptsSeconds": 24.366,
+        "near30fpsFrame": 731,
+        "meanYCode": 133.19821981249999,
+        "p95YCode": 198.27159999999998
+      },
+      {
+        "ptsSeconds": 24.4,
+        "near30fpsFrame": 732,
+        "meanYCode": 133.25163936458333,
+        "p95YCode": 198.28359999999998
+      },
+      {
+        "ptsSeconds": 24.433,
+        "near30fpsFrame": 733,
+        "meanYCode": 133.58393764930554,
+        "p95YCode": 198.37179999999998
+      },
+      {
+        "ptsSeconds": 24.466,
+        "near30fpsFrame": 734,
+        "meanYCode": 133.6662172951389,
+        "p95YCode": 198.50019999999998
+      },
+      {
+        "ptsSeconds": 24.5,
+        "near30fpsFrame": 735,
+        "meanYCode": 133.71992755555553,
+        "p95YCode": 198.5786
+      },
+      {
+        "ptsSeconds": 24.533,
+        "near30fpsFrame": 736,
+        "meanYCode": 133.31676760416664,
+        "p95YCode": 198.2422
+      },
+      {
+        "ptsSeconds": 24.566,
+        "near30fpsFrame": 737,
+        "meanYCode": 133.3864521736111,
+        "p95YCode": 198.37859999999998
+      },
+      {
+        "ptsSeconds": 24.6,
+        "near30fpsFrame": 738,
+        "meanYCode": 133.44725519097221,
+        "p95YCode": 198.7465999999998
+      },
+      {
+        "ptsSeconds": 24.633,
+        "near30fpsFrame": 739,
+        "meanYCode": 133.43044459375,
+        "p95YCode": 198.71578999999994
+      },
+      {
+        "ptsSeconds": 24.666,
+        "near30fpsFrame": 740,
+        "meanYCode": 133.4176115,
+        "p95YCode": 198.7992
+      },
+      {
+        "ptsSeconds": 24.7,
+        "near30fpsFrame": 741,
+        "meanYCode": 133.62488649305556,
+        "p95YCode": 198.9276
+      },
+      {
+        "ptsSeconds": 24.733,
+        "near30fpsFrame": 742,
+        "meanYCode": 133.6562018472222,
+        "p95YCode": 198.91979999999998
+      },
+      {
+        "ptsSeconds": 24.766,
+        "near30fpsFrame": 743,
+        "meanYCode": 133.7278355,
+        "p95YCode": 199.0278
+      },
+      {
+        "ptsSeconds": 24.8,
+        "near30fpsFrame": 744,
+        "meanYCode": 133.69227103819443,
+        "p95YCode": 198.93179999999998
+      }
+    ]
+  },
+  {
+    "label": "MIN",
+    "path": "C:\\Users\\USER\\Downloads\\How Mine Salting Worked [TRUkQ1wbV2E].mkv",
+    "size": 40535243,
+    "videoCodec": "vp9",
+    "sizePx": [
+      1080,
+      1920
+    ],
+    "sourceRate": "13081/436",
+    "frames": [
+      {
+        "ptsSeconds": 4.2,
+        "near30fpsFrame": 126,
+        "meanYCode": 95.11752559722221,
+        "p95YCode": 180.00745999999995
+      },
+      {
+        "ptsSeconds": 4.234,
+        "near30fpsFrame": 127,
+        "meanYCode": 92.71566899999999,
+        "p95YCode": 177.12800000000001
+      },
+      {
+        "ptsSeconds": 4.267,
+        "near30fpsFrame": 128,
+        "meanYCode": 90.66940706249999,
+        "p95YCode": 174.71316999999985
+      },
+      {
+        "ptsSeconds": 4.3,
+        "near30fpsFrame": 129,
+        "meanYCode": 88.92608731597223,
+        "p95YCode": 172.40770999999998
+      },
+      {
+        "ptsSeconds": 4.334,
+        "near30fpsFrame": 130,
+        "meanYCode": 86.87367118055553,
+        "p95YCode": 169.95123999999996
+      },
+      {
+        "ptsSeconds": 4.367,
+        "near30fpsFrame": 131,
+        "meanYCode": 85.79281856597224,
+        "p95YCode": 168.9363999999999
+      },
+      {
+        "ptsSeconds": 4.4,
+        "near30fpsFrame": 132,
+        "meanYCode": 85.07701352430556,
+        "p95YCode": 167.58668999999995
+      },
+      {
+        "ptsSeconds": 4.434,
+        "near30fpsFrame": 133,
+        "meanYCode": 84.78887820138888,
+        "p95YCode": 167.3399099999999
+      },
+      {
+        "ptsSeconds": 4.467,
+        "near30fpsFrame": 134,
+        "meanYCode": 84.91638636111111,
+        "p95YCode": 167.73814999999996
+      },
+      {
+        "ptsSeconds": 4.5,
+        "near30fpsFrame": 135,
+        "meanYCode": 84.95264259722221,
+        "p95YCode": 167.45206999999996
+      },
+      {
+        "ptsSeconds": 4.534,
+        "near30fpsFrame": 136,
+        "meanYCode": 85.14860912847223,
+        "p95YCode": 167.16522999999992
+      },
+      {
+        "ptsSeconds": 4.567,
+        "near30fpsFrame": 137,
+        "meanYCode": 85.23773921874998,
+        "p95YCode": 167.14383
+      },
+      {
+        "ptsSeconds": 4.6,
+        "near30fpsFrame": 138,
+        "meanYCode": 85.33904158680554,
+        "p95YCode": 167.15565999999995
+      },
+      {
+        "ptsSeconds": 4.634,
+        "near30fpsFrame": 139,
+        "meanYCode": 85.56518264583332,
+        "p95YCode": 167.8062
+      },
+      {
+        "ptsSeconds": 4.667,
+        "near30fpsFrame": 140,
+        "meanYCode": 85.73966301388889,
+        "p95YCode": 168.43362999999997
+      },
+      {
+        "ptsSeconds": 4.7,
+        "near30fpsFrame": 141,
+        "meanYCode": 85.78660001041666,
+        "p95YCode": 168.738
+      },
+      {
+        "ptsSeconds": 4.734,
+        "near30fpsFrame": 142,
+        "meanYCode": 85.77545147569442,
+        "p95YCode": 169.03448999999992
+      },
+      {
+        "ptsSeconds": 4.767,
+        "near30fpsFrame": 143,
+        "meanYCode": 85.52006566319443,
+        "p95YCode": 168.40399999999988
+      },
+      {
+        "ptsSeconds": 4.8,
+        "near30fpsFrame": 144,
+        "meanYCode": 85.38825806944443,
+        "p95YCode": 168.18125999999998
+      }
+    ]
+  }
+]

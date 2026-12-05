@@ -1,0 +1,84 @@
+{
+  "exit": 0,
+  "result": {
+    "args": [
+      "http://127.0.0.1:61713",
+      "--headless=old",
+      "--use-gl=angle",
+      "--no-sandbox",
+      "--disable-background-networking",
+      "--disable-breakpad",
+      "--disable-component-update",
+      "--no-proxy-server",
+      "--enable-features=NetworkService,NetworkServiceInProcess,CanvasDrawElement",
+      "--no-first-run",
+      "--ignore-gpu-blocklist",
+      "--remote-debugging-port=0",
+      "--user-data-dir=F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation\\studio-chrome-host-control-98aeb2wj\\browser-profile"
+    ],
+    "pid": 19152,
+    "devtools": {
+      "Browser": "HeadlessChrome/158.0.8127.2",
+      "File-Path-Style": "windows",
+      "Protocol-Version": "1.3",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.2 Safari/537.36",
+      "V8-Version": "15.8.62",
+      "WebKit-Version": "537.36 (@681cd621e82e606d7536eae8ea2576afb3c7d65c)",
+      "webSocketDebuggerUrl": "ws://127.0.0.1:61714/devtools/browser/9580fe42-4c9d-4ffa-84e3-94afda02c288"
+    },
+    "page": {
+      "webgl2": true,
+      "pixel": [
+        255,
+        127,
+        0,
+        255
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "browserExit": 0,
+    "browserStderr": "\r\nDevTools listening on ws://127.0.0.1:61714/devtools/browser/9580fe42-4c9d-4ffa-84e3-94afda02c288\r\n"
+  },
+  "stderr": "",
+  "progress": {
+    "stage": "finished",
+    "args": [
+      "http://127.0.0.1:61713",
+      "--headless=old",
+      "--use-gl=angle",
+      "--no-sandbox",
+      "--disable-background-networking",
+      "--disable-breakpad",
+      "--disable-component-update",
+      "--no-proxy-server",
+      "--enable-features=NetworkService,NetworkServiceInProcess,CanvasDrawElement",
+      "--no-first-run",
+      "--ignore-gpu-blocklist",
+      "--remote-debugging-port=0",
+      "--user-data-dir=F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation\\studio-chrome-host-control-98aeb2wj\\browser-profile"
+    ],
+    "pid": 19152,
+    "devtools": {
+      "Browser": "HeadlessChrome/158.0.8127.2",
+      "File-Path-Style": "windows",
+      "Protocol-Version": "1.3",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.2 Safari/537.36",
+      "V8-Version": "15.8.62",
+      "WebKit-Version": "537.36 (@681cd621e82e606d7536eae8ea2576afb3c7d65c)",
+      "webSocketDebuggerUrl": "ws://127.0.0.1:61714/devtools/browser/9580fe42-4c9d-4ffa-84e3-94afda02c288"
+    },
+    "page": {
+      "webgl2": true,
+      "pixel": [
+        255,
+        127,
+        0,
+        255
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "browserExit": 0,
+    "browserStderr": "\r\nDevTools listening on ws://127.0.0.1:61714/devtools/browser/9580fe42-4c9d-4ffa-84e3-94afda02c288\r\n"
+  },
+  "disposableScratchRemoved": true
+}

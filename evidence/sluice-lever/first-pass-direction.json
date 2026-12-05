@@ -1,0 +1,389 @@
+{
+  "topic": "One step to the sluice lever",
+  "fps": 30,
+  "cameraMode": "inspection-v2",
+  "events": {
+    "start": {
+      "frame": 0
+    },
+    "firstReach": {
+      "frame": 2
+    },
+    "testDistance": {
+      "phrase": "out of reach"
+    },
+    "withdraw": {
+      "phrase": "out of reach",
+      "offsetFrames": 9
+    },
+    "stepIntent": {
+      "phrase": "she steps"
+    },
+    "stepStart": {
+      "phrase": "steps across"
+    },
+    "plant": {
+      "phrase": "close enough",
+      "offsetFrames": -4
+    },
+    "stepEnd": {
+      "phrase": "close enough",
+      "offsetFrames": 2
+    },
+    "closeReach": {
+      "phrase": "to grab it"
+    },
+    "grip": {
+      "phrase": "grips the handle"
+    },
+    "open": {
+      "phrase": "gate slides up",
+      "offsetFrames": 6
+    },
+    "letGo": {
+      "phrase": "blue water"
+    },
+    "rest": {
+      "frame": 259
+    }
+  },
+  "cast": {
+    "operator": {
+      "outfit": {
+        "build": "compact",
+        "jacket": "#ba4d3f",
+        "pants": "#43475d",
+        "boots": "#302f39",
+        "hat": "hair",
+        "hair": "#3d2924",
+        "skin": "#d99b71",
+        "cloth": "quilted",
+        "belt": "#524234",
+        "sash": "#e6bd65"
+      },
+      "seed": 61,
+      "castShadow": true,
+      "reach": [
+        {
+          "side": 1,
+          "target": [
+            -0.06890933895424976,
+            1.2303154239845797,
+            0.225
+          ],
+          "start": "firstReach",
+          "contact": "testDistance",
+          "release": "testDistance",
+          "end": "withdraw"
+        },
+        {
+          "side": 1,
+          "target": [
+            -0.06890933895424976,
+            1.2303154239845797,
+            0.225
+          ],
+          "start": "closeReach",
+          "contact": "grip",
+          "release": "letGo",
+          "end": "rest",
+          "waypoints": [
+            {
+              "at": "open",
+              "target": [
+                -0.2363796438998292,
+                1.0713920386142892,
+                0.225
+              ],
+              "pivot": [
+                0,
+                0.99,
+                0.225
+              ]
+            }
+          ]
+        }
+      ],
+      "reaction": {
+        "start": "testDistance",
+        "peak": "withdraw",
+        "end": "plant",
+        "kind": "surprise"
+      }
+    }
+  },
+  "actions": [
+    {
+      "actor": "operator",
+      "target": "sluice handle",
+      "purpose": "Approach the handle and reach from stable footing",
+      "start": "stepIntent",
+      "contact": "stepStart",
+      "effect": "plant",
+      "end": "stepEnd",
+      "motion": {
+        "kind": "linear",
+        "from": [
+          -1.25,
+          0,
+          0
+        ],
+        "to": [
+          -0.44,
+          0,
+          0
+        ],
+        "fromYaw": 0,
+        "toYaw": 0
+      }
+    }
+  ],
+  "beats": [
+    {
+      "frame": 0,
+      "narration": "The handle is just out of reach.",
+      "purpose": "Show the hand fall short and leave the intact handle visible.",
+      "camera": {
+        "world": {
+          "pos": [
+            -0.56,
+            1.83,
+            3.58
+          ],
+          "look": [
+            -0.66,
+            0.96,
+            0.0
+          ],
+          "fov": 49,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "phrase": "she steps",
+            "offsetFrames": -5
+          },
+          "pose": {
+            "pos": [
+              -0.45,
+              1.76,
+              3.33
+            ],
+            "look": [
+              -0.65,
+              0.92,
+              0.0
+            ],
+            "fov": 49,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "Hand, shoulder and the gap to the handle"
+      },
+      "stage": {
+        "zone": "Shed entrance",
+        "move": "Approach operator and lever together",
+        "change": "The empty hand cannot reach the handle",
+        "handoff": "Follow her feet toward the lever"
+      }
+    },
+    {
+      "phrase": "she steps",
+      "narration": "She steps across the planks until she's close enough to grab it.",
+      "purpose": "Show the step closing the gap without cutting.",
+      "camera": {
+        "world": {
+          "pos": [
+            -0.43,
+            1.74,
+            3.28
+          ],
+          "look": [
+            -0.64,
+            0.92,
+            0.0
+          ],
+          "fov": 49,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "phrase": "she grips",
+            "offsetFrames": -6
+          },
+          "pose": {
+            "pos": [
+              -1.42,
+              1.62,
+              2.52
+            ],
+            "look": [
+              -0.42,
+              1.0,
+              0.04
+            ],
+            "fov": 42,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "Foot placement and approach to the handle"
+      },
+      "stage": {
+        "zone": "Plank floor",
+        "move": "Track diagonally beside the approach",
+        "change": "The operator reaches a stable stance",
+        "handoff": "Close on the grip"
+      }
+    },
+    {
+      "phrase": "she grips",
+      "narration": "She grips the handle and pulls.",
+      "purpose": "See the sleeve and grasp through the lever arc.",
+      "camera": {
+        "world": {
+          "pos": [
+            -1.48,
+            1.61,
+            2.47
+          ],
+          "look": [
+            -0.38,
+            1.02,
+            0.05
+          ],
+          "fov": 42,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "phrase": "the gate slides",
+            "offsetFrames": -5
+          },
+          "pose": {
+            "pos": [
+              -1.13,
+              1.6,
+              2.47
+            ],
+            "look": [
+              -0.17,
+              1.03,
+              0.03
+            ],
+            "fov": 40,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "Bent arm, attached sleeve and circular lever motion"
+      },
+      "stage": {
+        "zone": "Lever housing",
+        "move": "Follow the reach across the side of the body",
+        "change": "Her hand traces the lever radius",
+        "handoff": "Carry attention from the link to the gate"
+      }
+    },
+    {
+      "phrase": "the gate slides",
+      "narration": "The gate slides up, and blue water appears beneath it.",
+      "purpose": "Follow the connected hardware into the opening.",
+      "camera": {
+        "world": {
+          "pos": [
+            -1.07,
+            1.59,
+            2.47
+          ],
+          "look": [
+            -0.1,
+            1.03,
+            0.02
+          ],
+          "fov": 42,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "end": true
+          },
+          "pose": {
+            "pos": [
+              0.64,
+              1.54,
+              2.62
+            ],
+            "look": [
+              0.55,
+              0.77,
+              -0.37
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "Rising gate and newly visible water"
+      },
+      "stage": {
+        "zone": "Gate bay",
+        "move": "Track from lever to opening",
+        "change": "The bottom clears to reveal water",
+        "handoff": "Leave room for the final narrated payoff"
+      }
+    }
+  ],
+  "lighting": {
+    "preset": "day",
+    "sunPosition": [
+      -3.3,
+      5.6,
+      4.3
+    ],
+    "target": [
+      0.05,
+      0.8,
+      -0.7
+    ],
+    "keyIntensity": 1.44,
+    "fillIntensity": 1.02,
+    "fillColor": "#e7f3ff",
+    "groundColor": "#cfae88",
+    "bloom": 0.045,
+    "gradeAmount": 0.65,
+    "environmentInk": "subtle",
+    "sunShadow": {
+      "span": 9.1,
+      "mapSize": 2048,
+      "filterRadius": 2
+    }
+  },
+  "audio": {
+    "music": [],
+    "cues": [
+      {
+        "id": "lever-contact",
+        "event": "grip",
+        "duration": 0.24,
+        "priority": 2,
+        "peakDBFS": -28,
+        "purpose": "The captured handle gives a short mechanical click.",
+        "recipe": {
+          "kind": "bolt_snap",
+          "seed": 8
+        }
+      },
+      {
+        "id": "water-release",
+        "event": "open",
+        "duration": 0.65,
+        "priority": 2,
+        "peakDBFS": -26,
+        "purpose": "A short water sound supports the visible reveal.",
+        "recipe": {
+          "kind": "bubbles",
+          "seed": 14,
+          "rate": 9
+        }
+      }
+    ]
+  }
+}

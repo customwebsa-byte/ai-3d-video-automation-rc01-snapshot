@@ -1,0 +1,30 @@
+{
+  "protectedVideoSHA256": "51f74eeb389f9161fe87e75af34def89f61babb18d16d5fc882f1d5cc4ccb235",
+  "pictureSHA256": "c291fae5867b1ea7a2492dc60381d21c42dd0c4c9a762c784047a414981c3d29",
+  "decodedPictureFrames": 164,
+  "imageMatchesEverySourceFrame": true,
+  "decodedAudio": {
+    "sampleRate": 48000,
+    "channels": 2,
+    "samplesPerChannel": 262400,
+    "seconds": 5.466666666666667,
+    "integratedLUFS": -16.00589948153953,
+    "truePeakDBTP": -3.817589058202495,
+    "originalNarrationComparison": {
+      "absoluteCorrelationLagSamples": 0,
+      "signalCorrelation": 0.9999361134094576
+    }
+  },
+  "protectedStages": {
+    "candidate": "664d52764ac8",
+    "renderExit": 0,
+    "muxExit": 0,
+    "queueScratchRemoved": true,
+    "protectedSharedWritesDenied": true,
+    "profileDirectoryCleanupAtExit": {
+      "render": false,
+      "mux": false
+    }
+  },
+  "scope": "Picture and soundtrack were independently decoded. This engineering proof reuses the checked narration and isolated runtime adapters. Perceptual listening and ordinary-session enforcement remain open."
+}

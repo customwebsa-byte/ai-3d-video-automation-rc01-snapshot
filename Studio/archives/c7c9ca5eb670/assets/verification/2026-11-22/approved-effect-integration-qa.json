@@ -1,0 +1,30 @@
+{
+  "recipes": [
+    {
+      "kind": "ding",
+      "oldOutputUnchanged": true,
+      "samples": 24000
+    },
+    {
+      "kind": "whoosh",
+      "oldOutputUnchanged": true,
+      "samples": 24000
+    },
+    {
+      "kind": "bubbles",
+      "oldOutputUnchanged": true,
+      "samples": 24000
+    },
+    {
+      "kind": "bolt_snap",
+      "approvedAuditionMatchedWithinPCMRounding": true,
+      "maxSampleError": 7.769090887288499e-08
+    },
+    {
+      "kind": "splash_big",
+      "approvedAuditionMatchedWithinPCMRounding": true,
+      "maxSampleError": 8.159874687052593e-08
+    }
+  ],
+  "syntheticMasqueradingAsRealRecordingRejected": true
+}

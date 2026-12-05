@@ -1,0 +1,21 @@
+{
+  "smokeReceipt": "checkpoint-format-smoke.json",
+  "currentGate": "successful codec-only replay on three synthetic frames",
+  "observedSmokePID": 4440,
+  "smokeSession": 3410,
+  "generationSupervisorSession": 41346,
+  "template": "s2-q8-vk",
+  "generationTrial": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\s2-q8-tonga-vulkan-02\\run.json",
+  "argumentList": [
+    "--passage",
+    "tongaFull",
+    "--gpu-layers",
+    "24",
+    "--max-tokens",
+    "2100",
+    "--timeout",
+    "6500",
+    "--checkpoint-only"
+  ],
+  "placement": "No picture render and no other S2 job during inference."
+}

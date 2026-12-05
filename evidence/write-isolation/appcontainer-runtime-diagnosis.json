@@ -1,0 +1,84 @@
+{
+  "candidate": "1dc2a56bcafc",
+  "studioRuntime": {
+    "node": "v26.13.1",
+    "uv": "1.52.1",
+    "arch": "x64"
+  },
+  "officialCurrentChecked": {
+    "node": "v26.14.0 Windows x64",
+    "libuv": "1.52.1",
+    "source": "https://nodejs.org/dist/index.json"
+  },
+  "upstreamFix": {
+    "releasedLibuv": "1.53.0",
+    "commit": "2cadaa401670",
+    "url": "https://github.com/libuv/libuv/pull/5181",
+    "nodeDependencyUpdate": {
+      "statusOn2026-12-03": "open when checked",
+      "url": "https://github.com/nodejs/node/pull/66282"
+    }
+  },
+  "protectedRenderDiagnostic": {
+    "allowBrowserStderrFile": true,
+    "nativeWindowsPathLookups": true,
+    "outcome": "Reached the real Remotion entry and then timed out before browser startup or encoding.",
+    "jobCleanup": true,
+    "scope": "Candidate package copy only."
+  },
+  "protectedRenderFollowup": {
+    "sourceCandidate": "1dc2a56bcafc",
+    "changes": "Same disposable browser adaptation and Windows-specific Node CPU count in copied Remotion. No release edit.",
+    "verified": "Ordinary CLI loaded the stock entry, connected to Studio Chromium, and began production bundling under AppContainer restrictions.",
+    "lastLog": "spawn esbuild.exe",
+    "scope": "The bundler timed out. No image or video was claimed.",
+    "disposableStage": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation\\appcontainer-proof-2uowtvml",
+    "disposableBytesAfterFailure": 716008736,
+    "cleanupAttempt": "Automatic approval review blocked the exact recursive cleanup command by policy. No retry.",
+    "harnessCorrection": "Future render probes defer owner-side scratch cleanup until the Windows job reports zero active child processes."
+  },
+  "containerLocalPipeControl": {
+    "verifiedAppContainer": true,
+    "pinnedEngineSha256": "ec02ee9b14ab332416fedd10614dfb80eed5304d94f67745067c011934a8c3c3",
+    "esbuildVersion": "0.28.1",
+    "compiledExport": 323,
+    "writesDenied": true,
+    "cleaned": true,
+    "evidence": "appcontainer-pipe-esbuild.json",
+    "scope": "Actual bidirectional service protocol and a TypeScript build. A stock renderer trial is separate."
+  },
+  "stockRendererLocalPipes": {
+    "diagnosticsOnly": true,
+    "sharedWritesDenied": true,
+    "framesRendered": 3,
+    "dimensions": [
+      270,
+      480
+    ],
+    "targetFps": 30,
+    "codecExitHex": "0xC0000005",
+    "ordinaryCandidateSnapshot": "1dc2a56bcafc",
+    "receipt": "appcontainer-remotion-pipes.json",
+    "log": "appcontainer-remotion-pipes.log",
+    "profileAndScratchRemoved": true
+  },
+  "encoderStdioControl": {
+    "pinnedSHA256": "5d1aa3706022b2f1814993c7108ca689a0a2e6fe9af91ec15dbf0bc05d6d39e4",
+    "sameInputSHA256": "b50b892856a19c79978415361fe6278c1574aa42ebae3dee1259d46a14579a3f",
+    "protectedExitHex": "0xC0000005",
+    "variants": [
+      "regular files",
+      "native anonymous pipes",
+      "AppContainer-local sockets"
+    ],
+    "ordinaryHostExit": 0,
+    "hostEncodedFrames": 3,
+    "protected": "appcontainer-encoder-stdio.json",
+    "host": "appcontainer-encoder-host.json"
+  },
+  "staticEncoderControl": {
+    "verified": true,
+    "result": "protected-static-picture-verification.json",
+    "artifactSHA256": "cd0201abc3d5e50e65a545bba31351633fc8ca6119d7fc7ac400043b3e3700a3"
+  }
+}

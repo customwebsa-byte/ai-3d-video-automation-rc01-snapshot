@@ -1,0 +1,213 @@
+{
+  "topic": "The clear trail on the window",
+  "fps": 30,
+  "cameraMode": "inspection-v1",
+  "events": {
+    "start": {
+      "frame": 0
+    },
+    "join": {
+      "phrase": "meet"
+    },
+    "run": {
+      "phrase": "runs down"
+    },
+    "trail": {
+      "phrase": "clears a trail"
+    },
+    "look": {
+      "phrase": "look through"
+    },
+    "lamp": {
+      "phrase": "street lamp"
+    },
+    "hold": {
+      "phrase": "street lamp",
+      "offsetFrames": 48
+    }
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "Two beads drift together on the fogged face of the pane.",
+      "narration": "Two beads of water meet on a foggy window.",
+      "stage": {
+        "zone": "Close glass",
+        "move": "Move around the two beads without losing either.",
+        "change": "Two beads drift together on the fogged face of the pane.",
+        "handoff": "Follow the larger bead as it starts to run."
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            -0.072,
+            1.52,
+            0.47
+          ],
+          "look": [
+            0.003,
+            1.515,
+            0.008
+          ],
+          "fov": 32,
+          "roll": 0
+        },
+        "inspectionTarget": "Both beads and their contact line",
+        "departure": {
+          "at": {
+            "phrase": "bigger drop"
+          },
+          "pose": {
+            "pos": [
+              0.041,
+              1.462,
+              0.408
+            ],
+            "look": [
+              0.02,
+              1.465,
+              0.008
+            ],
+            "fov": 32,
+            "roll": 0
+          }
+        },
+        "cut": false
+      }
+    },
+    {
+      "phrase": "runs down",
+      "purpose": "The larger bead accelerates down and leaves a narrow clear path behind.",
+      "narration": "The bigger drop runs down and clears a trail.",
+      "stage": {
+        "zone": "Same pane, moving downward",
+        "move": "Follow the drop, then widen to hold some of the trail.",
+        "change": "The larger bead accelerates down and leaves a narrow clear path behind.",
+        "handoff": "Keep the trail visible as the next view lines it up with the light."
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            0.055,
+            1.452,
+            0.435
+          ],
+          "look": [
+            0.023,
+            1.42,
+            0.004
+          ],
+          "fov": 33,
+          "roll": 0
+        },
+        "inspectionTarget": "Leading bead and the wet path behind it",
+        "departure": {
+          "at": {
+            "phrase": "clears a trail"
+          },
+          "pose": {
+            "pos": [
+              0.092,
+              1.227,
+              0.55
+            ],
+            "look": [
+              0.043,
+              1.23,
+              0.004
+            ],
+            "fov": 38,
+            "roll": 0
+          }
+        },
+        "cut": false
+      }
+    },
+    {
+      "phrase": "look through",
+      "purpose": "Through the cleared glass, the warm street lamp resolves in the rain.",
+      "narration": "Look through that trail. There's a street lamp.",
+      "stage": {
+        "zone": "Interior sill and wet street",
+        "move": "Move back and line up the lamp through the trail.",
+        "change": "Through the cleared glass, the warm street lamp resolves in the rain.",
+        "handoff": "Hold the readable lamp together with the wet pane and frame."
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            0.043,
+            1.227,
+            0.72
+          ],
+          "look": [
+            0.043,
+            1.265,
+            0.004
+          ],
+          "fov": 38,
+          "roll": 0
+        },
+        "inspectionTarget": "Clear trail aligned with the distant lamp",
+        "departure": {
+          "at": {
+            "end": true
+          },
+          "pose": {
+            "pos": [
+              0.01,
+              1.37,
+              1.14
+            ],
+            "look": [
+              0.047,
+              1.31,
+              0
+            ],
+            "fov": 42,
+            "roll": 0
+          }
+        },
+        "cut": false
+      }
+    }
+  ],
+  "actions": [],
+  "lighting": {
+    "preset": "day",
+    "sky": "#2a4664",
+    "fog": "#38516d",
+    "keyColor": "#c6dcff",
+    "fillColor": "#a4c5e0",
+    "groundColor": "#655c66",
+    "sunPosition": [
+      -4,
+      8,
+      2
+    ],
+    "target": [
+      0,
+      0,
+      -4
+    ],
+    "keyIntensity": 0.52,
+    "fillIntensity": 0.84,
+    "bloom": 0.2,
+    "gradeAmount": 0.39,
+    "practicals": {
+      "streetLamp": {
+        "intensity": 16,
+        "color": "#ffbf72"
+      },
+      "windowLight": {
+        "intensity": 2.2,
+        "color": "#ffe1ba"
+      }
+    }
+  },
+  "audio": {
+    "cues": [],
+    "music": []
+  },
+  "endEvent": "hold"
+}

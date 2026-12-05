@@ -1,0 +1,84 @@
+{
+  "artifactSHA256": "84eb3bdf7e223617f63b1dbd00169fe6ec3c6ae17f2939cbab36202a984a69ba",
+  "frameCount": 217,
+  "verifiedDecodedPictureMatchesSource": true,
+  "format": "H264 vertical 1080x1920 at 30 fps and 48 kHz stereo AAC",
+  "identicalControlFrames": 0,
+  "decodedSamplesPerChannel": 347184,
+  "matchesPriorRainWindowAAC": true,
+  "lossyFramePatchEvidenceOnly": true,
+  "patchFrame": 215,
+  "rgbPatches": {
+    "lamp center": {
+      "sourceBox": [
+        514,
+        520,
+        545,
+        589
+      ],
+      "control": [
+        248.08,
+        219.4,
+        187.09
+      ],
+      "fogRange": [
+        247.85,
+        219.67,
+        187.41
+      ],
+      "meanAbsoluteRGBDelta": 0.275
+    },
+    "distant wall": {
+      "sourceBox": [
+        921,
+        369,
+        974,
+        424
+      ],
+      "control": [
+        142.6,
+        99.98,
+        32.2
+      ],
+      "fogRange": [
+        99.79,
+        79.62,
+        75.45
+      ],
+      "meanAbsoluteRGBDelta": 35.475
+    },
+    "near pavement": {
+      "sourceBox": [
+        834,
+        1630,
+        913,
+        1713
+      ],
+      "control": [
+        45.27,
+        33.76,
+        38.86
+      ],
+      "fogRange": [
+        43.48,
+        34.04,
+        41.4
+      ],
+      "meanAbsoluteRGBDelta": 1.537
+    }
+  },
+  "target": {
+    "baseFogRange": [
+      7,
+      17
+    ],
+    "finalFogRange": [
+      4.35,
+      10
+    ],
+    "transitionFrames": [
+      168,
+      216
+    ]
+  }
+}

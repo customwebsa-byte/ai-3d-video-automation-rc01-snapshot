@@ -1,0 +1,18 @@
+{
+  "revision": "4dd9644d83eb",
+  "prior": "6442c72fe6e5",
+  "changed": [
+    "references/production.md"
+  ],
+  "manifestEntries": 950,
+  "rollbackBundle": "recovery/4dd9644d83eb-from-bac9d1e42ab6.zip",
+  "bundleMembersVerified": 48,
+  "bundleSHA256": "677652e9dfc9423c1341fc20d861465e06b3ccfa3babca783e448a7877b04f3b",
+  "support": [
+    "redirection-surfaces-evidence.json",
+    "redirection-surfaces-texture.json",
+    "redirection-surfaces-compiler.json",
+    "redirection-surfaces-runtime.json"
+  ],
+  "scope": "Conditional material, model import and lighting guidance. Archived current hashes and frame decoding, no new picture or artistic gate."
+}

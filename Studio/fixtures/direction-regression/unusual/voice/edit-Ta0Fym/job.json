@@ -1,0 +1,36 @@
+{
+  "request": {
+    "engine": "base",
+    "segments": [
+      {
+        "id": "narration",
+        "text": "This frog has a winter strategy that looks like a terrible idea. It freezes. A wood frog can spend winter on land beneath leaves while ice forms in its body. It becomes motionless, and its heart and breathing can stop. That sounds like the ending of the story. The surprising part is what happens when it thaws. First, look inside our simplified frog. Freezing threatens its cells in more than one way. Ice can damage delicate structures, and water moving out of cells can leave them dehydrated. The frog prepares a chemical defense. Its liver releases large amounts of glucose, a sugar that helps protect its tissues during freezing. In the successful frozen state, ice forms outside the cells while the cells themselves are protected. Our close view separates those locations because a lump of ice inside a cell would tell the wrong story. Now return to the frog beneath the leaves. It is not jumping around to keep warm. Its stillness is the meaningful visual state. When conditions warm, thawing allows activity to return, and the frog can head toward a breeding pond. The transformation from motionless winter frog to active spring frog is the payoff. This is a specialized adaptation, with limits that depend on conditions and the animal. It is not a trick that makes every creature safe to freeze. For this frog, looking finished can be part of getting through winter.",
+        "delivery": "Continuous clear and brisk narration. Preserve consonants and connected clauses. Stress the meaningful contrast and payoff without dramatic gaps.",
+        "seeds": [
+          1004
+        ]
+      }
+    ]
+  },
+  "generation": {
+    "device": "cuda:0",
+    "dtype": "float16",
+    "threads": 6,
+    "seed": 1004,
+    "maxNewTokens": 1800
+  },
+  "reference": {
+    "path": "F:\\ToolResources\\AI-2D-Animation-Studio\\05_Assets\\Reusable_Audio\\SampleAudio_Narrator_v1\\reference.wav",
+    "sha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+    "transcript": "You see, memories are money here. There's a shop on every corner that'll pull one right out of your skull. Landlords take rent in birthdays, and a bag of groceries costs the day you learn to ride a bike.",
+    "sampleRateHz": 24000,
+    "durationSeconds": 9.66,
+    "sourceId": "00",
+    "sourceStartSeconds": 3.29,
+    "sourceEndSeconds": 12.95
+  },
+  "modelPath": "F:\\ToolResources\\AI-3D-Video-Automation\\AI_Models\\Qwen3TTS_1.7B_Base",
+  "decoders": {
+    "community": "F:\\ToolResources\\AI-2D-Animation-Studio\\00_Project_Control\\Experiments\\2026-11-08-image-first-shorts\\voice-audition-01\\Qwen-Natural\\Decoder48"
+  }
+}

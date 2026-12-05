@@ -1,0 +1,105 @@
+{
+  "geometryCounts": {
+    "painted": {
+      "meshes": 9,
+      "triangles": 662
+    },
+    "selectedElevations": {
+      "meshes": 13,
+      "triangles": 2334
+    }
+  },
+  "technicalScope": "Actual batched geometry on a rotated two-storey house. Canvas is stubbed for this check. Inspect encoded picture separately.",
+  "report": {
+    "firstFloorFront": {
+      "baseline": {
+        "depth": -8.683858743196993e-9,
+        "material": "opaque",
+        "castsShadow": true
+      },
+      "candidate": [
+        {
+          "depth": 0.17300034773086592,
+          "material": "glass",
+          "castsShadow": false
+        },
+        {
+          "depth": 0.31000021515472254,
+          "material": "interior",
+          "castsShadow": true
+        }
+      ]
+    },
+    "secondFloorFront": {
+      "baseline": {
+        "depth": -8.683858743196993e-9,
+        "material": "opaque",
+        "castsShadow": true
+      },
+      "candidate": [
+        {
+          "depth": 0.17300034773086592,
+          "material": "glass",
+          "castsShadow": false
+        },
+        {
+          "depth": 0.31000021515472254,
+          "material": "interior",
+          "castsShadow": true
+        }
+      ]
+    },
+    "leftReturn": {
+      "baseline": {
+        "depth": -1.0097991132163031e-7,
+        "material": "opaque",
+        "castsShadow": true
+      },
+      "candidate": [
+        {
+          "depth": 0.1729998452525061,
+          "material": "glass",
+          "castsShadow": false
+        },
+        {
+          "depth": 0.3100001473433047,
+          "material": "interior",
+          "castsShadow": true
+        }
+      ]
+    },
+    "frontDoor": {
+      "baseline": {
+        "depth": 1.7267548280130995e-8,
+        "material": "opaque",
+        "castsShadow": true
+      },
+      "candidate": [
+        {
+          "depth": -1.2720410191846554e-7,
+          "material": "opaque",
+          "castsShadow": true
+        }
+      ]
+    },
+    "farWall": {
+      "baseline": {
+        "depth": 5.35504929288777e-9,
+        "material": "opaque",
+        "castsShadow": true
+      },
+      "candidate": [
+        {
+          "depth": 5.35504929288777e-9,
+          "material": "opaque",
+          "castsShadow": true
+        },
+        {
+          "depth": 4.079999935167607,
+          "material": "interior",
+          "castsShadow": true
+        }
+      ]
+    }
+  }
+}

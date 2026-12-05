@@ -1,0 +1,12 @@
+{
+  "labelSeed": 20261122,
+  "originalsPreserved": true,
+  "redactions": [
+    {
+      "label": "Plan-04",
+      "file": "SCRIPT.md",
+      "change": "Removed the condition word from the opening evaluation label; production content unchanged"
+    }
+  ],
+  "mappingHeldOutsideReviewerInputs": true
+}

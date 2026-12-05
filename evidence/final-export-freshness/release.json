@@ -1,0 +1,26 @@
+{
+  "record": {
+    "revision": "79833a103067",
+    "files": 950,
+    "manifest": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json"
+  },
+  "verify": {
+    "revision": "79833a103067",
+    "scope": "all",
+    "filesChecked": 950,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "state": "candidate pending evidence and owner review",
+      "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+    }
+  },
+  "previousCandidate": "44687ac2a16c",
+  "changed": [
+    "scripts/directed-audio.py"
+  ],
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\79833a103067-from-bac9d1e42ab6.zip",
+  "bundleSha256": "cb5f9d13d60043e61c8ab330b7bda45844a57226fd7bdd981051261e73c87e7b"
+}

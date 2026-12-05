@@ -1,0 +1,42 @@
+{
+  "pacing": {
+    "selected": "A",
+    "sampleSha256": "63f73132a4b2e5838aaeb27d228bdafff80c3c639b1496ea96ca289d072b34e3",
+    "date": "2026-11-29",
+    "scope": "Approved narrator identity and performance benchmark. Match accent, pace, articulation, emotional expression, pauses and natural delivery."
+  },
+  "historicalPacingReference": {
+    "path": "projects/whale-fall-audio-forensics/Whale-Fall-Retake-15s.wav",
+    "sha256": "e83a40d99a129a9425ac40fbb6f772c5b9bd6e0ad1278d47010f5aa08343bfed"
+  },
+  "finalRelease": "pending",
+  "narratorReplacement": "none proposed",
+  "modelInvestigation": {
+    "preferred": [
+      "Fish Audio Drama 3",
+      "Fish Audio S2 Pro"
+    ],
+    "baseline": "Qwen",
+    "approvedReplacement": null,
+    "deletionApproved": false
+  },
+  "visualDirection2026-12-01": {
+    "status": "approved artistic characteristics of the reviewed examples",
+    "preserve": [
+      "demonstrated character design, facial features and clothing",
+      "improved camera direction",
+      "reviewed architecture, general market construction, bicycle and density"
+    ],
+    "priority": "Expressive lighting, material response and color. Coordinate Issue 12 Supplement 01 Rev02 with Issue 08 Supplement 01 Rev02.",
+    "retainedVerification": "Existing generalization, artistic review of representative new treatments, fresh production and release approval remain open."
+  },
+  "characterLocomotionAndInitialStance": {
+    "approvedExample": "guidance-route/held-pose/corrected.mp4",
+    "sha256": "b43b2aa12aadd378e881d19b9f6d0b44fb5868d9a93b020b7a07ac0012c1f03c",
+    "approvedScope": "Brisk purposeful locomotion and a natural upright settle after walking. Preserve the demonstrated quality and use it as an artistic example.",
+    "secondaryPreference": "When starting stationary, give the character a balanced and believable posture appropriate to the action, support and expression.",
+    "scopeOfFeedback": "Positive artistic feedback on the reviewed excerpt. No compulsory walk speed, initial pose, transition duration or technical solution. The initial posture remains a scoped production concern.",
+    "diagnosis": "guidance-route/held-pose/initial-stance-diagnosis.json",
+    "remaining": "Initial neutral stance and its transition into locomotion remain open. No overall Issue 06 acceptance or final release approval."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "setupScriptParsed": true,
+  "offlineDryRunPassed": true,
+  "verifiedPins": [
+    "Requirement already satisfied: faster-whisper==1.2.1 in F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\Dependencies\\VideoAnalysis\\Lib\\site-packages (1.2.1)",
+    "Requirement already satisfied: numpy==2.5.5 in F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\Dependencies\\VideoAnalysis\\Lib\\site-packages (2.5.5)",
+    "Requirement already satisfied: soundfile==0.14.0 in F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\Dependencies\\VideoAnalysis\\Lib\\site-packages (0.14.0)",
+    "Requirement already satisfied: Pillow==12.0.0 in F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\Dependencies\\VideoAnalysis\\Lib\\site-packages (12.0.0)"
+  ],
+  "scope": "Checks exact direct pins against the installed 3D review runtime. No install, model download or inference."
+}

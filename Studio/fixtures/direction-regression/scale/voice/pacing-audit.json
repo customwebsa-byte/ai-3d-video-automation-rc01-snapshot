@@ -1,0 +1,21 @@
+{
+  "sourceSha256": "c8f67bd705346baede1071773b7fdcf86170dbf2c6ab179357c852010b266940",
+  "quietThresholdDbfs": -49,
+  "reviewGapMs": 280,
+  "longestInternalQuietMs": 135,
+  "leadingQuietMs": 30,
+  "trailingQuietMs": 50,
+  "editorialEndHoldMs": 0,
+  "joins": [],
+  "quietGapsForReview": [],
+  "voicedPulsesForReview": [
+    {
+      "startSeconds": 25.33,
+      "endSeconds": 25.36,
+      "peakRmsDbfs": -33.32,
+      "wordBefore": "shape,",
+      "wordAfter": "and",
+      "overlappingWords": []
+    }
+  ]
+}

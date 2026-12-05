@@ -1,0 +1,11 @@
+{
+  "revision": "22209e7c1010",
+  "prior": "fa295338803e",
+  "filesVerified": 950,
+  "changes": [
+    "assets/remotion-starter/src/videos/bridge/toon.ts"
+  ],
+  "bundle": "recovery\\22209e7c1010-from-bac9d1e42ab6.zip",
+  "bundleMembersVerified": 41,
+  "bundleSHA256": "ee6680a4f03306cb781f0c0d265f3ac085ef0d7d935d94844afce516575cc849"
+}

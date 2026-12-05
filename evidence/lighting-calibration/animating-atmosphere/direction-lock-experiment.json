@@ -1,0 +1,26 @@
+{
+  "stockRecompiledByteExact": true,
+  "invalidRejectedAndPreviousLockPreserved": [
+    "zero width",
+    "inverted",
+    "negative",
+    "boolean",
+    "shape",
+    "nonfinite"
+  ],
+  "sameCameraVoiceTimingAndCues": true,
+  "baseRange": [
+    7,
+    17
+  ],
+  "change": {
+    "start": "lamp",
+    "end": "hold",
+    "fogRange": [
+      4.35,
+      10
+    ]
+  },
+  "controlPacketSha256": "b31e81e1542b72452bed1fed887937b2392b0e7ea57238f5b8ab39c168ad5a11",
+  "variantPacketSha256": "4d55c68603dd167992b7c6359b1cd5e812c8416fdebb736224249536a3a2193e"
+}

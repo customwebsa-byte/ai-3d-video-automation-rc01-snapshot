@@ -1,0 +1,27 @@
+{
+  "linkedWorkingDirectoryRejected": true,
+  "priorProceduralMixByteExact": true,
+  "mixedSourceRejected": true,
+  "changedProvenanceRejected": true,
+  "samePublicationReused": true,
+  "historicalPictureSHA256": "1cf0120312c29a7d13ee44a0685ea91bb1bcd4cad258582f82eed69628df870f",
+  "episodeCleared": true,
+  "recordingProvenanceRetainedAfterClear": [
+    {
+      "cueId": "opening-water",
+      "provider": "Studio QA",
+      "creator": "Deterministic synthetic fixture",
+      "sourceUrl": "urn:studio:technical-proof:delivery-recording",
+      "license": "Synthetic QA fixture",
+      "licenseVerifiedOn": "2026-12-04",
+      "attribution": "Studio provenance fixture",
+      "usageConditions": "Test the export receipt only",
+      "sha256": "278b6b1f1fd6f99f01a483489a564af78b907a733be54099e15dc58786481349",
+      "commercialUse": true
+    }
+  ],
+  "exportSHA256": "f86028c0c2beffe96a5ab8bb3101635e80fd99cd7873ba22e99b78f1e9009de1",
+  "receiptSHA256": "078e4f09f93a7e0240b0c2adb5973414ff3b23933fb9ea8f4e540f4a2f90a276",
+  "scope": "Ordinary lock and mix CLI, shared export function with retained checked picture and technical local WAV. No creative listening or approval is implied.",
+  "technicalExportScratchCleared": true
+}

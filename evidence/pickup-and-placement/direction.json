@@ -1,0 +1,345 @@
+{
+  "topic": "A lantern changes supports",
+  "cameraMode": "inspection-v1",
+  "fps": 30,
+  "events": {
+    "start": {
+      "frame": 0
+    },
+    "contact": {
+      "frame": 43
+    },
+    "effect": {
+      "frame": 105
+    },
+    "end": {
+      "frame": 148
+    },
+    "shadowStarts": {
+      "phrase": "Then her shadow"
+    },
+    "shadowHigh": {
+      "phrase": "the wall"
+    },
+    "notice": {
+      "frame": 89
+    },
+    "press": {
+      "frame": 108
+    },
+    "letGo": {
+      "frame": 125
+    },
+    "settled": {
+      "frame": 145
+    },
+    "pickupReach": {
+      "frame": 6
+    },
+    "pickup": {
+      "frame": 21
+    },
+    "pickupEnd": {
+      "frame": 43
+    },
+    "placeReach": {
+      "frame": 105
+    },
+    "placed": {
+      "frame": 134
+    },
+    "placeEnd": {
+      "frame": 148
+    },
+    "pickupClear": {
+      "frame": 27
+    },
+    "pickupAside": {
+      "frame": 34
+    },
+    "placeClear": {
+      "frame": 114
+    },
+    "overStand": {
+      "frame": 123
+    }
+  },
+  "cast": {
+    "walker": {
+      "outfit": {
+        "jacket": "#177d79",
+        "pants": "#493e50",
+        "boots": "#302b32",
+        "hat": "cap",
+        "cap": "#c26943",
+        "sash": "#dbaf72",
+        "skin": "#f7eade",
+        "cloth": "ribbed",
+        "hair": "#534239"
+      },
+      "seed": 32,
+      "reach": [
+        {
+          "side": 1,
+          "target": [
+            -1.18,
+            0.99,
+            0.49
+          ],
+          "start": "pickupReach",
+          "contact": "pickup",
+          "release": "pickupAside",
+          "end": "pickupEnd",
+          "waypoints": [
+            {
+              "at": "pickupClear",
+              "target": [
+                -1.18,
+                1.13,
+                0.49
+              ]
+            },
+            {
+              "at": "pickupAside",
+              "target": [
+                -1.18,
+                1.13,
+                0.25
+              ]
+            }
+          ]
+        },
+        {
+          "side": 1,
+          "target": [
+            1.44,
+            1.18,
+            0.25
+          ],
+          "start": "placeReach",
+          "contact": "placeClear",
+          "release": "placed",
+          "end": "placeEnd",
+          "waypoints": [
+            {
+              "at": "overStand",
+              "target": [
+                1.44,
+                1.18,
+                0.49
+              ]
+            },
+            {
+              "at": "placed",
+              "target": [
+                1.44,
+                1.04,
+                0.49
+              ]
+            }
+          ]
+        }
+      ],
+      "reaction": {
+        "start": "placeReach",
+        "peak": "placed",
+        "end": "placeEnd"
+      }
+    }
+  },
+  "lighting": {
+    "preset": "day",
+    "sunPosition": [
+      -4,
+      4,
+      3
+    ],
+    "target": [
+      0,
+      0.7,
+      -1
+    ],
+    "keyIntensity": 0.82,
+    "fillIntensity": 0.66,
+    "bloom": 0.05
+  },
+  "actions": [
+    {
+      "actor": "walker",
+      "target": "lantern",
+      "purpose": "Walk the lantern from one stand to another",
+      "start": "start",
+      "contact": "contact",
+      "effect": "effect",
+      "end": "end",
+      "motion": {
+        "kind": "linear",
+        "from": [
+          -1.42,
+          0,
+          0
+        ],
+        "to": [
+          1.14,
+          0,
+          0
+        ],
+        "fromYaw": 0,
+        "toYaw": 0
+      }
+    }
+  ],
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "Show the lantern on the first stand through pickup",
+      "stage": {
+        "zone": "covered platform",
+        "move": "Show the lantern on the first stand through pickup",
+        "change": "Show the lantern on the first stand through pickup",
+        "handoff": "handle and supporting hand"
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            0.7,
+            1.22,
+            2.6
+          ],
+          "look": [
+            0.08,
+            0.94,
+            0.08
+          ],
+          "fov": 38,
+          "roll": 0
+        },
+        "inspectionTarget": "Show the lantern on the first stand through pickup",
+        "departure": {
+          "at": {
+            "frame": 43
+          },
+          "pose": {
+            "pos": [
+              0.85,
+              1.25,
+              2.48
+            ],
+            "look": [
+              0.12,
+              0.96,
+              0.08
+            ],
+            "fov": 38,
+            "roll": 0
+          }
+        },
+        "followActor": "walker",
+        "cut": false
+      },
+      "narration": "The light swings as she crosses the platform."
+    },
+    {
+      "frame": 54,
+      "purpose": "See the hand carry the lantern as the feet advance",
+      "stage": {
+        "zone": "covered platform",
+        "move": "See the hand carry the lantern as the feet advance",
+        "change": "See the hand carry the lantern as the feet advance",
+        "handoff": "handle and supporting hand"
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            -1.75,
+            1.36,
+            2.45
+          ],
+          "look": [
+            0.03,
+            0.98,
+            0.08
+          ],
+          "fov": 40,
+          "roll": 0
+        },
+        "inspectionTarget": "See the hand carry the lantern as the feet advance",
+        "departure": {
+          "at": {
+            "frame": 91
+          },
+          "pose": {
+            "pos": [
+              -1.4,
+              1.33,
+              2.41
+            ],
+            "look": [
+              0.1,
+              0.99,
+              0.1
+            ],
+            "fov": 39,
+            "roll": 0
+          }
+        },
+        "followActor": "walker",
+        "cut": true
+      },
+      "narration": "Then her shadow climbs the wall."
+    },
+    {
+      "frame": 100,
+      "purpose": "See the lantern settle on the second stand as the hand leaves",
+      "stage": {
+        "zone": "covered platform",
+        "move": "See the lantern settle on the second stand as the hand leaves",
+        "change": "See the lantern settle on the second stand as the hand leaves",
+        "handoff": "handle and supporting hand"
+      },
+      "camera": {
+        "world": {
+          "pos": [
+            1.3,
+            1.45,
+            2.58
+          ],
+          "look": [
+            0.18,
+            1.04,
+            0.12
+          ],
+          "fov": 38,
+          "roll": 0
+        },
+        "inspectionTarget": "See the lantern settle on the second stand as the hand leaves",
+        "departure": {
+          "at": {
+            "end": true
+          },
+          "pose": {
+            "pos": [
+              1.02,
+              1.38,
+              2.67
+            ],
+            "look": [
+              0.2,
+              1.06,
+              0.1
+            ],
+            "fov": 40,
+            "roll": 0
+          }
+        },
+        "followActor": "walker",
+        "cut": true
+      },
+      "narration": "the wall, even though her feet stay on the ground."
+    }
+  ],
+  "audio": {
+    "cues": [],
+    "music": []
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "candidate": "5569fe70ca98",
+  "meaning": "Read-only baseline for the guidance reconstruction. File counts and link existence do not establish active use or quality.",
+  "files": {
+    "AGENTS.md": {
+      "bytes": 325,
+      "words": 50,
+      "sha256": "758d289084f118210e2b9b13197ae61123facbb27b525f8c5115b0b441a37727",
+      "localLinks": [
+        {
+          "link": "SKILL.md",
+          "exists": true,
+          "target": "SKILL.md"
+        }
+      ]
+    },
+    "SKILL.md": {
+      "bytes": 2380,
+      "words": 326,
+      "sha256": "c6ebe1289eb123dd693518d646e0a5e4dae245d0ce8f57953a8e0656f3b4d516",
+      "localLinks": [
+        {
+          "link": "references/fast-narration-tutorial.md",
+          "exists": true,
+          "target": "references/fast-narration-tutorial.md"
+        },
+        {
+          "link": "references/production.md",
+          "exists": true,
+          "target": "references/production.md"
+        },
+        {
+          "link": "references/audio-direction.md",
+          "exists": true,
+          "target": "references/audio-direction.md"
+        }
+      ]
+    },
+    "references/story-direction.md": {
+      "bytes": 23381,
+      "words": 3390,
+      "sha256": "2f3b8e4a83bbfd6bf3e2207e28dc4ed63c7da31b2808a1e4a3e16811f59c79fc",
+      "localLinks": [
+        {
+          "link": "../SKILL.md",
+          "exists": true,
+          "target": "SKILL.md"
+        },
+        {
+          "link": "research/shorts-direction-research-2026-11-19.md",
+          "exists": true,
+          "target": "references/research/shorts-direction-research-2026-11-19.md"
+        },
+        {
+          "link": "audio-direction.md",
+          "exists": true,
+          "target": "references/audio-direction.md"
+        },
+        {
+          "link": "../assets/remotion-starter/direction.example.json",
+          "exists": true,
+          "target": "assets/remotion-starter/direction.example.json"
+        },
+        {
+          "link": "../assets/remotion-starter/DIRECTING.md",
+          "exists": true,
+          "target": "assets/remotion-starter/DIRECTING.md"
+        }
+      ]
+    },
+    "references/production.md": {
+      "bytes": 13837,
+      "words": 2153,
+      "sha256": "2f0be32c4d7692276367f88902be09bc75cdd329a36f3c5071ee1399028ad216",
+      "localLinks": [
+        {
+          "link": "story-direction.md#inspection-camera-contract",
+          "exists": true,
+          "target": "references/story-direction.md"
+        }
+      ]
+    },
+    "references/fast-narration-tutorial.md": {
+      "bytes": 2480,
+      "words": 353,
+      "sha256": "db19366ab3249cff9f85f640574ba2b9ae1b3302322436287ab4a520648f5b45",
+      "localLinks": []
+    },
+    "references/audio-direction.md": {
+      "bytes": 2931,
+      "words": 436,
+      "sha256": "bc46c4eb776de2bb37f3bd6f8e399c1c17585d602f5a7cdf56929123a3fe5f6e",
+      "localLinks": []
+    },
+    "assets/remotion-starter/DIRECTING.md": {
+      "bytes": 2411,
+      "words": 387,
+      "sha256": "9eeab33424ca6167de72b938b15cb1704193ad2f73b2442a7a84b656cbacd6b3",
+      "localLinks": []
+    },
+    "assets/remotion-starter/direction.story.example.json": {
+      "bytes": 23413,
+      "words": 2227,
+      "sha256": "05b7276f515b84a3774f7fa940ceae93e7e621815ce4110ba5e484e84a3bfc99",
+      "localLinks": []
+    },
+    "assets/remotion-starter/direction.example.json": {
+      "bytes": 5108,
+      "words": 429,
+      "sha256": "12b8d684323044a482b0041c085fdd92afe2c0681dd96987ae4e3fb79b84f3ea",
+      "localLinks": []
+    }
+  },
+  "nestedEntrySources": [
+    "AGENTS.md",
+    "SKILL.md",
+    "references/evaluation/guide-snapshots/revised-followup/AGENTS.md",
+    "references/evaluation/guide-snapshots/revised-followup/SKILL.md",
+    "references/evaluation/guide-snapshots/revised/AGENTS.md",
+    "references/evaluation/guide-snapshots/revised/SKILL.md",
+    "references/upstream/SKILL.md"
+  ],
+  "manifestTopLevelCounts": {
+    "fixtures": 412,
+    "assets": 298,
+    "references": 209,
+    "scripts": 29,
+    "AGENTS.md": 1,
+    "SKILL.md": 1
+  },
+  "starterGuidanceAndConfig": [
+    "DIRECTING.md",
+    "audio/cues.md",
+    "direction.example.json",
+    "direction.story.example.json",
+    "package-lock.json",
+    "package.json",
+    "src/episode.json",
+    "tsconfig.json"
+  ]
+}

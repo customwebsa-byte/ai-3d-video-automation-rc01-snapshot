@@ -1,0 +1,121 @@
+{
+  "preview": false,
+  "timingReview": "checked words file",
+  "wordTimingsPath": "voice/words.json",
+  "timing": {
+    "total": 125,
+    "fps": 30,
+    "events": {
+      "start": 0,
+      "strike": 61,
+      "release": 103
+    },
+    "actions": []
+  },
+  "audio": {
+    "music": [],
+    "cues": [
+      {
+        "id": "brass-ring",
+        "priority": 2,
+        "event": "strike",
+        "duration": 0.76,
+        "peakDBFS": -19,
+        "purpose": "The tube rings at impact and decays while the marble stops.",
+        "recipe": {
+          "kind": "ding",
+          "frequency": 740,
+          "decay": 5.6
+        }
+      }
+    ],
+    "fps": 30
+  },
+  "plan": {
+    "topic": "One marble rings the chime",
+    "fps": 30,
+    "total": 125,
+    "beats": [
+      {
+        "frame": 0,
+        "purpose": "Trace the rolling marble to the brass tube",
+        "narration": "The marble rolls down the rail. One tiny tap makes the brass chime sing.",
+        "stage": {
+          "zone": "bench-top chime",
+          "move": "track along the rail and settle on the tube",
+          "change": "The marble strikes the brass and rebounds as the tube swings.",
+          "handoff": "The sound continues after the ball stops.",
+          "changes": [
+            {
+              "event": "strike",
+              "visible": "The tube swings away from the ball."
+            }
+          ]
+        },
+        "camera": {
+          "inspectionTarget": "ball and lower lip of suspended tube",
+          "world": {
+            "pos": [
+              -0.93,
+              1.53,
+              2.95
+            ],
+            "look": [
+              -1.04,
+              1.14,
+              0
+            ],
+            "fov": 38,
+            "roll": 0
+          },
+          "departure": {
+            "frame": 124,
+            "pose": {
+              "pos": [
+                1.1,
+                1.54,
+                2.63
+              ],
+              "look": [
+                0.65,
+                1.35,
+                0
+              ],
+              "fov": 39,
+              "roll": 0
+            }
+          }
+        },
+        "start": 0,
+        "end": 125
+      }
+    ],
+    "cameraMode": "inspection-v1"
+  },
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 125
+    }
+  ],
+  "voiceSha256": "9f6dface4084b64bb878c0ccfd94af77a0f4aa6604003776165f0b2f97febc2b",
+  "wordsSha256": "89f0e593deef826b8f64c4726db777898e29cd878493bee3843626a7fdc069fb",
+  "directionSha256": "172eeece2ec70fd77fd88208111184c01f8f917ee80a81e96995dbdaeafd67a8",
+  "lighting": {
+    "preset": "day",
+    "sunPosition": [
+      -3,
+      5,
+      2
+    ],
+    "target": [
+      0,
+      1,
+      0
+    ],
+    "keyIntensity": 1.1,
+    "fillIntensity": 0.71
+  },
+  "planned": []
+}

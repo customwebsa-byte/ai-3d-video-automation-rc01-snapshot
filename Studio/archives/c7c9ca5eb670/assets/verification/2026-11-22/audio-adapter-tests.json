@@ -1,0 +1,8 @@
+{
+  "focalMusicWindowRMS": 0.007117920524126471,
+  "nonFocalMusicWindowRMS": 0.011281146478401312,
+  "stemsSumWithin": 1e-06,
+  "hashMismatchRejected": true,
+  "rightsTests": "passed",
+  "artisticAcceptance": "pending"
+}

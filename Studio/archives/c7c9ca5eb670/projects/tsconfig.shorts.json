@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2023", "lib": ["ES2023", "DOM"],
+    "module": "ESNext", "moduleResolution": "Bundler",
+    "jsx": "react-jsx", "strict": true, "skipLibCheck": true,
+    "resolveJsonModule": true, "esModuleInterop": true, "noEmit": true
+  },
+  "include": ["shared-cartoon/**/*.ts", "shared-cartoon/**/*.tsx", "jupiter-robot/src/**/*", "whale-fall/src/**/*", "lake-peigneur/src/**/*", "tonga-pressure-wave/src/**/*", "glowing-ocean/src/**/*", "floating-frog/src/**/*"]
+}
+
+

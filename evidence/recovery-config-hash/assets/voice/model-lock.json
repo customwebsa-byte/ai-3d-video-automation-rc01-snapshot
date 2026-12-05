@@ -1,0 +1,13 @@
+{
+  "whisper": {
+    "files": [
+      {
+        "path": "config.json",
+        "size": 2657,
+        "gitBlob": "ced3fd5bbb3e9f7664658065d2d36164712cf1d5",
+        "sha256": "666a9605530ac1f61fa8177f3702b4dacec9966749e42610839fcc32661d5fae"
+      }
+    ],
+    "local": "model"
+  }
+}

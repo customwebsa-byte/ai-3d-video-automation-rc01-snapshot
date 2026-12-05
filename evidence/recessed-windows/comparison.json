@@ -1,0 +1,19 @@
+{
+  "encodedFrames": 52,
+  "fps": 30,
+  "frameRange": [
+    165,
+    216
+  ],
+  "source": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\camera-fluidity\\rain-window\\v2.mp4",
+  "sourceSha256": "cd17bb1d507072ee76c0f73ab2e77fbecebb4cf55cf96f379641324445f706cf",
+  "comparisonSha256": "b5cd533cdf8007491b87140a93907f86b7c449c8621a1ad77f20b0a6781933f6",
+  "framesReviewed": [
+    176,
+    177,
+    197,
+    216
+  ],
+  "scope": "Shared camera and composition. Candidate uses cut wall and inset glass on selected elevations, plus interiors in place of two freestanding facade glow groups. Same foreground drop effects, local light settings, shutter art and sky.",
+  "visualReview": "Inspected the encoded reveal before and after the exterior cut. The pane has visible depth at the side, a physical crossbar and a shaded return. The lamp still reads through the clear trail. The warm backing is fairly uniform in this test. Doors, roofs and lamp housing require separate refinement."
+}

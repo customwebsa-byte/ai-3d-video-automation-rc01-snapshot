@@ -1,0 +1,158 @@
+{
+  "script": "Existing 188-word connected Tonga comparison",
+  "original": {
+    "id": "drama-tonga-cpu-01",
+    "checkpoint": {
+      "group": "drama",
+      "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\drama\\drama-3-backbone-8bit-F32-routers-BF16-embed-head-experts-Q4_K_S.gguf",
+      "url": "https://huggingface.co/Jmica/Drama-3-GGUF/resolve/060acc8e5d9e5d16baf647c775dfe1a1438f5f35/drama-3-backbone-8bit-F32-routers-BF16-embed-head-experts-Q4_K_S.gguf",
+      "revision": "060acc8e5d9e5d16baf647c775dfe1a1438f5f35",
+      "size": 25634025024,
+      "sha256": "415e20ee598f51409864517b8e8b5efd51e50c45583a37c8ffaa70952fa15bd5",
+      "gitBlob": "3407b81fe858e760f0f8c6a2c2f3df64e35c6d10"
+    },
+    "referenceSHA256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+    "wallSeconds": 1695.219,
+    "peaks": {
+      "systemRamInUseBytes": 34277036032,
+      "processWorkingSetBytes": 25917345792,
+      "processPeakWorkingSetBytes": 25930567680,
+      "processPrivateBytes": 16330981376,
+      "deviceGpuUsedMiB": 2270
+    },
+    "native": {
+      "durationSeconds": 68.96326530612245,
+      "sampleRate": 44100,
+      "sha256": "750e3999173d5c4274131a6d337f6d3911da06e01464527f49a5781fd5e2e38d"
+    },
+    "expectedWordTokens": 188,
+    "observedWordTokens": 184,
+    "rawMatcher": false,
+    "observedDifferences": [
+      {
+        "operation": "replace",
+        "expected": [
+          "twenty",
+          "twenty",
+          "two"
+        ],
+        "recognized": [
+          "2022"
+        ],
+        "asrStartSec": 0.16
+      },
+      {
+        "operation": "replace",
+        "expected": [
+          "wave",
+          "fronts"
+        ],
+        "recognized": [
+          "wavefront"
+        ],
+        "asrStartSec": 24.16
+      },
+      {
+        "operation": "replace",
+        "expected": [
+          "three",
+          "hundred"
+        ],
+        "recognized": [
+          "300"
+        ],
+        "asrStartSec": 32.08
+      }
+    ],
+    "ending": [
+      "the",
+      "air",
+      "was",
+      "still",
+      "carrying",
+      "the",
+      "pulse."
+    ],
+    "recognizedGapsOverHalfSecond": [
+      0.6,
+      0.64,
+      0.72,
+      0.56,
+      0.54,
+      0.62
+    ]
+  },
+  "alternate": {
+    "id": "drama-q8-head-tonga-cpu-faster-reference-01",
+    "checkpoint": {
+      "group": "drama-q8-head",
+      "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\drama\\drama-3-backbone-8bit-F32-routers-experts-Q4_K_S.gguf",
+      "url": "https://huggingface.co/Jmica/Drama-3-GGUF/resolve/060acc8e5d9e5d16baf647c775dfe1a1438f5f35/drama-3-backbone-8bit-F32-routers-experts-Q4_K_S.gguf",
+      "revision": "060acc8e5d9e5d16baf647c775dfe1a1438f5f35",
+      "size": 24665239072,
+      "sha256": "d0da72ffdbba62965c92653ed40d0851ccc80f335de02bc7d8a7c61b305c9011",
+      "gitBlob": "8c9581b9b8e9adc37f43d47d19d5f42db41f12dd"
+    },
+    "referenceSHA256": "93d7cb3307e4fa7dd9ce922768234a1da29e64a6659ffff6e7aaf72944d7af04",
+    "wallSeconds": 963.312,
+    "peaks": {
+      "systemRamInUseBytes": 33881313280,
+      "processWorkingSetBytes": 26568384512,
+      "processPeakWorkingSetBytes": 26570584064,
+      "processPrivateBytes": 14917419008,
+      "deviceGpuUsedMiB": 923
+    },
+    "native": {
+      "durationSeconds": 62.04371882086168,
+      "sampleRate": 44100,
+      "sha256": "62e3903bbe833238d6a2468afb11cfa04699299838587908c44468c0a38a1b3e"
+    },
+    "expectedWordTokens": 188,
+    "observedWordTokens": 185,
+    "rawMatcher": false,
+    "observedDifferences": [
+      {
+        "operation": "replace",
+        "expected": [
+          "twenty",
+          "twenty",
+          "two"
+        ],
+        "recognized": [
+          "2022"
+        ],
+        "asrStartSec": 0.16
+      },
+      {
+        "operation": "replace",
+        "expected": [
+          "three",
+          "hundred"
+        ],
+        "recognized": [
+          "300"
+        ],
+        "asrStartSec": 28.76
+      }
+    ],
+    "ending": [
+      "the",
+      "air",
+      "was",
+      "still",
+      "carrying",
+      "the",
+      "pulse"
+    ],
+    "recognizedGapsOverHalfSecond": []
+  },
+  "durationDifferenceSeconds": -6.92,
+  "qwenConnectedReferenceSeconds": 49.28,
+  "scope": "Combined conditioning and checkpoint change. ASR numbers are formatting observations only. Perceptual acoustic quality, exact audible figures, reliability and owner preference are open.",
+  "followup": {
+    "focus": "Same concise script and faster conditioning reference. Exchange only Drama 3 head checkpoint.",
+    "id": "drama-bf16-head-short-cpu-faster-reference-01",
+    "stateAtRecord": "running",
+    "pid": 17784
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "scope": "Automatic screening of first connected native Drama 3 take against the checked Qwen control. Listening and repeated runs remain open.",
+  "run": "run.json",
+  "nativeSha256": "750e3999173d5c4274131a6d337f6d3911da06e01464527f49a5781fd5e2e38d",
+  "rawSpeechAudit": "review.json",
+  "asrResample": "asr-resample.json",
+  "expectedWords": 188,
+  "recognizedWords": 184,
+  "transcriptDifferences": [
+    {
+      "expected": [
+        "twenty",
+        "twenty",
+        "two"
+      ],
+      "recognized": [
+        "2022"
+      ],
+      "knownNumeralWriting": true
+    },
+    {
+      "expected": [
+        "wave",
+        "fronts"
+      ],
+      "recognized": [
+        "wavefront"
+      ],
+      "knownNumeralWriting": false,
+      "timingSeconds": [
+        24.16,
+        24.72
+      ],
+      "review": "ASR saw a singular joined form. Actual ending consonant still needs listening."
+    },
+    {
+      "expected": [
+        "three",
+        "hundred"
+      ],
+      "recognized": [
+        "300"
+      ],
+      "knownNumeralWriting": true
+    }
+  ],
+  "endWordsMatch": true,
+  "finalWordEndSeconds": 68.54,
+  "dramaSeconds": 68.96327083333334,
+  "qwenSeconds": 49.28,
+  "dramaGrossWordsPerMinute": 163.57,
+  "qwenGrossWordsPerMinute": 228.9,
+  "durationIncreasePct": 39.9,
+  "wallSeconds": 1695.219,
+  "reportedGenerationSeconds": 1349.27,
+  "peakWorkingSetBytes": 25930567680
+}

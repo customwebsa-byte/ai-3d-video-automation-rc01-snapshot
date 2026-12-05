@@ -1,0 +1,413 @@
+AI 3D VIDEO AUTOMATION  /  ISSUE 17
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+1
+ISSUE 17 / REVISION 01 / SECTION 01
+Sound Effects and Music
+AI 3D Video Automation | Module 17 of 18 | 28 November 2026
+Purpose: create a professional, event-driven soundtrack that supports curiosity-driven storytelling. Keep
+narration clear, music subtle but audible, and effects expressive and selective. Preserve proven audio
+capabilities; correct the actual cause of defects before adding new checks.
+ID / classification
+Approved requirement
+D01 / Mandatory
+Exclude AI-generated sound effects and AI SFX models. Do not install, integrate,
+benchmark or require such models for this reconstruction.
+D02 / Mandatory
+Music is composed and synthesized procedurally through executable code. No
+downloaded music, recorded music presets or AI music models in the production
+route.
+D03 / Default
+Use suitable procedural sound effects and recorded presets. Permit hybrid layers
+of these two sources when they improve the result.
+D04 / Default
+Use subtle but audible background music, with a recognizable musical family.
+Vary genre, arrangement, intensity and silence according to the story.
+D05 / Default
+Use expressive, selective effects. No minimum count, per-scene quota or
+mandatory camera whoosh. Do not distract from the narration or imagery.
+D06 / Mandatory
+Verify rights and quality before use; explicit owner approval before permanent
+asset retention. Preserve owner approval of the specific Peludo water-splash
+candidate.
+D07 / Mandatory
+Use the existing authoritative clock and verified audio route. Preserve narration
+identity, independence from the 2D Studio and protected shared resources.
+D08 / Mandatory
+One accountable reviewer; inspect actual audio and encoded video. Do not claim
+listening or quality evidence that was not obtained.
+Authority: latest owner decision supersedes the earlier experimental AI SFX proposal and historical optional AI
+audio/music guidance. Narration models under Issue 02 are not affected. This is a planning specification, not a live
+implementation receipt.
+AI 3D VIDEO AUTOMATION  /  ISSUE 17
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+2
+ISSUE 17 / REVISION 01 / SECTION 02
+Existing architecture and evidence
+Inspect the current live Studio before changing it. The archived baseline is the 23 November release
+3a60cf89903c; the embedded evidence includes earlier 22 November records. Do not treat historical
+capability presence as proof of current use.
+Existing component
+Responsibility / action
+sfx_gen.py / sfx.py
+Retained procedural generators and bridge cue examples. Preserve useful
+algorithms and authored attacks.
+instruments.py / music.py
+Original synthesis and composition examples. Extract a reusable musical palette,
+not a compulsory bridge march.
+dsp.py / mix.py
+Signal processing and upstream example mix. Inspect actual consumers; avoid a
+competing production mixer.
+directed-audio.py
+Episode mix and export adapter; inspect the latest locked-packet route and
+reconcile older audio-plan.json / src/timing.json routes.
+audio-library.py
+Ingest, deduplicate, search, review and approve recordings; preserve rights and
+atomic registry updates.
+audio-direction.md
+Specialist guidance; remove obsolete AI SFX and recorded/AI music options from
+active guidance, not historical evidence.
+approved-presets.json /
+candidates.json
+Approved recipes and recorded candidates; distinguish recipe, recording, owner
+approval and technical quality status.
+Recorded tests and their limits
+The archived library test passed duplicate candidate reuse, rejection of unreviewed promotion,
+temporary registry search, repeat render identity and preservation of the previous run after failure. A
+60-second adaptive score rendered with measured true peak approximately -9.97 dBTP. This proves
+selected technical behavior, not musical quality. The permanent recorded splash was still pending
+listening.
+The 13-second historical audition was accepted by the owner for the supplied metal-fracture and
+deck-impact context. No general approval of every generator, musical score, future variation or phone
+playback follows from this result.
+Sources: embedded shorts-evidence.zip, kb/assets/verification/2026-11-22/audio-library-and-score-tests.json and
+sound-listening-review.json; kb/references/audio-direction.md. See source register on page 9.
+AI 3D VIDEO AUTOMATION  /  ISSUE 17
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+3
+ISSUE 17 / REVISION 01 / SECTION 03
+Investigation areas and source policy
+ Area
+Responsibility
+17-A / Acoustic identity
+Recognizable sound character without repetitive effects.
+17-B / Asset management
+Reusable presets and temporary resources.
+17-C / Audio dynamics
+Narrative contrast and level changes.
+17-D / Environmental audio
+Atmosphere and surrounding activity.
+17-E / Generated SFX
+Procedural code synthesis only.
+17-F / Hybrid SFX
+Layer approved source types when useful.
+17-G / Licensing
+Item rights, attribution and provenance.
+17-H / Mixing
+Narration clarity and balanced stems.
+17-I / Music composition
+Procedural instruments and original scores.
+17-J / Music direction
+Mood, arrangement and narrative events.
+17-K / Recorded SFX
+Eligible real recordings and library presets.
+17-L / Sound perspective
+Distance, direction and environment.
+17-M / Sound selection
+Choose the appropriate effect, or omit.
+17-N / Synchronization
+Apply actual action and camera anchors.
+17-O / Verification
+Listen to the final encoded soundtrack.
+17-P / Workflow integration
+Reliable normal route, recovery and reuse.
+Source selection
+Search existing approved recordings and recipes first. Select by acoustic suitability, not by source
+category alone. Existing policy allows temporary licensed online recordings when needed; these are not
+a third synthesis method. Preserve this earlier permission unless the owner explicitly narrows it. No
+automatic permanent promotion. If a source is unsuitable, use an eligible alternative; do not fall back to
+AI SFX.
+AI 3D VIDEO AUTOMATION  /  ISSUE 17
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+4
+ISSUE 17 / REVISION 01 / SECTION 04
+Preset approval and asset lifecycle
+ Approved recipe
+Exact archived configuration
+history-metal-fracture
+bolt_snap; seed 41; duration 1.6 s; peakDBFS -16; stylized.
+history-deck-impact
+splash_big; seed 43; duration 2.6 s; peakDBFS -17; stylized.
+Preserve the approved recipes and generator identity. Their recorded source revision is
+e3b817b6afc6cd413466d43f11ba31209e034bbf, source license MIT. The approval is for the 22
+November audition context; adapt only with appropriate listening evidence.
+Owner-approved reusable recording
+ Field
+Archived record / required disposition
+Candidate ID
+audio-2d27a32313ab2b26260d
+Creator / provider
+Peludo / OpenGameArt; splash1_0.wav; single bucket splash.
+Format
+48 kHz, mono, 2.5548125 s; recorded peak 0.686725.
+Rights
+Recorded CC0-1.0, commercialUse true; recorded license check 21 November
+2026. Verify actual item rights again before promotion.
+Converted SHA-256
+2d27a32313ab2b26260da301cf83bf12533768a024967143cd8cc4b4ef004654
+Original SHA-256
+e45d466f7e63e5d566f8a822a7a1a3f7d5131319d17ca0436dcc615b251e9277
+Owner decision
+Approved for permanent reusable preset retention on 28 November 2026. No
+new listening review is implied. Verify quality, identity and rights before
+promotion.
+Use the actual registry approval route after technical and acoustic checks. Do not fabricate the required
+listening-review record. If the asset differs or rights/quality fail, stop promotion and report. Preserve
+source URL, attribution, hashes, review scope and use cases. The archived source is
+https://opengameart.org/content/water-splash-and-sand-footsteps.
+For new recordings, keep eligible one-time assets in the episode workspace. Verify item-specific rights,
+source integrity and listening suitability; preserve publishing attribution outside disposable
+intermediates when needed. Keep permanent promotion separate from episode-local eligibility. Only
+the owner authorizes permanent retention. Reuse Issue 09 storage and cleanup rules.
+AI 3D VIDEO AUTOMATION  /  ISSUE 17
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+5
+ISSUE 17 / REVISION 01 / SECTION 05
+Event-driven sound design
+For significant visual events, record the sound purpose, source preference, realism, perspective,
+duration, envelope and unwanted characteristics. Use existing event IDs, offsets and priority; do not
+make a new audio clock.
+Priority
+Meaning
+0 / Omit
+No audible effect required.
+1 / Background
+Subtle atmosphere or secondary activity.
+2 / Supporting
+Recognizable sound that supports the action.
+3 / Focal
+Important event requiring emphasis; not necessarily high volume.
+Synthesis and timing
+A useful synthesis model is x(t) = A(t)[Σ aₖ sin(φₖ(t)) + β n(t)], where A is the envelope, tonal terms
+have adjustable frequency and phase, and n is filtered noise. Reuse the existing recipes and DSP.
+Impacts have a sharp attack and decay; whooshes follow movement; ambience varies without
+repetitive dominant impacts.
+A camera cue may refer to arrival, not launch. Sample the actual trajectory and align the audible onset
+and envelope peak with the intended launch, fastest travel or arrival. Preserve the established shared
+timing lock. Do not use a fixed offset blindly. For contact effects, align the audible contact, not just file
+start. Use signed offsets where required.
+Directing benchmarks (illustrative, not compulsory cues)
+ Story
+Event-driven sound
+Gold burger
+Subtle bed; touch, transformation, metallic bite; final reaction may use a musical
+accent or silence.
+Freezing frog
+Cold wind and atmosphere, reduced activity, optional micro-scale transition and
+stylized crystallization, thaw and movement. Do not apply human teeth
+chattering to a frog.
+Cold human character
+Wind, restrained clothing movement or teeth chattering if shown; adjust as
+conditions change. Silence can emphasize motionlessness.
+Real discovery
+Curiosity music, recognizable interaction, distinct focal event and final outcome
+without outro music.
+AI 3D VIDEO AUTOMATION  /  ISSUE 17
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+6
+ISSUE 17 / REVISION 01 / SECTION 06
+Procedural music and mix direction
+Build a recognizable musical family from reusable procedural instruments, production character,
+rhythm and arrangement. Permit different melodies, tempo, harmony, mood, instrument layers and
+intensity. Use music by default but permit reductions, dropouts and silence when they improve the
+story. No mandatory fixed musical pattern or duration.
+Historical upstream
+measurement
+Recorded value
+Bridge master
+67.5 s; 48 kHz stereo PCM24; -15.0 LUFS; -1.2 dBTP.
+Voice / music / SFX stems
+-15.4 / -25.8 / -29.1 LUFS; before master limiter.
+Integrated differences
+Music 10.4 LU below voice; SFX 13.7 LU below voice.
+Section music targets
+About 9.5–12 LU below voice; -3 dB speech duck.
+Event level and rides
+Standard 6 dB SFX attenuation from naive event levels with further adjustments;
+selected music rides -2 to -4 dB for quiet words.
+Studio baseline
+48 kHz stereo final mix; target approximately -16 LUFS; post-encode true peak
+ceiling -2 dBTP; focal music duck starting value -4 dB.
+These are historical starting points, not fixed artistic gains or YouTube requirements. LUFS is an
+integrated loudness measurement; a dB gain adjustment is not the same thing. Compare actual
+reference mixes and test subtle balances. Candidate auditions may compare music around 6, 10.4 and
+16 LU below narration; do not enforce them as targets.
+Preserve the existing absolute picture-time score offset: at 30 fps a section starting at frame 123 starts
+at 4.1 s of the procedural score by default. An intentional source offset may override this; verify
+continuity away from boundary fades. No separate music clock.
+Use independent voice, music and SFX controls, with ambience in the SFX stem if appropriate. Resolve
+masking through arrangement, gain, EQ or selective ducking; do not simply raise narration. Retain
+complete final speech and intentional musical closure (Issue 13). No outro material.
+Source: retained upstream audio/cues.md and current archived audio-direction.md; Issue 03 Rev03. The original bridge
+score is evidence, not our approved musical family.
+AI 3D VIDEO AUTOMATION  /  ISSUE 17
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+7
+ISSUE 17 / REVISION 01 / SECTION 07
+Research and practical experiments
+ ID / investigation
+Required evidence
+E01 / Active route
+Trace normal sound construction, mixing, export and registry. Resolve obsolete
+options and duplicated routes.
+E02 / Reference suitability
+Select approved reference clips; exclude mismatched ones. Annotate
+time-aligned sounds, ambience, music and camera/action cues.
+E03 / Source comparison
+Matched-level procedural vs recorded audition: impacts, water, wind, gravel,
+engine, door, fire and creative transitions. No AI SFX trials.
+E04 / Hybrid
+Compare combined layers with each source alone; preserve only demonstrated
+improvements.
+E05 / Music quality
+Audition varied original procedural arrangements and instruments. Analyze
+coherence and avoid synthetic harshness or repetition.
+E06 / Musical family
+Measure tempo, palette, arrangement, intensity and reference mood; develop
+and audition related compositions.
+E07 / Synchronization
+Compare cue acoustic onset/peak and decay to actual motion and contact
+frames; retake and relock.
+E08 / Perspective
+Test distance, panning, filtering and reverberation, including mono and phone
+playback.
+E09 / Masking
+Measure voice/background relationships in local windows; listen to quiet words
+and focal effects.
+E10 / Loudness
+Measure actual stems, integrated/local loudness, peaks and post-encode audio.
+E11 / Playback
+Listen at normal/low volume, stereo, mono and actual phone when available;
+record limits.
+E12 / Asset state
+Verify approved splash promotion, temporary eligibility, duplicate detection,
+protected permanent library.
+E13 / Rights
+Verify each recording and generator provenance, license and publication
+requirements.
+E14 / Density
+Analyze meaningful sound events and omissions, not a quota; compare
+repetitive vs selective treatments.
+E15 / Efficiency
+Measure actual generation, acquisition, mix, correction and review costs.
+E16 / Generalization
+Use representative fresh stories and share evidence with Issues 15, 16 and 18.
+Reference mixes may not expose original stems. Any separation-based loudness estimates must be labeled with
+uncertainty. Use perceptual comparisons at matched levels; do not infer retention from a popular creator alone.
+AI 3D VIDEO AUTOMATION  /  ISSUE 17
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+8
+ISSUE 17 / REVISION 01 / SECTION 08
+Conditional corrections and
+acceptance
+ Finding
+Required response
+Suitable current generator /
+recording
+Preserve it; do not add an unnecessary method.
+Muffled, artificial or
+repetitive SFX
+Correct source selection, envelope, synthesis or processing; compare an eligible
+recording. No AI fallback.
+Procedural music sounds
+weak
+Improve instrument timbre, arrangement, harmony or simplify; no recorded or AI
+music fallback.
+Music or SFX masks speech
+Correct level, arrangement, EQ or ducking and listen again.
+Late cue / score restart
+Correct actual event anchor or source offset through the shared clock.
+Unverified rights or quality
+Exclude or hold candidate; select eligible alternative. No false approval.
+Library rules block one-time
+use
+Correct episode eligibility without weakening permanent owner approval.
+Repeated warning or costly
+retry
+Investigate root cause and reuse valid unaffected outputs; no redundant checks.
+Insufficient evidence
+Preserve valid baseline, identify unresolved requirement and report next test.
+Acceptance criteria
+ ID
+Required proof
+A01–A03
+Only permitted SFX and procedural music routes operate; recognizable, selective
+sound supports actual events.
+A04–A06
+Correct timing, coherent musical family, varied intensity and suitable silence; no
+fixed quotas.
+A07–A09
+Clear narration, no unintended clicks/clipping/masking; stereo/mono and
+available phone playback acceptable.
+A10–A11
+Rights and approval verified; owner-approved splash disposition recorded; no
+unauthorized permanent promotion.
+A12–A13
+Fresh production demonstrates integration; actual encoded soundtrack listened
+to in context, with evidence and limits.
+One accountable reviewer records exact source, output hash, time intervals, device, observations and
+pass/fail/pending/not applicable. Compare isolated sources, stems and the final mix. Numerical tests do
+not replace listening. Correct the responsible source, selection, timing, level, masking or export
+component and retest affected outputs.
+AI 3D VIDEO AUTOMATION  /  ISSUE 17
+REVISION 01
+Engineering handoff  |  Planning specification  |  28 November 2026
+9
+ISSUE 17 / REVISION 01 / SECTION 09
+Integration, sources and limitations
+Implementation sequence
+Audit active source and existing audio routes; apply D01–D08 and resolve conflicts with older guidance;
+verify approved assets and temporary use; calibrate sound and procedural music from suitable
+references; connect cues and score to the existing timing lock; test actual mix and export; correct
+defects and reuse integrated fresh-production evidence. Complete final Issue 01/11 audit after all
+changes.
+Related issue
+Shared responsibility
+01 / 10 / 11
+Guidance routing, upstream capability preservation, supersession and final
+conflict closure.
+02 / 03 / 04
+Narration identity, authoritative timing, actual camera trajectory.
+09
+Independent Studio; temporary assets and owner-approved permanent library.
+13 / 15 / 16 / 18
+Ending, architecture, shared QA and story-driven sound purpose.
+Source register
+S1. Shorts Knowledge Base Production Handoff.pdf, embedded shorts-evidence.zip and
+fresh-chat-evidence.zip. Inspected audio-direction.md, approved-presets.json, candidates.json,
+sound-listening-review.json, audio-library-and-score-tests.json, and
+kb/assets/remotion-starter/audio/cues.md. Pinned upstream source:
+github.com/mromidev/claude-animated-shorts at e3b817b6afc6cd413466d43f11ba31209e034bbf.
+S2. Issue 02 original, Issue 03 Rev03, Issue 09, Issue 13 and Issue 16 engineering handoffs, reopened
+for policy coordination. Current owner decisions in Issue 17 discussion supersede historical optional AI
+audio and recorded music provisions.
+S3. Research leads from prior discussion: How Soundtracks Shape What We See
+(doi:10.3389/fpsyg.2020.02242); Soundtrack Design: The Impact of Music on Visual Attention and
+Affective Responses (PMID 33516045); On Music’s Potential to Convey Meaning in Film
+(doi:10.1177/0305735619835019); ITU-R BS.1770 measurement methods. These support further
+investigation, not universal Shorts settings. Reopen and assess applicability before using quantitative
+claims.
+Limitations and decisions
+No live Studio inspection, sound generation, direct listening, license recheck or reference-audio
+measurements were performed in this document task. The exact musical palette, mix balance and
+sound density require research. The water-splash owner approval is real; acoustic eligibility remains
+pending. The prior AI SFX model research is explicitly superseded and must not become a new task.
+Earlier online recorded SFX permission is retained as conditional; music remains procedural only. No
+new independent audio subsystem or previous PDF revision is required at this stage.

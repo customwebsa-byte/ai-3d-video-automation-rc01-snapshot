@@ -1,0 +1,43 @@
+{
+  "ordinarySceneByteIdentical": true,
+  "usesParentNodeModules": true,
+  "packetSha256": "a6d671719d2aaca4bbaf4e4b008b5af8771ccdde57975447bcf22644c11f1357",
+  "pictureClockFrames": 164,
+  "sourceVoiceSha256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a",
+  "renderSeconds": 28.52,
+  "backend": "angle",
+  "frameRange": [
+    0,
+    153
+  ],
+  "pictureSha256": "7f22f66e0a7cef5dd3bab0da792e3f027d8eb4445ce6165d40ed48adb4ebed5d",
+  "queueScratchRemoved": true,
+  "decoded": {
+    "frames": 154,
+    "size": [
+      540,
+      960
+    ],
+    "codec": "h264",
+    "fps": "30/1"
+  },
+  "comparisonFrames": [
+    60,
+    62,
+    64,
+    66,
+    68,
+    70,
+    83,
+    140
+  ],
+  "sameLockedDirection": true,
+  "geometry": {
+    "stanceIndex": 1,
+    "contactDriftMetres": 0.0,
+    "oldFinalForeAftSpanMetres": 0.4677082449197769,
+    "newFinalForeAftSpanMetres": 0.12225239630788565,
+    "peakHeldGripErrorMetres": 1.1102230246251565e-16,
+    "sameGaitWhileMoving": true
+  }
+}

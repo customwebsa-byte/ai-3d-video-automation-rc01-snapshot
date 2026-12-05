@@ -1,0 +1,109 @@
+{
+  "frame": 87,
+  "patches": {
+    "contact": [
+      308,
+      1594
+    ],
+    "near floor": [
+      450,
+      1573
+    ],
+    "face": [
+      258,
+      931
+    ],
+    "jacket": [
+      336,
+      1235
+    ],
+    "lower hem": [
+      355,
+      1255
+    ]
+  },
+  "medianRGB": {
+    "lantern-bloom": {
+      "contact": [
+        254,
+        254,
+        213
+      ],
+      "near floor": [
+        253,
+        214,
+        182
+      ],
+      "face": [
+        203,
+        190,
+        185
+      ],
+      "jacket": [
+        11,
+        62,
+        66
+      ],
+      "lower hem": [
+        23,
+        34,
+        33
+      ]
+    },
+    "lantern-card-response": {
+      "contact": [
+        253,
+        254,
+        214
+      ],
+      "near floor": [
+        253,
+        214,
+        182
+      ],
+      "face": [
+        239,
+        221,
+        202
+      ],
+      "jacket": [
+        12,
+        93,
+        86
+      ],
+      "lower hem": [
+        30,
+        62,
+        56
+      ]
+    },
+    "lantern-contact-alpha": {
+      "contact": [
+        244,
+        180,
+        111
+      ],
+      "near floor": [
+        253,
+        214,
+        182
+      ],
+      "face": [
+        239,
+        221,
+        202
+      ],
+      "jacket": [
+        12,
+        93,
+        85
+      ],
+      "lower hem": [
+        26,
+        60,
+        59
+      ]
+    }
+  },
+  "method": "11 by 11 medians at the same native decoded pixel locations. Card response trial is the only lighting change from lantern-bloom. Contact alpha is the only change in the last variant."
+}

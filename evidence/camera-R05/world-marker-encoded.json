@@ -1,0 +1,38 @@
+{
+  "sourcePicture": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-camera-continuous.mp4",
+  "pictureSHA256": "d1dca93bb30b2fae39aed3018ccc0908eb118c66abc237008d3b1321b8a7d1d5",
+  "decodedFrames": 164,
+  "frameRate": 30,
+  "retainedSceneSource": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\projects\\platform-camera-handoff\\src\\studio\\episode-set.ts",
+  "sceneSourceSHA256": "75be2167f60236e0adf1f789b367d723df85cb5365cceb037c3fb2df6cdfb117",
+  "markerGeometry": {
+    "textureText": "4",
+    "widthMetres": 0.42,
+    "heightMetres": 0.21,
+    "positionMetres": [
+      1.85,
+      1.5,
+      -1.0
+    ],
+    "declaredCameraFacing": false,
+    "material": "MeshStandardMaterial, textured, roughness .9"
+  },
+  "frameSheet": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\camera-R05\\world-marker-encoded.jpg",
+  "sheetSHA256": "b50b892856a19c79978415361fe6278c1574aa42ebae3dee1259d46a14579a3f",
+  "samples": [
+    0,
+    13,
+    26,
+    39,
+    52,
+    65,
+    78,
+    91,
+    104,
+    117,
+    130,
+    143
+  ],
+  "visibleResult": "The small marker enters with its window at frame 65, is readable in subsequent samples, enlarges while remaining fixed to that window, and receives the moving shadows on the same surface.",
+  "remainingEvidence": "The reviewed frames show projection and lighting integration. Geometry completely occluding the letters, a story-motivated measurement and independent fresh-production review are still open."
+}

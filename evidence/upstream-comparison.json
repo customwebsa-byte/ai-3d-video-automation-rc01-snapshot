@@ -1,0 +1,397 @@
+{
+  "commit": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+  "files": [
+    {
+      "path": "LICENSE",
+      "status": "line endings only"
+    },
+    {
+      "path": "README.md",
+      "status": "line endings only"
+    },
+    {
+      "path": "SKILL.md",
+      "status": "line endings only"
+    },
+    {
+      "path": "references/STYLE_BIBLE.md",
+      "status": "line endings only"
+    },
+    {
+      "path": "references/frames/short01_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short01_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short02_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short02_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short03_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short03_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short04_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short04_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short05_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short05_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short06_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short06_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short07_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short07_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short08_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short08_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short09_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short09_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short10_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short10_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short11_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short11_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short12_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short12_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short13_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short13_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short14_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short14_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short15_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short16_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short16_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short17_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short18_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short18_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short19_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short19_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short20_0060.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/frames/short20_0180.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/reports/CONTEXT.md",
+      "status": "line endings only"
+    },
+    {
+      "path": "references/reports/characters.md",
+      "status": "line endings only"
+    },
+    {
+      "path": "references/reports/depth.md",
+      "status": "line endings only"
+    },
+    {
+      "path": "references/reports/grade.md",
+      "status": "line endings only"
+    },
+    {
+      "path": "references/reports/lighting.md",
+      "status": "line endings only"
+    },
+    {
+      "path": "references/reports/motion.md",
+      "status": "line endings only"
+    },
+    {
+      "path": "references/reports/outlines.md",
+      "status": "line endings only"
+    },
+    {
+      "path": "references/reports/textures.md",
+      "status": "line endings only"
+    },
+    {
+      "path": "references/sheets/short01_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short02_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short03_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short04_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short05_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short06_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short07_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short08_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short09_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short10_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short11_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short12_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short13_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short14_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short15_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short16_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short17_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short18_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short19_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "references/sheets/short20_sheet.jpg",
+      "status": "exact"
+    },
+    {
+      "path": "templates/SCRIPT_example.md",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/audio/cues.md",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/audio/dsp.py",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/audio/instruments.py",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/audio/mix.py",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/audio/music.py",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/audio/sfx.py",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/audio/sfx_gen.py",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/audio/timeline.py",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/bridge/Bridge.tsx",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/bridge/build.ts",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/bridge/cardshade.ts",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/bridge/cast.ts",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/bridge/grade.ts",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/bridge/ink.ts",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/bridge/lensblur.ts",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/bridge/lights.ts",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/bridge/paint.ts",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/bridge/shade.ts",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/bridge/story.ts",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/bridge/toon.ts",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/bridge/world.ts",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/sandbox_index_example.tsx",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/scripts/bridge-stills.mjs",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/scripts/bridge_merge.py",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/scripts/bridge_shots.py",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/scripts/sbs_sheet.py",
+      "status": "line endings only"
+    },
+    {
+      "path": "templates/scripts/short_qa.py",
+      "status": "line endings only"
+    }
+  ]
+}

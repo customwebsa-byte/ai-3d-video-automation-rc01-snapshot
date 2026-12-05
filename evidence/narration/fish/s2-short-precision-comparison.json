@@ -1,0 +1,150 @@
+{
+  "passage": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+  "approvedSample": {
+    "wav": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\auditions\\A.wav",
+    "sha256": "63f73132a4b2e5838aaeb27d228bdafff80c3c639b1496ea96ca289d072b34e3",
+    "seconds": 4.96,
+    "words": 22
+  },
+  "takes": [
+    {
+      "trial": "s2-q8-vulkan-01",
+      "config": "s2-q8-vk",
+      "checkpointPath": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\s2\\s2-pro-q8_0.gguf",
+      "checkpointSha256": "e2043182234786e7b975547d3bbcb23ff02e4ff684b82f7fa851287e4cb4f267",
+      "nativeSha256": "ba442dfe148eb58219cc1835782764dadd84a96a9b1212e770cb7d9c061bb0d3",
+      "referenceSha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+      "seconds": 6.03718820861678,
+      "sampleRate": 44100,
+      "samples": 266240,
+      "subtype": "FLOAT",
+      "recognizedWords": 22,
+      "transcriptMatches": true,
+      "lastRecognizedWords": [
+        "stay",
+        "on",
+        "the",
+        "ground."
+      ],
+      "firstSentenceEndSeconds": 2.08,
+      "lastRecognizedWordEndSeconds": 5.82,
+      "grossWordsPerMinute": 218.64,
+      "gpuLayers": 1,
+      "wallSeconds": 582.547,
+      "deviceGpuBaselineMiB": 4411,
+      "peaks": {
+        "systemRamInUseBytes": 24729538560,
+        "processWorkingSetBytes": 6301888512,
+        "processPeakWorkingSetBytes": 6303948800,
+        "processPrivateBytes": 8247750656,
+        "deviceGpuUsedMiB": 5590
+      }
+    },
+    {
+      "trial": "s2-q6-vulkan-01",
+      "config": "s2-q6-vk",
+      "checkpointPath": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\s2\\s2-pro-q6_k.gguf",
+      "checkpointSha256": "84ac904172a2cadb84e8f7f14ea3f1acef0584987635e85f7207fd254eafa235",
+      "nativeSha256": "50dba2a811416f2780232cac999147014f60b9443e890e9fd9a271efc770b532",
+      "referenceSha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+      "seconds": 6.03718820861678,
+      "sampleRate": 44100,
+      "samples": 266240,
+      "subtype": "FLOAT",
+      "recognizedWords": 22,
+      "transcriptMatches": true,
+      "lastRecognizedWords": [
+        "stay",
+        "on",
+        "the",
+        "ground."
+      ],
+      "firstSentenceEndSeconds": 2.1,
+      "lastRecognizedWordEndSeconds": 5.84,
+      "grossWordsPerMinute": 218.64,
+      "gpuLayers": 12,
+      "wallSeconds": 172.563,
+      "deviceGpuBaselineMiB": 662,
+      "peaks": {
+        "systemRamInUseBytes": 13495902208,
+        "processWorkingSetBytes": 4404396032,
+        "processPeakWorkingSetBytes": 4406480896,
+        "processPrivateBytes": 7131684864,
+        "deviceGpuUsedMiB": 2284
+      }
+    },
+    {
+      "trial": "s2-f16-vulkan-01",
+      "config": "s2-f16-vk",
+      "checkpointPath": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\s2\\s2-pro-f16.gguf",
+      "checkpointSha256": "d404c8bc0cdcb533fddc02a7d53c1a9697d876b927915604080f3c3afcf8996c",
+      "nativeSha256": "207da89a36315ee6c09bb090294fb632159f108f96b2809827eebcf8d2adcbef",
+      "referenceSha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+      "seconds": 5.944308390022676,
+      "sampleRate": 44100,
+      "samples": 262144,
+      "subtype": "FLOAT",
+      "recognizedWords": 22,
+      "transcriptMatches": true,
+      "lastRecognizedWords": [
+        "stay",
+        "on",
+        "the",
+        "ground."
+      ],
+      "firstSentenceEndSeconds": 2.18,
+      "lastRecognizedWordEndSeconds": 5.74,
+      "grossWordsPerMinute": 222.06,
+      "gpuLayers": 12,
+      "gpuWeightBufferMB": 3100.17,
+      "modelReportedInitSeconds": 72.0707295,
+      "wallSeconds": 166.063,
+      "deviceGpuBaselineMiB": 662,
+      "peaks": {
+        "systemRamInUseBytes": 17037668352,
+        "processWorkingSetBytes": 7887757312,
+        "processPeakWorkingSetBytes": 7887757312,
+        "processPrivateBytes": 12544864256,
+        "deviceGpuUsedMiB": 4116
+      },
+      "scratchRemoved": true
+    },
+    {
+      "trial": "s2-q4-vulkan-01",
+      "config": "s2-q4-vk",
+      "checkpointPath": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\s2\\s2-pro-q4_k_m.gguf",
+      "checkpointSha256": "83963e1b7cec980b41eb2163d617e2b6241bfd1564dd880e5b43fc4834807bd9",
+      "nativeSha256": "d2c92914665e44ee8484dadecaa6d42be3859b3dac31ce456e28dc8199b9df7f",
+      "referenceSha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+      "seconds": 5.479909297052155,
+      "sampleRate": 44100,
+      "samples": 241664,
+      "subtype": "FLOAT",
+      "recognizedWords": 22,
+      "transcriptMatches": true,
+      "lastRecognizedWords": [
+        "stay",
+        "on",
+        "the",
+        "ground."
+      ],
+      "firstSentenceEndSeconds": 2.02,
+      "lastRecognizedWordEndSeconds": 5.3,
+      "grossWordsPerMinute": 240.88,
+      "gpuLayers": 12,
+      "gpuWeightBufferMB": 986.769,
+      "modelReportedInitSeconds": 64.8315146,
+      "wallSeconds": 141.032,
+      "deviceGpuBaselineMiB": 662,
+      "peaks": {
+        "systemRamInUseBytes": 12805320704,
+        "processWorkingSetBytes": 3675222016,
+        "processPeakWorkingSetBytes": 3675222016,
+        "processPrivateBytes": 6168440832,
+        "deviceGpuUsedMiB": 2002
+      },
+      "scratchRemoved": true
+    }
+  ],
+  "scope": "Private local evaluation. Native output kept. Speech recognition, duration and resource telemetry do not determine acoustic preference. S2 has no exposed numeric seed in this build. Q4, Q6 and F16 share the 12-layer placement and CPU codec. The prior Q8 used one GPU layer with a different GPU baseline and I/O conditions."
+}

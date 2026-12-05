@@ -1,0 +1,26 @@
+{
+  "checked": {
+    "sha256": "4fdf9825f14cc5c6479fe60d7eaccd2d321d2628c8520b1fb881bee15f970621",
+    "preview": false,
+    "timingReview": "checked words file",
+    "wordTimingsPath": "voice/words.json",
+    "totalFrames": 290,
+    "containsCaptionOrSubtitleKeys": false
+  },
+  "preview": {
+    "sha256": "92149a4fff00483e0c7918c19cdaa2ffdb0561857dcbf99eb90c885c7106b5a9",
+    "preview": true,
+    "timingReview": "provisional ASR",
+    "wordTimingsPath": "voice/speech-audit.json",
+    "totalFrames": 290,
+    "containsCaptionOrSubtitleKeys": false
+  },
+  "encodedTrackTypes": [
+    "video",
+    "audio"
+  ],
+  "episodeSourceAndExportUntouched": true,
+  "ephemeralPreviewRemoved": true,
+  "encodedPictureSampleReview": "picture-cues-review.jpg",
+  "scope": "Focused Issue 05 verification. The final project-wide dependency and guidance audit and independent productions remain open."
+}

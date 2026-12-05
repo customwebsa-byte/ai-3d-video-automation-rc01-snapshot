@@ -1,0 +1,71 @@
+{
+  "revision": "d1a536aa2c68",
+  "prior": "5569fe70ca98",
+  "changes": [
+    "AGENTS.md",
+    "SKILL.md",
+    "assets/remotion-starter/DIRECTING.md",
+    "references/audio-direction.md",
+    "references/character-actions.md",
+    "references/fast-narration-tutorial.md",
+    "references/fresh-chat-review.md",
+    "references/look-and-review.md",
+    "references/production-decisions.md",
+    "references/production.md",
+    "references/research/shorts-direction-research-2026-11-19.md",
+    "references/story-direction.md",
+    "references/voice.md",
+    "scripts/create-episode.py",
+    "scripts/lock-direction.py"
+  ],
+  "bundle": "recovery/d1a536aa2c68-from-bac9d1e42ab6.zip",
+  "bundleMembersVerified": 46,
+  "bundleSHA256": "8e95ee3915ebed505b63ee13a5dedf2dd66738f1705a2a519ee733f4aee6f773",
+  "beforeAfterGuideWordCounts": {
+    "AGENTS.md": {
+      "beforeWords": 50,
+      "currentWords": 143
+    },
+    "SKILL.md": {
+      "beforeWords": 326,
+      "currentWords": 357
+    },
+    "references/story-direction.md": {
+      "beforeWords": 3390,
+      "currentWords": 1932
+    },
+    "references/production.md": {
+      "beforeWords": 2153,
+      "currentWords": 2361
+    },
+    "references/fast-narration-tutorial.md": {
+      "beforeWords": 353,
+      "currentWords": 353
+    },
+    "references/audio-direction.md": {
+      "beforeWords": 436,
+      "currentWords": 472
+    },
+    "assets/remotion-starter/DIRECTING.md": {
+      "beforeWords": 387,
+      "currentWords": 117
+    }
+  },
+  "starterExclusionsFormerBytesPerNewEpisode": 30932,
+  "supersededDirectionCopyFormerBytes": 23413,
+  "regressions": {
+    "compiler": "redirection-compiler-regression.json",
+    "runtime": "redirection-runtime-regression.json",
+    "entry": "redirection-ordinary-entry.json"
+  },
+  "scope": "Initial redirection corrections. Full requirement and resource reconciliation and final acceptance remain open.",
+  "precedingDraft": "d0bcef9cda48",
+  "filesVerified": 950,
+  "releaseHashesMatch": true,
+  "compositionInvestigation": {
+    "registrationPreviewFrames": 1800,
+    "checkedPacketListedFrames": 323,
+    "evidence": "redirection-locked-compositions.log",
+    "outcome": "The no-props listing reports the registered layout preview. The ordinary command with src/direction.json reports the episode from its checked packet."
+  }
+}

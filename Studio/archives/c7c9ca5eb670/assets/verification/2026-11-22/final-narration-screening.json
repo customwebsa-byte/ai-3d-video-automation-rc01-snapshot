@@ -1,0 +1,425 @@
+{
+  "mechanism": {
+    "sha256": "b646afc6bae246993b5989e75373311f58fafa488c609fc265eaaf296c707406",
+    "seconds": 56.96,
+    "sampleRate": 48000,
+    "nonfiniteSamples": 0,
+    "fullScaleSamples": 0,
+    "maxAdjacentSampleDelta": 0.44451904296875,
+    "normalizedWordsMatch": false,
+    "asrDifferences": [
+      {
+        "type": "replace",
+        "expectedTokens": [
+          133,
+          135
+        ],
+        "recognizedTokens": [
+          133,
+          134
+        ]
+      },
+      {
+        "type": "replace",
+        "expectedTokens": [
+          178,
+          179
+        ],
+        "recognizedTokens": [
+          177,
+          178
+        ]
+      }
+    ],
+    "pacing": {
+      "quietThresholdDbfs": -40,
+      "reviewGapMs": 300,
+      "longestInternalQuietMs": 150,
+      "leadingQuietMs": 35,
+      "trailingQuietMs": 160,
+      "editorialEndHoldMs": null,
+      "joins": [],
+      "quietGapsForReview": [],
+      "voicedPulsesForReview": [
+        {
+          "startSeconds": 5.245,
+          "endSeconds": 5.27,
+          "peakRmsDbfs": -33.24,
+          "wordBefore": "pump.",
+          "wordAfter": "Pull",
+          "overlappingWords": []
+        },
+        {
+          "startSeconds": 7.805,
+          "endSeconds": 7.88,
+          "peakRmsDbfs": -15.3,
+          "wordBefore": "bigger.",
+          "wordAfter": "pressure",
+          "overlappingWords": [
+            "The"
+          ]
+        },
+        {
+          "startSeconds": 9.31,
+          "endSeconds": 9.4,
+          "peakRmsDbfs": -12.44,
+          "wordBefore": "falls,",
+          "wordAfter": "inlet",
+          "overlappingWords": [
+            "the"
+          ]
+        },
+        {
+          "startSeconds": 10.33,
+          "endSeconds": 10.435,
+          "peakRmsDbfs": -17.12,
+          "wordBefore": "opens,",
+          "wordAfter": "air",
+          "overlappingWords": [
+            "and",
+            "outside"
+          ]
+        },
+        {
+          "startSeconds": 13.68,
+          "endSeconds": 13.755,
+          "peakRmsDbfs": -14.69,
+          "wordBefore": "down.",
+          "wordAfter": "piston",
+          "overlappingWords": [
+            "The"
+          ]
+        },
+        {
+          "startSeconds": 16.155,
+          "endSeconds": 16.25,
+          "peakRmsDbfs": -9.84,
+          "wordBefore": "volume,",
+          "wordAfter": "inlet",
+          "overlappingWords": [
+            "the"
+          ]
+        },
+        {
+          "startSeconds": 20.79,
+          "endSeconds": 20.9,
+          "peakRmsDbfs": -11.25,
+          "wordBefore": "enough,",
+          "wordAfter": "opens,",
+          "overlappingWords": [
+            "the",
+            "outlet"
+          ]
+        },
+        {
+          "startSeconds": 21.775,
+          "endSeconds": 21.885,
+          "peakRmsDbfs": -17.63,
+          "wordBefore": "opens,",
+          "wordAfter": "moves",
+          "overlappingWords": [
+            "and",
+            "air"
+          ]
+        }
+      ]
+    },
+    "status": "Read-only screening; discrepancies and pulse flags require listening, no voice edits made"
+  },
+  "ocean": {
+    "sha256": "780c3d6254e18821df5535f86187e9366a7c0d95bec4a83d73b4a66487e19bd5",
+    "seconds": 60.72,
+    "sampleRate": 48000,
+    "nonfiniteSamples": 0,
+    "fullScaleSamples": 0,
+    "maxAdjacentSampleDelta": 0.404693603515625,
+    "normalizedWordsMatch": false,
+    "asrDifferences": [
+      {
+        "type": "replace",
+        "expectedTokens": [
+          29,
+          30
+        ],
+        "recognizedTokens": [
+          29,
+          30
+        ]
+      },
+      {
+        "type": "replace",
+        "expectedTokens": [
+          42,
+          44
+        ],
+        "recognizedTokens": [
+          42,
+          43
+        ]
+      },
+      {
+        "type": "replace",
+        "expectedTokens": [
+          75,
+          76
+        ],
+        "recognizedTokens": [
+          74,
+          75
+        ]
+      },
+      {
+        "type": "replace",
+        "expectedTokens": [
+          183,
+          184
+        ],
+        "recognizedTokens": [
+          182,
+          183
+        ]
+      },
+      {
+        "type": "replace",
+        "expectedTokens": [
+          204,
+          205
+        ],
+        "recognizedTokens": [
+          203,
+          204
+        ]
+      }
+    ],
+    "pacing": {
+      "quietThresholdDbfs": -40,
+      "reviewGapMs": 300,
+      "longestInternalQuietMs": 115,
+      "leadingQuietMs": 60,
+      "trailingQuietMs": 195,
+      "editorialEndHoldMs": null,
+      "joins": [],
+      "quietGapsForReview": [],
+      "voicedPulsesForReview": [
+        {
+          "startSeconds": 26.16,
+          "endSeconds": 26.24,
+          "peakRmsDbfs": -14.12,
+          "wordBefore": "floor,",
+          "wordAfter": "pressure",
+          "overlappingWords": [
+            "the"
+          ]
+        },
+        {
+          "startSeconds": 34.35,
+          "endSeconds": 34.455,
+          "peakRmsDbfs": -17.0,
+          "wordBefore": "unprotected",
+          "wordAfter": "very",
+          "overlappingWords": [
+            "person"
+          ]
+        },
+        {
+          "startSeconds": 57.79,
+          "endSeconds": 57.885,
+          "peakRmsDbfs": -15.83,
+          "wordBefore": "went",
+          "wordAfter": "demonstration",
+          "overlappingWords": [
+            "the",
+            "pressure"
+          ]
+        }
+      ]
+    },
+    "status": "Read-only screening; discrepancies and pulse flags require listening, no voice edits made"
+  },
+  "history": {
+    "sha256": "341fb9cdf4bff9eff632e00faf65e78c24339d5519b2d09c098e2dfc6c7e9730",
+    "seconds": 62.24,
+    "sampleRate": 48000,
+    "nonfiniteSamples": 0,
+    "fullScaleSamples": 0,
+    "maxAdjacentSampleDelta": 0.42291259765625,
+    "normalizedWordsMatch": false,
+    "asrDifferences": [
+      {
+        "type": "replace",
+        "expectedTokens": [
+          24,
+          27
+        ],
+        "recognizedTokens": [
+          24,
+          25
+        ]
+      },
+      {
+        "type": "replace",
+        "expectedTokens": [
+          130,
+          131
+        ],
+        "recognizedTokens": [
+          128,
+          129
+        ]
+      },
+      {
+        "type": "insert",
+        "expectedTokens": [
+          213,
+          213
+        ],
+        "recognizedTokens": [
+          211,
+          212
+        ]
+      }
+    ],
+    "pacing": {
+      "quietThresholdDbfs": -40,
+      "reviewGapMs": 300,
+      "longestInternalQuietMs": 120,
+      "leadingQuietMs": 45,
+      "trailingQuietMs": 105,
+      "editorialEndHoldMs": null,
+      "joins": [],
+      "quietGapsForReview": [],
+      "voicedPulsesForReview": [
+        {
+          "startSeconds": 9.42,
+          "endSeconds": 9.445,
+          "peakRmsDbfs": -29.73,
+          "wordBefore": "deck",
+          "wordAfter": "iron",
+          "overlappingWords": [
+            "beneath"
+          ]
+        },
+        {
+          "startSeconds": 42.975,
+          "endSeconds": 42.995,
+          "peakRmsDbfs": -33.59,
+          "wordBefore": "route,",
+          "wordAfter": "carrying",
+          "overlappingWords": []
+        }
+      ]
+    },
+    "status": "Read-only screening; discrepancies and pulse flags require listening, no voice edits made"
+  },
+  "unusual": {
+    "sha256": "6e004e2694738470e0b0ed637f4f5b167fb6935faadda0060e970d31752ead12",
+    "seconds": 63.52,
+    "sampleRate": 48000,
+    "nonfiniteSamples": 0,
+    "fullScaleSamples": 0,
+    "maxAdjacentSampleDelta": 0.579559326171875,
+    "normalizedWordsMatch": true,
+    "asrDifferences": [],
+    "pacing": {
+      "quietThresholdDbfs": -40,
+      "reviewGapMs": 300,
+      "longestInternalQuietMs": 150,
+      "leadingQuietMs": 35,
+      "trailingQuietMs": 60,
+      "editorialEndHoldMs": null,
+      "joins": [],
+      "quietGapsForReview": [],
+      "voicedPulsesForReview": [
+        {
+          "startSeconds": 33.995,
+          "endSeconds": 34.085,
+          "peakRmsDbfs": -14.86,
+          "wordBefore": "are",
+          "wordAfter": "Our",
+          "overlappingWords": [
+            "protected."
+          ]
+        }
+      ]
+    },
+    "status": "Read-only screening; discrepancies and pulse flags require listening, no voice edits made"
+  },
+  "scale": {
+    "sha256": "c8f67bd705346baede1071773b7fdcf86170dbf2c6ab179357c852010b266940",
+    "seconds": 58.88,
+    "sampleRate": 48000,
+    "nonfiniteSamples": 0,
+    "fullScaleSamples": 0,
+    "maxAdjacentSampleDelta": 0.490478515625,
+    "normalizedWordsMatch": false,
+    "asrDifferences": [
+      {
+        "type": "replace",
+        "expectedTokens": [
+          33,
+          37
+        ],
+        "recognizedTokens": [
+          33,
+          34
+        ]
+      },
+      {
+        "type": "replace",
+        "expectedTokens": [
+          56,
+          57
+        ],
+        "recognizedTokens": [
+          53,
+          54
+        ]
+      },
+      {
+        "type": "replace",
+        "expectedTokens": [
+          108,
+          109
+        ],
+        "recognizedTokens": [
+          105,
+          106
+        ]
+      },
+      {
+        "type": "replace",
+        "expectedTokens": [
+          134,
+          137
+        ],
+        "recognizedTokens": [
+          131,
+          133
+        ]
+      },
+      {
+        "type": "insert",
+        "expectedTokens": [
+          235,
+          235
+        ],
+        "recognizedTokens": [
+          231,
+          235
+        ]
+      }
+    ],
+    "pacing": {
+      "quietThresholdDbfs": -40,
+      "reviewGapMs": 300,
+      "longestInternalQuietMs": 145,
+      "leadingQuietMs": 35,
+      "trailingQuietMs": 55,
+      "editorialEndHoldMs": null,
+      "joins": [],
+      "quietGapsForReview": [],
+      "voicedPulsesForReview": []
+    },
+    "status": "Read-only screening; discrepancies and pulse flags require listening, no voice edits made"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "frameCount": 77,
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "noAudioTracks": true,
+  "sampleFrames": [
+    0,
+    8,
+    16,
+    25,
+    39,
+    50,
+    58,
+    73
+  ],
+  "matchedSheet": "matched-frames.jpg",
+  "meanPerChannelDifference": {
+    "0": 0.434,
+    "8": 8.398,
+    "16": 8.523,
+    "25": 0.76,
+    "39": 0.73,
+    "50": 0.628,
+    "58": 1.833,
+    "73": 1.946
+  },
+  "sha256": {
+    "prior": "f241160396c4ff92bb7092ae66450f55704eacabd0cd112f3969e487ad4c57ef",
+    "corrected": "b43b2aa12aadd378e881d19b9f6d0b44fb5868d9a93b020b7a07ac0012c1f03c"
+  },
+  "scope": "Decoded picture sampled separately from the mathematical pose tests. Pixel differences also include lossy encoding."
+}

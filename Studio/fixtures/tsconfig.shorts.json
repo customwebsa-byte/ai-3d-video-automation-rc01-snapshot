@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": [
+      "ES2023",
+      "DOM"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "noEmit": true
+  },
+  "files": [
+    "../fixtures/direction-regression/ocean/index.tsx",
+    "../fixtures/character-proportion-proof/index.tsx",
+    "../scripts/action-camera.ts",
+    "../scripts/bright-look.ts",
+    "../scripts/episode-world.ts",
+    "../scripts/direction-animatic.tsx",
+    "../fixtures/action-world-proof/index.tsx",
+    "../fixtures/character-locomotion-proof/index.tsx",
+    "../fixtures/character-strike-proof/index.tsx",
+    "../fixtures/direction-regression/history/index.tsx",
+    "../fixtures/direction-regression/mechanism/index.tsx",
+    "../fixtures/direction-regression/unusual/index.tsx",
+    "../fixtures/direction-regression/scale/index.tsx"
+  ]
+}

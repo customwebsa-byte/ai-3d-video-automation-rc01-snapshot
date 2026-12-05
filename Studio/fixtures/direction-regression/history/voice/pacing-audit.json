@@ -1,0 +1,23 @@
+{
+  "sourceSha256": "341fb9cdf4bff9eff632e00faf65e78c24339d5519b2d09c098e2dfc6c7e9730",
+  "quietThresholdDbfs": -49,
+  "reviewGapMs": 280,
+  "longestInternalQuietMs": 85,
+  "leadingQuietMs": 40,
+  "trailingQuietMs": 95,
+  "editorialEndHoldMs": 0,
+  "joins": [],
+  "quietGapsForReview": [],
+  "voicedPulsesForReview": [
+    {
+      "startSeconds": 9.405,
+      "endSeconds": 9.45,
+      "peakRmsDbfs": -29.73,
+      "wordBefore": "deck",
+      "wordAfter": "iron",
+      "overlappingWords": [
+        "beneath"
+      ]
+    }
+  ]
+}

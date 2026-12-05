@@ -1,0 +1,24 @@
+{
+  "versions": {
+    "three": "0.182.0",
+    "@react-three/fiber": "9.5.0",
+    "postprocessing": "6.38.2",
+    "@react-three/postprocessing": "3.0.4",
+    "remotion": "4.0.540"
+  },
+  "trace": [
+    "Three.Color CSS/hex inputs and ctex CanvasTexture color maps use sRGB input. Numeric new Color(r,g,b) and vertex attributes use working Linear-sRGB. Data maps have no transfer curve. The actor card texture is sRGB with its own response in cardshade.ts and flows through the final tone pass.",
+    "The React postprocessing wrapper defaults to HalfFloatType and temporarily disables renderer tone mapping. Ink uses half-float working targets and an 8-bit mask. Render passes run ink/lens, bloom, neutral tone mapping, display-based grade, and output conversion. The grade converts to sRGB for its curve then back before output.",
+    "Remotion 4.0.540 captures Chrome JPEG by default and pipes mjpeg into libx264 yuv420p CRF 18. The audio mux copies video. The previous market is full-range BT.470BG with transfer and primaries unspecified. Remotion optional BT.709 uses zscale and transfer tags. This study makes no change to the conversion."
+  ],
+  "officialDocs": [
+    "https://threejs.org/manual/pages/color-management.html",
+    "https://threejs.org/docs/pages/OutputPass.html",
+    "https://threejs.org/manual/pages/shadows.html"
+  ],
+  "open": "Test scene-specific emission/bloom under contrasting light and import texture behavior in use. Compare any revised transfer tags only with verified transforms.",
+  "hdrProbe": {
+    "evidence": "hdr-witness-result.json",
+    "result": "Linear witness inputs 0.5, 1, 2, 4 before tone mapping yielded exact theoretical post quarter-scale sRGB values 99,137,188,255. Bloom set to zero. Separate tone/grade temporarily replaced in diagnostic."
+  }
+}

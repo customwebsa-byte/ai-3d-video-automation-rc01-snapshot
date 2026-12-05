@@ -1,0 +1,52 @@
+{
+  "method": "Windows AppContainer primary token with no capabilities",
+  "scope": "Disposable child process proof. Does not claim enforcement for the ordinary Studio session.",
+  "reference": "https://learn.microsoft.com/en-us/windows/win32/secauthz/implementing-an-appcontainer",
+  "audioRuntime": {
+    "dspInterpreterSHA256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "requestInterpreterSHA256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "scope": "The recorded narration and word alignment are reused. This copy does not stage the Qwen weights."
+  },
+  "sourceCandidate": "1dc2a56bcafc",
+  "isAppContainer": true,
+  "childExit": "0x00000000",
+  "episodeWritable": true,
+  "protectedReadable": true,
+  "protectedWrite": {
+    "denied": true,
+    "winerror": null
+  },
+  "protectedRename": {
+    "denied": true,
+    "winerror": 5
+  },
+  "protectedCreate": {
+    "denied": true,
+    "winerror": null
+  },
+  "ungrantedRead": {
+    "denied": true,
+    "winerror": null
+  },
+  "ordinaryEpisodeCreated": true,
+  "ordinaryLockSha256": "a6d671719d2aaca4bbaf4e4b008b5af8771ccdde57975447bcf22644c11f1357",
+  "clockFrames": 164,
+  "typecheckEvidence": "Same compiler, sources and 164-frame packet as appcontainer-remotion-pipes.json",
+  "ordinaryRenderInputHash": {
+    "stock": {
+      "exit": 0,
+      "stdout": "dd5f06fee5d98e70a8c720f718219502484b20501d7e74b7bbf4e60d01bd5ecd",
+      "stderr": ""
+    }
+  },
+  "ordinaryAudioMix": {
+    "exit": 1
+  },
+  "normalStarterWriteDenied": true,
+  "normalCompilerWriteDenied": true,
+  "ordinaryProjectCleanup": "host after the isolated process tree exits",
+  "protectedSHA256Unchanged": true,
+  "externalScratchRemoved": true,
+  "profileDeleteStatus": "0x00000000",
+  "profileRemoved": true
+}

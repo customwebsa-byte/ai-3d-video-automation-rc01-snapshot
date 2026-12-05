@@ -1,0 +1,7 @@
+{
+  "area": "full decoded gray frame, all 1080 by 1920 pixels",
+  "frames": 200,
+  "meanAbsoluteCodeDifference": 0.6417458164544754,
+  "maxPerFrameMeanAbsoluteCodeDifference": 0.8111631944444444,
+  "nonIdenticalLumaFrames": 194
+}

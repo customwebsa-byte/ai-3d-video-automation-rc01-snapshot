@@ -1,0 +1,55 @@
+{
+  "positive": {
+    "picture": "Studio\\exports\\canal-lock-study-cues.mp4",
+    "exportSha256": "1cf0120312c29a7d13ee44a0685ea91bb1bcd4cad258582f82eed69628df870f",
+    "wrapperSha256": "33986e4d64ebff0cfd440eefa4b4ae74cd7d351f46be53f11b44981f02182952",
+    "visiblePhysicalText": "2 m on an occluded world-fixed gauge in the encoded review"
+  },
+  "negative": {
+    "entry": "scripts/render-episode.mjs",
+    "type": "Rendered DOM heading inside the existing composition wrapper",
+    "frame": 168,
+    "packetSha256": "4fdf9825f14cc5c6479fe60d7eaccd2d321d2628c8520b1fb881bee15f970621",
+    "exitCode": 1,
+    "expectedRendererError": true,
+    "wrotePicture": false,
+    "wroteReceipt": false,
+    "log": "overlay-guard-rejection.log"
+  },
+  "temporaryEpisodeRemoved": true,
+  "starterAndControlUnchanged": true,
+  "activeRoute": {
+    "entry": "AGENTS.md -> SKILL.md -> references/production.md -> references/story-direction.md",
+    "episodeBrief": "scripts/create-episode.py generates SCRIPT.md from assets/remotion-starter/DIRECTING.md",
+    "renderer": "src/Root.tsx -> src/studio/DirectedEpisode.tsx -> ThreeCanvas -> EpisodeScene -> episode-set.ts",
+    "historicalSource": "evidence/embedded/fresh-chat-evidence/studio/projects/zombie-ant/src/studio/DirectedEpisode.tsx",
+    "historicalCause": "Episode-authored HTML siblings of the ThreeCanvas rendered a series of headings, titles, panel labels, a footer and captions.",
+    "correctedGuidance": "references/story-direction.md",
+    "correction": "The shot timeline includes changes to physical labels or displays. Editorial and diagnostic copy belongs in planning or the review animatic.",
+    "scope": "The existing guard rejects DOM text under the picture root. Encoded review remains responsible for texture, mesh and other non-DOM text. The reason the historical author chose presentation styling is unproven."
+  },
+  "candidate": {
+    "prior": "664d52764ac8",
+    "record": {
+      "revision": "83230c59d46e",
+      "files": 950,
+      "manifest": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json"
+    },
+    "verification": {
+      "revision": "83230c59d46e",
+      "scope": "all",
+      "filesChecked": 950,
+      "missing": [],
+      "changed": [],
+      "recordedHashesMatch": true,
+      "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+      "recordedAcceptance": {
+        "state": "candidate pending evidence and owner review",
+        "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+      }
+    },
+    "bundle": "recovery\\83230c59d46e-from-bac9d1e42ab6.zip",
+    "membersVerified": 41,
+    "bundleSha256": "cce23df881e5ff77611935fe5873b5c879e0a7dbd8f204602d3e02064ba3e02f"
+  }
+}

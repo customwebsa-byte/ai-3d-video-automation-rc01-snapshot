@@ -1,0 +1,23 @@
+{
+  "revision": "c7c9ca5eb670",
+  "scope": "all",
+  "filesChecked": 495,
+  "missing": [],
+  "changed": [],
+  "recordedHashesMatch": true,
+  "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+  "recordedAcceptance": {
+    "overallGoalComplete": false,
+    "researchAndPreferencesApplied": true,
+    "engineeringRoutesImplemented": true,
+    "recordedTechnicalChecksPass": true,
+    "focalSoundUserApproved": true,
+    "scaleEndingUserConfirmed": true,
+    "fullMixUserReviewed": false,
+    "narrationInvestigation": "Deferred by the user; no model, decoder, generation profile or source voice edited",
+    "physicalPhonePlayback": "Not tested",
+    "publishedRetentionImprovement": "Not measured",
+    "fixturePublicationApproval": false,
+    "fixtureLimit": "Four word-timing packets remain explicitly provisional. The user confirmed the scale ending, and its recognizer-only closing caption was corrected without changing audio. Do not publish these QA fixtures as approved masters."
+  }
+}

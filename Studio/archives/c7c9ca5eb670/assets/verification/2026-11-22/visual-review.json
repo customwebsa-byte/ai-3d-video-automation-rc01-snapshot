@@ -1,0 +1,88 @@
+{
+  "reviewedLatestArtifacts": true,
+  "method": "Visual inspection of actual decoded overview/contact sheets and diagnostic frames; consecutive sampled source-frame windows where listed",
+  "allFramesIndividuallyViewed": false,
+  "normalSpeedListeningEstablished": false,
+  "receiptRevision": "c7c9ca5eb670",
+  "pictures": {
+    "history": {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\history\\out\\final-review-0b37ecb64e5e\\picture.mp4",
+      "previewSha256": "4c90961e7ed1401c222a641bee1e2083a79b15be3510eb43c912ea9413e11538"
+    },
+    "unusual": {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\unusual\\out\\final-review-0b37ecb64e5e\\picture.mp4",
+      "previewSha256": "1b157330885c5f2e5c7c21138c00b7d1a2ee6d85ba4949b05a4b66ed1e0ee4e2"
+    },
+    "mechanism": {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\mechanism\\out\\review-0777243c15cc\\picture.mp4",
+      "previewSha256": "0df4961acdcf080326cbab5629b15a04e2f1961e443f19c7d683887b572342cb"
+    },
+    "ocean": {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\ocean\\out\\review-0777243c15cc\\picture.mp4",
+      "previewSha256": "464d273ab98e3e6a5186c4dea29e07a4c3f71d1f3c89ac0655912475ea59e9e0"
+    },
+    "scale": {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\scale\\out\\caption-review-c7c9ca5eb670\\picture.mp4",
+      "previewSha256": "bf30671c1c6d6df457075db11649dfbdedb6b54f36dba4f64eaa62f7df71f3e3"
+    }
+  },
+  "reviewedSheets": [
+    "mechanism-overview.jpg",
+    "mechanism-valves.jpg",
+    "ocean-overview.jpg",
+    "ocean-opening.jpg",
+    "ocean-switch.jpg",
+    "history-overview.jpg",
+    "history-fracture.jpg",
+    "history-deck-fall.jpg",
+    "history-camera-overhead.jpg",
+    "history-chain-to-connection.jpg",
+    "history-ending-path.jpg",
+    "history-flagged-pops.jpg",
+    "unusual-overview.jpg",
+    "unusual-first-second.jpg",
+    "unusual-compartments.jpg",
+    "unusual-jump.jpg",
+    "unusual-landing-clearance.jpg",
+    "scale-overview.jpg",
+    "scale-opening-travel.jpg",
+    "walking-overview.jpg",
+    "walking-side.jpg",
+    "walking-rear.jpg",
+    "walking-opposite.jpg",
+    "scale-corrected-ending.jpg",
+    "scale-ending-before-1762.png",
+    "scale-ending-after-1762.png"
+  ],
+  "findings": [
+    "History ending 1690\u20131798 sampled every 3 frames: arch route remains clear and broken connection is visible at arrival.",
+    "History fracture and deck fall stay readable; retained foreground-stable depth-of-field/background-focus transitions and caption/header changes explain the inspected automated pop flags at 1049/1074/1088/1161. Raw flags remain recorded.",
+    "Frog opening 0\u201340 every 2 frames: early frost develops without changing the later full freeze.",
+    "Frog comparison 1011\u20131051 every 2 frames: outside ice and protected interior remain distinct through the reframe.",
+    "Frog landing 1467\u20131521 every 2 frames: outline restored and stray tree-interior line removed; no source camera/tree collision across all 1906 frames.",
+    "Walking side 70\u2013102, rear 125\u2013157, opposite 207\u2013239 sampled every 2 frames: continuous thin limbs, compact contour and cap attachment are retained. This sampled inspection does not establish user artistic acceptance.",
+    "Mechanism valve/handle movement, ocean immediate teleport and control action, and scale width/volume distinctions remain visible in the reviewed views.",
+    "Intentional diagram/inspection holds in frog and scale are recorded; not every repeated frame is an export failure.",
+    "User-confirmed scale ending: unsupported recognizer-only closing text is absent in the rerendered caption. Inspected actual-size frame 1762 and ending 1650\u20131766 (every 6 frames, then every final frame from 1760), plus the complete two-second overview.",
+    "The first changed caption begins at frame 1673. The fresh encode has small pixel differences elsewhere (maximum earlier full-frame MAD 0.0814 on 8-bit RGB); no complete encoded-identity claim is made. Source world controls, timing, plan, narration and mix remain unchanged."
+  ],
+  "limits": [
+    "Four provisional speech packets and complete encoded listening remain open.",
+    "Boxes and numerical anatomical checks do not establish every future prop or action.",
+    "Lighting, proportions and movement are assessed at the stated preview resolution, 540x960."
+  ],
+  "parentPictureReviewRevision": "067b13313728",
+  "sceneEvidenceReuse": "Four unchanged encoded scene exports retained. Scale was fully rerendered for the confirmed caption correction, fully decoded, compared with its previous export and visually reviewed.",
+  "audioMarkerReview": {
+    "method": "Inspected five current decoded marker sheets and the full-size ocean/history diagnostic stills",
+    "sheets": [
+      "mechanism-audio-animatic-markers.jpg",
+      "ocean-audio-animatic-markers.jpg",
+      "history-audio-animatic-markers.jpg",
+      "unusual-audio-animatic-markers.jpg",
+      "scale-audio-animatic-markers.jpg"
+    ],
+    "finding": "Actual cue IDs/priorities and next onsets match event frames; music target/bar indicators are visible, including omitted effects and no-SFX frog. Some perspective proxy boxes extend beyond the frame at close views and cross UI regions; the proxy is staging evidence rather than a production caption or fine-contact proof.",
+    "listeningEstablished": false
+  }
+}

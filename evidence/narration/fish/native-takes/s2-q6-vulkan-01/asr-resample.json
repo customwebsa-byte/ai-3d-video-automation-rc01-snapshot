@@ -1,0 +1,7 @@
+{
+  "nativePreserved": "50dba2a811416f2780232cac999147014f60b9443e890e9fd9a271efc770b532",
+  "analysisPCM": "19ba39ec2a68e333053ea950b0862546778b35a18dd8cbdaa88c3ef55f4bb120",
+  "analysisSamples": 289786,
+  "method": "SciPy resample_poly 160/147, Kaiser beta 8.6 and float32 WAV",
+  "scope": "ASR input only. Fixed resampling with native recording preserved."
+}

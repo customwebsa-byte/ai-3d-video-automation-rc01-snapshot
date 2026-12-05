@@ -1,0 +1,32 @@
+{
+  "sourceReport": "C:\\Users\\USER\\Documents\\ChatGPT\\05_Youtube\\Shorts Direction Research\\Shorts direction research and implementation plan.md",
+  "sourceReportSha256": "888a67dc531c9d776b1d04ca5d7f8819ed0d3e09e23755573abf4d2a9fc63a9e",
+  "interpretation": "Historical research preserved for traceability; current instructions and later user choices supersede proposals",
+  "imageUse": "Study of the earlier generated ocean master; not a production prop or final regression export",
+  "sourceTranscripts": [
+    "bhd9G77Fzlc",
+    "IPW-MF8Kp0I",
+    "c6X-Ywy3yVU",
+    "XizVX2Nhk7c",
+    "ODRJkEGTI_U",
+    "ooWMvH3341k"
+  ],
+  "currentApplication": [
+    "references/story-direction.md",
+    "references/audio-direction.md",
+    "references/character-actions.md",
+    "references/look-and-review.md",
+    "references/production-decisions.md",
+    "scripts/lock-direction.py",
+    "scripts/action-camera.ts",
+    "scripts/direction-animatic.tsx",
+    "scripts/directed-audio.py"
+  ],
+  "suppliedEngineeringSpecification": {
+    "sourcePath": "C:\\Users\\USER\\.codex\\attachments\\4b869922-bdf9-448d-82c2-d4748d3b4319\\pasted-text-1.txt",
+    "sha256": "80eb3ce2cef4c50b686e8d0a8b4136a459f662857873ec416bc9a55bc54d0fa6",
+    "archivedPath": "references/research/shorts-kb-engineering-specification-2026-11-19.md",
+    "applicationAudit": "references/requirements-verification.md",
+    "interpretation": "Research proposals are evaluated evidence; later user preferences and active guides govern production."
+  }
+}

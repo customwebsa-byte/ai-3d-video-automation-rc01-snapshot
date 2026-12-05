@@ -1,0 +1,14 @@
+[
+  {
+    "id": "tongaFull",
+    "seed": 1006,
+    "audio": {
+      "inputForASR": {
+        "file": "speech-review-48k.wav",
+        "sha256": "07ddfa05221debcdeea7222393a0803c23781891d08cb2828e87e3e434598e06",
+        "sampleRate": 48000,
+        "frames": 2978099
+      }
+    }
+  }
+]

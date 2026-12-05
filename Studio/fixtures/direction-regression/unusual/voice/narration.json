@@ -1,0 +1,94 @@
+{
+  "origin": "directed-local-qwen",
+  "identity": {
+    "model": {
+      "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+      "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+      "lockSha256": "8eeab37669b83e4b93b57a73023d0ddb8dc99baaf15848b1cf52bd9e978c842e"
+    },
+    "nativeDecoderSha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+    "communityDecoderSha256": "3d669668df0923e2765c82c06e2d32605bca5c1a0b665d52c5ae07ee1544b536",
+    "referenceSha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+    "transcriptSha256": "7db7ce75d703d6b1381dc36460d06294cc415c4b67da03cb1fb13a612de2dfa8",
+    "generation": {
+      "device": "cuda:0",
+      "dtype": "float16",
+      "threads": 6,
+      "seed": 1004,
+      "maxNewTokens": 1800
+    },
+    "packages": {
+      "qwen-tts": "0.1.1",
+      "torch": "2.8.0+cu126",
+      "transformers": "4.57.3",
+      "soundfile": "0.14.0"
+    },
+    "workerSha256": "d8492ee41d1d063ad8659daf2d8d91dc1b1422ccc193e849b52c9a769a3cd680"
+  },
+  "narrationProfileSha256": "704121a43a8b6e1e2f781a801c9f1b327577dcb0f6c4a6c0087ca22c46828fdc",
+  "editWorkerSha256": "be6c464521a4351371a5e4c6fbd89f44ea7e99a7cb3de5c2b9c39210eec58206",
+  "request": {
+    "schemaVersion": 2,
+    "profile": "sampleaudio-fast-short",
+    "maxAudioSeconds": 70,
+    "segments": [
+      {
+        "id": "narration",
+        "text": "This frog has a winter strategy that looks like a terrible idea. It freezes. A wood frog can spend winter on land beneath leaves while ice forms in its body. It becomes motionless, and its heart and breathing can stop. That sounds like the ending of the story. The surprising part is what happens when it thaws. First, look inside our simplified frog. Freezing threatens its cells in more than one way. Ice can damage delicate structures, and water moving out of cells can leave them dehydrated. The frog prepares a chemical defense. Its liver releases large amounts of glucose, a sugar that helps protect its tissues during freezing. In the successful frozen state, ice forms outside the cells while the cells themselves are protected. Our close view separates those locations because a lump of ice inside a cell would tell the wrong story. Now return to the frog beneath the leaves. It is not jumping around to keep warm. Its stillness is the meaningful visual state. When conditions warm, thawing allows activity to return, and the frog can head toward a breeding pond. The transformation from motionless winter frog to active spring frog is the payoff. This is a specialized adaptation, with limits that depend on conditions and the animal. It is not a trick that makes every creature safe to freeze. For this frog, looking finished can be part of getting through winter.",
+        "delivery": "Continuous clear and brisk narration. Preserve consonants and connected clauses. Stress the meaningful contrast and payoff without dramatic gaps.",
+        "seeds": [
+          1004
+        ],
+        "takeSeed": 1004,
+        "pauseAfterMs": 0
+      }
+    ],
+    "engine": "base",
+    "decoder": "community",
+    "master": {
+      "highPassHz": 75,
+      "mudCutDb": 1.8,
+      "presenceDb": 1.5
+    }
+  },
+  "signal": {
+    "code": 1,
+    "channels": 1,
+    "sampleRate": 48000,
+    "byteRate": 96000,
+    "blockAlign": 2,
+    "bits": 16,
+    "frames": 3048960,
+    "seconds": 63.52,
+    "peak": 0.630126953125,
+    "rms": 0.10971908376781686,
+    "clippedSamples": 0,
+    "sha256": "6e004e2694738470e0b0ed637f4f5b167fb6935faadda0060e970d31752ead12"
+  },
+  "sampleRate": 48000,
+  "frames": 3048960,
+  "endHoldSamples": 0,
+  "placements": [
+    {
+      "file": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\unusual\\voice\\edit-Ta0Fym\\narration-1004-community.wav",
+      "sha256": "66e3e0e29ef7239d6ddec22698f64ef3b14052d50557fc0587ee1c554c99162c",
+      "sampleRate": 48000,
+      "frames": 3048960,
+      "codesSha256": "26c263c01656879011a8e8304545991d9a835f0a6167fc0095fbf0bc53cc025d",
+      "id": "narration",
+      "seed": 1004,
+      "sourceStartSampleAt48k": 0,
+      "sourceEndSampleAt48k": 3048960,
+      "startSample": 0,
+      "endSample": 3048960,
+      "activityStartSample": 0,
+      "activityEndSample": 3048960,
+      "measuredGapBeforeMs": null
+    }
+  ],
+  "masterMeasurements": {
+    "peakSafetyGainDb": 0
+  },
+  "premasterSha256": "1a2c89680f46db4a3dd66f13e3477d9efe46d249f05e04e1cddceb2001f5941f",
+  "audioSha256": "6e004e2694738470e0b0ed637f4f5b167fb6935faadda0060e970d31752ead12"
+}

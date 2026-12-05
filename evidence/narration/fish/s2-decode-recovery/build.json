@@ -1,0 +1,11 @@
+{
+  "sourceRevision": "2c33261938da1a41d713768b1b391b4d368d7d2c",
+  "recordedDiff": "local-engine.patch",
+  "supportedCodecArtifact": "S2C1 codebook-major int32, exact generated codes",
+  "binary": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\build-vulkan\\s2.exe",
+  "binarySha256": "00a7b72ac648c4a164de9a0193f0be50f0275292f5a0a174e73739c036da0eb8",
+  "previousBinarySha256": "c9b5ae93a301b6378912c5ad305f5c44caeb8b21b374eeac86313c8e66634dd3",
+  "generator": "run-comparison.py --checkpoint-only",
+  "decoder": "decode-take.py <trial-id>",
+  "scope": "Fish evaluation lab. Native generation and waveform decoding have separate receipts. Prior engine binary and reference retained."
+}

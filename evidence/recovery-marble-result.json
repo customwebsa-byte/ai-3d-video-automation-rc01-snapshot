@@ -1,0 +1,40 @@
+{
+  "recoveredRoot": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6",
+  "initialSourceRevision": "bac9d1e42ab6",
+  "setupSourceRevision": "c5aaa5bffc59",
+  "finalSourceRevision": "fa8fd93c3a1b",
+  "episode": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6\\projects\\marble-chime",
+  "productionRole": "G1 engineering-directed recovery and G2 closing-event study; separate from G4.",
+  "networkScope": "Online dependency installation. Production used local-only model loading, offline HF/Transformers/npm/PIP settings and remote HTTP proxy pointed at unused localhost port. PATH restricted to recovered Node and Windows system directories. No OS-level network or drive isolation claimed.",
+  "freshSpokenText": "The marble rolls down the rail. One tiny tap makes the brass chime sing.",
+  "checkedWords": 14,
+  "voiceSha256": "9f6dface4084b64bb878c0ccfd94af77a0f4aa6604003776165f0b2f97febc2b",
+  "wordsSha256": "89f0e593deef826b8f64c4726db777898e29cd878493bee3843626a7fdc069fb",
+  "sameVoiceAndWordsAcrossRevision": true,
+  "firstFrames": 125,
+  "finalFrames": 157,
+  "cueFrame": 61,
+  "perceptualLimit": "Decoded picture frames reviewed; no new actual listening review of this MP4.",
+  "finalExport": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\marble-ring.mp4",
+  "encodedSha256": "b6108a8145ba337347629aefcbfa3a68b9c638fae3a3f5800a4279419ff93d79",
+  "decodedLoudness": [
+    {
+      "gainDB": 0.0,
+      "truePeakDBTP": -4.028861452312452,
+      "integratedLUFS": -16.01561127987226
+    }
+  ],
+  "editableFilesRemovedFromQueueAndReturned": 95,
+  "checkedEmptyQueue": {
+    "queue": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6\\projects",
+    "contents": [],
+    "durableMp4Sha256": {
+      "marble-chime": "208bc17dbd03e27344bcd89d0ceebeee4e4fefa93e9bb5e2e5f4cd09c1836ac3",
+      "marble-ring": "b6108a8145ba337347629aefcbfa3a68b9c638fae3a3f5800a4279419ff93d79"
+    },
+    "rendererTarget": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6\\assets\\remotion-starter\\node_modules",
+    "approvedPerformanceSha256": "63f73132a4b2e5838aaeb27d228bdafff80c3c639b1496ea96ca289d072b34e3"
+  },
+  "reopenedComposition": "MarbleChime, 157 frames at 30 fps, 1080x1920. Relock SHA-256 identical before and after restore.",
+  "open": "Physical producer write protection and an environment preventing any OS access to 2D remain unproven. Final selected model integration and independent G4 episodes are pending."
+}

@@ -1,0 +1,61 @@
+{
+  "issue": "12 E06, A05; Issue 06 walking performer",
+  "release": "16cd73d635ad",
+  "sourceChecked": 949,
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\16cd73d635ad-from-bac9d1e42ab6.zip",
+  "bundleSHA256": "e1771ce2f46661d0a57c2d432275548ed02f544dcff5fcc7ea38be91f906a3b1",
+  "deltaAgainst": "bac9d1e42ab6",
+  "deltaContents": [
+    "SKILL.md",
+    "assets/remotion-starter/src/studio/EpisodeScene.tsx",
+    "assets/remotion-starter/src/studio/foot-contact.ts",
+    "assets/remotion-starter/src/studio/human-walker.ts",
+    "assets/remotion-starter/src/videos/bridge/toon.ts",
+    "assets/voice/model-lock.json",
+    "references/production.md",
+    "scripts/lock-direction.py",
+    "scripts/setup-render.ps1",
+    "scripts/setup-voice.ps1",
+    "scripts/test-direction-handoff.py"
+  ],
+  "bundleContentsVerified": true,
+  "episode": "Studio/projects/foot-support-study",
+  "evidenceType": "Matched engineering performance, same platform script, checked words, equipment, action, light and camera path. Default full picture muted; opt-in variant exported with existing voice and mix.",
+  "output": [
+    {
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\foot-support\\contact-only.mp4",
+      "sha256": "4cb9653ae62e2dac53e3d6877b94214cfb1bd1ba7dd96ee6ed3a5070a3017a03"
+    },
+    {
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-foot-support.mp4",
+      "sha256": "4072dfa6931c44801b43cce1e2a1e442e41cb4d99eab92221c69021d8af06b4f"
+    },
+    {
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-street-revised.mp4",
+      "sha256": "a6125b1d0e71e9a5c541001332c3cc4432e651b52281414d18c079aff9eedc57"
+    }
+  ],
+  "framesDecodedEach": 164,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "renderObservationFrames": [
+    0,
+    8,
+    16,
+    24,
+    32,
+    88,
+    94,
+    102,
+    108,
+    114,
+    124,
+    138,
+    150
+  ],
+  "observations": "At frames 0,8,16 the planted contact remains on the same plank at (-1.41476, .00150, .075). The other contact stays on the receiver and softens at the swing apex. Frame 24 shows the next transfer. The older, full-cast-only render lacks the localized foot shading. At frame 108, enabling the silhouette changes the visible wall at right. The post still overlaps the face.",
+  "limits": "This tests ordinary planar plank receivers and a walking performer, not moving supports, every light angle, final shadow quality, material calibration, or independent productions. Sound uses the previous script and received no new listening judgment. Previous clean-machine end-to-end recovery remains on fa8fd93c3a1b."
+}

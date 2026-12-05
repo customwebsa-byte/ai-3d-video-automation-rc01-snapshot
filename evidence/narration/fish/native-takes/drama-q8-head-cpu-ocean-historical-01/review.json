@@ -1,0 +1,282 @@
+[
+  {
+    "pacing": {
+      "clickCandidatesForListening": [],
+      "quietThresholdDbfs": -49,
+      "reviewGapMs": 280,
+      "longestInternalQuietMs": 405,
+      "leadingQuietMs": 45,
+      "trailingQuietMs": 138,
+      "editorialEndHoldMs": null,
+      "joins": [],
+      "quietGapsForReview": [
+        {
+          "startSeconds": 9.935,
+          "endSeconds": 10.34,
+          "quietMs": 405,
+          "type": "withinTake",
+          "joins": [],
+          "wordBefore": "sea.",
+          "wordAfter": "The",
+          "overlappingWords": []
+        }
+      ],
+      "voicedPulsesForReview": []
+    },
+    "id": "oceanHistorical",
+    "seed": 1006,
+    "decoder": "inputForASR",
+    "file": "speech-review-48k.wav",
+    "sha256": "043c99fe6ab1ae838a477a8b2bf5d026ab3b944fb5d6472ef1c95a6ce55515be",
+    "expected": "At the deepest ocean floor, the pressure is more than a thousand times the surface value. That makes an unprotected person very different from an animal adapted to the deep sea. The pressure demonstration explains why the trip requires protection.",
+    "recognized": "At the deepest ocean floor, the pressure is more than a thousand times the surface value. That makes an unprotected person very different from an animal adapted to the deep sea. The pressure demonstration explains why the trip requires protection.",
+    "normalizedWordsMatch": true,
+    "words": [
+      {
+        "w": "At",
+        "s": 0.0,
+        "e": 0.16,
+        "probability": 0.8832248449325562
+      },
+      {
+        "w": "the",
+        "s": 0.16,
+        "e": 0.34,
+        "probability": 0.9968057870864868
+      },
+      {
+        "w": "deepest",
+        "s": 0.34,
+        "e": 0.68,
+        "probability": 0.9985604882240295
+      },
+      {
+        "w": "ocean",
+        "s": 0.68,
+        "e": 1.04,
+        "probability": 0.998717188835144
+      },
+      {
+        "w": "floor,",
+        "s": 1.04,
+        "e": 1.44,
+        "probability": 0.9993457198143005
+      },
+      {
+        "w": "the",
+        "s": 1.72,
+        "e": 1.78,
+        "probability": 0.9924572706222534
+      },
+      {
+        "w": "pressure",
+        "s": 1.78,
+        "e": 2.06,
+        "probability": 0.9987536668777466
+      },
+      {
+        "w": "is",
+        "s": 2.06,
+        "e": 2.28,
+        "probability": 0.9971837401390076
+      },
+      {
+        "w": "more",
+        "s": 2.28,
+        "e": 2.54,
+        "probability": 0.998124897480011
+      },
+      {
+        "w": "than",
+        "s": 2.54,
+        "e": 2.74,
+        "probability": 0.992996871471405
+      },
+      {
+        "w": "a",
+        "s": 2.74,
+        "e": 2.82,
+        "probability": 0.7496219873428345
+      },
+      {
+        "w": "thousand",
+        "s": 2.82,
+        "e": 3.24,
+        "probability": 0.9768514037132263
+      },
+      {
+        "w": "times",
+        "s": 3.24,
+        "e": 3.68,
+        "probability": 0.9989070892333984
+      },
+      {
+        "w": "the",
+        "s": 3.68,
+        "e": 3.9,
+        "probability": 0.9940618872642517
+      },
+      {
+        "w": "surface",
+        "s": 3.9,
+        "e": 4.2,
+        "probability": 0.997584342956543
+      },
+      {
+        "w": "value.",
+        "s": 4.2,
+        "e": 4.72,
+        "probability": 0.9984632730484009
+      },
+      {
+        "w": "That",
+        "s": 5.12,
+        "e": 5.38,
+        "probability": 0.9939382076263428
+      },
+      {
+        "w": "makes",
+        "s": 5.38,
+        "e": 5.6,
+        "probability": 0.9981613755226135
+      },
+      {
+        "w": "an",
+        "s": 5.6,
+        "e": 5.78,
+        "probability": 0.9947896003723145
+      },
+      {
+        "w": "unprotected",
+        "s": 5.78,
+        "e": 6.34,
+        "probability": 0.9904677271842957
+      },
+      {
+        "w": "person",
+        "s": 6.34,
+        "e": 6.86,
+        "probability": 0.9991409778594971
+      },
+      {
+        "w": "very",
+        "s": 6.86,
+        "e": 7.26,
+        "probability": 0.9894017577171326
+      },
+      {
+        "w": "different",
+        "s": 7.26,
+        "e": 7.66,
+        "probability": 0.9991740584373474
+      },
+      {
+        "w": "from",
+        "s": 7.66,
+        "e": 7.9,
+        "probability": 0.9921022057533264
+      },
+      {
+        "w": "an",
+        "s": 7.9,
+        "e": 8.04,
+        "probability": 0.9922041893005371
+      },
+      {
+        "w": "animal",
+        "s": 8.04,
+        "e": 8.42,
+        "probability": 0.9987348914146423
+      },
+      {
+        "w": "adapted",
+        "s": 8.42,
+        "e": 8.86,
+        "probability": 0.9951356053352356
+      },
+      {
+        "w": "to",
+        "s": 8.86,
+        "e": 9.14,
+        "probability": 0.9976956248283386
+      },
+      {
+        "w": "the",
+        "s": 9.14,
+        "e": 9.28,
+        "probability": 0.9978818297386169
+      },
+      {
+        "w": "deep",
+        "s": 9.28,
+        "e": 9.46,
+        "probability": 0.9656395316123962
+      },
+      {
+        "w": "sea.",
+        "s": 9.46,
+        "e": 9.8,
+        "probability": 0.9933898448944092
+      },
+      {
+        "w": "The",
+        "s": 10.36,
+        "e": 10.54,
+        "probability": 0.9968011379241943
+      },
+      {
+        "w": "pressure",
+        "s": 10.54,
+        "e": 10.84,
+        "probability": 0.9962837100028992
+      },
+      {
+        "w": "demonstration",
+        "s": 10.84,
+        "e": 11.44,
+        "probability": 0.9978112578392029
+      },
+      {
+        "w": "explains",
+        "s": 11.44,
+        "e": 12.02,
+        "probability": 0.9966126084327698
+      },
+      {
+        "w": "why",
+        "s": 12.02,
+        "e": 12.46,
+        "probability": 0.9985588192939758
+      },
+      {
+        "w": "the",
+        "s": 12.46,
+        "e": 12.62,
+        "probability": 0.9971129894256592
+      },
+      {
+        "w": "trip",
+        "s": 12.62,
+        "e": 12.86,
+        "probability": 0.9958570599555969
+      },
+      {
+        "w": "requires",
+        "s": 12.86,
+        "e": 13.38,
+        "probability": 0.9984972476959229
+      },
+      {
+        "w": "protection.",
+        "s": 13.38,
+        "e": 13.88,
+        "probability": 0.998441755771637
+      }
+    ],
+    "wordGapsOverHalfSecond": [
+      0.56
+    ],
+    "duration": 14.3035,
+    "peak": 0.6119277477264404
+  }
+]

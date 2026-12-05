@@ -1,0 +1,48 @@
+{
+  "reference": "assets/character-reference/round-body-preference.jpg",
+  "contoursChecked": 216,
+  "legacyDrawingTracesUnchanged": 216,
+  "maxContourErrorCanvasUnits": 6.821210263296962e-13,
+  "walkingFrames": 240,
+  "maxPlantedFootDriftMetres": 3.552713678800501e-15,
+  "handTargetExact": true,
+  "lightingFilesUnchanged": 4,
+  "limits": [
+    "Drawing traces compare the actual torso contour before world rotation and perspective.",
+    "Artistic acceptance belongs to the user; exact outline equivalence is not a promise of subjective perfection."
+  ],
+  "date": "2026-11-22",
+  "guide": "assets/character-reference/compact-proportion-guide.png",
+  "guideSha256": "c762b423ff9743413ecbf0a7bc7c0d7f2d354bed464be6269a8916f14ce8009a",
+  "default": "compact",
+  "artisticAcceptance": "Awaiting user review of this correction",
+  "renderEvidence": {
+    "officerReferenceFrame": 1770,
+    "officerRerenderMaxChannelDifference": 1,
+    "officerChangedPixels": 2,
+    "walkingDecodedFrames": 240,
+    "walkingFps": 30.0,
+    "walkingExactRepeatedFramePairs": 0,
+    "visualReviewFrames": [
+      0,
+      40,
+      80,
+      120,
+      160,
+      200
+    ],
+    "lightingUnchanged": "Four lighting source hashes checked in compact-torso-qa.json",
+    "limits": [
+      "Full decode and frame statistics are technical checks; sheet inspection samples the motion."
+    ],
+    "finalWalkingVideo": "C:\\Users\\USER\\Documents\\ChatGPT\\05_Youtube\\KB_Engineering_2026-11-19\\compact-walking-final.mp4",
+    "finalWalkingSha256": "3084b9ab56141b0c4f18c2392244bb51cc58c5fa7d0a2f71edbf52101d43547f",
+    "superseded": [
+      "compact-walking-proof.mp4: foreground post crosses face",
+      "compact-walking-clear-proof.mp4: too oblique to judge the silhouette"
+    ],
+    "finalVisualReviewSheet": "C:\\Users\\USER\\Documents\\ChatGPT\\05_Youtube\\KB_Engineering_2026-11-19\\compact-walking-final-review.jpg"
+  },
+  "currentWalkingEvidence": "projects/character-locomotion-proof/REVIEW.json",
+  "supersededWalkingEvidence": "Earlier compact-walking clips were rejected by the user; their decode statistics do not establish current motion acceptance."
+}

@@ -1,0 +1,7 @@
+{
+  "durationMismatchRejected": true,
+  "priorExportPreserved": true,
+  "foreignLockRejectedAndPreserved": true,
+  "ownLockReleasedAfterFailure": true,
+  "artifactSha256": "f9532e0c413834aeddc01b217ae2444b8ba6684a1defb5d1057cec694cb3170e"
+}

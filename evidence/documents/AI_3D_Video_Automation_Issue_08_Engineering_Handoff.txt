@@ -1,0 +1,465 @@
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  REV 01
+1
+ISSUE 08 / 01 • ENGINEERING HANDOFF
+Environment composition and
+modeling detail
+AI 3D Video Automation | Revision 01 | 27 November 2026 | Planning specification; implementation and acceptance
+pending.
+Objective: Create convincing, reference-matched 3D worlds that support curiosity-driven storytelling,
+character actions and information-driven camera movement. Use the smallest useful construction scope,
+not the maximum possible detail. Preserve recognizable visible objects, appropriate surfaces and a strong
+visual identity.
+Owner decisions
+• Use detailed stylized realism (option B); avoid dull, featureless low-poly environments. Match the
+supplied references rather than increasing complexity without a visible benefit.
+• Use appropriate small details and activity. An ordinary seafloor can have stones, marine snow and
+occasional fish; do not add an unrelated reef merely to fill the screen.
+• Do not make high density a default. Detail and density depend on the location and story. Build only
+necessary camera-visible coverage, including a convincing distant context.
+• Adapt imported asset materials and outlines to the Studio; do not redesign the Studio around an
+imported model.
+• Connect environments when this improves the camera journey; allow separate scene groups and
+matched transitions when more effective.
+• Lighting is dynamic and freely authored. Reusable adjustable capabilities are required; fixed
+per-environment lighting designs are not. Presets are optional examples only.
+Authority and baseline
+Issue 01 Rev03 governs the project identity, rule classes, capability routing, research protocol, shared
+Studio protection and final audit. Issue 03 Rev03 governs timing. Issue 04 governs camera and scene
+handoffs. Issue 05 removes spoken captions. Issue 06 governs character interaction; Issue 07 makes
+sharp scenery the default. Issue 12 owns detailed lighting, material and rendering engineering. Issue 15
+owns shared scene architecture.
+Archived baseline: 23 November release 3a60cf89903c, 840 verified reusable files. This is not a claim about the current live
+installation. No live changes or fresh renders were made in this planning task.
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  REV 01
+2
+ISSUE 08 / 02 • ENGINEERING HANDOFF
+Evidence and root causes
+ Evidence
+Engineering implication
+Ocean, H1 p.20
+30 × 0.15 × 26 textured floor, pier, four supports, surface sheet, 25 rock
+instances. Many rocks behind action; repeated small silhouettes provide little
+orientation. Retain open water, stage a recognizable formation or descent
+landmark. Do not equate mesh count with quality.
+Pump, H1 p.19
+Ample detail can still obstruct the working parts. Separate subject, props and
+actor in camera composition; density is not the objective.
+Zombie ant, H1 p.3; ant-set.ts
+lines 84–97
+Tissue group uses a 4.4 × 3.7 × 0.16 plate behind fibers and cells. Real 3D
+geometry can still read like a flat board. Use an immersive spatial
+representation where appropriate.
+Missing roof observation
+Owner observed incomplete buildings. Exact incidents not independently
+confirmed in the archive. Inspect actual geometry and camera coverage rather
+than assume every building has this defect.
+Upstream build.ts lines 491–555
+house() constructs wall faces, gables, sloped roofs with overhang, chimney;
+houseDetail() adds plinth, cornices, sills, hoods, steps, cap and pot. Earlier flat
+textured boxes were explicitly improved.
+Upstream world.ts, sightLines()
+Samples camera rays through shots; house() can skip a whole house if
+inTheWay() detects conflict. Useful planning precedent; do not remove visible
+required buildings to compensate for a bad path.
+Latest handoff H1 pp.6–7
+Requires recognizable silhouettes, near occluder, working surface, distant
+landmark, camera corridor and authored set. direction.story.example.json is
+director data, not a complete reusable scene. Verify normal production usage.
+Root-cause decision
+Classify each failure as missing capability, defective implementation, unsuitable default, inaccessible
+guidance, incorrect application or bad scene design. Retain proven capabilities. Correct the actual failure
+before creating new instructions or another construction route. Issue 01 covers guidance gaps; Issue 10
+covers upstream integration.
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  REV 01
+3
+ISSUE 08 / 03 • ENGINEERING HANDOFF
+Investigation scope and rule classes
+ ID / area
+Required investigation
+08-A / Architectural construction
+Complete visible architecture; roofs, walls, entrances, relevant relief.
+08-B / Asset sourcing
+Licensed external models and adaptation.
+08-C / Background composition
+Distant context, horizons and believable scale.
+08-D / Contextual completeness
+Natural details, functional placement, appropriate density.
+08-E / Detail distribution
+Allocate detail according to visibility and story importance.
+08-F / Environmental animation
+Relevant subtle activity, particles, vegetation, vehicles.
+08-G / Environmental variety
+Avoid repeated generic scenery; controlled variation.
+08-H / Geometry construction
+Recognizable silhouettes, physical surfaces and spatial structure.
+08-I / Geometry optimization
+Optimize measured cost without reducing intended visual quality.
+08-J / Landmark placement
+Distinctive continuity cues and asymmetric parallax.
+08-K / Modeling accuracy
+Proportions, era, location, scale and support surfaces.
+08-L / Procedural generation
+Reusable, extensible components; not fixed scene templates.
+08-M / Prop construction
+Recognizable objects, functional parts and interaction anchors.
+08-N / Scale management
+Ordinary, macro, micro and large-scale world groups.
+08-O / Spatial composition
+Foreground, middle ground, background, silhouette clarity.
+08-P / Terrain and vegetation
+Natural ground, believable foliage and surface transitions.
+08-Q / Visibility-based modeling
+Full camera path, including transitions and interactions.
+08-R / Verification
+Encoded motion review, reference comparison and fresh production.
+These are investigation categories, not independently confirmed defects. Sky and lightweight effects support
+environmental composition; their rendering algorithms and material/light behavior are shared with Issue 12.
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  REV 01
+4
+ISSUE 08 / 04 • ENGINEERING HANDOFF
+Construction scope and detail
+allocation
+ Class
+Operational rule
+Mandatory
+Complete recognizable visible objects; correct scene interaction and
+continuity; adapt imported assets; do not hide deficiencies with blur; preserve
+quality when optimizing.
+Default
+Reference-matched stylized realism, appropriate surface variation and sky;
+moderate organized detail; camera-dependent scope; connected sets when
+useful; no gratuitous density.
+Conditional
+Add local detail, internal components, background activity, atmosphere or
+complex geometry when visible, needed for interaction or important to the
+story.
+Discretionary
+Choose procedural modeling, imported assets, geometry, texture, distant
+cards, scene groups and other techniques according to demonstrated visual
+quality.
+Plan the complete visible set
+Use the locked or proposed camera journey and labelled-box animatic to determine the union of visible
+regions. Include motion sweeps, changing FOV, occluders, cast shadows, reflections, possible interaction
+views and transitions. Do not assume the first frame defines all visible surfaces. Apply camera state
+before visibility/shadow decisions. Preserve complete silhouettes; simplify only details that cannot
+contribute to any required view.
+Detail priority
+Construction choice
+Principal subject
+Highest useful detail; visible geometry and functional parts.
+Interaction region
+Accurate support, contact, opening/moving parts, sufficient close-range detail.
+Surroundings
+Recognizable structures, textures and contextually appropriate props.
+Distant context
+Simplified forms, grouped meshes or imagery where perspective and parallax
+remain credible.
+Projected detail estimate
+p ≈ H × s / [2 d tan(θ/2)], where p is approximate projected height in pixels, H output height, s small
+object height, d positive view-axis depth, and θ vertical FOV. This is a perspective estimate for a small
+suitably oriented object; use projection of actual bounds, occlusion and camera motion for detailed
+decisions. At 1080 × 1920 use H = 1920. No universal pixel cutoff: story importance and interactions
+override a purely numerical decision.
+Stop adding detail when the scene reaches the target appearance, supports the full planned journey and passes visual
+review. Do not create an entire city, vehicle interior or hidden machinery unless the episode reveals it.
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  REV 01
+5
+ISSUE 08 / 05 • ENGINEERING HANDOFF
+Geometry, surfaces and scene
+design
+Reusable construction, not a fixed inventory
+Provide reusable wall, roof, openings, relief, roads, fencing, terrain, vegetation, prop placement and
+surface pattern capabilities as justified by the audit. Keep episode-specific structures and arrangements
+flexible. The upstream medieval town is a worked example, not a universal scene template. Do not require
+all environments to use these examples or all props in the table.
+Feature
+Preferred representation when needed
+Roofs, beams, steps, door
+openings
+Geometry for silhouette, depth, shadows or interaction. A remote door may be
+a texture; an opened door needs functional geometry.
+Brick joints, wood grain,
+pavement wear
+Texture or normal detail when small; geometry if relief or close interaction
+requires it.
+Roadside
+Road lines, curb/verge, fencing, appropriate grass, terrain and skyline. No
+sidewalk required on an unsuitable rural road.
+City
+Logical entrances, sidewalks where appropriate, benches, street trees, drains,
+trash cans, distant buildings. Use only relevant details.
+Seafloor
+Open water, subtle sand variation, stones, occasional fish or marine snow as
+appropriate to depth/location. A reef only if relevant.
+Natural terrain
+Varied grass clusters, trees, roots, soil transitions and landmarks; use flat
+terrain where naturally appropriate.
+Spacecraft / mine
+Visible panels, seams, fasteners, supports, rails, tools and scene-specific
+equipment. No unnecessary invisible internals.
+Composition and transitions
+Use perspective, relative size, occlusion, parallax, terrain, shadows and atmospheric perspective to
+establish depth even with blur disabled. Preserve landmarks across camera travel. Separate main action
+from secondary detail; avoid repetitive clutter. Connect independently scaled scene groups through
+identifiable surfaces, objects or matched geometry. Macro/microscopic scenes must read as spatial
+environments, not full-screen boards; approved 2.5D characters remain valid. Issue 04 owns transition
+mechanics.
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  REV 01
+6
+ISSUE 08 / 06 • ENGINEERING HANDOFF
+Dynamic lighting and atmosphere
+Owner clarification: “a more dynamic and free system where we don't have a fixed lighting for every
+environment.” Provide adjustable reusable lighting primitives and authored scene-specific lighting, not a
+lookup table that determines the appearance from an environment type. Optional presets are starting
+points only. No obligatory day/night recipe.
+Capability
+Scene-specific choices
+Direct and ambient light
+Direction, intensity, color, fill, contrast and exposure; change over time when
+appropriate.
+Local sources
+Position, emission, local illumination range, shadows and falloff;
+fire/torches/headlamps should light nearby surfaces where appropriate.
+Sky and atmosphere
+Sky palette, horizon gradient, cloud structure, haze, weather, light shafts.
+Materials and reflections
+Surface-specific roughness, metalness, highlights, reflection method, emissive
+treatment and outlines.
+Reference look, not fixed settings
+Day: bright, appealing illumination, distinct shadows, blue or scene-appropriate contrasting sky,
+recognizable surfaces. Night: readable cool gray-blue environment with strong local warm or otherwise
+appropriate sources; maintain night identity without crushing the whole scene to black. Underground,
+spacecraft, storm and fantasy scenes may require independent artistic choices. Not every daytime scene
+must be sunny or every night scene blue. Preserve legibility and action readability.
+Existing foundations and investigation
+Upstream lights.ts defines LightPreset and LOOK with day/golden examples, camera-relative sun frozen
+per shot, directional/hemisphere controls, character tint, sky/fog and water/cloud palettes. world.ts
+creates lights, sky gradient shader, fog and cloud maps. Audit the live active route; source presence is not
+proof of usage. Evaluate world-consistent lighting across continuous travel and deliberate changes. Do not
+force a new renderer or a fixed preset system. Issue 12 owns exposure, color grading,
+material/shadow/reflection engineering and full dynamic lighting tests.
+Dashboard reference R10: bright gauge rings, highlights and glossy covers are compatible with emissive textures, bloom,
+specular lighting, environment maps or authored reflections. Actual ray tracing is unconfirmed. Start with rasterization and
+appropriate material effects; compare expensive methods only if a visible deficiency remains.
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  REV 01
+7
+ISSUE 08 / 07 • ENGINEERING HANDOFF
+Skies, effects and asset sourcing
+Clouds and small environmental effects
+Reference clouds have recognizable natural silhouettes and simplified shaded regions. Do not require
+photorealistic volumetrics. Upstream paint.ts cloudHD() (line 667 onward) creates a 1024 × 512 texture
+with seeded 6–9 main lobes plus crown lobes, underside/mid/highlight layers and a softened flattened
+bottom. The existing world places textured cloud geometry. Test actual sky composition, shape variation,
+distant parallax and suitability for the selected scene. More advanced clouds are conditional on a visible
+benefit.
+Effect
+Candidate low-cost technique
+Marine snow / dust / embers
+Depth-distributed points or sprites, seeded motion and size variation.
+Rain
+Elongated textured streaks, appropriate direction and depth.
+Smoke / fire
+Layered animated textures or suitable shaders; coordinate local illumination.
+Light shafts
+Transparent gradient geometry or suitable atmospheric technique.
+Air / fluid motion
+Moving stretched textures where appropriate, not obligatory dense point
+particles or full fluid simulation.
+Vegetation / traffic
+Instanced or shared geometry; subtle story-appropriate motion.
+Effects should be spatially coherent and subordinate to the action. Static screenshots cannot establish
+particle velocity or density. Preserve open space when intentional. Avoid constant effects and screen
+overlays that break depth.
+External models
+Use licensed premade models when they provide better recognizable detail or reduce production effort.
+Prefer GLB/glTF when compatible; evaluate other supported formats when required. Verify item-specific
+license, commercial rights, permitted modifications and attribution before use. Record source, version,
+license and acquisition date. Inspect scale, orientation, textures, outlines, materials, rig if applicable,
+interaction anchors and visible geometry. Adapt assets to the Studio rather than changing the Studio for
+one asset.
+Use episode-local temporary storage within the project. Remove unnecessary downloaded source/cache
+only after successful production, with required editable/reproducible assets and provenance preserved.
+Do not delete shared dependencies. Issue 09 owns storage/dependency policy; Issue 15 owns asset
+integration.
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  REV 01
+8
+ISSUE 08 / 08 • ENGINEERING HANDOFF
+Implementation and resource
+control
+Implementation sequence
+• Open current AGENTS.md, SKILL.md, production decisions and DIRECTING.md. Verify release and prior
+issue authority. Trace real environment construction and rendered output in the normal workflow.
+• Audit active and retained build.ts, paint.ts, world.ts, lights.ts, shade.ts, ink.ts, scene starter,
+episode-world and episode-specific set modules. Compare pinned upstream code and actual consumers;
+preserve working capabilities.
+• Use the episode direction and camera path to plan set coverage, important objects, scale groups,
+landmark locations and interaction surfaces. Use the labelled bounding-box animatic before detailed
+production.
+• Build or adapt required reusable capabilities and representative environments in an isolated candidate.
+Integrate the winning approach through the existing scene route (src/studio/episode-set.ts,
+EpisodeScene.tsx and appropriate companion modules; confirm actual paths). Do not introduce a second
+timing authority.
+• Render paired comparisons and moving footage; use final encoded review as well as technical
+measurements. Have a fresh producing agent build a different environment through normal guidance.
+Correct root causes, then propose tested shared changes for owner approval.
+Resource control
+Measure AI usage, model/code generation and repeated corrections separately from render duration,
+CPU/GPU memory, texture storage and dependencies. Owner is concerned about a single episode
+consuming the five-hour usage allowance. No measured token or usage budget exists here, and no
+guarantee is made. Optimize unnecessary work, not visible quality. Use shared assets, instancing,
+geometry batching, appropriate texture resolution, culling and level of detail only when relevant. Check
+shadows, reflections, animation and material state when simplifying. Offline rendering does not require
+real-time preview at full resolution.
+Prefer the simplest demonstrated method that achieves the target. Avoid exhaustive object catalogues, unneeded asset
+downloads, excessive procedural complexity and duplicate QA layers. Record actual bottlenecks and savings. If cost
+remains excessive, report the limiting resource and compare alternative constructions before changing visual standards.
+Do not impose arbitrary polygon or token quotas.
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  REV 01
+9
+ISSUE 08 / 09 • ENGINEERING HANDOFF
+Research and conditional decisions
+ Experiment
+Evidence and conditional action
+E01 / Capability audit
+Trace actual consumers; if present and sufficient, retain. If bypassed, fix
+routing. If insufficient, extend the responsible component.
+E02 / Reference match
+Use R01–R13 and suitable motion references; assess scene extent,
+texture/geometry balance, landmarks, detail density, sky and activity. Reject
+mismatched sequences; record limitations.
+E03 / Architecture
+Compare flat textured buildings with developed relief; preserve necessary
+roof/visible structure; simplify only unneeded geometry.
+E04 / Urban and natural sets
+Render compact road/city and terrain scenes. If sparse, add contextually
+meaningful features, not arbitrary density. If excessive, remove
+noncontributing work.
+E05 / Camera coverage
+Review full camera path and transitions; repair exposed unfinished surfaces,
+occlusion and missing landmarks.
+E06 / Imported asset
+Verify rights, import and adapt materials; if unsuitable use a better licensed
+model or procedural method.
+E07 / Scale and effects
+Compare spatial macro/micro groups, lightweight cloud/particle methods. If a
+flat plate reads as a slide, replace with a spatial solution. If expensive effects
+add no benefit, retain cheaper method.
+E08 / Rendering dependencies
+Test scene-specific light authoring and visual consistency with Issue 12; keep
+presets optional. Compare reflection methods only where needed.
+E09 / Performance
+Measure actual production usage and rendering resources; optimize proven
+bottlenecks. Do not infer AI usage from mesh count.
+E10 / Generalization
+Fresh producing agent constructs an unseen environment via normal
+guidance. If only worked examples pass, fix capability/generalization or
+application gap.
+Use comparable camera, narration, geometry and output settings when isolating variables. If evidence is insufficient, mark
+uncertainty, keep the working baseline and specify the next practical test. Do not claim a retention gain from static
+screenshots or uncontrolled upload comparisons.
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  REV 01
+10
+ISSUE 08 / 10 • ENGINEERING HANDOFF
+Acceptance, sources and handoff
+ Acceptance
+Required proof
+A01 / Completeness
+No unintended missing visible structures/components; correct scale and
+recognizable form.
+A02 / Composition
+Reference-appropriate density, contextual details, landmarks and readable
+action; no gratuitous clutter.
+A03 / Coverage
+Complete camera path and transitions show no unfinished geometry or
+unintended clipping; correct interactions.
+A04 / Visual style
+Textures, geometry, sky, effects and imported assets fit the approved
+aesthetic; convincing with lens blur disabled.
+A05 / Dynamic lighting
+Director can author lighting per scene and over time without mandatory
+environment presets; coordinate Issue 12 validation.
+A06 / Resource control
+Record usage and rendering cost; preserve quality and avoid unnecessary
+construction.
+A07 / Fresh production
+Normal workflow creates a different environment and final encoded scene with
+appropriate motion. No spoken captions or fallback caption route.
+A08 / Integration
+Preserve capabilities, checked timing, shared assets, protected Studio and
+historical evidence. Update affected guidance; final Issue 01 audit.
+One accountable reviewer owns Issue 08 acceptance. Inspect the actual rendered result, not only source manifests. Reuse
+existing QA mechanisms; assign cross-module corrections to their responsible owner. Shared Studio promotion requires
+owner approval after evidence.
+Source register and limits
+H1: Shorts_Knowledge_Base_Production_Handoff.pdf, physical pp. 3, 6–7, 19–21, 66; embedded shorts-evidence.zip and
+fresh-chat-evidence.zip. Upstream snapshot: mromidev/claude-animated-shorts, pinned
+e3b817b6afc6cd413466d43f11ba31209e034bbf; retained templates/bridge/build.ts, paint.ts, lights.ts, world.ts. Local
+ant-set.ts lines 84–97 and latest DIRECTING.md. Prior handoffs 01 Rev03, 03 Rev03, 04, 05, 06, 07. User screenshots
+R01–R13 on following pages; originals embedded.
+Official implementation references for engineering verification: https://threejs.org/docs/#api/en/objects/InstancedMesh ;
+https://threejs.org/docs/#examples/en/loaders/GLTFLoader ;
+https://threejs.org/docs/#api/en/materials/MeshPhysicalMaterial ; https://threejs.org/docs/#api/en/cameras/CubeCamera ;
+https://threejs.org/docs/#api/en/objects/Points .
+No new rendered comparisons, live Studio audit, measured resource usage, motion analysis or creator software
+confirmation. Ray tracing, exact lighting parameters, particle dynamics and optimum detail density remain unproven. No
+earlier PDF revision required: this handoff clarifies environment detail and carries dynamic lighting into Issue 12.
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  REV 01
+11
+ISSUE 08 / R01 • ENGINEERING HANDOFF
+Reference screenshots
+Owner-supplied visual references. Study environmental quality, not the captions in the source images. Original files
+retained in the embedded archive. Still images do not establish the original renderer or motion.
+R01 / 144219.png
+Spacecraft interior: panel seams, fasteners, props and local
+color.
+R02 / 144245.png
+Night camp: readable cool ambient, warm fire, distant
+context.
+R03 / 144254.png
+Rooftop: cool sky, textured surfaces and recognizable local
+details.
+R04 / 144258.png
+Rural verge: fence, grass, road, soil, distant field.
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  REV 01
+12
+ISSUE 08 / R02 • ENGINEERING HANDOFF
+Reference screenshots
+Owner-supplied visual references. Study environmental quality, not the captions in the source images. Original files
+retained in the embedded archive. Still images do not establish the original renderer or motion.
+R05 / 144305.png
+Roadside tree: trunk, canopy, leaves, cast shadows and
+scale.
+R06 / 144331.png
+Roadside at lower light: detailed tree, sign, vehicle and
+grass.
+R07 / 144454.png
+Rainy road: streaks, vehicle lighting and atmospheric depth.
+R08 / 144459.png
+Mine: timber, rail, rock, local shaft and illuminated particles.
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  REV 01
+13
+ISSUE 08 / R03 • ENGINEERING HANDOFF
+Reference screenshots
+Owner-supplied visual references. Study environmental quality, not the captions in the source images. Original files
+retained in the embedded archive. Still images do not establish the original renderer or motion.
+R09 / 144513.png
+Day highway: contrast, sky, clouds, traffic and distant
+foliage.
+R10 / 144523.png
+Dashboard: gauge emission/highlights, interior detail and
+road context; ray tracing unconfirmed.
+R11 / 144635.png
+Suburban driveway: roof, siding, windows, localized light
+and debris.
+R12 / 144640.png
+Road at dusk: houses, barriers, varied vegetation and
+reflective vehicles.
+AI 3D VIDEO AUTOMATION  /  ISSUE 08  /  REV 01
+14
+ISSUE 08 / R04 • ENGINEERING HANDOFF
+Reference screenshots
+Owner-supplied visual references. Study environmental quality, not the captions in the source images. Original files
+retained in the embedded archive. Still images do not establish the original renderer or motion.
+R13 / 144644.png
+Day highway: recognizable vehicles, glass, guardrails and
+distant trees.

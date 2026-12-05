@@ -1,0 +1,30 @@
+{
+  "candidate": "43be7062a602",
+  "filesUnchanged": {
+    "SKILL.md": "c2632a7d3115884bc8116e74eb8439f85e9d1f220d921a64f4846ba63c7d0c95",
+    "references/fresh-chat-review.md": "0b6c93e2bebdf9aaf97a394c38e3659b8b3e1eea5f7ad91154a1d3a10af11eb8",
+    "references/look-and-review.md": "63feb3893a8ddc6657fc7135f8822417a34ebfb1d2be8e07bae9c91a475abbd7",
+    "references/production-handoff-status.md": "441b7dee36ce8b720460265817e7ec698a8a9f15c1fa631fd0619816459ca632",
+    "references/voice.md": "70c02d63771a2d52496d889dd98ff7a2a183ffc45e8272ddf858b7888db9df8f"
+  },
+  "conflicts": [
+    {
+      "guide": "references/voice.md",
+      "observation": "Still directs the local route to former 2D ownership and bootstrap.",
+      "actual": "scripts/voice.mjs resolves the owned assets/voice/runtime, model lock, Qwen and Whisper paths."
+    },
+    {
+      "guide": "references/look-and-review.md",
+      "observation": "Still calls a manual applyBrightNeutral hook and repeats historical mix target.",
+      "actual": "The current EpisodeScene and EpisodeWorld already consume authored lighting. audio-direction.md is the sound/export route."
+    },
+    {
+      "guide": "SKILL.md",
+      "observation": "Lists local models under conditional, while approved narration is local.",
+      "actual": "Ordinary entry points resolve only the installed local narration path."
+    }
+  ],
+  "attemptedCorrection": "Batch edit of five candidate guidance files",
+  "actionOutcome": "Automatic approval review rejected the command as blocked by policy.",
+  "scope": "Observed guide mismatch. No final Issue 01 or Issue 11 completion."
+}

@@ -1,0 +1,38 @@
+{
+  "request": {
+    "engine": "base",
+    "segments": [
+      {
+        "id": "passage",
+        "text": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+        "seeds": [
+          1004,
+          1005,
+          1006
+        ]
+      }
+    ]
+  },
+  "generation": {
+    "device": "cuda:0",
+    "dtype": "float16",
+    "threads": 6,
+    "seed": 1004,
+    "maxNewTokens": 1800
+  },
+  "reference": {
+    "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\voice\\runtime\\05_Assets\\Reusable_Audio\\SampleAudio_Narrator_v1\\reference.wav",
+    "sha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+    "transcript": "You see, memories are money here. There's a shop on every corner that'll pull one right out of your skull. Landlords take rent in birthdays, and a bag of groceries costs the day you learn to ride a bike.",
+    "sampleRateHz": 24000,
+    "durationSeconds": 9.66,
+    "sourceId": "00",
+    "sourceStartSeconds": 3.29,
+    "sourceEndSeconds": 12.95
+  },
+  "modelPath": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\AI_Models\\Qwen3TTS_1.7B_Base",
+  "decoders": {
+    "native": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\AI_Models\\Qwen3TTS_1.7B_Base\\speech_tokenizer",
+    "community": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\voice\\runtime\\00_Project_Control\\Experiments\\2026-11-08-image-first-shorts\\voice-audition-01\\Qwen-Natural\\Decoder48"
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "topic": "Lever layout example - replace with sourced topic",
+  "fps": 30,
+  "cameraMode": "inspection-v1",
+  "events": {
+    "reach": {
+      "frame": 30
+    },
+    "contact": {
+      "frame": 60
+    },
+    "effect": {
+      "frame": 120
+    },
+    "release": {
+      "frame": 180
+    }
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "Hand to lever",
+      "narration": "Layout demonstration; replace with verified episode narration.",
+      "camera": {
+        "world": {
+          "pos": [
+            -2,
+            2.6,
+            5
+          ],
+          "look": [
+            0,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 338
+          },
+          "pose": {
+            "pos": [
+              -1.5,
+              2.4,
+              4.6
+            ],
+            "look": [
+              0,
+              1,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "handle and operator"
+      },
+      "worldBoxes": [
+        {
+          "label": "operator",
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            0.8,
+            2,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 360,
+      "purpose": "Inspect grip and consequence",
+      "narration": "Layout demonstration; replace with verified episode narration.",
+      "camera": {
+        "world": {
+          "pos": [
+            0.8,
+            1.65,
+            3.4
+          ],
+          "look": [
+            0.4,
+            0.8,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 758
+          },
+          "pose": {
+            "pos": [
+              1.1,
+              1.6,
+              3.1
+            ],
+            "look": [
+              0.4,
+              0.7,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "grip and indicator"
+      },
+      "worldBoxes": [
+        {
+          "label": "operator",
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            0.8,
+            2,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 780,
+      "purpose": "Return across the working area",
+      "narration": "Layout demonstration; replace with verified episode narration.",
+      "camera": {
+        "world": {
+          "pos": [
+            1.8,
+            2.3,
+            4
+          ],
+          "look": [
+            0,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "frame": 1238
+          },
+          "pose": {
+            "pos": [
+              1.4,
+              2.1,
+              4.3
+            ],
+            "look": [
+              0,
+              1,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "working area"
+      },
+      "worldBoxes": [
+        {
+          "label": "operator",
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            0.8,
+            2,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1260,
+      "purpose": "Closing comparison",
+      "narration": "Layout demonstration; replace with verified episode narration.",
+      "camera": {
+        "world": {
+          "pos": [
+            -1.6,
+            2.7,
+            5
+          ],
+          "look": [
+            0,
+            1,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "departure": {
+          "at": {
+            "end": true
+          },
+          "pose": {
+            "pos": [
+              -0.8,
+              2.6,
+              5.2
+            ],
+            "look": [
+              0,
+              1,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "inspectionTarget": "handle and indicator"
+      },
+      "worldBoxes": [
+        {
+          "label": "operator",
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            0.8,
+            2,
+            0.1
+          ]
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "cues": [],
+    "music": []
+  },
+  "actions": [
+    {
+      "actor": "operator",
+      "target": "lever",
+      "purpose": "Reach, grasp, operate the lever and reveal the indicator change",
+      "start": "reach",
+      "contact": "contact",
+      "effect": "effect",
+      "end": "release"
+    }
+  ]
+}

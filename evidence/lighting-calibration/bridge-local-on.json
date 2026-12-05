@@ -1,0 +1,185 @@
+{
+  "preview": false,
+  "timingReview": "checked words file",
+  "wordTimingsPath": "voice/words.json",
+  "timing": {
+    "total": 200,
+    "fps": 30,
+    "events": {
+      "start": 0,
+      "bell": 47,
+      "look": 115,
+      "open": 168
+    },
+    "actions": []
+  },
+  "audio": {
+    "music": [],
+    "cues": [
+      {
+        "id": "canvas-unroll",
+        "priority": 2,
+        "event": "look",
+        "duration": 0.64,
+        "peakDBFS": -29,
+        "purpose": "Soft fabric movement as the roller opens overhead.",
+        "recipe": {
+          "kind": "whoosh"
+        }
+      }
+    ],
+    "fps": 30
+  },
+  "plan": {
+    "topic": "The stripe on the bicycle bell",
+    "fps": 30,
+    "total": 200,
+    "beats": [
+      {
+        "frame": 0,
+        "purpose": "Striped color changes across the bell while its mounting stays fixed.",
+        "narration": "A red stripe slides across the bicycle bell. But the bell has not moved.",
+        "stage": {
+          "zone": "handlebar",
+          "move": "creep around the silver dome",
+          "change": "Striped color changes across the bell while its mounting stays fixed.",
+          "handoff": "follow the handlebar back toward the stand"
+        },
+        "camera": {
+          "world": {
+            "pos": [
+              0.83,
+              1.34,
+              -0.18
+            ],
+            "look": [
+              0.5,
+              1.161,
+              0.138
+            ],
+            "fov": 34,
+            "roll": 0
+          },
+          "inspectionTarget": "bell, striker and rubber grip",
+          "departure": {
+            "frame": 100,
+            "pose": {
+              "pos": [
+                0.89,
+                1.34,
+                0.3
+              ],
+              "look": [
+                0.5,
+                1.161,
+                0.138
+              ],
+              "fov": 35,
+              "roll": 0
+            }
+          },
+          "inspectionPath": "orbit"
+        },
+        "start": 0,
+        "end": 133
+      },
+      {
+        "phrase": "striped awning",
+        "purpose": "The canvas opens above the parked bicycle and the crates.",
+        "narration": "Look up! A striped awning is opening overhead.",
+        "stage": {
+          "zone": "fruit stand",
+          "move": "pull back and up to reveal the moving canopy",
+          "change": "The canvas opens above the parked bicycle and the crates.",
+          "handoff": "hold the extended fabric and bicycle together"
+        },
+        "camera": {
+          "world": {
+            "pos": [
+              2.37,
+              1.56,
+              2.7
+            ],
+            "look": [
+              0.18,
+              1.25,
+              -0.63
+            ],
+            "fov": 47,
+            "roll": 0
+          },
+          "inspectionTarget": "bicycle and moving leading edge",
+          "departure": {
+            "frame": 199,
+            "pose": {
+              "pos": [
+                3.1,
+                1.7,
+                5.2
+              ],
+              "look": [
+                0.03,
+                1.15,
+                -0.64
+              ],
+              "fov": 48,
+              "roll": 0
+            }
+          }
+        },
+        "start": 133,
+        "end": 200
+      }
+    ],
+    "cameraMode": "inspection-v1"
+  },
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 133
+    },
+    {
+      "id": 2,
+      "a": 133,
+      "b": 200
+    }
+  ],
+  "voiceSha256": "6fd62949b80970ad29a050834c4e4d600f782e7890f310cdb9c548c249239a6b",
+  "wordsSha256": "33588599f5b51947360e877fb1ffadf75dbd983045b66e794db1575cec7f24aa",
+  "directionSha256": "29fcd764b2d8cd499a5fe251edd06426df44ff63446dc3bffdd15031d6d72952",
+  "lighting": {
+    "preset": "day",
+    "sunPosition": [
+      -4.5,
+      5.6,
+      4.8
+    ],
+    "target": [
+      0.3,
+      0.65,
+      -0.8
+    ],
+    "keyIntensity": 0.2,
+    "fillIntensity": 0.48,
+    "fillColor": "#a1b5ec",
+    "groundColor": "#61667d",
+    "bloom": 0.12,
+    "sunShadow": {
+      "span": 28,
+      "mapSize": 4096,
+      "filterRadius": 2
+    },
+    "keyColor": "#fff8ed",
+    "gradeAmount": 0.42,
+    "sky": "#213048",
+    "fog": "#283246",
+    "practicals": {
+      "facadePractical": {
+        "intensity": 28
+      }
+    }
+  },
+  "planned": [],
+  "buildingLight": "bridge"
+}

@@ -1,0 +1,31 @@
+{
+  "morphCurveCases": 8004,
+  "referenceCurvePlanarEquivalence": true,
+  "visibleStrokeToGuideLengthRatio": [
+    1.0009877886873275,
+    1.015477079417065
+  ],
+  "maxMorphedPointStepMetres": 0.001301848243843794,
+  "gaitSamples": 4001,
+  "gaitCycles": 2,
+  "maxBoneLengthErrorMetres": 2.7755575615628914e-16,
+  "maxHandStepMetres": 0.00040088841189587875,
+  "minimumShoeClearanceMetres": 0.0013904,
+  "elbowFlexionDegrees": [
+    22.54601872538787,
+    29.503558034059747
+  ],
+  "kneeFlexionDegrees": [
+    8.878444549685767,
+    37.804736326191616
+  ],
+  "maxPlantedFootDriftMetres": 4.440892098500626e-16,
+  "previousHandDiscontinuityCanvasUnits": 59.57370922335838,
+  "correctedFallbackHandDiscontinuityCanvasUnits": 0.000007958347712804432,
+  "capAttachmentCases": 584,
+  "lightingFilesUnchanged": 4,
+  "limits": [
+    "Kinematic and geometry checks do not establish artistic acceptance.",
+    "Head/torso artwork uses view-dependent 2.5D projection; this is not a photorealistic volumetric human model."
+  ]
+}

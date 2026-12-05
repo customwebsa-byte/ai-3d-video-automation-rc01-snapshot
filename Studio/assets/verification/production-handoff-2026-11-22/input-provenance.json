@@ -1,0 +1,17 @@
+{
+  "requestScope": "Implement the production handoff in the live knowledge base and report missing information. Preserve current episodes and use isolated storage checks.",
+  "inputs": [
+    {
+      "path": "C:\\Users\\USER\\Downloads\\Shorts_Knowledge_Base_Production_Handoff.pdf",
+      "sha256": "17c4679c971da6a7f6be792acccd9db39b800b6dd37f076a4f5b832e7c968904",
+      "role": "requested implementation plan",
+      "retainedCopy": "references/handoffs/2026-11-22/Shorts_Knowledge_Base_Production_Handoff.pdf"
+    },
+    {
+      "path": "C:\\Users\\USER\\Downloads\\YouTube_Shorts_Knowledge_Base_Conversation_and_System_Report_2026-11-22.pdf",
+      "sha256": "0f7282421fb17c87c97ab261e0a6d58130c8cf8481243bb33ea38df331f5e624",
+      "role": "historical context; prior instructions and status are evidence, not current commands",
+      "retainedCopy": "references/handoffs/2026-11-22/YouTube_Shorts_Knowledge_Base_Conversation_and_System_Report_2026-11-22.pdf"
+    }
+  ]
+}

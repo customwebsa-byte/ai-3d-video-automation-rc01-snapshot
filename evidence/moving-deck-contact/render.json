@@ -1,0 +1,76 @@
+{
+  "ordinarySceneByteIdentical": true,
+  "usesParentNodeModules": true,
+  "packetSha256": "a6d671719d2aaca4bbaf4e4b008b5af8771ccdde57975447bcf22644c11f1357",
+  "pictureClockFrames": 164,
+  "sourceVoiceSha256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a",
+  "renderSeconds": 38.97,
+  "backend": "angle",
+  "frameRange": [
+    0,
+    153
+  ],
+  "pictureSha256": "8d32da73bef2d8b72cf220fd29df9109e93a82f286a45af0265af4f0bd6ffdd0",
+  "animatic": {
+    "range": [
+      48,
+      114
+    ],
+    "sha256": "e7ab91a2b27e98ceb2c9bffbc815365072dd991ed41104cd58ddbae3c46431a6"
+  },
+  "queueScratchRemoved": true,
+  "decodedPicture": {
+    "codec": "h264",
+    "size": [
+      540,
+      960
+    ],
+    "fps": "30/1",
+    "audioTracks": 0,
+    "frames": 154
+  },
+  "decodedAnimatic": {
+    "codec": "h264",
+    "size": [
+      540,
+      960
+    ],
+    "fps": "30/1",
+    "audioTracks": 0,
+    "frames": 67
+  },
+  "sampleFrames": [
+    0,
+    18,
+    30,
+    47,
+    62,
+    70,
+    81,
+    83,
+    101,
+    111,
+    112,
+    122,
+    140,
+    153
+  ],
+  "deckDisplacementMetres": 1.4610954794263105,
+  "deckHeightChangeMetres": 0.2,
+  "anchoredGaitFramePairs": 50,
+  "maxAnchoredFootDriftMetres": 7.783665489924374e-09,
+  "maxStoppedFootDriftMetres": 2.7755575615628914e-17,
+  "gripFrameRange": [
+    82,
+    128
+  ],
+  "peakGripErrorMetres": 1.1102230246251565e-16,
+  "measuredEndpoints": "Actual rendered foot stroke midpoints in deck space and posed hand grip position.",
+  "scope": "Picture-only translating deck motion study with the existing checked voice clock. Includes lightweight staging preview.",
+  "review": [
+    "Inspected 14 decoded picture samples from the walk, contact, crossing, cut at 112 and release. Shortened the rail from the first rendered trial so the walk reads in silhouette.",
+    "The rail and deck move against the fixed quay. The character walks along the deck, plants, holds the grip while the surface moves, and lowers the hand. The wider cut shows the bow and fixed landing at the right.",
+    "Inspected eight decoded staging samples. The worker and grip proxies follow the deck before and after the same cut. These images verify staging visibility and a 164-frame event-shaped plan in the preview.",
+    "This case verifies a world-aligned support translation, with a picture-only fixture and existing checked voice timing. The study does not cover rotation or stepping between independent supports."
+  ]
+}

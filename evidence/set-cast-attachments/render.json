@@ -1,0 +1,43 @@
+{
+  "ordinarySceneByteIdentical": true,
+  "frameRange": [
+    64,
+    107
+  ],
+  "episodeAuthoredFiles": [
+    "src/studio/episode-set.ts",
+    "direction.json"
+  ],
+  "backend": "angle",
+  "gpuBefore": "7, 4773",
+  "renderSeconds": 87.39,
+  "args": [
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\Dependencies\\Node\\node.exe",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\remotion-starter\\scripts\\render-episode.mjs",
+    "SetCastAttachment",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\set-cast-attachments\\carried-lantern.mp4",
+    "--props=src/direction.json",
+    "--frames=64-107",
+    "--scale=0.5",
+    "--image-format=png",
+    "--concurrency=1",
+    "--gl=angle",
+    "--log=verbose"
+  ],
+  "sha256": "969090d66ffb5a1fa93d212080e5366915f83a7bb1e89d17072408006b64668d",
+  "decodedFrames": 44,
+  "size": [
+    540,
+    960
+  ],
+  "fps": "30/1",
+  "codec": "h264",
+  "sampledFrames": [
+    66,
+    73,
+    91,
+    106
+  ],
+  "visualReview": "Lantern is carried beside the hand at frame 66, remains attached across the cut to rear walking at 73 and 91, and remains present behind the post when the other hand presses the button at 106.",
+  "scope": "One ordinary starter scene and author-edited set test. Reused existing narration, cast path and story geometry. Independent fresh production and new pickup/release handling remain open."
+}

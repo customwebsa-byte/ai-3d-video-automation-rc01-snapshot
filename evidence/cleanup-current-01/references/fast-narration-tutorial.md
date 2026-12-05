@@ -1,0 +1,7 @@
+# Record and align the narration
+
+From the Studio root use `node scripts/voice.mjs check` to verify the local narrator resources. For a schemaVersion 2 request use profile `sampleaudio-fast-short`, maxAudioSeconds and ordered segments with stable id and text. Keep contrasts and names inside connected thoughts. Include the preceding thought in the audition if a join resets pitch or rhythm. The Base voice uses the pinned reference transcript, recording and decoder. Preserve the narrator identity.
+
+Run `node scripts/voice.mjs audition <request.json> projects/<slug>` for alternate seeds or a decoder comparison. Review the same passage at matched level. Set takeSeed on each selected segment and run `node scripts/voice.mjs generate <request.json> projects/<slug>`. Use a fresh episode-local take directory for a revision. Choose pauses and endingRoomMs according to the spoken and visible event. Exact pacing awaits owner selection.
+
+Run `node scripts/voice.mjs align <request.json> projects/<slug>`. Compare the actual WAV with the script, review word boundaries, correct uncertain text and timing in voice/words.json, then run `Dependencies/QwenTTS/python.exe scripts/lock-direction.py projects/<slug>`. For provisional ASR use --preview. Retain the speech audit for the exact WAV. After a retake, realign before relocking. Compare the source take, premaster, mastered voice and encoded mix at the same timestamp to locate clicks, chopped syllables or robotic bursts.

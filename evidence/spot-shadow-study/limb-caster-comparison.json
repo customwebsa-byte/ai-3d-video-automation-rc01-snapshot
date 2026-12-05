@@ -1,0 +1,33 @@
+{
+  "condition": "Same map size 4096 and radius 2, no camera or action change. Pixel count includes the whole picture and combined caster interactions. Difference view shows additional shadow where corrected representation casts.",
+  "selectedFrames": [
+    {
+      "frame": 83,
+      "additionallyShadedPixelsOver5Codes": 8757
+    },
+    {
+      "frame": 87,
+      "additionallyShadedPixelsOver5Codes": 13974
+    },
+    {
+      "frame": 92,
+      "additionallyShadedPixelsOver5Codes": 16954
+    },
+    {
+      "frame": 97,
+      "additionallyShadedPixelsOver5Codes": 18915
+    },
+    {
+      "frame": 104,
+      "additionallyShadedPixelsOver5Codes": 23110
+    },
+    {
+      "frame": 108,
+      "additionallyShadedPixelsOver5Codes": 25040
+    },
+    {
+      "frame": 113,
+      "additionallyShadedPixelsOver5Codes": 24841
+    }
+  ]
+}

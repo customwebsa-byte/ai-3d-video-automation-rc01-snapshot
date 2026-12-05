@@ -1,0 +1,19 @@
+{
+  "mechanismCameraRegressionFrames": 1709,
+  "reports": [
+    {
+      "topic": "history",
+      "framesChecked": 1868,
+      "exactCameraSamples": true,
+      "stagingGeometry": "approximate",
+      "output": "F:/ToolResources/AI-3D-Video-Automation/projects/direction-regression/history/src/direction-world-animatic.json"
+    },
+    {
+      "topic": "mechanism",
+      "framesChecked": 1709,
+      "exactCameraSamples": true,
+      "stagingGeometry": "approximate",
+      "output": "F:/ToolResources/AI-3D-Video-Automation/projects/direction-regression/mechanism/src/direction-world-animatic.json"
+    }
+  ]
+}

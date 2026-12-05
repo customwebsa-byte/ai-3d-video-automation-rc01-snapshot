@@ -1,0 +1,25 @@
+{
+  "ordinaryCreate": true,
+  "episodeAudioFolderInitiallyEmpty": true,
+  "inheritedExampleBytesAvoided": 164976,
+  "sharedStarterFilesPreserved": 8,
+  "originalPacketByteExact": true,
+  "mixedSHA256": "912400cd2a11a2e8149d4da5564b2a4feb420ff477344c658b49a439aa16da2a",
+  "byteMatchedStems": {
+    "voice.wav": "f7556b02081c9305e651798d8cb2a8a6c7da1348ba797a92c510e9b1faae2a0e",
+    "effects.wav": "0b8b939402a36e0ae7d3e9db28a2dbfadb96215858d813005067f1c1880fc153",
+    "music.wav": "24fed4b6a7517bea8f29d15c6afa2c875a6044ee0ca17539c14d3312c8acdeb8",
+    "mix.wav": "912400cd2a11a2e8149d4da5564b2a4feb420ff477344c658b49a439aa16da2a"
+  },
+  "priorMixerHash": "0c320e4c2039b6bf62116c74cc08a23477db080697cf7f101d0949036a638f0e",
+  "currentMixerHash": "f3e77e8ecb43689007324da19209dd0c3733a34e0b703b719d312bca2e729bc2",
+  "priorRunId": "cc643e1386a651ac165b672ea326978d5c6153c124e454464b5784cf47218185",
+  "currentRunId": "ae23951c6fd39b18b153c3fa9d274d5bab60d9a499e4c4994f2722452380f779",
+  "sourceCase": "canal-lock",
+  "sharedProceduralGenerators": [
+    "splash_big",
+    "bolt_snap"
+  ],
+  "scratchRemoved": true,
+  "scope": "Focused actual ordinary mixer check using existing authorized narration and checked words. No narration generation, new creative footage or listening."
+}

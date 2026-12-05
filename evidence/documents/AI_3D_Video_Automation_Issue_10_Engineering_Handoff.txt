@@ -1,0 +1,447 @@
+AI 3D VIDEO AUTOMATION / ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+1
+ISSUE 10 / 01 / DECISION RECORD
+GitHub Reference Integration and
+Utilization
+Issue 10 | Revision 01 | Reconstruction specification
+Purpose: preserve and correctly use the valuable executable capabilities, mathematical methods
+and research of the original claude-animated-shorts repository. Extend the Studio to support
+curiosity-driven storytelling across varied topics without copying one fixed story or losing
+approved local improvements.
+The upstream repository is the primary technical baseline, not the final
+artistic authority. File presence is not proof of correct production behavior.
+ID / class
+Engineering requirement
+D01 Mandatory
+Preserve a traceable pinned source snapshot and record the disposition of
+relevant upstream capabilities. Verify actual behavior, not only matching
+names or file hashes.
+D02 Mandatory
+Use one shared capability inventory and coordinate the work with Issue 01. Do
+not create another guidance hierarchy or duplicate verification layers.
+D03 Default
+Reuse verified working foundations and existing executable interfaces. Adapt
+rather than rewrite when the existing route meets the requirements.
+D04 Conditional
+Use optional effects, constructors and research when appropriate to the story;
+do not require every upstream capability in every production.
+D05 Discretionary
+Choose episode-specific staging, characters, lighting and creative techniques
+within approved requirements.
+D06 Mandatory
+Preserve approved local requirements; reject upstream behaviors that conflict
+with them. Keep normal production episode-local; shared changes require
+reconstruction and owner approval.
+Authority and completion
+Use Issue 01 Revision 03, the other approved issue handoffs and the eventual Master
+Reconstruction and Integration Specification. Issue numbers organize planning, not
+implementation order. Technical decisions belong to the reconstructing agent; owner approval
+remains necessary for promotion of the reconstructed release.
+Status: planning complete. No live source edits, new renders or new parity tests have been performed.
+AI 3D VIDEO AUTOMATION / ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+2
+ISSUE 10 / 02 / EVIDENCE
+What the recorded audit proves
+The historical audit in H1 (physical pp. 15, 41-43) used the recursive Git tree at the following
+pinned revision:
+e3b817b6afc6cd413466d43f11ba31209e034bbf
+Recorded result
+Interpretation
+98 Git blobs; 58 exact; 40 after
+CRLF-to-LF normalization
+All retained originals matched after line-ending normalization.
+This is source integrity, not runtime parity.
+98 mapped active paths present
+Mapped files and listed adaptations existed at the time of the
+audit. It does not prove that their features are called.
+70 original; 20 equivalent; 7
+example-specific; 1 superseded
+Historical file dispositions. The superseded file was SKILL.md;
+equivalent does not mean independently verified equal output.
+No missing names in examined
+mapped TS exports / Python
+definitions
+Name-level comparison only; not proof of matching behavior or
+inline controls.
+23 Nov release 3a60cf89903c; 840
+reusable files verified
+Recorded archived release evidence, not current live filesystem
+status.
+Recorded production-route evidence
+H1 p. 9: two fresh installations resolved 269 locked npm packages; type checking and
+composition enumeration passed (BridgeShort and FreshPilot). A 21-frame quarter-resolution
+moving test and a separate three-frame test rendered. Invalid planning, stale direction and
+untouched proof-world cases were rejected. Legacy camera parity and the 1,800-frame
+clearance test passed.
+These are installation, component and guard tests. H1 explicitly states that no independent
+model finished a new topic under the latest changes. Caption-related historical guards must be
+superseded by Issue 05, not restored.
+Known gaps
+The archived source does not prove a full fresh production, visual fidelity across topics, current
+live behavior, or comparative retention and AI usage. Re-run relevant tests against the
+reconstructed release; do not claim 100% functional parity from the 98-file audit.
+AI 3D VIDEO AUTOMATION / ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+3
+ISSUE 10 / 03 / SCOPE
+Investigation register
+ ID / area
+Required investigation
+10-A Adaptation accuracy
+Compare active local interfaces and outputs against relevant
+original techniques.
+10-B Behavioral parity
+Exercise matched inputs and actual renders; classify intentional
+differences.
+10-C Capability discovery
+Trace how a producing agent reaches the correct component;
+route correction belongs to Issue 01.
+10-D Capability integration
+Check normal-route consumers, parameters, dependencies and
+timing.
+10-E Capability preservation
+Identify useful upstream behavior and prevent accidental loss.
+10-F Capability utilization
+Verify appropriate application and visible results, not compulsory
+effect use.
+10-G Example generalization
+Separate bridge-specific content from reusable implementation.
+10-H Implementation consolidation
+Remove proven redundant competing routes safely.
+10-I Improvement preservation
+Protect current owner-approved requirements and verified local
+improvements.
+10-J Reference fidelity
+Compare upstream and local results with approved original visual
+references.
+10-K Research utilization
+Apply measured findings selectively; test their applicability.
+10-L Source provenance
+Record revision, paths, hashes, licenses and adaptation rationale.
+10-M Upstream updates
+Evaluate changes in isolation; no automatic adoption.
+10-N Verification
+Use representative moving footage and fresh normal-route
+productions.
+These are investigation areas, not independent confirmed defects or fourteen new review processes. Use the
+existing Issue 01 audit and Issue 16 verification infrastructure.
+AI 3D VIDEO AUTOMATION / ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+4
+ISSUE 10 / 04 / CAPABILITY MAPPING
+Trace the actual production route
+ Upstream group
+Local route / evidence and required action
+story.ts, Bridge.tsx, sandbox
+BridgeShort is a complete authored example. Check current episode
+registration, input props and shared locked direction. Do not create a
+separate timing authority.
+Camera functions / story.ts
+Trace action-camera.ts and current arrival, inspection and departure
+controls. Preserve approved Issue 04 motion and spatial transitions;
+check final beat and obstructions.
+build.ts, paint.ts, world.ts
+Check the active constructor and material routes in episode-set.ts /
+EpisodeScene.tsx. Verify complete visible geometry, landmarks,
+appropriate detail and moving camera coverage.
+toon.ts, cast.ts
+Trace human-walker, walking-pose and character-action adapters
+where present. Apply Issue 06: reference-fit contours, continuous
+acting, natural contacts and approved face behavior.
+audio/*.py
+Reuse suitable DSP and instruments through directed-audio.py.
+Bridge cue schedules and arrangements are example-specific; do not
+copy them indiscriminately. Follow Issues 02, 03, 17.
+templates/scripts/
+Retain useful frame sheets, merge and QA methods. Derive relevant
+review frames from the episode plan; a successful import or decode
+does not prove artistic quality.
+High-impact historical bypass
+The old generic renderer assigned lens.cInf = 0 even when upstream Bridge.tsx used
+shot-specific dofAt(f). The archived latest route reads farBlurAt(frame, packet.plan) and follows
+the look target. Issue 07 owns selective focus and independent focus investigation. Intentional
+zero blur is correct; forced zero when a director selects blur is a defect.
+Trace method
+Start with references/reference-capabilities.json and the retained original tree. Verify live paths,
+active imports, commands and data values. Follow each relevant capability from plan to
+consumer to rendered or audible result. Check alternate or fallback routes for silent capability
+loss. Record explicit intentional omissions.
+AI 3D VIDEO AUTOMATION / ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+5
+ISSUE 10 / 05 / RESEARCH
+Use the seven studies as evidence
+ Report
+Transfer and limitations
+motion.md
+Reported 32,337 frames across 20 Shorts and characteristic glides near 23
+frames. Later tracking corrected early hold estimates. Use motion and
+composition evidence; approved 1-2 s main transitions are flexible, not a hard
+requirement.
+depth.md
+Some shots soften backgrounds; many remain sharp. Apply Issue 07: deep focus
+by default, blur only with a directing purpose.
+outlines.md
+Reported ink on 36/49 reference geometry edges versus 0/20 in early bridge
+scans. Inspect local outline and depth pipeline; do not remove global ink to fix one
+collision.
+textures.md
+Historical comparisons found dull planks, blurry joints, uniform water streaks and
+weak cloud tones. Test relevant procedural surface and cloud construction.
+lighting.md
+Reported shadow/lit luminance about 0.49-0.52 on reference daylight wood vs
+0.25-0.38 early bridge. Match comparable surfaces; no fixed ratio for every scene.
+characters.md
+Head contours, body proportions, expression and gait measurements inform Issue
+06. Fit new owner references; avoid restoring disliked profiles or nose marks.
+grade.md
+Historical day frames had darker mids and broad black areas. Test matched
+lighting/material examples under Issue 12; avoid one global grade for all
+environments.
+Source: H1 pp. 5 and 16; retained reports under references/upstream/references/reports/. These
+are historical measurements from a limited reference corpus, not independently measured
+values for the owner's new references or proof of retention.
+Progressive access
+Reconstructing agent: extract validated methods into executable capabilities and relevant stage
+guidance. Producing agent: use normal interfaces; read specialist research only when the task or
+diagnosis needs it. Confirm that references match the intended style before using them. Reject
+mismatched references rather than force their findings.
+AI 3D VIDEO AUTOMATION / ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+6
+ISSUE 10 / 06 / INTEGRATION
+One shared capability inventory
+Use the existing inventory or extend it if necessary. Do not create a second inventory for Issue
+10. A record should identify the capability, original source and revision, local path and callable
+entry, required dependencies, normal consumer, relevant guide, applicability/class, approved
+disposition, observed output evidence, limitations and responsible issue.
+Level
+Evidence required
+1 Retained
+Original or adapted source is present.
+2 Operational
+The component executes with valid inputs.
+3 Integrated
+The normal production route can access and configure it.
+4 Applied
+A representative normal production uses it when appropriate.
+5 Output verified
+Moving footage or relevant audio proves intended results.
+This is a diagnostic sequence, not a numeric quality score. An optional capability can be
+integrated without appearing in every video. Use a suitable targeted test when a fresh episode
+does not require it.
+Disposition categories
+ Disposition
+Decision
+Reuse directly
+Existing behavior satisfies approved requirements.
+Adapt
+Retain useful mathematics / implementation; correct limitations.
+Replace
+Verified alternative better satisfies requirements; preserve necessary
+compatibility.
+Example or reference only
+Keep story-specific code, studies or original evidence outside normal
+production.
+Exclude or supersede
+Document conflict, redundancy or lack of relevance; preserve
+necessary provenance.
+Root-cause decision
+If an output fails, identify whether capability, implementation, route, planning or application is
+responsible. Fix the actual cause once. Do not add another instruction or check merely because
+an earlier test failed.
+AI 3D VIDEO AUTOMATION / ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+7
+ISSUE 10 / 07 / FOUNDATION
+Complete working foundations, not
+fixed stories
+The upstream bridge is valuable because camera, environment, cast, rendering and audio are
+already connected. The current generic starter improved timing and direction but H1 pp. 6-7
+explicitly says direction.story.example.json provides director data only; it supplies no rendered
+story assets. direction.example.json is a geometry smoke test.
+The reusable framework determines how modules cooperate. The episode
+determines what happens in the story.
+Preserve / extend
+Do not impose
+A complete working production route and
+executable examples
+Copy the bridge setting, script, effects or cue
+schedule into unrelated stories.
+Shared direction.json / locked src/direction.json
+timing and consumers
+Parallel timing authorities or per-topic renderers
+that bypass shared capabilities.
+Parameterized characters, construction, camera,
+light, materials and sound
+Fixed scenes, compulsory visual effects or closed
+lists of creative techniques.
+Episode-local scene design and compatible
+extensions
+Unauthorized edits to shared Studio files during
+normal production.
+Generalization proof
+Use a small representative set of completed productions or sequences spanning distinct
+environments and story demands. Candidate coverage: modern city with vehicle and character
+action; natural setting with vegetation and non-human subjects; compact interior or spacecraft;
+large-to-micro scale transition. These are risk categories, not mandatory story templates or a
+fixed test count.
+Reuse evidence from Issues 04, 06, 07, 08, 12, 15, 16 and 17 where it exercises the same
+requirement on the same relevant release. At least one fresh normal-route topic must
+demonstrate the integrated foundation; select additional contrasting cases where needed for
+generalization. Do not rely on a proof room, historical bridge playback or hand-wired test-only
+path.
+Preserve local decisions
+No baked spoken captions (05); independent local narration and checked timing (02, 03, 09);
+camera direction (04); revised character artwork and acting (06); selective blur (07);
+reference-matched detail and dynamic lighting (08, 12); owner-approved permanent asset
+promotion and disposable episode queue (09).
+AI 3D VIDEO AUTOMATION / ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+8
+ISSUE 10 / 08 / COORDINATION
+Issue 01 and Issue 10: one
+integrated plan
+Issue 01 Revision 03 explicitly delegates the detailed capability audit to Issue 10 (p. 9 in the
+retained original section). Its C01-C06, steps 1-8, mandatory continuation steps 9-12, and
+A14-A18 remain in force. The following allocation is a coordination rule, not a replacement for
+that specification.
+Stage
+Responsible work
+Initial audit
+Issue 01 steps 1-3: inspect live routes and guidance. Issue 10 supplies
+pinned upstream mapping, dispositions and behavioral gaps in the same
+inventory.
+Design and correction
+Issue 01 owns guidance specification, coverage, application and routing.
+Issue 10 owns upstream reuse/adaptation and utilization evidence.
+Functional issue owners implement their modules.
+During reconstruction
+Update affected guides and interfaces with each authorized change.
+Reuse the shared record and focused regression evidence; no full audit
+after each issue.
+Final continuity audit
+Issue 01 steps 10-12: after all authorized module changes, verify routes,
+current requirements and actual behavior. Include Issue 10 results;
+correct defects and rerun affected checks.
+Integrated validation
+Use fresh normal-entry productions and final picture/audio review. Issue
+16 coordinates verification; one accountable reviewer per issue. Present
+release for owner approval.
+Controlled comparison
+Use the existing Issue 01 Rev03 p. 22 guidance benchmark if useful: current distributed
+guidance vs consolidated essentials vs stage-specific guidance plus complete examples. Keep
+capabilities, model/settings, topic brief and execution conditions comparable. A pinned upstream
+baseline is optional; distinguish architecture from instruction-length effects.
+Record final quality, relevant reads, correction attempts, completion, time and token telemetry if
+available. Prefer quality; token reduction is secondary. If all variants perform poorly, trace
+capability and application defects. No arbitrary word count or claim of retention improvement.
+Scope boundaries
+Issue 09 owns storage and dependency isolation; 11 instruction precedence; 15 production
+architecture; 16 QA; 18 story direction. Issue 10 does not create a second implementation
+specification for those modules.
+AI 3D VIDEO AUTOMATION / ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+9
+ISSUE 10 / 09 / RESEARCH PROTOCOL
+Required investigations and
+decisions
+ Test
+Action / evidence
+E01-E02 Inventory / mapping
+Verify pinned tree, original hashes, current paths, dispositions and
+relevant dependency closure.
+E03-E05 Behavior / route / bypass
+Compare matched local and upstream outputs; trace actual reads
+and commands, defaults, values and consumers.
+E06-E07 Fidelity / improvements
+Compare approved visual references; preserve owner-approved
+local decisions and proven improvements.
+E08-E09 Consolidation / foundation
+Identify duplicate active routes; integrate relevant components
+into the normal foundation.
+E10-E11 Generalization / efficiency
+Fresh contrasting productions; measure quality, correction work
+and available usage data with stated limits.
+E12 Final integration
+Reuse Issue 01 final continuity audit and Issue 16 integrated
+validation; no duplicate full review.
+Conditional engineering actions
+ Finding
+Required response
+Correctly integrated
+Preserve; do not rewrite.
+Absent or bypassed
+Restore/adapt missing capability or fix actual consumer/routing.
+Local weaker / local stronger
+Correct regression / retain proven improvement.
+Upstream conflicts with owner
+Adapt or exclude; record reason and approval.
+Example-specific or duplicate
+Extract reusable principle; consolidate only after compatibility
+checks.
+Reference mismatch
+Reject or restrict the finding; use approved relevant evidence.
+Fresh production fails
+Trace first failing stage; correct root cause and retest affected
+consumers.
+Inconclusive
+State missing evidence, preserve baseline, specify next test and
+conditional decisions; do not claim completion.
+AI 3D VIDEO AUTOMATION / ENGINEERING HANDOFF
+REVISION 01
+28 November 2026 | Planning specification - not implementation evidence
+10
+ISSUE 10 / 10 / ACCEPTANCE
+Release gates, provenance and
+limitations
+ Gate
+Required proof
+A01-A02 Integrity / coverage
+Pinned original source verified; explicit relevant capability
+dispositions.
+A03-A04 Behavior / application
+Appropriate actual normal-route outputs; optional features tested
+when applicable.
+A05-A06 Preservation / fidelity
+Current owner decisions and local improvements retained;
+reference match reviewed.
+A07-A08 Generalization /
+consolidation
+Contrasting story demands supported; redundant routes safely
+removed where proven.
+A09 Independence
+No previous episode or separate 2D Studio dependency. Follow
+Issue 09 recovery and empty-queue tests.
+A10-A11 Simplicity / quality
+Working interfaces avoid repeated reconstruction; final moving
+picture and sound prove integration.
+Source and update policy
+Pin original revision; keep upstream evidence separate from active production. Record origin,
+license and adaptation notes; verify reuse rights for code, reference frames, audio and
+third-party assets separately. Evaluate future upstream changes in isolation; no automatic
+updates or promotion. Preserve working baseline and rollback evidence.
+Source register
+H1: Shorts_Knowledge_Base_Production_Handoff.pdf, physical pp. 3, 5-7, 9, 15-16, 41-43; embedded
+shorts-evidence.zip (github-tree.json, parity.json, parity.py, reference-capabilities.json and retained source where
+present). H1 contains historical superseded requirements.
+I01: AI_3D_Video_Automation_Issue_01_Engineering_Handoff_Rev03.pdf, C01-C06, pp. 12-13, 18-19, 22-24. I09:
+Issue 09 handoff, pp. 1, 4-5, 7. Other approved issue handoffs remain authoritative for their scope.
+Upstream: https://github.com/mromidev/claude-animated-shorts (pinned revision on p. 2). Verify license at pinned
+revision and individual asset rights before reuse.
+Disclosure
+Historical audit and Issue 01 Rev03 were reopened. No fresh upstream hash audit, live installation inspection,
+matched rendering benchmark, exact token telemetry or audience retention experiment was performed. The
+diagnostic levels and risk-based test coverage are engineering proposals. Issue 01 requires no immediate
+revision; integrate changes during reconstruction.

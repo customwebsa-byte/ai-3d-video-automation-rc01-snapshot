@@ -1,0 +1,10 @@
+{
+  "episode": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\projects\\rain-window-recovered",
+  "composition": "RainWindowRecovered",
+  "next": [
+    "npm.cmd run typecheck",
+    "npm.cmd run compositions",
+    "Read SCRIPT.md, author the topic set in src/studio/episode-set.ts, align voice, then run lock-direction.py from the KB root",
+    "Pass src/direction.json with --props to the episode composition"
+  ]
+}

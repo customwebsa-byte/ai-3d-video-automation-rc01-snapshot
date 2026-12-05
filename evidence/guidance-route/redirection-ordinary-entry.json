@@ -1,0 +1,35 @@
+{
+  "freshEntry": {
+    "episode": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\projects\\guide-reconciliation-r2v5q53a",
+    "composition": "GuidanceRouteCheck",
+    "next": [
+      "Open SCRIPT.md and plan the story and its visual changes",
+      "Author the episode's direction.json and src/studio/episode-set.ts",
+      "Use the Studio workflow to align the voice, lock, render and review"
+    ]
+  },
+  "inheritedScriptLinks": [
+    "../../references/story-direction.md",
+    "../../references/production.md",
+    "../../references/fast-narration-tutorial.md"
+  ],
+  "topicNeutralSource": true,
+  "archivedExamplesAbsent": true,
+  "emptyPlanSafelyRejected": true,
+  "checkedTakeOrigin": "paper-bridge-colors",
+  "wordTimingsSHA256": "5db33c9c4c4e2006a02de774f9702f63b891093525859ede86572811545b6f76",
+  "frames": 317,
+  "singleBeat": true,
+  "noAuthoredCut": true,
+  "sameCameraMode": true,
+  "typecheck": "\n> typecheck\n> tsc --noEmit\n\n",
+  "compositionList": "\n> compositions\n> node scripts/render-episode.mjs --compositions\n\nRemotion root directory: F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\projects\\guide-reconciliation-r2v5q53a\nNo config file loaded.\nChecking if src/index.ts is the entry file\nEntry point: F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\projects\\guide-reconciliation-r2v5q53a\\src\\index.ts reason: argument passed - found in cwd\nBundling code        \u2501                  6%\nBundling code        \u2501\u2501\u2501\u2578               21%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2578             32%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578           43%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578         54%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578       65%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578      71%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578     76%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578    81%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578   87%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578  92%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578 98%\nBundling code        \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 100%\nBundling done in 26015ms\nCopying done in 0ms\nBundled code         \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 26015ms\nBundled under C:\\Users\\USER\\AppData\\Local\\Temp\\remotion-webpack-bundle-8fssjo\n\u26a1\ufe0f Cached bundle. Subsequent renders will be faster.\nEnsuring browser executable\nEnsured browser is available.\n[openBrowser()] Opening browser: gl = angle, executable = F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\.remotion\\chrome-headless-shell\\win64\\chrome-headless-shell-win64\\chrome-headless-shell.exe, enableMultiProcessOnLinux = true\nAvailable memory: 21363.41 MiB (os.freemem())\nCreated directory for temporary files C:\\Users\\USER\\AppData\\Local\\Temp\\remotion-v4.0.540-assets6e83o91vqh\nAvailable memory: 22548.72 MiB (os.freemem())\n[Tab 0, delayRender()] \"Loading root component - See https://remotion.dev/docs/troubleshooting/loading-root-component if you experience a timeout\" handle was cleared after 92ms\n[Tab 0, delayRender()] \"Waiting for root component to load - See https://remotion.dev/docs/troubleshooting/loading-root-component if you experience a timeout\" handle was cleared after 160ms\n[Tab 0, delayRender()] \"Running calculateMetadata() for composition GuidanceRouteCheck. If you didn't want to evaluate this composition, use \"selectComposition()\" instead of \"getCompositions()\"\" handle was cleared after 0ms\nReceived SIGTERM signal. Killing browser process\n\nThe following compositions are available:\n\nGuidanceRouteCheck    30      1080x1920      1800 (60.00 sec)\nCleaning up...\nCleanup job \"Delete C:\\Users\\USER\\AppData\\Local\\Temp\\remotion-webpack-bundle-8fssjo\" done\nCleanup job \"Cleanup bundle\" done\nCleanup done in 12ms\n",
+  "scope": "The normal candidate entry creates a topic-neutral workspace and the checked adapter accepts one room and one uninterrupted short beat. This uses existing approved audio and starter preview geometry.",
+  "ephemeralQueuePathCleared": true,
+  "verifiedPathsUnchanged": {
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\SKILL.md": true,
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\remotion-starter\\src\\Root.tsx": true,
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\paper-bridge-camera-retake.mp4": true,
+    "F:\\ToolResources\\AI-3D-Video-Automation\\SKILL.md": true
+  }
+}

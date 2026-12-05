@@ -1,0 +1,28 @@
+{
+  "record": {
+    "revision": "c9fb2ab840b3",
+    "files": 950,
+    "manifest": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json"
+  },
+  "verify": {
+    "revision": "c9fb2ab840b3",
+    "scope": "all",
+    "filesChecked": 950,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "state": "candidate pending evidence and owner review",
+      "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+    }
+  },
+  "previousCandidate": "ccf65aa708fa",
+  "changes": [
+    "assets/remotion-starter/src/studio/walking-pose.ts"
+  ],
+  "membersVerified": 36,
+  "firstHop": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6-delta.zip",
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\c9fb2ab840b3-from-bac9d1e42ab6.zip",
+  "bundleSha256": "6bae97086269933a61b5734752115cc3645ff07d1fedfdb684221afc0feed3fe"
+}

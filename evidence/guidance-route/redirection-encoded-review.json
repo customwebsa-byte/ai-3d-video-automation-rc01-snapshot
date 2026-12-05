@@ -1,0 +1,17 @@
+{
+  "verifiedExistingExport": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\paper-bridge-camera-retake.mp4",
+  "videoSha256": "2cd6108b81d137a68232de57eb069806a18b1f96b1080332c344da1315f66a2c",
+  "expectedFrames": 323,
+  "sampledFramesAndListening": "7 frames sampled, 3 listening windows, 1 candidate transients",
+  "separateEncodedRelease": {
+    "file": "listen-release.wav",
+    "cue": "post-narration encoded release",
+    "at": 10.55,
+    "start": 10.55,
+    "end": 10.766666666666667
+  },
+  "releaseSampleCount": 10400,
+  "mismatchedReceiptRejected": true,
+  "listeningPerformed": false,
+  "scratchRemoved": true
+}

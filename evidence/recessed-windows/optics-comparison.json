@@ -1,0 +1,34 @@
+{
+  "encodedFrames": 52,
+  "fps": 30,
+  "frames": [
+    176,
+    177,
+    197,
+    216
+  ],
+  "sameGeometryAndCamera": true,
+  "firstStartup": "30 s delayRender setup timeout, recovered by deferring the probe to the exterior cut and allowing a 60 s launch",
+  "beforeSHA256": "a493d169a220070390e99c4cb217dbaceb53cb2a0f4850267ec6d64b3d8497a3",
+  "afterSHA256": "e91df7a27cebf4b65f3bc8b39455376229ae80f5e135ae5b27a7b192fb2f5ca9",
+  "comparisonSHA256": "6890ec681c694b90c8a665a26205d479a8e96e0ff60fea73f059799dc00210b5",
+  "samples": {
+    "176": {
+      "wholeFrameMeanRGBDifference": 0.777
+    },
+    "177": {
+      "wholeFrameMeanRGBDifference": 0.719,
+      "windowAndSurroundMeanRGBDifference": 0.001
+    },
+    "197": {
+      "wholeFrameMeanRGBDifference": 1.038,
+      "windowAndSurroundMeanRGBDifference": 2.507
+    },
+    "216": {
+      "wholeFrameMeanRGBDifference": 1.152,
+      "windowAndSurroundMeanRGBDifference": 3.076
+    }
+  },
+  "scope": "Sampled codec-domain differences localize the effect; they do not measure material realism or isolate the glass exactly.",
+  "visualReview": "Inspected four encoded frame pairs. The captured street lifts the outdoor pane subtly later in the shot. This single dusk case leaves strong angle-dependent or daylight reflection calibration open."
+}

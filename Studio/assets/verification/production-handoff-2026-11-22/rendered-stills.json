@@ -1,0 +1,102 @@
+{
+  "sourceFiles": [
+    {
+      "path": "assets/remotion-starter/src/Root.tsx",
+      "sha256": "3d199a82be153085ad921f9f294d9140c57c040cb9090785af8b19f564fa36e4"
+    },
+    {
+      "path": "assets/remotion-starter/src/episode.json",
+      "sha256": "72b4c6f6dbf496ffee60c3e74ac2705bd04cad37e031fdf60ed8b665236adc87"
+    },
+    {
+      "path": "assets/remotion-starter/src/studio/DirectedEpisode.tsx",
+      "sha256": "e6809b830011097354b375d189896936daba2cda4ea769f0a3d531a86df2cfce"
+    },
+    {
+      "path": "assets/remotion-starter/src/studio/episode-set.ts",
+      "sha256": "dcfb412d4371beaab9b78859d081233b99dfdff3272b7627972406b722bd7da8"
+    },
+    {
+      "path": "assets/remotion-starter/src/studio/set-layout.ts",
+      "sha256": "7ab96f5935ee8e65e2e209e2ee557f11cbd245541ddcd638992450fe77e901c1"
+    },
+    {
+      "path": "assets/remotion-starter/src/studio/action-camera.ts",
+      "sha256": "20593d4ae4396718032f0d619e3620ab60735226eb5d378076f193805131c74a"
+    },
+    {
+      "path": "assets/remotion-starter/src/studio/episode-world.ts",
+      "sha256": "4290e61e51f98801ede39845207a4dda10e188aed17e4492e706fe0664fb6830"
+    },
+    {
+      "path": "assets/remotion-starter/src/studio/bright-look.ts",
+      "sha256": "8f9ef9f692a63e47a01cd3c64a62a85478b2e91d0a92ce65019f32fa9830b88f"
+    },
+    {
+      "path": "assets/remotion-starter/src/videos/bridge/toon.ts",
+      "sha256": "3e7339890ce841566ff58d2dd265dd9dcaf58ff5aae6190a1c7775863d47d3ac"
+    },
+    {
+      "path": "assets/remotion-starter/src/videos/bridge/fisherman.ts",
+      "sha256": "21b8a7d06f390062296c69496dff1e063d9aceaa026fbbebac7982c1f0fc8376"
+    },
+    {
+      "path": "fixtures/direction-regression/mechanism/index.tsx",
+      "sha256": "104e9403f3ef8a1cce71d443d7049099a6ed52ee8900ad12b71fc37a4df55e65"
+    },
+    {
+      "path": "fixtures/direction-regression/mechanism/timeline.ts",
+      "sha256": "fb552f0321952e53afd2043ff94df9df67758d46b5b28747e75b8132119d3c55"
+    },
+    {
+      "path": "fixtures/direction-regression/mechanism-inspection/src/direction-preview.json",
+      "sha256": "e62047ab7d1fb7902c7232eea747af7acc0a1c66da8f1a0a93fa34ad74d2da5c"
+    },
+    {
+      "path": "fixtures/direction-regression/scale/index.tsx",
+      "sha256": "a468fc138eedd0840449d2388aed55f42ca1a17026107f27240314c2c20c7626"
+    },
+    {
+      "path": "fixtures/direction-regression/scale/interaction.ts",
+      "sha256": "9e0dd53aea8c22fa8c9fb1b84627540531ddb8587732ad64b4490b150011e12b"
+    },
+    {
+      "path": "fixtures/direction-regression/scale-inspection/src/direction-preview.json",
+      "sha256": "10a9aa2dad2e36a7b1ec389b8b3808eb4e7ba0b8ea592cd4fa377419754ea8e1"
+    }
+  ],
+  "stills": [
+    {
+      "file": "layout-opening.png",
+      "sha256": "3494e2759e1506345f1196b3dcf1370e4e1a82bccfa492f5e7f9e520bd42c8ec",
+      "frame": 0
+    },
+    {
+      "file": "layout-contact.png",
+      "sha256": "3bb1f8df91fcc6f958c0a071bc333884979ad1b558240d2b39d482afb671cc68",
+      "frame": 120
+    },
+    {
+      "file": "layout-final.png",
+      "sha256": "614944d48e7884ddb185b4dc252a99bc328f6b0adbbb658107d5bd6e4188efed",
+      "frame": 1799
+    },
+    {
+      "file": "scale-inspection-ending.png",
+      "sha256": "b65884ee1bf6261c5ce7108c4de5c8f9982009f808e03661d742047fd95b874f",
+      "frame": 1766
+    },
+    {
+      "file": "pump-inspection.png",
+      "sha256": "9265bbacb097e5a9f0926b93868a0f6a7aa67eba995164456e197a369e862823",
+      "frame": 500
+    }
+  ],
+  "size": [
+    540,
+    960
+  ],
+  "scope": "Sampled still inspection only. New scale endpoints and original Earth marker visible in final still; pump parts/contact visible in its close view, but original bridge scenery remains dense. No continuous motion or listening acceptance.",
+  "retainedFeatures": "Bright neutral A, compact contour, drawn curves, cap, material/ink/lens/post chain retained.",
+  "sourceBindingNote": "Generic opening/contact/final stills rerendered after the final source example and caption changes. Pump/scale scene code and their comparison packets were unchanged by the caption fix."
+}

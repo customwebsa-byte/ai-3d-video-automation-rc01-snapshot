@@ -1,0 +1,23 @@
+{
+  "legacyDrawingCasesUnchangedWithCapExcluded": 8,
+  "frontHandTargetExact": true,
+  "cameraFramesChecked": 240,
+  "walkingFramesChecked": 240,
+  "walkingDistanceMetres": 5.975,
+  "stanceGroupsChecked": 12,
+  "maxStanceDriftMetres": 3.552713678800501e-15,
+  "cameraAzimuthSpanDegrees": 59.391033978786425,
+  "cameraHeightSpanWorldUnits": 3.3499999999999996,
+  "maxCameraStepWorldUnits": 0.3937390325400421,
+  "selected": {
+    "camera": "brisk",
+    "mainTravelFrames": 22,
+    "fps": 30,
+    "lighting": "A bright neutral",
+    "character": "canonical fisherman front"
+  },
+  "limitations": [
+    "Drawing traces supplement rendered image checks; they do not replace world contact and occlusion review.",
+    "The path belongs to the interaction fixture, not all stories."
+  ]
+}

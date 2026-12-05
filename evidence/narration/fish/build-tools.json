@@ -1,0 +1,14 @@
+[
+  {
+    "package": "cmake",
+    "version": "4.4.5",
+    "sha256": "d5521b4a9e864505c550abae99ff593d501bd08225583e69b3a9a4ca7f36a03f",
+    "url": "https://files.pythonhosted.org/packages/bc/75/6f8c13be92f0d2a272d800114227c7584f2a39171292eabc9073841a40a9/cmake-4.4.5-py3-none-win_amd64.whl"
+  },
+  {
+    "package": "ninja",
+    "version": "1.13.2",
+    "sha256": "1293f4078278b70d0ee4b6cc8f3a9e030656c9b2f59909970343c4fe76070118",
+    "url": "https://files.pythonhosted.org/packages/3f/dd/3766b5f4d32e8a9b97d195496b0b01fbbe2e1a41669dab0cd6492a6ce199/ninja-1.13.2-py3-none-win_amd64.whl"
+  }
+]

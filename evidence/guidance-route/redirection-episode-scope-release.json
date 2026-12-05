@@ -1,0 +1,34 @@
+{
+  "revision": "f3117be4572b",
+  "prior": "63677ed04fd0",
+  "filesVerified": 952,
+  "addedPaths": [
+    "scripts/episode_scope.py"
+  ],
+  "modifiedPaths": [
+    "references/audio-direction.md",
+    "scripts/directed-audio.py",
+    "scripts/lock-direction.py",
+    "scripts/review-episode.py",
+    "scripts/setup-voice.ps1",
+    "scripts/voice.mjs"
+  ],
+  "bundle": "recovery/f3117be4572b-from-bac9d1e42ab6.zip",
+  "bundleSHA256": "6219e6c35eff7d72cf6568126a91695f9dbe3f97719a671a4c97a07b76415f6f",
+  "bundleMembersVerified": 50,
+  "relativeReviewGuideLinks": [],
+  "evidence": [
+    "redirection-episode-scope.json",
+    "redirection-native-session-profile.json",
+    "redirection-review-runtime-pins.json",
+    "redirection-episode-scope-compiler.json",
+    "redirection-episode-scope-runtime.json"
+  ],
+  "scope": "Ordinary CLI write destination controls, installed review dependency pins and scoped compatibility. Native producer sandbox launch remains unverified.",
+  "registerIntegrity": {
+    "updatedRows": 19,
+    "rows": 689,
+    "rowsWithLinks": 312,
+    "localReferencesResolved": 1189
+  }
+}

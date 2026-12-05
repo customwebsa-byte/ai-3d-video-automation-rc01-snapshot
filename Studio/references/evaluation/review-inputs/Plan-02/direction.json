@@ -1,0 +1,62 @@
+{
+  "topic": "Why a reciprocating hand pump delivers air in one direction",
+  "fps": 30,
+  "cameraMode": "inspection-v1",
+  "status": "Source only; provisional timing; no voice alignment or lock",
+  "estimatedDurationSeconds": 62,
+  "events": {
+    "opening": {"frame": 0},
+    "openingPulse": {"phrase": "the air can still go one way", "occurrence": 1},
+    "cutaway": {"phrase": "This cutaway", "occurrence": 1},
+    "pull": {"phrase": "Pull up", "occurrence": 1},
+    "expansion": {"phrase": "The chamber grows", "occurrence": 1},
+    "inletFlow": {"phrase": "outside air", "occurrence": 1},
+    "press": {"phrase": "Now push down", "occurrence": 1},
+    "inletClosed": {"phrase": "the inlet closes", "occurrence": 1},
+    "outletInspection": {"phrase": "The outlet opens", "occurrence": 1},
+    "threshold": {"phrase": "exceeds the pressure downstream", "occurrence": 1},
+    "delivery": {"phrase": "Air moves out", "occurrence": 1},
+    "follow": {"phrase": "Follow this marked pocket", "occurrence": 1},
+    "refill": {"phrase": "Pull up again", "occurrence": 1},
+    "outletClosed": {"phrase": "The outlet closes", "occurrence": 1},
+    "whiteInletFlow": {"phrase": "refills through the inlet", "occurrence": 1},
+    "finalPress": {"phrase": "Watch the next push", "occurrence": 1},
+    "finalAddition": {"phrase": "add more air", "occurrence": 1},
+    "finalSettle": {"phrase": "the handle moves the piston", "occurrence": 1}
+  },
+  "beats": [
+    {"id":"s01","frame":0,"purpose":"Show reversing input and one-way output together","narration":"Move this handle back and forth, and the air can still go one way.","camera":{"world":{"pos":[-1.1,1.7,4.6],"look":[0.15,0.95,0],"fov":43,"roll":0},"inspectionTarget":"gripping hand, handle and outlet","departure":{"at":{"event":"cutaway","offsetFrames":-22},"pose":{"pos":[-1.05,1.7,4.5],"look":[0.15,0.95,0],"fov":43,"roll":0}}},"worldBoxes":[{"label":"operator","center":[-0.7,0.625,0],"size":[0.5,1.25,0.25]},{"label":"pump chamber","center":[0,0.85,0],"size":[0.65,1.1,0.4]},{"label":"downstream tube","center":[1,0.45,0],"size":[1.2,0.16,0.16]}]},
+    {"id":"s02","phrase":"This cutaway","purpose":"Identify chamber, inlet and outlet","narration":"This cutaway has a piston chamber and two check valves: an inlet and an outlet.","camera":{"world":{"pos":[-0.15,1.05,2.5],"look":[0,0.85,0],"fov":40,"roll":0},"travelFrames":22,"delayFrames":5,"inspectionTarget":"rod to chamber and sequential valve labels","departure":{"at":{"event":"pull","offsetFrames":-22},"pose":{"pos":[-0.1,1.02,2.42],"look":[0,0.75,0],"fov":40,"roll":0}}}},
+    {"id":"s03","phrase":"Pull up","occurrence":1,"purpose":"Expansion lowers pressure and permits inlet flow","narration":"Pull up. The chamber grows, lowering its pressure enough for outside air to enter through the inlet.","camera":{"world":{"pos":[-0.45,1.05,1.85],"look":[-0.15,0.9,0],"fov":40,"roll":0},"travelFrames":22,"delayFrames":5,"inspectionTarget":"piston volume and inlet flap","departure":{"at":{"event":"press","offsetFrames":-22},"pose":{"pos":[-0.4,1.05,1.8],"look":[-0.22,0.8,0],"fov":40,"roll":0}}}},
+    {"id":"s04","phrase":"Now push down","purpose":"Show inlet seating during compression","narration":"Now push down. The shrinking chamber compresses the air, and the inlet closes.","camera":{"world":{"pos":[-0.5,0.85,1.7],"look":[-0.22,0.62,0],"fov":39,"roll":0},"travelFrames":22,"delayFrames":5,"inspectionTarget":"inlet seat and compressed chamber","departure":{"at":{"event":"outletInspection","offsetFrames":-22},"pose":{"pos":[-0.45,0.85,1.65],"look":[-0.15,0.62,0],"fov":39,"roll":0}}}},
+    {"id":"s05","phrase":"The outlet opens","purpose":"Compare pressures before outlet delivery","narration":"The outlet opens once chamber pressure exceeds the pressure downstream. Air moves out through that opening.","camera":{"world":{"pos":[0.55,0.78,1.85],"look":[0.38,0.55,0],"fov":39,"roll":0},"travelFrames":22,"delayFrames":5,"inspectionTarget":"outlet and qualitative chamber/downstream pressure patches","departure":{"at":{"event":"follow","offsetFrames":-22},"pose":{"pos":[0.6,0.78,1.8],"look":[0.42,0.55,0],"fov":39,"roll":0}}}},
+    {"id":"s06","phrase":"Follow this marked pocket","purpose":"Keep the same cyan pocket recognizable past outlet","narration":"Follow this marked pocket past the outlet. The piston has delivered it to the downstream side.","camera":{"world":{"pos":[1,0.8,2.05],"look":[0.9,0.48,0],"fov":39,"roll":0},"travelFrames":22,"delayFrames":5,"inspectionTarget":"cyan downstream pocket with outlet still visible","departure":{"at":{"event":"refill","offsetFrames":-22},"pose":{"pos":[1.05,0.8,2],"look":[1,0.48,0],"fov":39,"roll":0}}}},
+    {"id":"s07","phrase":"Pull up again","purpose":"Show outlet retention and inlet refill simultaneously","narration":"Pull up again. The outlet closes, keeping delivered air downstream while the chamber refills through the inlet.","camera":{"world":{"pos":[0.2,1.25,3.1],"look":[0.25,0.85,0],"fov":42,"roll":0},"travelFrames":22,"delayFrames":5,"inspectionTarget":"closed outlet, retained cyan pocket and entering white pocket","departure":{"at":{"event":"finalPress","offsetFrames":-22},"pose":{"pos":[0.25,1.25,3],"look":[0.25,0.85,0],"fov":42,"roll":0}}}},
+    {"id":"s08","phrase":"Watch the next push","purpose":"Prove next stroke adds air downstream","narration":"Watch the next push add more air on that same side. Pressure differences work the valves; the handle moves the piston.","camera":{"world":{"pos":[-1,1.65,4.5],"look":[0.2,0.95,0],"fov":43,"roll":0},"travelFrames":22,"delayFrames":5,"inspectionTarget":"cyan and white delivered pockets; refill/delivery inset","departure":{"at":{"end":true},"pose":{"pos":[-0.95,1.65,4.4],"look":[0.2,0.95,0],"fov":43,"roll":0}}}}
+  ],
+  "actions": [
+    {"id":"opening-cycle","actor":"operator","target":"handle","purpose":"Attached hand reverses input; forward output pulse follows compression","start":"opening","contact":"opening","effect":"openingPulse","end":"cutaway"},
+    {"id":"refill-pull","actor":"operator","target":"handle","purpose":"Raise piston; expansion precedes inlet response","start":"pull","contact":"pull","effect":"expansion","end":"press"},
+    {"id":"compress-deliver","actor":"operator","target":"handle","purpose":"Compress chamber; pressure subsequently operates valves","start":"press","contact":"press","effect":"threshold","end":"refill"},
+    {"id":"retain-refill","actor":"operator","target":"handle","purpose":"Raise piston while outlet retains cyan; inlet admits white","start":"refill","contact":"refill","effect":"outletClosed","end":"finalPress"},
+    {"id":"final-delivery","actor":"operator","target":"handle","purpose":"Compress and deliver white pocket to join retained cyan","start":"finalPress","contact":"finalPress","effect":"finalAddition","end":"finalSettle"}
+  ],
+  "audio": {
+    "fps":30,"targetLUFS":-16,
+    "cues":[
+      {"id":"outlet-air","priority":2,"purpose":"Support illustrated air delivery","event":"delivery","duration":0.35,"realism":"synthetic","peakDBFS":-23,"musicDuckDB":-3,"recipe":{"kind":"whoosh","seed":21},"direction":"Close centered soft onset/decay; avoid harsh hiss or a suction implication; retained generator preferred; no listening approval"},
+      {"id":"final-proof","priority":2,"purpose":"Mark second delivered pocket","event":"finalAddition","duration":0.3,"realism":"synthetic","peakDBFS":-25,"recipe":{"kind":"ding","frequency":660,"seed":22},"direction":"Soft short centered decay, no alarm character; unresolved until aligned after crossing"},
+      {"id":"hand-creak","priority":0,"purpose":"Omit incidental handling sounds"}
+    ],
+    "music":[{"id":"curious-mechanism","identity":"Provisional warm sparse pluck and pad; ungenerated","purpose":"Light curiosity; thin at pressure comparison; resolve at final proof","startFrame":0,"recipe":{"kind":"score","tempo":88,"tonicMidi":60,"mode":"major","seed":23,"peakDBFS":-29,"intensity":[{"event":"opening","value":0.25},{"event":"pull","value":0.3},{"event":"outletInspection","value":0.12},{"event":"refill","value":0.22},{"event":"finalPress","value":0.3}]}}]
+  },
+  "illustrationLabels":["Illustrative two-valve pump","Valves enlarged; markers spaced for clarity; motion slowed"],
+  "implementationNotes":[
+    "All phrase anchors await checked narration alignment; offsets must be adjusted to preserve pressure-before-valve ordering.",
+    "Event container and optional metadata follow a prose contract; runtime schema not validated in this text-only run.",
+    "Already-attached grip gives coincident start/contact landmarks; compiler equality acceptance is unverified.",
+    "Opening pulse and final addition phrase anchors are editorial targets, not measured flap or pocket-crossing instants. Adjust after alignment.",
+    "Actor definition, action curves, supports, valve states, contact and pocket paths require episode implementation per SCRIPT.md. Camera movement alone does not animate them.",
+    "No cuts. Preserve inlet left/outlet right; use window and shelf on return. Camera poses and boxes are untested staging proxies."
+  ]
+}

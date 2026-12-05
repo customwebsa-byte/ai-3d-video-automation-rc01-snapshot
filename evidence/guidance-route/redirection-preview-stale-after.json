@@ -1,0 +1,43 @@
+{
+  "originalEvent": 64,
+  "revisedEvent": 68,
+  "oldPictureRejectedAtSameLength": true,
+  "earlierPreviewAndReceiptPreservedOnRejectedRetry": true,
+  "unreceiptedPreviewRejected": true,
+  "finalExportRejected": true,
+  "checkedPacketIdentical": true,
+  "regeneratedPreview": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 540,
+      "height": 960,
+      "nb_read_frames": "290",
+      "side_data_list": [
+        {}
+      ]
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "nb_read_frames": "454"
+    }
+  ],
+  "oldPictureReceipt": {
+    "pictureSha256": "2762d868d35070f3df24ce72d8062e7b93260b44c182407c69caf9ad89c6ad15",
+    "packetSha256": "726a40d47b666a27de439064b0d733098a53f0c5faae94bad4ade72c8dbbfcb5",
+    "visualSourceSha256": "a117bdc580b8cbfe9d0e3668174cbbfe7a550f59eb30592d68e205f7815e8790",
+    "preview": true
+  },
+  "updatedPictureReceipt": {
+    "pictureSha256": "bde1bd22c1fcd711100a9dddd73b645ed6857fa0b7fea5ad4385d1421ddc42e0",
+    "packetSha256": "cc952c7c12ec45aaf5f862124219e43b90ed9b519dedba314735b6577de313c4",
+    "visualSourceSha256": "fb5ee5483f33d045dbd7d4c1ab5ea8728e3172d724c1182758d855d3ca3a0e5f",
+    "preview": true
+  },
+  "revisedExportDigest": "f7177e8083d412312ba0281f216b6cab949dd8be455787ef98ecaf34718ff4e8",
+  "scope": "Used a freshly created episode with the existing source study and recording. No new narration or independent artistic acceptance.",
+  "scratchRemoved": true
+}

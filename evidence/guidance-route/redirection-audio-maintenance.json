@@ -1,0 +1,21 @@
+{
+  "cases": [
+    "Failed ingest leaves no registry entry or WAV",
+    "Candidate ingest deduplicates and read-only search excludes candidate",
+    "Missing review, missing decision and mismatched recorded decision rejected",
+    "Failed approval leaves candidate intact and removes unregistered copy",
+    "Earlier mismatched file is protected and exact copy is kept on failed commit",
+    "Retry and repeat approval preserve exact registered WAV, searchable and decoded by actual mixer"
+  ],
+  "isolatedFixtureCleared": true,
+  "ordinaryCandidateSearch": [],
+  "liveAndCandidateAudioHashesUnchanged": {
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\audio\\candidates.json": "5258f50dbe0a3f1930dd9623a6a20d17f70e20e2b2e4281ade190f49a928ef66",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\audio\\registry.json": null,
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\audio\\candidates\\audio-2d27a32313ab2b26260d.wav": "2d27a32313ab2b26260da301cf83bf12533768a024967143cd8cc4b4ef004654",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\assets\\audio\\candidates.json": "5258f50dbe0a3f1930dd9623a6a20d17f70e20e2b2e4281ade190f49a928ef66",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\assets\\audio\\registry.json": null,
+    "F:\\ToolResources\\AI-3D-Video-Automation\\AGENTS.md": "88a4c8e1ffe2bcf1a9f7068a7b7631160d9a7d9fa01d152de112a22aac39b626"
+  },
+  "scope": "Native audio ingest, maintenance record checks and ordinary shared-source decode using disposable recordings. No real asset or owner record was modified and no acoustic suitability is implied."
+}

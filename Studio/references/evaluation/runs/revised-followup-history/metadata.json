@@ -1,0 +1,159 @@
+{
+  "case": "history",
+  "condition": "revised-followup",
+  "guideRoot": "F:\\ToolResources\\AI-3D-Video-Automation",
+  "guideFilesActuallyRead": [
+    "AGENTS.md",
+    "SKILL.md",
+    "references/production-decisions.md",
+    "references/story-direction.md",
+    "assets/remotion-starter/direction.example.json",
+    "references/production.md",
+    "references/audio-direction.md",
+    "references/character-actions.md",
+    "assets/audio/approved-presets.json",
+    "scripts/lock-direction.py"
+  ],
+  "input": {
+    "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\evaluation\\history-prompt.md",
+    "bytes": 1348,
+    "whitespaceWords": 170
+  },
+  "guideFileSourceCounts": [
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\AGENTS.md",
+      "bytes": 383,
+      "whitespaceWords": 53
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\SKILL.md",
+      "bytes": 4199,
+      "whitespaceWords": 513
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\production-decisions.md",
+      "bytes": 6644,
+      "whitespaceWords": 836
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\story-direction.md",
+      "bytes": 22665,
+      "whitespaceWords": 3240
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\assets\\remotion-starter\\direction.example.json",
+      "bytes": 5108,
+      "whitespaceWords": 429
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\production.md",
+      "bytes": 16434,
+      "whitespaceWords": 2234
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\audio-direction.md",
+      "bytes": 11708,
+      "whitespaceWords": 1622
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\character-actions.md",
+      "bytes": 13297,
+      "whitespaceWords": 1970
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\assets\\audio\\approved-presets.json",
+      "bytes": 2767,
+      "whitespaceWords": 188
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\scripts\\lock-direction.py",
+      "bytes": 13572,
+      "whitespaceWords": 1387,
+      "scopeRead": "first 215 lines plus targeted actor-reference search"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\evaluation\\runs\\revised-followup-history\\SCRIPT.md",
+      "bytes": 10546,
+      "whitespaceWords": 1574
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\evaluation\\runs\\revised-followup-history\\direction.json",
+      "bytes": 16323,
+      "whitespaceWords": 1425
+    },
+    {
+      "path": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\evaluation\\runs\\revised-followup-history\\compiler-feedback.json",
+      "bytes": 2487,
+      "whitespaceWords": 244
+    }
+  ],
+  "narrationWhitespaceWords": 154,
+  "reasoningEffort": "medium",
+  "model": "inherited parent model; no override",
+  "tokenTelemetry": "unavailable",
+  "timestamps": {
+    "firstRecordedUTC": "2026-11-22T20:33:22.9639631Z",
+    "artifactsCompletedUTC": "2026-11-22T20:36:48.026385+00:00",
+    "resumedValidationCompletedUTC": "2026-11-23T03:39:27.408197+00:00",
+    "sourceContractCorrectionCompletedUTC": "2026-11-23T03:41:47.373282+00:00"
+  },
+  "timingScope": "Original elapsedSecondsFromFirstRecordedClock measures wall time from the recorded clock sample after initial AGENTS.md/SKILL.md reads through original artifact save. The service usage interruption and resumed validation mean it must not be read as uninterrupted active processing time. Resumed validation completion is separately timestamped; exact pause duration and full active processing duration are unavailable. Initial discovery and initial guide reads are excluded; metadata serialization is excluded. Source-contract correction completion is separately timestamped; original artifact completion time is preserved and excludes this feedback iteration.",
+  "elapsedSecondsFromFirstRecordedClock": 205.062422,
+  "limitations": [
+    "No browsing, synthesis, rendering, real episode changes or subagents.",
+    "General guide source counts describe complete source files; production/audio/character combined tool output had truncation. Set planning was visible; audio beginning and approved recipes were separately read.",
+    "Python alias invocation failed; retried using bundled VideoAnalysis Python.",
+    "Text and JSON authored; no compiler lock, measured voice duration, acoustic review, visual proof or ratings.",
+    "Initial source-only hand checks missed an actor-follow reference constraint; compiler rejection and correction are retained in compiler-feedback.json and parent-preserved before-schema-correction directory."
+  ],
+  "ambiguities": [
+    "Historical source notes were supplied without excerpts or page references; claims rely on the brief.",
+    "Exact fastening shape, geometry, motion amplitude and full causal contribution are unspecified.",
+    "All frames, action contacts and 60-second duration remain provisional pending actual narration."
+  ],
+  "checksPerformed": [
+    "JSON parse",
+    "Exactly one frame/phrase anchor per event/beat",
+    "Beat starts at zero and strictly increases",
+    "Phrase anchors occur in narration",
+    "Strict action landmark order and existing event references",
+    "Camera pose dimensions and lens ranges",
+    "Inspection arrival/departure order and final end anchor",
+    "Positive world-box dimensions",
+    "Audio cue/intensity references exist",
+    "Saved output byte/whitespace-word counts match metadata",
+    "Actual compiler prefix rejects initial actor references and accepts corrected source using explicitly synthetic contract-only timing/header inputs"
+  ],
+  "interruption": {
+    "occurred": true,
+    "reason": "Service usage limit, reported by parent agent at resumption",
+    "startUTC": "unavailable",
+    "endUTC": "unavailable",
+    "note": "The artifacts had been saved before this continuation. Exact interruption boundaries and active processing duration are unavailable. No uninterrupted timing is claimed."
+  },
+  "completionStatus": "Complete: corrected source artifacts and metadata saved after one compiler-feedback iteration. Actual compiler-prefix source checks passed with synthetic contract-only data; no actual voice alignment or full production lock.",
+  "artifactCorrections": [
+    {
+      "jsonPointer": "/beats/2/worldBoxes/1/actor",
+      "before": "demonstrator",
+      "after": "field removed",
+      "reason": "Demonstrator root is planted; center remains explicit world coordinates. Hand/seat contact actions do not author root motion."
+    },
+    {
+      "jsonPointer": "/beats/3/worldBoxes/1/actor",
+      "before": "demonstrator",
+      "after": "field removed",
+      "reason": "Demonstrator root is planted; center remains explicit world coordinates. Hand/seat contact actions do not author root motion."
+    },
+    {
+      "jsonPointer": "/beats/4/worldBoxes/1/actor",
+      "before": "demonstrator",
+      "after": "field removed",
+      "reason": "Demonstrator root is planted; center remains explicit world coordinates. Hand/seat contact actions do not author root motion."
+    }
+  ],
+  "compilerFeedbackIterations": 1,
+  "compilerFeedbackPath": "F:\\ToolResources\\AI-3D-Video-Automation\\references\\evaluation\\runs\\revised-followup-history\\compiler-feedback.json"
+}

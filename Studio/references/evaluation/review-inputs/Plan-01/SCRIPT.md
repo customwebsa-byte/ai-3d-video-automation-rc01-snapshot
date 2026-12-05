@@ -1,0 +1,67 @@
+# Why air goes one way when the handle goes both ways
+
+Text-only directing study. Approximately 60 seconds at 30 fps, 1080x1920. All ranges and events are provisional. No scratch read, synthesis, word alignment, animatic, or render was performed.
+
+## Visible answer and scope
+
+Viewer question: why does reversing the handle not pull delivered air back? The piston changes chamber volume and pressure. Two independently pressure-operated check valves permit inlet flow on refill and outlet flow on compression when the respective pressure differences permit. The closed outlet keeps delivered air downstream during refill.
+
+Final image: the same receiver retains an orange tracer while a fresh cyan tracer enters the chamber through the inlet. Then show the next compression with inlet closed and outlet passing air forward. This demonstrates a cycle, not unlimited delivery against any downstream pressure.
+
+Use a painted, ink-outlined 3D tabletop cutaway in bright neutral light. The visible handle belongs to the piston rod, so no human cast is required. Keep inlet left, chamber center, outlet and receiver right. Show pressure as relative bars without numbers. Keep “Illustrative model” visible; companion note: “Valves enlarged; particles symbolic; motion slowed.” Tracer color distinguishes parcels, not different gases or literal molecular behavior.
+
+## Opening alternatives and choice
+
+A, selected: whole recognizable handle-and-chamber cutaway already mid-cycle. First spoken thought: “A handle moves both ways. So why does the air go only one way?” First meaningful change: handle reversal while delivered air remains downstream. Correctly show inlet flow on refill and outlet flow on compression, never both at once. Finish this miniature cycle as the scope introduction begins.
+
+B: begin tightly on the downstream tracer with the reversing piston behind it. “Why doesn't this air come back?” Widen in a brisk 22-frame move to reveal the two valves. This makes retention immediate but delays pump recognition. Select A for its clearer first subject. This is editorial rationale, not a tested retention claim. A same-length scratch-read comparison remains pending.
+
+## Narration
+
+A handle moves both ways. So why does the air go only one way? This is an illustrative chamber with two check valves: one inlet, one outlet. Pull the piston back, and the space inside grows. The pressure inside drops. When the pressure difference permits, outside air pushes the inlet open and flows in. The outlet stays shut, keeping delivered air on the other side. Now push down. The space shrinks, and chamber pressure rises. The inlet closes as the pressure difference reverses. Air cannot escape through that entrance. But pushing is not enough: the outlet opens only when chamber pressure beats the pressure downstream. Then air moves through the outlet into the receiver. Reverse the handle again. The chamber expands, and its pressure falls. The outlet closes against return flow. Watch: that delivered air stays downstream. When inlet conditions permit again, fresh air enters for another stroke. Think of two one-way doors, moved by pressure differences. The piston changes the pressure; the valves select the path.
+
+## Line-to-picture plan
+
+E1 supports the mechanical claims. Questions and the door analogy are rhetorical framing. Ranges are scratch estimates; source phrase anchors must later resolve against corrected word timings.
+
+| Spoken thought and factual source | Visible before-state → action → after-state | Viewer question and answer | Cue and timing | Focal handoff and camera | Why this duration earns attention |
+| --- | --- | --- | --- | --- | --- |
+| A handle moves both ways. So why does the air go only one way? [E1] | Whole recognizable cutaway; piston reverses while delivered orange tracer remains downstream. Show inlet flow on refill, outlet flow on compression; never simultaneous flow. | Pose the paradox through handle reversal and retained air. | 0-3s; [0,90); hook | opening whole model to hook; nominal 22-frame world-space reframe, settle on evidence | Track a causal change or compare the two sides; longer windows contain staged changes. |
+| This is an illustrative chamber with two check valves: one inlet, one outlet. [E1] | Keep whole pump visible; identify left inlet, middle chamber, right outlet and receiver sequentially. | Establish the fixed geography and the two independent gates. | 3-7s; [90,210); scope | hook to scope; nominal 22-frame world-space reframe, settle on evidence | Track a causal change or compare the two sides; longer windows contain staged changes. |
+| Pull the piston back, and the space inside grows. [E1] | Piston rises; track its lower face as the volume below it expands. | Volume change comes before pressure response. | 7-11s; [210,330); expand | scope to expand; nominal 22-frame world-space reframe, settle on evidence | Track a causal change or compare the two sides; longer windows contain staged changes. |
+| The pressure inside drops. When the pressure difference permits, outside air pushes the inlet open and flows in. [E1] | Relative pressure bars show outside above chamber; inlet then opens inward and cyan tracer enters. | Pressure difference drives valve response, then flow. | 11-15s; [330,450); refill | expand to refill; nominal 22-frame world-space reframe, settle on evidence | Track a causal change or compare the two sides; longer windows contain staged changes. |
+| The outlet stays shut, keeping delivered air on the other side. [E1] | Track to seated outlet with orange tracer still in receiver. Compare both sides of closed flap. | Answer why refill does not draw delivered air back. | 15-19s; [450,570); guard | refill to guard; nominal 22-frame world-space reframe, settle on evidence | Track a causal change or compare the two sides; longer windows contain staged changes. |
+| Now push down. The space shrinks, and chamber pressure rises. [E1] | Piston descends, chamber contracts; relative chamber pressure rises. No outlet flow yet. | Compression begins before delivery. | 19-23s; [570,690); compress | guard to compress; nominal 22-frame world-space reframe, settle on evidence | Track a causal change or compare the two sides; longer windows contain staged changes. |
+| The inlet closes as the pressure difference reverses. Air cannot escape through that entrance. [E1] | Chamber pressure exceeds outside; inlet seats and inward arrow ends; piston continues down. | Show the blocked entrance and anticipate outlet threshold. | 23-28s; [690,840); inlet_close | compress to inlet_close; nominal 22-frame world-space reframe, settle on evidence | Track a causal change or compare the two sides; longer windows contain staged changes. |
+| But pushing is not enough: the outlet opens only when chamber pressure beats the pressure downstream. [E1] | Outlet stays seated while CHAMBER bar is below DOWNSTREAM; only after it exceeds downstream does outlet open outward. | Compare pressures before delivery; no numerical rating. | 28-33s; [840,990); threshold | inlet_close to threshold; nominal 22-frame world-space reframe, settle on evidence | Track a causal change or compare the two sides; longer windows contain staged changes. |
+| Then air moves through the outlet into the receiver. [E1] | Orange tracer travels through open outlet; inlet remains closed. Camera tracks tracer toward receiver. | Visible consequence of exceeding downstream pressure. | 33-38s; [990,1140); delivery | threshold to delivery; nominal 22-frame world-space reframe, settle on evidence | Track a causal change or compare the two sides; longer windows contain staged changes. |
+| Reverse the handle again. The chamber expands, and its pressure falls. [E1] | Widen to entire model; piston rises, relative chamber pressure drops and delivery arrow ends. | Return to the opening question with cause now visible. | 38-43s; [1140,1290); reverse | delivery to reverse; nominal 22-frame world-space reframe, settle on evidence | Track a causal change or compare the two sides; longer windows contain staged changes. |
+| The outlet closes against return flow. Watch: that delivered air stays downstream. [E1] | Outlet seats before any return crossing; orange tracer stays in receiver as chamber expands. Hold both sides in frame. | Demonstrate retention rather than merely label it. | 43-48s; [1290,1440); outlet_close | reverse to outlet_close; nominal 22-frame world-space reframe, settle on evidence | Track a causal change or compare the two sides; longer windows contain staged changes. |
+| When inlet conditions permit again, fresh air enters for another stroke. [E1] | Outside exceeds chamber sufficiently; inlet reopens and new cyan tracer enters. Orange tracer remains downstream. | Complete the cycle while preserving conditional valve operation. | 48-54s; [1440,1620); repeat | outlet_close to repeat; nominal 22-frame world-space reframe, settle on evidence | Track a causal change or compare the two sides; longer windows contain staged changes. |
+| Think of two one-way doors, moved by pressure differences. The piston changes the pressure; the valves select the path. [E1] | Show refill then compression in the same model; preserve downstream tracer and left-to-right orientation. End on the complete forward route. | Resolve handle reversal versus one-way delivery. | 54-60s; [1620,1800); payoff | repeat to payoff; nominal 22-frame world-space reframe, settle on evidence | Track a causal change or compare the two sides; longer windows contain staged changes. |
+
+## Mechanism actions and continuity
+
+No character reach or grip is needed: handle and piston remain continuously connected. At estimated frame 210 the piston begins increasing volume. By frame 330 show falling chamber pressure, then inlet response and admitted air. Around 570 begin compression; around 690 seat the inlet. Around 840 compare chamber with downstream pressure before outlet opening and the delivery passage around 990. At 1140 reverse; around 1290 demonstrate outlet seating and retained downstream air; by 1440 admit fresh air when inlet conditions permit. These are blocking landmarks, not measured physical transition times.
+
+Drive piston, volume, relative pressure, valves and airflow from one phase controller. Valve conditions, not the handle direction alone, determine their states. Keep the outlet shut through the pressure comparison, then show opening followed by delivery. On reversal show closure before any return crossing. Preserve the receiver and tracer identity through reframes; never reset the receiver to empty merely to repeat the cycle.
+
+The generic source actions use contact to mean an already connected piston. This mechanism-only actor contract needs validation against the compiler. mechanismStates supplies the causal state contract; it is supplemental authoring data, not a claim of an existing physics simulator.
+
+## Camera and soundtrack
+
+Use linked world poses from direction.json, nominally 22-frame brisk travel with settled inspection at comparisons. The body of the pump anchors every reframe. No cut is necessary. Every handoff names its source, destination, action cue, provisional travel start and arrival, world path, lens and readable landing. Reconcile incoming travel/delay semantics before locking; the estimated arrival-at-beat-onset fields are intentions, not resolved adapter output. Keep labels clear of flaps and tracers.
+
+Narration stays continuous and foregrounded. Omit incidental flap clacks and camera whooshes. One quiet synthetic delivery accent can underline successful passage without pretending to be a physical recording. Keep one soft pluck/pad palette, reduce density for the pressure comparison and resolve on the payoff. Recipe choices and mix levels are unauditioned candidates only. No audio or rights approval is claimed.
+
+## Evidence and limits
+
+E1: supplied evaluation evidence notes. Supports the illustrative piston chamber with inlet and outlet check valves; increased volume lowering pressure enough for permitted inlet flow; compression closing inlet and opening outlet once chamber pressure exceeds downstream; and retention downstream when outlet closes on refill. Pressure differences move the valves; no direct handle-to-flap linkage is implied.
+
+R1: retained prior primary construction reference, [Nitto Kohki linear piston operating principle](https://www.nitto-kohki.eu/en/operating-principles-en/linear-piston-pumps.html). Not opened or newly verified in this run. Its electromagnetic drive differs from the hand schematic. Factual claims here use E1 rather than an inferred equivalence of drives. The retained physiology-paper teaching example had unavailable full text and supplies no sole evidence for valves; no claims depend on it.
+
+Do not add rated pressures, numerical thresholds, universal bicycle-pump layouts, literal particle spacing, or an assertion of indefinite delivery.
+
+## Review pending
+
+Compare both openings using the same scratch read, model states and duration. Align actual corrected words before locking events, endpoint or camera boundaries. At phone size inspect the pressure comparison and both sides of each valve, including the full moving path and consecutive frames around transitions. Verify cause before response and no return tracer crossing. Later review the actual encoded speech, effects and score for clarity. This text-only run provides no render, audience, mix, or artistic acceptance finding.

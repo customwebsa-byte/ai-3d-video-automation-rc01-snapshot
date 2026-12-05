@@ -1,0 +1,14 @@
+{
+  "revision": "3a60cf89903c",
+  "scope": "all",
+  "filesChecked": 840,
+  "missing": [],
+  "changed": [],
+  "recordedHashesMatch": true,
+  "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+  "recordedAcceptance": {
+    "knowledgeBaseChangesImplemented": true,
+    "historicalPacketsPreserved": true,
+    "perceptualAndModelEvaluation": "See production-handoff-status.md; no publication or optimal narration claim"
+  }
+}

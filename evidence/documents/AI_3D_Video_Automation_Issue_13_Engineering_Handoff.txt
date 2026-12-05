@@ -1,0 +1,342 @@
+AI 3D VIDEO AUTOMATION  /  ISSUE 13  /  REV 01
+Engineering handoff  |  Planning specification
+1
+Issue 13 / Engineering handoff
+Narration and Video Endings
+AI 3D Video Automation | Revision 01 | 28 November 2026
+01 Objective and authority
+Deliver the final narrative outcome through clear narration and meaningful imagery; terminate
+naturally with complete speech and appropriate visual and audio closure. Preserve the
+curiosity-driven storytelling identity. The reconstructing agent is responsible for implementation,
+reference measurement and practical verification; this document is a planning specification, not
+proof of implementation.
+Classification
+Approved requirement
+Mandatory
+No separate outro material: no audience thanks, subscription/like requests,
+channel closing material or unrelated closing remarks. Do not insert
+redundant summaries. Preserve complete audible speech and one timing
+authority.
+Default
+End on the story outcome, with a recognizable visual result. Use immediate
+narrative immersion, second- or third-person narration, simple vocabulary
+and brisk expressive delivery. Reframe when attention changes.
+Conditional
+Provide brief visual/audio release only when needed. Continue a longer
+ending only if meaningful information or action continues. Adjust vocal
+delivery to the scene.
+Discretionary
+Unresolved endings, reversals, humor and natural seamless loops are
+permitted where they improve the story. No fixed outro formula, pitch
+contour, WPM, pause length or release duration.
+Scope and governance
+Support real events, historical and scientific curiosities, hypothetical situations and fictional stories
+through the same production route. Entertain first; use accessible explanations as appropriate to the
+episode brief. Technical Explainer remains separate. Do not require category announcements or a
+fixed narrative formula. No spoken captions (Issue 05); no 2D Studio dependence (Issue 09). Normal
+production cannot modify protected shared code. Test permanent improvements and obtain owner
+approval. One accountable reviewer; reuse valid evidence and Issue 01/11 final audits.
+Status: artistic decisions complete; all newly proposed measurements and implementation tests remain pending. No
+live changes performed.
+AI 3D VIDEO AUTOMATION  /  ISSUE 13  /  REV 01
+Engineering handoff  |  Planning specification
+2
+02 / Historical evidence and root causes
+ Evidence
+Finding and interpretation
+Zombie-ant export [H1 p.4;
+I02 p.3]
+Final aligned word 50.22 s; dry end 50.428 s; trailing quiet about 13 ms;
+editorial hold zero; decoded audio 20 ms longer than picture. No packet
+evidence of early mux cutoff. Word alignment cannot establish audible
+phonetic completion.
+Revised assembly [H1 pp.4,8]
+Added 13,824 silent samples at 48 kHz (288 ms); dry end 50.716 s. Original
+guard plus addition reserves 300 ms after estimated activity. This does not
+repair an unfinished vocal performance.
+Scale fixture [H1 p.23]
+Final identical camera interval frames 1381–1766 (46.03–58.87 s), 12.83 s.
+Geometry visibility/ratio checks passed despite stalled composition. Review
+narrative purpose, not pose equality alone.
+Scale recognition [H1 p.27]
+ASR falsely added “Thank you for watching” at 58.7–58.8 s. Owner listened
+and confirmed actual ending “a meaning”. Derivative corrected, raw
+recognition/audio retained. Not an actual spoken outro.
+Latest baseline [H1 pp.7–9]
+Closing departure uses {"end":true}; exact-duration ending validation exists.
+300 ms fast-profile allowance; no independent completed fresh topic in that
+recorded test.
+Diagnose rather than add silence
+Distinguish unfinished performance, clipped consonant in source, assembly trim, alignment mistake,
+mix masking, encoder cutoff, missing visual payoff and excessive tail. Compare the exact source,
+edited dry WAV, premaster/mix and decoded MP4. Listen to the complete final thought with its
+preceding context; inspect the relevant picture. Do not diagnose by pitch, ASR or packet duration
+alone.
+Evidence labels: documented historical observation; owner preference; candidate technique; unverified research
+question. Confirm current live release before acting.
+AI 3D VIDEO AUTOMATION  /  ISSUE 13  /  REV 01
+Engineering handoff  |  Planning specification
+3
+03 / Investigation ownership
+ ID
+Responsibility
+13-A Audio closure
+Coordinate final voice, effects and score; no obligatory fade.
+13-B Ending duration
+Fit the latest meaningful event, not a fixed target length.
+13-C Ending variety
+Support different endings without a compulsory formula.
+13-D Final composition
+Show the relevant outcome, change attention and framing.
+13-E Final vocal delivery
+Natural articulation, energy, intonation and emotional resolution.
+13-F Narrative closure
+Resolve central curiosity or intentionally leave meaningful uncertainty.
+13-G Narration continuity
+Connected final thought, not a disconnected outro.
+13-H Outcome
+synchronization
+Use the shared locked timeline and event consumers.
+13-I Retention
+Test pacing and looping; do not claim unmeasured audience benefit.
+13-J Script construction
+Concise, accessible wording; avoid filler and unnecessary summaries.
+13-K Termination control
+Protect final audible sounds; avoid unnecessary holds or duplicate loop
+endpoints.
+13-L Verification
+Review final seconds in context and decoded export.
+Interfaces
+Issue 02 owns acoustic generation, model and narrator selection, comparative auditions. Issue 03
+owns alignment, sample/frame conversion, clock, revision propagation and assembly. Issue 04 owns
+camera execution; Issue 17 owns sound/score design; Issue 18 owns full narrative pacing, openings
+and audience analysis. Issue 13 owns the intended ending and closure. Use existing interfaces, not
+parallel controllers.
+AI 3D VIDEO AUTOMATION  /  ISSUE 13  /  REV 01
+Engineering handoff  |  Planning specification
+4
+04 / Narrative and visual resolution
+Select the outcome during story planning, before final narration lock. Give the final meaningful word,
+action or discovery sufficient visual attention. A stable camera is valid for expressive action; do not
+force motion or a close-up when another view is clearer. Avoid stationary compositions prolonged
+after the result. End on the story, not an announcement that it ended.
+Illustrative ending
+Directing intent
+Direct outcome / frozen frog
+“And when spring arrives, its heart starts beating again, and the frog hops
+away.” Follow the thaw and first movement, then departure.
+Discovery / popcorn
+“Eventually, the shell bursts open, and the soft inside expands into the
+popcorn you eat.” Show kernel to expanded popcorn with spatial continuity.
+Historical curiosity / penicillin
+Reveal the clear region around the mold and the consequence; verify exact
+factual wording during research.
+Unexpected consequence /
+golden burger
+“You were holding a fortune, and you couldn’t even eat it.” Show failed bite
+and reaction.
+Reversal / stopped time
+World starts moving; watch no longer works. Show movement and failed
+button action.
+Door to another planet
+Return to ordinary room, notice the stone, move towards hand and reorient
+to reveal it clearly; terminate after discovery registers.
+Astronaut communication
+Radio restores communication; show the other astronaut reacting.
+Rapid tree growth
+Reveal the branch entering the bedroom window from an expressive camera
+path.
+These are illustrative fragments, not factual verification or templates. Other endings include escape,
+emotional resolution, humor, open-ended uncertainty and natural loops. Use a coherent
+episode-specific story. Avoid filler (“But here’s the strange part”) when it creates unnecessary delay;
+do not impose a forbidden-word list. No separate outro material is the actual mandatory exclusion.
+AI 3D VIDEO AUTOMATION  /  ISSUE 13  /  REV 01
+Engineering handoff  |  Planning specification
+5
+05 / Vocal delivery and delegated research
+Preserve the approved narrator identity and local generation. Exact pacing, articulation and pauses
+remain open for owner selection using Issue 02 comparative auditions. Brisk delivery does not mean
+rushed or uniformly fast. Moderate expressiveness is the starting direction, with scene-dependent
+emotion. Falling pitch may resolve a statement but must not be imposed on every final sentence.
+Measurement / experiment
+Required method and interpretation
+Reference suitability
+Use owner-approved videos (Issue 04 reference inventory). Obtain lawful
+access; assess match to the intended style first. Exclude mismatched
+references; record unavailable footage and sample bias.
+Pitch contours / F0
+Extract audio, isolate voice as feasible, estimate voiced F0 with a
+documented method (e.g. autocorrelation or pYIN). Inspect octave errors,
+unvoiced frames, music masking, confidence. Plot semitones relative to
+speaker median: 12 log2(F0/Fmedian). Compare final thought with preceding
+context, not isolated endpoint.
+Pace / articulation
+Record words, elapsed speech span, voiced/speaking duration and pause
+definition. WPM = 60 words / elapsed seconds; articulation rate = 60 words /
+speaking seconds excluding defined pauses. Compare phrase-level density,
+emphasis, interphrase gaps and final release.
+Listening and auditions
+Use same narrator, script/context and matched listening level for alternate
+takes, pace/articulation and delivery options. Compare native performance
+and any processed variant; report seeds/model/decoder. Inspect final
+consonants and source margins. Owner chooses preferred auditions; do not
+replace narrator without approval.
+Interpretation
+If measures disagree with listening, investigate estimator or recording; do
+not enforce numerical pitch thresholds. If source sounds incomplete, retake
+connected thought; if editing/encoding caused defect, fix responsible stage.
+If unavailable, report pending evidence and provide lossless samples where
+feasible.
+Investigate both ordinary and scientific-curiosity stories; compare lower and higher information density. Record exact
+sample identities and timestamps; no claims of measured pitch or retention until evidence exists.
+AI 3D VIDEO AUTOMATION  /  ISSUE 13  /  REV 01
+Engineering handoff  |  Planning specification
+6
+06 / Closure and optional seamless loops
+One clock; complete the final event
+Let Tv be actual audible voice completion, Tp the last necessary visual event/recognition interval and
+Ts the last required sound event, including meaningful decay. Candidate end time Treq = max(Tv,
+Tp, Ts); candidate frame count N = ceil(f × Treq) at frame rate f. Account for intentional release
+once, not twice. Use the existing locked direction packet; resolve frame/sample boundaries and
+exact-duration constraints through Issue 03. At 30 fps and 48 kHz, a frame spans 1600 samples.
+Align against checked WAV identity; relock after retake. Verify actual encoded duration and final
+phonemes.
+Loop design is discretionary
+Support continuous camera returns, matched visual compositions and narrative connections;
+combine when beneficial. A loop must not force an unnatural opening, an incomplete payoff or a
+contrived sentence. For continuous camera loops with duration T, require compatible P(T)=P(0) and
+velocity P′(T)=P′(0); match orientation (quaternion up to sign), angular velocity, FOV, roll, focal
+distance and relevant derivatives as needed. Match actor pose/velocity, attachments, scene
+geometry, light, particles and material state. A match cut instead requires projected visual
+continuity, not identical world positions.
+Sample [0,T) at f; for T=N/f render frames 0…N−1. Do not append the duplicate endpoint. Compare
+frame N−1 → frame 0 at playback speed, with adjacent frame differences and projected landmarks
+as diagnostics. Test actual audio seam (phase/envelope where relevant, no click, no chopped
+phoneme, coherent music and environmental ambience). Use deterministic frame evaluation, not
+render order. An intentional hard/match cut has different acceptance criteria.
+If continuous loop has a jump, correct responsible trajectory/state/clock; if a match cut works better
+use it; if loop undermines the outcome or costs disproportionately more, retain natural ending.
+Extend existing camera and timing contracts only when demonstrated necessary. No standalone
+looping subsystem required. Do not promise higher retention.
+Closure options
+Natural musical resolution, short accent, deliberate silence, environmental sound, decay or abrupt
+musical stop are all options. No compulsory fade. Test speech clarity and final mix with Issue 17.
+AI 3D VIDEO AUTOMATION  /  ISSUE 13  /  REV 01
+Engineering handoff  |  Planning specification
+7
+07 / Research plan and evidence
+ Experiment
+Required outcome
+E01 Historical audit
+Trace source, assembly, alignment, render and encoded ending; distinguish
+reported vs measured defect.
+E02 Reference endings
+Annotate final audible speech, principal payoff, final visual change and last
+frame. Compare representative reference styles, including scientific and
+factual stories.
+E03 Script variants
+Compare concise vs redundant or expanded endings; select by story
+outcome, not word count alone.
+E04–05 Voice / endpoint
+Pitch, articulation, pauses, vocal energy, final phoneme and breath; actual
+listening and matched samples as p.5.
+E06 Release
+Compare immediate, brief natural release, and meaningful extended ending;
+300 ms historical starting point only.
+E07–08 Picture / sound
+Examine camera angle/distance, subject changes, final action and
+musical/effect closure.
+E09–10 Clock / encoding
+Verify anchors, retakes, sample and frame lengths, source identity and
+decoded final seconds.
+E11 Loop / variety
+Measure actual reference loop frequency, boundary behavior and optional
+matched loop vs natural ending; report unavailable data.
+E12 Generalization
+Fresh normal-route production; reuse representative integrated tests from
+other issues.
+For each investigation: identify exact unknown, release/artifact, method, controlled variables, result
+and limitations; compare materially plausible alternatives. If existing implementation passes,
+preserve it. If an observation fails, fix the responsible stage and retest. If inconclusive, retain the
+working baseline and record missing evidence and next test. No duplicate agents or independent
+full-Studio review.
+AI 3D VIDEO AUTOMATION  /  ISSUE 13  /  REV 01
+Engineering handoff  |  Planning specification
+8
+08 / Conditional corrections and
+acceptance
+ Finding
+Response
+Unfinished voice / clipping
+Retake if source defect; repair trim or boundary if assembly defect; correct
+encoding if only export is affected.
+False ASR ending
+Listen, correct checked derivative only, preserve raw evidence and exact
+narration; relock affected outputs.
+Unclear payoff / excessive tail
+Reframe or stage outcome, fix event timing; remove noncontributing
+duration. Keep meaningful continued action.
+Music masks speech / loop
+jump
+Repair mix or seam; keep ordinary ending if loop is worse.
+Reference pace varies
+Preserve flexible delivery; compare samples and defer exact choice to
+owner.
+Existing 300 ms works
+Retain as starting value, not universal constraint; use better evidenced
+release when appropriate.
+Acceptance
+Required proof
+A01–A02
+Appropriate story outcome and simple concise language; no outro material.
+A03–A04
+Actual listening confirms natural complete final speech; actual moving
+footage confirms recognizable outcome.
+A05–A07
+Shared clock, correct end timing, no unintended cut, unnecessary hold or
+silence.
+A08–A09
+Varied endings, optional loop if selected, one authoritative camera/audio
+route. No captions.
+A10
+Decoded final MP4 preserves intended picture, voice and sound; inspect final
+sequence in context.
+One reviewer reports findings, source-bound comparisons and remaining uncertainty. Reuse Issue 01
+initial/final audits and Issue 11 continuous conflict correction. Do not certify subjective audio
+acceptance without actual listening. Owner approves permanent shared changes.
+AI 3D VIDEO AUTOMATION  /  ISSUE 13  /  REV 01
+Engineering handoff  |  Planning specification
+9
+09 / Source trail and limitations
+H1: Shorts_Knowledge_Base_Production_Handoff.pdf (232 physical pages), pp.3–4, 6–9, 23, 24, 27,
+66, 72, 75, 77. Baseline 23 Nov 2026 release 3a60cf89903c. Historical evidence, not live inspection.
+Issue PDFs: Issue 01 Rev03 (guidance, final audit); Issue 02 pp.2–4, 7–12, 14–17 (narrator,
+auditions, acoustic endpoint); Issue 03 Rev03 pp.2–8, 11–13 (timing, open pacing, research); Issue
+04 pp.1–2, 7–8 (camera research); Issue 05 pp.1–3 (no captions, retain timing); Issue 09
+(independence); Issue 11 (conflict resolution). Current Issue 13 conversation provides final owner
+decisions.
+Research references for follow-up
+Guo, Kim & Rubin (2014), How Video Production Affects Student Engagement: An Empirical Study of MOOC Videos.
+DOI: 10.1145/2556325.2566239. Observational course-video evidence, 6.9 million viewing sessions; shorter and
+faster/energetic videos associated with engagement, not a causal Shorts rule.
+Rodero, Influence of Speech Rate and Information Density on Recognition (2016), DOI:
+10.1080/15213269.2014.1002942. Reported 170/190 WPM under differing information densities in radio-news
+conditions; verify experimental context. Not a target for Shorts.
+Effectiveness, Attractiveness, and Emotional Response to Voice Pitch and Hand Gestures (2022), DOI:
+10.3389/fcomm.2022.869084. Moderate pitch variation as a candidate direction; inspect study conditions and
+limitations, not narrator calibration.
+TU Delft (2026), Exploring the Limits of Predicting User Watching Behavior with Short-Form Videos on TikTok. Review
+duration and completion findings; no universal causal optimum. YouTube Help:
+https://support.google.com/youtube/answer/12942217 and https://support.google.com/youtube/answer/9314415
+(verify current metrics definitions). Replays count toward Shorts views since 31 Mar 2025; engaged views exclude
+loops. Repeat watch time is not evidence of satisfaction.
+If published analytics are accessible, compare similar topic, duration, traffic source and time since release; inspect
+stayed-to-watch, engaged views, average view duration/percentage and ending curve. Treat observational
+comparisons as noncausal. A 40 s video watched for 50 s is mathematically 125% of duration, not a guaranteed
+platform metric. Do not infer retention from visual inspection alone.
+Limitations and integration
+No new audio, pitch contours, reference motion, loop frequency, retention or live Studio tests were
+performed. All are assigned above. Reopen exact reference research and confirm findings before
+implementation. No prior PDF needs revision for these compatible requirements; update active
+guidance and master integration specification. Issue 05 and 09 supersession remains in force. No live
+modifications.

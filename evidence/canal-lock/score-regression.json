@@ -1,0 +1,150 @@
+{
+  "legacyRecipes": [
+    {
+      "configuration": {
+        "kind": "score",
+        "intensity": [
+          {
+            "event": "start",
+            "value": 0.22
+          },
+          {
+            "event": "fill",
+            "value": 0.35
+          },
+          {
+            "event": "level",
+            "value": 0.5
+          },
+          {
+            "event": "open",
+            "value": 0.62
+          },
+          {
+            "event": "finish",
+            "value": 0.24
+          }
+        ]
+      },
+      "samplesPerChannel": 464000,
+      "sha256": "b3abf59e3045a828ec0fbe704abfae10c351d5b7d72954452a587daf05b72e9b",
+      "exactPreviousSampleEquality": true
+    },
+    {
+      "configuration": {
+        "kind": "score",
+        "intensity": [
+          {
+            "event": "start",
+            "value": 0.22
+          },
+          {
+            "event": "fill",
+            "value": 0.35
+          },
+          {
+            "event": "level",
+            "value": 0.5
+          },
+          {
+            "event": "open",
+            "value": 0.62
+          },
+          {
+            "event": "finish",
+            "value": 0.24
+          }
+        ],
+        "mode": "major",
+        "tempo": 120,
+        "tonicMidi": 57,
+        "seed": 48,
+        "peakDBFS": -28
+      },
+      "samplesPerChannel": 464000,
+      "sha256": "36171c0384a07b005780373c35e1df05b9e36263290dabf4c8532039e266e183",
+      "exactPreviousSampleEquality": true
+    }
+  ],
+  "newRecipe": {
+    "kind": "score",
+    "tempo": 128,
+    "tonicMidi": 53,
+    "mode": "major",
+    "beatsPerBar": 3,
+    "layers": [
+      "pad",
+      "vibes",
+      "bass"
+    ],
+    "harmony": [
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        5,
+        9,
+        12
+      ],
+      [
+        2,
+        7,
+        11
+      ]
+    ],
+    "peakDBFS": -26,
+    "seed": 41,
+    "intensity": [
+      {
+        "event": "start",
+        "value": 0.22
+      },
+      {
+        "event": "fill",
+        "value": 0.35
+      },
+      {
+        "event": "level",
+        "value": 0.5
+      },
+      {
+        "event": "open",
+        "value": 0.62
+      },
+      {
+        "event": "finish",
+        "value": 0.24
+      }
+    ]
+  },
+  "newScoreArraySha256": "cfbce519eae5bfce9066430fd389a741b449ac05700733a202f0497c44fa3306",
+  "newScoreDeterministic": true,
+  "invalidOptionsRejected": true,
+  "scope": "Matched DSP samples, default backward compatibility and optional arrangement reachability. Encoded integration is tracked separately.",
+  "candidate": {
+    "priorRevision": "83230c59d46e",
+    "record": {
+      "revision": "5f3ca9dbadcc",
+      "files": 950,
+      "manifest": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json"
+    },
+    "verification": {
+      "revision": "5f3ca9dbadcc",
+      "scope": "all",
+      "filesChecked": 950,
+      "missing": [],
+      "changed": [],
+      "recordedHashesMatch": true,
+      "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+      "recordedAcceptance": {
+        "state": "candidate pending evidence and owner review",
+        "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+      }
+    },
+    "rollbackBundle": "recovery\\5f3ca9dbadcc-from-bac9d1e42ab6.zip",
+    "bundleMembersVerified": 41,
+    "bundleSha256": "09932fe193b71b77ee7d1276a46734650c81b06b6968cc08e347c87ed92dc007"
+  }
+}

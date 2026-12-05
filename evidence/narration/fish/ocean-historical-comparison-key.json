@@ -1,0 +1,78 @@
+{
+  "samples": [
+    {
+      "file": "Ocean-01.wav",
+      "source": "evidence\\narration\\fish\\native-takes\\drama-q8-head-cpu-ocean-historical-01\\native.wav",
+      "sourceRate": 44100,
+      "model": "Drama 3 Q8 head, Q4_K experts and CPU codec",
+      "run": "evidence\\narration\\fish\\native-takes\\drama-q8-head-cpu-ocean-historical-01\\run.json",
+      "checkpoint": {
+        "group": "drama-q8-head",
+        "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\drama\\drama-3-backbone-8bit-F32-routers-experts-Q4_K_S.gguf",
+        "url": "https://huggingface.co/Jmica/Drama-3-GGUF/resolve/060acc8e5d9e5d16baf647c775dfe1a1438f5f35/drama-3-backbone-8bit-F32-routers-experts-Q4_K_S.gguf",
+        "revision": "060acc8e5d9e5d16baf647c775dfe1a1438f5f35",
+        "size": 24665239072,
+        "sha256": "d0da72ffdbba62965c92653ed40d0851ccc80f335de02bc7d8a7c61b305c9011",
+        "gitBlob": "8c9581b9b8e9adc37f43d47d19d5f42db41f12dd"
+      },
+      "referenceSha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+      "lastWord": {
+        "w": "protection.",
+        "s": 13.38,
+        "e": 13.88,
+        "probability": 0.998441755771637
+      },
+      "nativeSourceSha256": "c1949e1ab5b0faf23e64141cf74c7113ecf617c67c470e60a7dd0887a7155724",
+      "auditionSha256": "9b1603ec46806d131a47a40fce1df10e56ff56d81e8fd0513acef93e18810bf5",
+      "gainDb": -5.05387323753612,
+      "seconds": 14.3035,
+      "measuredLUFS": -20.00000000397993,
+      "peakDbTP": -9.314340879076024
+    },
+    {
+      "file": "Ocean-02.wav",
+      "source": "evidence\\narration\\fish\\native-takes\\s2-f16-vulkan-ocean-historical-01\\native.wav",
+      "sourceRate": 44100,
+      "model": "S2 Pro F16, 12 Vulkan layers and CPU codec",
+      "run": "evidence\\narration\\fish\\native-takes\\s2-f16-vulkan-ocean-historical-01\\run.json",
+      "checkpoint": {
+        "group": "s2",
+        "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\s2\\s2-pro-f16.gguf",
+        "url": "https://huggingface.co/rodrigomt/s2-pro-gguf/resolve/a7320690b5585b03b20ed6484b55926f3015f48d/s2-pro-f16.gguf",
+        "revision": "a7320690b5585b03b20ed6484b55926f3015f48d",
+        "size": 9906568704,
+        "sha256": "d404c8bc0cdcb533fddc02a7d53c1a9697d876b927915604080f3c3afcf8996c",
+        "gitBlob": "f149865978b1fb432c9d8a063338f35e9318314e"
+      },
+      "referenceSha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+      "lastWord": {
+        "w": "protection.",
+        "s": 11.58,
+        "e": 12.02,
+        "probability": 0.997365415096283
+      },
+      "nativeSourceSha256": "fbd49e54eb92353ae91d2e690fe1f19b197d6475fd1e7b185dc86926e9b4809e",
+      "auditionSha256": "30659e57cdd38632470e18f85b041789a2814c7840f3cad13ce8c853a63d06e5",
+      "gainDb": -4.797766598917184,
+      "seconds": 12.306583333333334,
+      "measuredLUFS": -19.999999999982833,
+      "peakDbTP": -9.15472882291722
+    },
+    {
+      "file": "Ocean-original-context.wav",
+      "source": "Studio\\fixtures\\direction-regression\\ocean\\voice\\edit-HE4vR5\\narration-1004-community.wav",
+      "sourceRate": 48000,
+      "model": "Historical Qwen dry take with community decoder",
+      "sourceClipStartSeconds": 23.9,
+      "nativeSourceSha256": "a2144e2fa0d81dd478601115cf1861d66823efe6251b62ddf9c3bb951d2cfc7e",
+      "auditionSha256": "0faab7d861f95a167db54f173c3ffa806cf30f19f8deb894246298f44696b019",
+      "gainDb": -3.2507208028518377,
+      "seconds": 36.82,
+      "measuredLUFS": -19.999999995732345,
+      "peakDbTP": -7.08197717122636
+    }
+  ],
+  "script": "At the deepest ocean floor, the pressure is more than a thousand times the surface value. That makes an unprotected person very different from an animal adapted to the deep sea. The pressure demonstration explains why the trip requires protection.",
+  "referenceSHA256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+  "scope": "Private local evaluation. Native files retained. Playback uses constant gain and fixed 48 kHz resampling. The Qwen context clip has no internal edits."
+}

@@ -1,0 +1,470 @@
+{
+  "preview": false,
+  "timingReview": "checked words file",
+  "wordTimingsPath": "voice/words.json",
+  "timing": {
+    "total": 164,
+    "fps": 30,
+    "events": {
+      "stance": 0,
+      "prepareWalk": 3,
+      "step": 11,
+      "plant": 62,
+      "rest": 70,
+      "motor": 16,
+      "depart": 22,
+      "land": 122,
+      "motionEnds": 131,
+      "railReach": 65,
+      "railContact": 82,
+      "railRelease": 128,
+      "lowerHand": 144
+    },
+    "actions": [
+      {
+        "actor": "ferryDeck",
+        "target": "landing",
+        "purpose": "Translate the deck towards the landing",
+        "start": "motor",
+        "contact": "depart",
+        "effect": "land",
+        "end": "motionEnds",
+        "motion": {
+          "kind": "linear",
+          "from": [
+            -0.66,
+            0.18,
+            -0.12
+          ],
+          "to": [
+            0.76,
+            0.38,
+            0.16
+          ],
+          "fromYaw": 0,
+          "toYaw": 0
+        }
+      },
+      {
+        "actor": "worker",
+        "target": "rail",
+        "purpose": "Walk along the moving deck to the rail",
+        "start": "prepareWalk",
+        "contact": "step",
+        "effect": "plant",
+        "end": "rest",
+        "motion": {
+          "kind": "linear",
+          "from": [
+            -0.86,
+            0,
+            0.03
+          ],
+          "to": [
+            0.13,
+            0,
+            0.03
+          ],
+          "fromYaw": 0,
+          "toYaw": 0
+        }
+      }
+    ]
+  },
+  "audio": {
+    "cues": [],
+    "music": [],
+    "fps": 30
+  },
+  "plan": {
+    "topic": "The travelling canal deck",
+    "fps": 30,
+    "total": 164,
+    "beats": [
+      {
+        "frame": 0,
+        "purpose": "Track the walk on the travelling deck",
+        "camera": {
+          "world": {
+            "pos": [
+              -0.6,
+              1.45,
+              3.82
+            ],
+            "look": [
+              0.4,
+              0.98,
+              0.05
+            ],
+            "fov": 44,
+            "roll": 0
+          },
+          "inspectionTarget": "Track the walk on the travelling deck",
+          "departure": {
+            "frame": 52,
+            "pose": {
+              "pos": [
+                -0.1,
+                1.58,
+                3.09
+              ],
+              "look": [
+                0.3,
+                0.91,
+                0.06
+              ],
+              "fov": 43,
+              "roll": 0
+            }
+          },
+          "cut": false,
+          "followActor": "worker"
+        },
+        "worldBoxes": [
+          {
+            "label": "Deck edge",
+            "center": [
+              0,
+              -0.055,
+              0
+            ],
+            "size": [
+              3.22,
+              0.13,
+              1.52
+            ],
+            "actor": "ferryDeck"
+          },
+          {
+            "label": "Worker",
+            "center": [
+              0,
+              1.0,
+              0
+            ],
+            "size": [
+              0.39,
+              1.97,
+              0.44
+            ],
+            "actor": "worker"
+          },
+          {
+            "label": "Rail grip",
+            "center": [
+              0.51,
+              1.04,
+              0.27
+            ],
+            "size": [
+              0.1,
+              0.075,
+              0.1
+            ],
+            "actor": "ferryDeck"
+          }
+        ],
+        "narration": "The light swings as she crosses the platform.",
+        "stage": {
+          "zone": "canal ferry deck",
+          "move": "Track the walk on the travelling deck",
+          "change": "Track the walk on the travelling deck",
+          "handoff": "rider, railing, and fixed pier"
+        },
+        "start": 0,
+        "end": 53
+      },
+      {
+        "frame": 53,
+        "purpose": "Keep the hand and rail visible as the ferry passes the pier",
+        "camera": {
+          "world": {
+            "pos": [
+              -0.08,
+              1.585,
+              3.08
+            ],
+            "look": [
+              0.3,
+              0.91,
+              0.06
+            ],
+            "fov": 43,
+            "roll": 0
+          },
+          "inspectionTarget": "Keep the hand and rail visible as the ferry passes the pier",
+          "departure": {
+            "frame": 111,
+            "pose": {
+              "pos": [
+                0.38,
+                1.54,
+                2.99
+              ],
+              "look": [
+                0.28,
+                0.94,
+                0.15
+              ],
+              "fov": 43,
+              "roll": 0
+            }
+          },
+          "cut": false,
+          "followActor": "worker"
+        },
+        "worldBoxes": [
+          {
+            "label": "Deck edge",
+            "center": [
+              0,
+              -0.055,
+              0
+            ],
+            "size": [
+              3.22,
+              0.13,
+              1.52
+            ],
+            "actor": "ferryDeck"
+          },
+          {
+            "label": "Worker",
+            "center": [
+              0,
+              1.0,
+              0
+            ],
+            "size": [
+              0.39,
+              1.97,
+              0.44
+            ],
+            "actor": "worker"
+          },
+          {
+            "label": "Rail grip",
+            "center": [
+              0.51,
+              1.04,
+              0.27
+            ],
+            "size": [
+              0.1,
+              0.075,
+              0.1
+            ],
+            "actor": "ferryDeck"
+          }
+        ],
+        "narration": "Then her shadow climbs the wall.",
+        "stage": {
+          "zone": "canal ferry deck",
+          "move": "Keep the hand and rail visible as the ferry passes the pier",
+          "change": "Keep the hand and rail visible as the ferry passes the pier",
+          "handoff": "rider, railing, and fixed pier"
+        },
+        "start": 53,
+        "end": 112
+      },
+      {
+        "frame": 112,
+        "purpose": "Show the deck coming to rest at the landing",
+        "camera": {
+          "world": {
+            "pos": [
+              1.91,
+              1.7,
+              4.39
+            ],
+            "look": [
+              1.37,
+              1.02,
+              0.11
+            ],
+            "fov": 47,
+            "roll": 0
+          },
+          "inspectionTarget": "Show the deck coming to rest at the landing",
+          "departure": {
+            "frame": 163,
+            "pose": {
+              "pos": [
+                2.73,
+                2.05,
+                4.65
+              ],
+              "look": [
+                1.63,
+                1.02,
+                0.18
+              ],
+              "fov": 50,
+              "roll": 0
+            }
+          },
+          "cut": true
+        },
+        "worldBoxes": [
+          {
+            "label": "Deck edge",
+            "center": [
+              0,
+              -0.055,
+              0
+            ],
+            "size": [
+              3.22,
+              0.13,
+              1.52
+            ],
+            "actor": "ferryDeck"
+          },
+          {
+            "label": "Worker",
+            "center": [
+              0,
+              1.0,
+              0
+            ],
+            "size": [
+              0.39,
+              1.97,
+              0.44
+            ],
+            "actor": "worker"
+          },
+          {
+            "label": "Rail grip",
+            "center": [
+              0.51,
+              1.04,
+              0.27
+            ],
+            "size": [
+              0.1,
+              0.075,
+              0.1
+            ],
+            "actor": "ferryDeck"
+          },
+          {
+            "label": "Fixed landing",
+            "center": [
+              2.82,
+              0.395,
+              0.08
+            ],
+            "size": [
+              0.72,
+              0.15,
+              1.3
+            ]
+          }
+        ],
+        "narration": "the wall, even though her feet stay on the ground.",
+        "stage": {
+          "zone": "canal ferry deck",
+          "move": "Show the deck coming to rest at the landing",
+          "change": "Show the deck coming to rest at the landing",
+          "handoff": "rider, railing, and fixed pier"
+        },
+        "start": 112,
+        "end": 164
+      }
+    ],
+    "cameraMode": "inspection-v2"
+  },
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 53
+    },
+    {
+      "id": 2,
+      "a": 53,
+      "b": 112
+    },
+    {
+      "id": 3,
+      "a": 112,
+      "b": 164
+    }
+  ],
+  "voiceSha256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a",
+  "wordsSha256": "651e7d511a13c0bb80ba300ca883e16b30b11a682015f8ca9b7633787eef8f9e",
+  "directionSha256": "dff45fe094f26b23f8240acf0d519035421d285db56aa5d83ff778d247fe8437",
+  "cast": {
+    "worker": {
+      "outfit": {
+        "jacket": "#326eaa",
+        "pants": "#493e50",
+        "boots": "#302b32",
+        "hat": "cap",
+        "cap": "#c56649",
+        "sash": "#efce67",
+        "skin": "#f7eade",
+        "cloth": "ribbed",
+        "hair": "#534239"
+      },
+      "seed": 32,
+      "reach": {
+        "start": "railReach",
+        "contact": "railContact",
+        "release": "railRelease",
+        "end": "lowerHand",
+        "side": 1,
+        "target": [
+          0.51,
+          1.04,
+          0.27
+        ]
+      },
+      "castShadow": true,
+      "reaction": {
+        "start": "railReach",
+        "peak": "railContact",
+        "end": "land"
+      }
+    }
+  },
+  "supportMotion": {
+    "actor": "ferryDeck",
+    "riders": [
+      "worker"
+    ]
+  },
+  "lighting": {
+    "preset": "day",
+    "sunPosition": [
+      -4.5,
+      5.6,
+      4.8
+    ],
+    "target": [
+      0.3,
+      0.65,
+      -0.8
+    ],
+    "keyIntensity": 2.55,
+    "fillIntensity": 1.18,
+    "fillColor": "#def0ff",
+    "groundColor": "#f4ddba",
+    "bloom": 0.12,
+    "sunShadow": {
+      "span": 12,
+      "mapSize": 2048,
+      "filterRadius": 2
+    },
+    "keyColor": "#fff8ed",
+    "gradeAmount": 0.75,
+    "environmentInk": "subtle"
+  },
+  "planned": [
+    [
+      112,
+      112
+    ]
+  ]
+}

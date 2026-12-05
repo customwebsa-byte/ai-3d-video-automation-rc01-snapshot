@@ -1,0 +1,213 @@
+diff --git a/include/s2_pipeline.h b/include/s2_pipeline.h
+index 19b3c3d..9c3e038 100644
+--- a/include/s2_pipeline.h
++++ b/include/s2_pipeline.h
+@@ -31,6 +31,9 @@ struct PipelineParams {
+     std::string prompt_text;
+     std::string prompt_audio_path;
+     std::string output_path;
++    std::string save_acoustic_codes;
++    std::string decode_acoustic_codes;
++    bool checkpoint_only = false;
+     GenerateParams gen;
+     int32_t gpu_device = -1;
+     BackendType backend_type = BackendType::CPU;
+@@ -48,6 +51,8 @@ struct PipelineParams {
+     std::string voice_storage_dir = "./voices";
+ };
+ 
++bool decode_acoustic_file(const PipelineParams & params);
++
+ class Pipeline {
+ public:
+     Pipeline();
+diff --git a/src/main.cpp b/src/main.cpp
+index d3e0b49..b361e2a 100644
+--- a/src/main.cpp
++++ b/src/main.cpp
+@@ -89,6 +89,9 @@ void print_uso() {
+     safe_print("  --normalize                 Peak-normalize output WAV to 0.95\n");
+     safe_print("  --codec-auto                Benchmark codec backends and keep the fastest (default)\n");
+     safe_print("  --codec-follow-backend      Force codec to follow the selected GPU backend\n");
++    safe_print("  --save-acoustic-codes <file>  Checkpoint offline output codes before decoding\n");
++    safe_print("  --checkpoint-only            Stop after saving offline output codes\n");
++    safe_print("  --decode-acoustic-codes <file>  Decode with the same model, without loading the generator\n");
+     safe_print("  --codec-cpu                 Force codec on CPU even when model uses GPU\n");
+     safe_print("  --stream-file               Write output WAV through the streaming path\n");
+     safe_print("  --stream-decode-stride <n>  Decode cadence in frames (0 = auto: server 4, file/offline 16)\n");
+@@ -195,6 +198,15 @@ int main(int argc, char** argv) {
+         else if (arg == "--codec-auto")       { params.codec_auto_backend = true;  params.codec_follow_backend = true;  }
+         else if (arg == "--codec-follow-backend") { params.codec_auto_backend = false; params.codec_follow_backend = true; }
+         else if (arg == "--codec-cpu")        { params.codec_auto_backend = false; params.codec_follow_backend = false; }
++        else if (arg == "--save-acoustic-codes" || arg == "--decode-acoustic-codes") {
++            if (i+1 >= argc || argv[i+1][0] == '-') {
++                safe_print_error("Acoustic-code options need a file path.\n");
++                return 1;
++            }
++            if (arg == "--save-acoustic-codes") params.save_acoustic_codes = argv[++i];
++            else params.decode_acoustic_codes = argv[++i];
++        }
++        else if (arg == "--checkpoint-only") { params.checkpoint_only = true; }
+         else if (arg == "--stream-file")      { use_stream_file = true; }
+         else if (arg == "--stream-decode-stride") {
+             if (i+1 < argc) {
+@@ -204,7 +216,7 @@ int main(int argc, char** argv) {
+         else if (arg == "--codec-context-frames") {
+             if (i+1 < argc) {
+ #ifdef WIN32
+-                try { params.codec_decode_context_frames = max(0, std::stoi(argv[++i])); } catch(...) {}
++                try { params.codec_decode_context_frames = std::max(0, std::stoi(argv[++i])); } catch(...) {}
+ #else
+                 try { params.codec_decode_context_frames = std::max(0, std::stoi(argv[++i])); } catch(...) {}
+ #endif
+@@ -307,6 +319,22 @@ int main(int argc, char** argv) {
+         }
+     }
+ 
++    if (params.checkpoint_only && params.save_acoustic_codes.empty()) {
++        safe_print_error("--checkpoint-only requires --save-acoustic-codes.\n");
++        return 1;
++    }
++    if ((!params.save_acoustic_codes.empty() || !params.decode_acoustic_codes.empty()) &&
++        (use_server || use_stream_file)) {
++        safe_print_error("Acoustic checkpoints use offline file mode.\n");
++        return 1;
++    }
++    if (!params.decode_acoustic_codes.empty()) {
++        if (!params.save_acoustic_codes.empty()) {
++            safe_print_error("Choose checkpoint generation or decoding.\n");
++            return 1;
++        }
++        return s2::decode_acoustic_file(params) ? 0 : 1;
++    }
+     if (use_server) {
+         serverParams.pipeline = params;
+         s2::Server server;
+diff --git a/src/s2_pipeline.cpp b/src/s2_pipeline.cpp
+index 0dd5f01..fa22c5c 100644
+--- a/src/s2_pipeline.cpp
++++ b/src/s2_pipeline.cpp
+@@ -2,6 +2,8 @@
+ #include "../include/s2_log.h"
+ #include <algorithm>
+ #include <cstdio>
++#include <filesystem>
++#include <fstream>
+ #include <cmath>
+ #include <chrono>
+ #include <limits>
+@@ -638,6 +640,78 @@ bool Pipeline::resolve_reference_prompt_locked(const PipelineParams & params, Au
+     return true;
+ }
+ 
++// Lab format: S2C1, codebook count, frame count, then the exact int32 code array.
++static constexpr uint32_t acoustic_magic = 0x31433253;
++static constexpr uint32_t acoustic_max_frames = 32768;
++static constexpr uint32_t acoustic_max_codebooks = 32;
++static bool save_acoustic_file(const std::string & name, const GenerateResult & result) {
++    namespace fs = std::filesystem;
++    const auto path = fs::u8path(name);
++    auto partial = path;
++    partial += ".part";
++    if (fs::exists(path) || fs::exists(partial)) return false;
++    if (result.n_frames <= 0 || result.n_frames > acoustic_max_frames ||
++        result.num_codebooks <= 0 || result.num_codebooks > acoustic_max_codebooks ||
++        result.codes.size() != static_cast<size_t>(result.n_frames) * result.num_codebooks) return false;
++    const uint32_t header[] = {acoustic_magic, static_cast<uint32_t>(result.num_codebooks),
++                               static_cast<uint32_t>(result.n_frames)};
++    std::ofstream output(partial, std::ios::binary);
++    output.write(reinterpret_cast<const char *>(header), sizeof(header));
++    output.write(reinterpret_cast<const char *>(result.codes.data()), result.codes.size()*sizeof(int32_t));
++    output.close();
++    if (!output) return false;
++    std::error_code error;
++    fs::rename(partial, path, error);
++    return !error;
++}
++
++static bool finish_audio(const PipelineParams & params, std::vector<float> audio, int32_t rate) {
++    if (params.trim_silence && !audio.empty()) {
++        auto trimmed = audio_trim_trailing_silence(audio.data(), audio.size(), rate);
++        if (!trimmed.empty()) audio = std::move(trimmed);
++    }
++    if (params.normalize_dynamic && !audio.empty()) {
++        audio = audio_normalize_dynamic(audio.data(), audio.size(), rate);
++    }
++    return save_audio(params.output_path, audio, rate, false, params.normalize_output);
++}
++
++bool decode_acoustic_file(const PipelineParams & params) {
++    std::ifstream input(std::filesystem::u8path(params.decode_acoustic_codes), std::ios::binary);
++    uint32_t header[3] = {};
++    if (!input.read(reinterpret_cast<char *>(header), sizeof(header)) || header[0] != acoustic_magic ||
++        header[1] == 0 || header[1] > acoustic_max_codebooks ||
++        header[2] == 0 || header[2] > acoustic_max_frames) {
++        safe_print_error_ln("Invalid S2 acoustic checkpoint header.");
++        return false;
++    }
++    std::vector<int32_t> codes(static_cast<size_t>(header[1]) * header[2]);
++    if (!input.read(reinterpret_cast<char *>(codes.data()), codes.size()*sizeof(int32_t)) ||
++        input.peek() != std::char_traits<char>::eof() ||
++        std::any_of(codes.begin(), codes.end(), [](int32_t value) { return value < 0 || value >= 4096; })) {
++        safe_print_error_ln("Invalid S2 acoustic checkpoint payload.");
++        return false;
++    }
++    AudioCodec codec;
++    const bool accelerated = params.codec_follow_backend && params.gpu_device >= 0;
++    const auto backend = accelerated ? params.backend_type : BackendType::CPU;
++    if (!codec.load(params.model_path, accelerated ? params.gpu_device : -1, backend) ||
++        codec.num_codebooks() != static_cast<int32_t>(header[1])) {
++        safe_print_error_ln("The selected codec cannot decode this S2 checkpoint.");
++        return false;
++    }
++    const int32_t stride = params.stream_decode_stride_frames > 0 ? params.stream_decode_stride_frames : 16;
++    std::vector<float> audio;
++    if (!decode_codes_windowed(codec, codes.data(), header[2], header[1], params.gen.n_threads,
++                               stride, params.codec_decode_context_frames, audio, nullptr, nullptr) ||
++        !finish_audio(params, std::move(audio), codec.sample_rate())) {
++        safe_print_error_ln("S2 acoustic checkpoint decode failed.");
++        return false;
++    }
++    safe_print_ln("Decoded acoustic checkpoint to: " + params.output_path);
++    return true;
++}
++
+ bool Pipeline::synthesize(const PipelineParams & params) {
+     std::vector<float> audio_out;
+     AudioData ref_audio;
+@@ -659,17 +733,8 @@ bool Pipeline::synthesize(const PipelineParams & params) {
+         return false;
+     }
+ 
+-    if (params.trim_silence && !audio_out.empty()) {
+-        auto trimmed = audio_trim_trailing_silence(audio_out.data(), audio_out.size(), codec().sample_rate());
+-        if (!trimmed.empty()) audio_out = std::move(trimmed);
+-    }
+-
+-    if (params.normalize_dynamic && !audio_out.empty()) {
+-        audio_out = audio_normalize_dynamic(audio_out.data(), audio_out.size(), codec().sample_rate());
+-    }
+-
+-    if (!save_audio(params.output_path, audio_out, codec().sample_rate(),
+-                    false, params.normalize_output)) {
++    if (params.checkpoint_only) return true;
++    if (!finish_audio(params, std::move(audio_out), codec().sample_rate())) {
+         safe_print_error_ln("Pipeline error: save_audio failed to " + params.output_path);
+         return false;
+     }
+@@ -863,6 +928,15 @@ bool Pipeline::synthesize_prompt_codes_locked(const PipelineParams & params, con
+         return false;
+     }
+ 
++    if (!params.save_acoustic_codes.empty()) {
++        if (!save_acoustic_file(params.save_acoustic_codes, res)) {
++            safe_print_error_ln("Could not save the S2 acoustic checkpoint.");
++            return false;
++        }
++        safe_print_ln("Saved acoustic checkpoint to: " + params.save_acoustic_codes);
++        if (params.checkpoint_only) return true;
++    }
++
+     const int32_t offline_decode_stride_frames =
+         params.stream_decode_stride_frames > 0 ? params.stream_decode_stride_frames : 16;
+     double decode_ms = 0.0;

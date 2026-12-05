@@ -1,0 +1,130 @@
+{
+  "candidate": "77002645ef62",
+  "verifiedSourceFiles": 949,
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\77002645ef62-from-bac9d1e42ab6.zip",
+  "bundleSHA256": "4f59d60afb53a981837ab6ce7c84a6fb73bbd4ccc100d395f739db34f8039723",
+  "bundleMembersVerified": true,
+  "sourceDeltaFromPreviousCameraRevision": [
+    "assets/remotion-starter/src/studio/EpisodeScene.tsx",
+    "assets/remotion-starter/src/studio/episode-world.ts",
+    "assets/remotion-starter/src/studio/foot-contact.ts",
+    "references/production.md",
+    "scripts/lock-direction.py"
+  ],
+  "comparison": {
+    "decodedRange": [
+      68,
+      131
+    ],
+    "fps": 30,
+    "sourceFrameSize": [
+      1080,
+      1920
+    ],
+    "analysisFrameSize": [
+      360,
+      640
+    ],
+    "method": "Mean absolute grayscale code difference from the no-ink picture and percent exceeding eight grayscale codes across all pixels and 64 frames. Includes independent H.264 compression. No change to color, materials or lights in strong/subtle/none. Selective also changes receiver layer for specified set objects.",
+    "result": {
+      "strong": {
+        "meanAbsoluteLumaVsNone": 7.556717258029514,
+        "pctPixelsDifferingOver8CodesVsNone": 10.641737196180557
+      },
+      "subtle": {
+        "meanAbsoluteLumaVsNone": 0.9729287380642361,
+        "pctPixelsDifferingOver8CodesVsNone": 3.58709716796875
+      },
+      "none": {
+        "meanAbsoluteLumaVsNone": 0.0,
+        "pctPixelsDifferingOver8CodesVsNone": 0.0
+      },
+      "selective": {
+        "meanAbsoluteLumaVsNone": 0.9983816867404514,
+        "pctPixelsDifferingOver8CodesVsNone": 3.6936781141493054
+      }
+    }
+  },
+  "contactOnInkExcludedFloor": {
+    "withoutRayLayer": {
+      "88": [
+        {
+          "visible": false,
+          "center": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "visible": false,
+          "center": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "94": [
+        {
+          "visible": false,
+          "center": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "visible": false,
+          "center": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "withRayLayer": {
+      "88": [
+        {
+          "visible": true,
+          "center": [
+            1.3417025804519653,
+            0.0010000001057051122,
+            0.07500000041909516
+          ]
+        },
+        {
+          "visible": true,
+          "center": [
+            1.1621367931365967,
+            0.0010000001057051122,
+            -0.07499999646097422
+          ]
+        }
+      ],
+      "94": [
+        {
+          "visible": true,
+          "center": [
+            1.662743091583252,
+            0.0010000001057051122,
+            0.07499999878928065
+          ]
+        },
+        {
+          "visible": true,
+          "center": [
+            1.1621367931365967,
+            0.0010000001057051122,
+            -0.07499999646097422
+          ]
+        }
+      ]
+    }
+  },
+  "export": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-environment-ink.mp4",
+  "exportSHA256": "864eba99128bb6a686e9f9a52177192a8221544a14f1769699858575c328b22e",
+  "baselineMixPreserved": true,
+  "status": "Isolated candidate default. Artistic acceptance, other materials, shadow edge quality, additional environments and integrated fresh production remain open."
+}

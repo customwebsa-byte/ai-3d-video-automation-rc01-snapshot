@@ -1,0 +1,42 @@
+{
+  "bridge": {
+    "patchCenter": [
+      160,
+      520
+    ],
+    "patchRgbMedianOffOn": [
+      [
+        122,
+        78,
+        96
+      ],
+      [
+        122,
+        78,
+        96
+      ]
+    ],
+    "patchLumaDelta": 0.0,
+    "nativePNGComparisonsAreEncoded": true
+  },
+  "scene": {
+    "patchCenter": [
+      160,
+      520
+    ],
+    "patchRgbMedianOffOn": [
+      [
+        29,
+        1,
+        1
+      ],
+      [
+        150,
+        72,
+        30
+      ]
+    ],
+    "patchLumaDelta": 78.4532,
+    "nativePNGComparisonsAreEncoded": true
+  }
+}

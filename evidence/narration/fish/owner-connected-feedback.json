@@ -1,0 +1,24 @@
+{
+  "recorded": "2026-12-03T06:25:30.990714+03:00",
+  "benchmark": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\auditions\\A.wav",
+  "benchmarkHash": "63f73132a4b2e5838aaeb27d228bdafff80c3c639b1496ea96ca289d072b34e3",
+  "delivery": "Approved as the target, including speaking speed, rhythm, personality, emotional delivery and style.",
+  "acousticTarget": "Reduce persistent recognizable synthetic coloration and achieve convincing professional-recording naturalness while retaining the approved delivery.",
+  "transientAssessment": "Owner did not identify isolated clicks or interruptions as the main concern.",
+  "connectedTakes": {
+    "Connected-01.wav": "reviewed by owner, unapproved",
+    "Connected-02.wav": "reviewed by owner, unapproved",
+    "Connected-03.wav": "reviewed by owner, unapproved"
+  },
+  "productionModelSelection": "pending",
+  "identityDisclosure": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\auditions\\Connected-Tonga\\settings.md",
+  "alternateVulkanShort": {
+    "runtimeCompleted": true,
+    "hasNativeWav": true,
+    "wordCount": 8,
+    "expectedWords": 22,
+    "normalizedWordsMatch": false,
+    "acousticCause": "unresolved"
+  },
+  "scope": "No model or production route selected."
+}

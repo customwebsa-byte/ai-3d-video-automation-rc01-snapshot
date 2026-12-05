@@ -1,0 +1,1405 @@
+{
+  "sourceSha256": "c8f67bd705346baede1071773b7fdcf86170dbf2c6ab179357c852010b266940",
+  "expected": "This little sphere is Earth. Pull the camera back, and the bright sphere beside it keeps getting bigger. We are comparing sizes, so their spacing here is an illustration. The Sun is about a hundred and nine times wider than Earth. That is a measurement across one dimension, from one side to the other. Place Earth sized markers along the Sun's diameter and the line explains the comparison. But a line of planets does not tell us how much space is inside the sphere. Width, area and volume grow at different rates. Double a sphere's width while keeping its shape, and its volume grows by a factor of eight. Apply that idea to a ratio as large as this one and the volume difference becomes enormous. NASA's comparison puts the Sun's volume at about one point three million Earth volumes. That is a volume ratio, rather than a claim about tightly packing actual planets inside a hollow star. Now return to the original Earth marker. Nothing about its size has changed. The camera has simply shown the larger reference beside it. A close shot made our planet fill the frame, while the wider shot made the same planet appear tiny. Keeping that marker visible during the move lets us follow the scale change. The camera creates the reveal, and the measurement keeps it honest. One small familiar sphere gives the much larger sphere a meaning.",
+  "recognized": "This little sphere is Earth. Pull the camera back, and the bright sphere beside it keeps getting bigger. We are comparing sizes, so their spacing here is an illustration. The Sun is about 109 times wider than Earth. That is a measurement across one dimension, from one side to the other. Place Earth -size markers along the Sun's diameter, and the line explains the comparison. But a line of planets does not tell us how much space is inside the sphere. Width. Area and volume grow at different rates. Double a sphere's width while keeping its shape, and its volume grows by a factor of 8. Apply that idea to a ratio as large as this one. And the volume difference becomes enormous. NASA's comparison puts the Sun's volume at about 1 .3 million Earth volumes. That is a volume ratio, rather than a claim about tightly packing actual planets inside a hollow star. Now return to the original Earth marker. Nothing about its size has changed. The camera has simply shown the larger reference beside it. A close shot made our planet fill the frame, while the wider shot made the same planet appear tiny. Keeping that marker visible during the move lets us follow the scale change. The camera creates the reveal, and the measurement keeps it honest. One small familiar sphere gives the much larger sphere a meaning.",
+  "normalizedWordsMatch": false,
+  "validTimes": true,
+  "words": [
+    {
+      "w": "This",
+      "s": 0.0,
+      "e": 0.14,
+      "probability": 0.5390209555625916
+    },
+    {
+      "w": "little",
+      "s": 0.14,
+      "e": 0.38,
+      "probability": 0.9884117245674133
+    },
+    {
+      "w": "sphere",
+      "s": 0.38,
+      "e": 0.68,
+      "probability": 0.9937641620635986
+    },
+    {
+      "w": "is",
+      "s": 0.68,
+      "e": 0.92,
+      "probability": 0.9949557185173035
+    },
+    {
+      "w": "Earth.",
+      "s": 0.92,
+      "e": 1.22,
+      "probability": 0.7974666357040405
+    },
+    {
+      "w": "Pull",
+      "s": 1.42,
+      "e": 1.56,
+      "probability": 0.972388505935669
+    },
+    {
+      "w": "the",
+      "s": 1.56,
+      "e": 1.68,
+      "probability": 0.9950632452964783
+    },
+    {
+      "w": "camera",
+      "s": 1.68,
+      "e": 1.86,
+      "probability": 0.9984367489814758
+    },
+    {
+      "w": "back,",
+      "s": 1.86,
+      "e": 2.18,
+      "probability": 0.9987468719482422
+    },
+    {
+      "w": "and",
+      "s": 2.4,
+      "e": 2.46,
+      "probability": 0.9880847334861755
+    },
+    {
+      "w": "the",
+      "s": 2.46,
+      "e": 2.58,
+      "probability": 0.9921128749847412
+    },
+    {
+      "w": "bright",
+      "s": 2.58,
+      "e": 2.8,
+      "probability": 0.9940872192382812
+    },
+    {
+      "w": "sphere",
+      "s": 2.8,
+      "e": 3.06,
+      "probability": 0.995554506778717
+    },
+    {
+      "w": "beside",
+      "s": 3.06,
+      "e": 3.36,
+      "probability": 0.9340419173240662
+    },
+    {
+      "w": "it",
+      "s": 3.36,
+      "e": 3.58,
+      "probability": 0.9882296323776245
+    },
+    {
+      "w": "keeps",
+      "s": 3.58,
+      "e": 3.76,
+      "probability": 0.984455943107605
+    },
+    {
+      "w": "getting",
+      "s": 3.76,
+      "e": 4.06,
+      "probability": 0.9974445104598999
+    },
+    {
+      "w": "bigger.",
+      "s": 4.06,
+      "e": 4.34,
+      "probability": 0.9975200295448303
+    },
+    {
+      "w": "We",
+      "s": 4.56,
+      "e": 4.64,
+      "probability": 0.9908820390701294
+    },
+    {
+      "w": "are",
+      "s": 4.64,
+      "e": 4.74,
+      "probability": 0.8455622792243958
+    },
+    {
+      "w": "comparing",
+      "s": 4.74,
+      "e": 5.14,
+      "probability": 0.9964700937271118
+    },
+    {
+      "w": "sizes,",
+      "s": 5.14,
+      "e": 5.52,
+      "probability": 0.9972779154777527
+    },
+    {
+      "w": "so",
+      "s": 5.78,
+      "e": 5.94,
+      "probability": 0.989231288433075
+    },
+    {
+      "w": "their",
+      "s": 5.94,
+      "e": 6.1,
+      "probability": 0.8640738725662231
+    },
+    {
+      "w": "spacing",
+      "s": 6.1,
+      "e": 6.38,
+      "probability": 0.9990235567092896
+    },
+    {
+      "w": "here",
+      "s": 6.38,
+      "e": 6.66,
+      "probability": 0.981105387210846
+    },
+    {
+      "w": "is",
+      "s": 6.66,
+      "e": 6.78,
+      "probability": 0.9955334663391113
+    },
+    {
+      "w": "an",
+      "s": 6.78,
+      "e": 6.88,
+      "probability": 0.9902273416519165
+    },
+    {
+      "w": "illustration.",
+      "s": 6.88,
+      "e": 7.26,
+      "probability": 0.9977325201034546
+    },
+    {
+      "w": "The",
+      "s": 7.64,
+      "e": 7.66,
+      "probability": 0.9294590950012207
+    },
+    {
+      "w": "Sun",
+      "s": 7.66,
+      "e": 7.82,
+      "probability": 0.5669833421707153
+    },
+    {
+      "w": "is",
+      "s": 7.82,
+      "e": 7.96,
+      "probability": 0.9959266185760498
+    },
+    {
+      "w": "about",
+      "s": 7.96,
+      "e": 8.14,
+      "probability": 0.9941233992576599
+    },
+    {
+      "w": "109",
+      "s": 8.14,
+      "e": 8.6,
+      "probability": 0.8139020204544067
+    },
+    {
+      "w": "times",
+      "s": 8.6,
+      "e": 9.12,
+      "probability": 0.9727363586425781
+    },
+    {
+      "w": "wider",
+      "s": 9.12,
+      "e": 9.38,
+      "probability": 0.9862523674964905
+    },
+    {
+      "w": "than",
+      "s": 9.38,
+      "e": 9.56,
+      "probability": 0.995894193649292
+    },
+    {
+      "w": "Earth.",
+      "s": 9.56,
+      "e": 9.76,
+      "probability": 0.9753692746162415
+    },
+    {
+      "w": "That",
+      "s": 9.88,
+      "e": 10.04,
+      "probability": 0.9891790151596069
+    },
+    {
+      "w": "is",
+      "s": 10.04,
+      "e": 10.16,
+      "probability": 0.9881553649902344
+    },
+    {
+      "w": "a",
+      "s": 10.16,
+      "e": 10.3,
+      "probability": 0.9869266152381897
+    },
+    {
+      "w": "measurement",
+      "s": 10.3,
+      "e": 10.56,
+      "probability": 0.9973790645599365
+    },
+    {
+      "w": "across",
+      "s": 10.56,
+      "e": 11.0,
+      "probability": 0.9949197173118591
+    },
+    {
+      "w": "one",
+      "s": 11.0,
+      "e": 11.36,
+      "probability": 0.9664611220359802
+    },
+    {
+      "w": "dimension,",
+      "s": 11.36,
+      "e": 11.78,
+      "probability": 0.9978111386299133
+    },
+    {
+      "w": "from",
+      "s": 11.98,
+      "e": 12.14,
+      "probability": 0.9976689219474792
+    },
+    {
+      "w": "one",
+      "s": 12.14,
+      "e": 12.38,
+      "probability": 0.997011661529541
+    },
+    {
+      "w": "side",
+      "s": 12.38,
+      "e": 12.68,
+      "probability": 0.9983618855476379
+    },
+    {
+      "w": "to",
+      "s": 12.68,
+      "e": 12.88,
+      "probability": 0.9851585030555725
+    },
+    {
+      "w": "the",
+      "s": 12.88,
+      "e": 13.0,
+      "probability": 0.9896184802055359
+    },
+    {
+      "w": "other.",
+      "s": 13.0,
+      "e": 13.2,
+      "probability": 0.9991962313652039
+    },
+    {
+      "w": "Place",
+      "s": 13.46,
+      "e": 13.58,
+      "probability": 0.9828827977180481
+    },
+    {
+      "w": "Earth",
+      "s": 13.58,
+      "e": 13.88,
+      "probability": 0.9017623066902161
+    },
+    {
+      "w": "-size",
+      "s": 13.88,
+      "e": 14.12,
+      "probability": 0.6240692436695099
+    },
+    {
+      "w": "markers",
+      "s": 14.12,
+      "e": 14.46,
+      "probability": 0.9911578297615051
+    },
+    {
+      "w": "along",
+      "s": 14.46,
+      "e": 14.82,
+      "probability": 0.9961673617362976
+    },
+    {
+      "w": "the",
+      "s": 14.82,
+      "e": 15.0,
+      "probability": 0.9967939257621765
+    },
+    {
+      "w": "Sun's",
+      "s": 15.0,
+      "e": 15.24,
+      "probability": 0.9397978782653809
+    },
+    {
+      "w": "diameter,",
+      "s": 15.24,
+      "e": 15.58,
+      "probability": 0.9891743659973145
+    },
+    {
+      "w": "and",
+      "s": 15.8,
+      "e": 15.92,
+      "probability": 0.9952613711357117
+    },
+    {
+      "w": "the",
+      "s": 15.92,
+      "e": 16.08,
+      "probability": 0.9942732453346252
+    },
+    {
+      "w": "line",
+      "s": 16.08,
+      "e": 16.26,
+      "probability": 0.9874167442321777
+    },
+    {
+      "w": "explains",
+      "s": 16.26,
+      "e": 16.64,
+      "probability": 0.9898950457572937
+    },
+    {
+      "w": "the",
+      "s": 16.64,
+      "e": 16.84,
+      "probability": 0.9970293045043945
+    },
+    {
+      "w": "comparison.",
+      "s": 16.84,
+      "e": 17.22,
+      "probability": 0.998734176158905
+    },
+    {
+      "w": "But",
+      "s": 17.48,
+      "e": 17.56,
+      "probability": 0.991640567779541
+    },
+    {
+      "w": "a",
+      "s": 17.56,
+      "e": 17.7,
+      "probability": 0.970173716545105
+    },
+    {
+      "w": "line",
+      "s": 17.7,
+      "e": 17.86,
+      "probability": 0.9978148937225342
+    },
+    {
+      "w": "of",
+      "s": 17.86,
+      "e": 18.02,
+      "probability": 0.9981682300567627
+    },
+    {
+      "w": "planets",
+      "s": 18.02,
+      "e": 18.34,
+      "probability": 0.9651362299919128
+    },
+    {
+      "w": "does",
+      "s": 18.34,
+      "e": 18.58,
+      "probability": 0.9729583859443665
+    },
+    {
+      "w": "not",
+      "s": 18.58,
+      "e": 18.8,
+      "probability": 0.9912795424461365
+    },
+    {
+      "w": "tell",
+      "s": 18.8,
+      "e": 19.0,
+      "probability": 0.9967343807220459
+    },
+    {
+      "w": "us",
+      "s": 19.0,
+      "e": 19.18,
+      "probability": 0.996723473072052
+    },
+    {
+      "w": "how",
+      "s": 19.18,
+      "e": 19.32,
+      "probability": 0.9951180219650269
+    },
+    {
+      "w": "much",
+      "s": 19.32,
+      "e": 19.46,
+      "probability": 0.9948523640632629
+    },
+    {
+      "w": "space",
+      "s": 19.46,
+      "e": 19.74,
+      "probability": 0.9954854846000671
+    },
+    {
+      "w": "is",
+      "s": 19.74,
+      "e": 19.92,
+      "probability": 0.9951169490814209
+    },
+    {
+      "w": "inside",
+      "s": 19.92,
+      "e": 20.24,
+      "probability": 0.9976816177368164
+    },
+    {
+      "w": "the",
+      "s": 20.24,
+      "e": 20.42,
+      "probability": 0.9871419668197632
+    },
+    {
+      "w": "sphere.",
+      "s": 20.42,
+      "e": 20.7,
+      "probability": 0.9983660578727722
+    },
+    {
+      "w": "Width.",
+      "s": 20.96,
+      "e": 21.08,
+      "probability": 0.7516710162162781
+    },
+    {
+      "w": "Area",
+      "s": 21.38,
+      "e": 21.52,
+      "probability": 0.9782968759536743
+    },
+    {
+      "w": "and",
+      "s": 21.52,
+      "e": 21.84,
+      "probability": 0.990391731262207
+    },
+    {
+      "w": "volume",
+      "s": 21.84,
+      "e": 22.14,
+      "probability": 0.9119829535484314
+    },
+    {
+      "w": "grow",
+      "s": 22.14,
+      "e": 22.44,
+      "probability": 0.9791060090065002
+    },
+    {
+      "w": "at",
+      "s": 22.44,
+      "e": 22.6,
+      "probability": 0.9980350136756897
+    },
+    {
+      "w": "different",
+      "s": 22.6,
+      "e": 22.84,
+      "probability": 0.9979313611984253
+    },
+    {
+      "w": "rates.",
+      "s": 22.84,
+      "e": 23.14,
+      "probability": 0.9921833872795105
+    },
+    {
+      "w": "Double",
+      "s": 23.5,
+      "e": 23.66,
+      "probability": 0.9614395499229431
+    },
+    {
+      "w": "a",
+      "s": 23.66,
+      "e": 23.84,
+      "probability": 0.7986308932304382
+    },
+    {
+      "w": "sphere's",
+      "s": 23.84,
+      "e": 24.22,
+      "probability": 0.9868119359016418
+    },
+    {
+      "w": "width",
+      "s": 24.22,
+      "e": 24.38,
+      "probability": 0.9954838752746582
+    },
+    {
+      "w": "while",
+      "s": 24.38,
+      "e": 24.62,
+      "probability": 0.8922038078308105
+    },
+    {
+      "w": "keeping",
+      "s": 24.62,
+      "e": 24.86,
+      "probability": 0.9984104633331299
+    },
+    {
+      "w": "its",
+      "s": 24.86,
+      "e": 25.04,
+      "probability": 0.9783667922019958
+    },
+    {
+      "w": "shape,",
+      "s": 25.04,
+      "e": 25.28,
+      "probability": 0.9987924098968506
+    },
+    {
+      "w": "and",
+      "s": 25.4,
+      "e": 25.5,
+      "probability": 0.9950351715087891
+    },
+    {
+      "w": "its",
+      "s": 25.5,
+      "e": 25.64,
+      "probability": 0.9686272144317627
+    },
+    {
+      "w": "volume",
+      "s": 25.64,
+      "e": 25.94,
+      "probability": 0.9978293776512146
+    },
+    {
+      "w": "grows",
+      "s": 25.94,
+      "e": 26.18,
+      "probability": 0.997092604637146
+    },
+    {
+      "w": "by",
+      "s": 26.18,
+      "e": 26.4,
+      "probability": 0.9973613619804382
+    },
+    {
+      "w": "a",
+      "s": 26.4,
+      "e": 26.52,
+      "probability": 0.9971784353256226
+    },
+    {
+      "w": "factor",
+      "s": 26.52,
+      "e": 26.7,
+      "probability": 0.9991979002952576
+    },
+    {
+      "w": "of",
+      "s": 26.7,
+      "e": 26.92,
+      "probability": 0.9983441829681396
+    },
+    {
+      "w": "8.",
+      "s": 26.92,
+      "e": 27.12,
+      "probability": 0.7331157922744751
+    },
+    {
+      "w": "Apply",
+      "s": 27.3,
+      "e": 27.56,
+      "probability": 0.990029513835907
+    },
+    {
+      "w": "that",
+      "s": 27.56,
+      "e": 27.74,
+      "probability": 0.9924769997596741
+    },
+    {
+      "w": "idea",
+      "s": 27.74,
+      "e": 27.98,
+      "probability": 0.9956640601158142
+    },
+    {
+      "w": "to",
+      "s": 27.98,
+      "e": 28.18,
+      "probability": 0.9978310465812683
+    },
+    {
+      "w": "a",
+      "s": 28.18,
+      "e": 28.3,
+      "probability": 0.9953435063362122
+    },
+    {
+      "w": "ratio",
+      "s": 28.3,
+      "e": 28.54,
+      "probability": 0.9966889023780823
+    },
+    {
+      "w": "as",
+      "s": 28.54,
+      "e": 28.76,
+      "probability": 0.9942939877510071
+    },
+    {
+      "w": "large",
+      "s": 28.76,
+      "e": 28.96,
+      "probability": 0.997894823551178
+    },
+    {
+      "w": "as",
+      "s": 28.96,
+      "e": 29.16,
+      "probability": 0.9957177042961121
+    },
+    {
+      "w": "this",
+      "s": 29.16,
+      "e": 29.3,
+      "probability": 0.9983242154121399
+    },
+    {
+      "w": "one.",
+      "s": 29.3,
+      "e": 29.54,
+      "probability": 0.9978334307670593
+    },
+    {
+      "w": "And",
+      "s": 29.54,
+      "e": 29.8,
+      "probability": 0.5668550729751587
+    },
+    {
+      "w": "the",
+      "s": 29.8,
+      "e": 29.92,
+      "probability": 0.9838431477546692
+    },
+    {
+      "w": "volume",
+      "s": 29.92,
+      "e": 30.2,
+      "probability": 0.986026406288147
+    },
+    {
+      "w": "difference",
+      "s": 30.2,
+      "e": 30.5,
+      "probability": 0.9962970614433289
+    },
+    {
+      "w": "becomes",
+      "s": 30.5,
+      "e": 30.84,
+      "probability": 0.9936209321022034
+    },
+    {
+      "w": "enormous.",
+      "s": 30.84,
+      "e": 31.24,
+      "probability": 0.9971754550933838
+    },
+    {
+      "w": "NASA's",
+      "s": 31.72,
+      "e": 31.94,
+      "probability": 0.9922583103179932
+    },
+    {
+      "w": "comparison",
+      "s": 31.94,
+      "e": 32.32,
+      "probability": 0.988040030002594
+    },
+    {
+      "w": "puts",
+      "s": 32.32,
+      "e": 32.54,
+      "probability": 0.9944155216217041
+    },
+    {
+      "w": "the",
+      "s": 32.54,
+      "e": 32.74,
+      "probability": 0.9945937991142273
+    },
+    {
+      "w": "Sun's",
+      "s": 32.74,
+      "e": 33.02,
+      "probability": 0.693717285990715
+    },
+    {
+      "w": "volume",
+      "s": 33.02,
+      "e": 33.22,
+      "probability": 0.9909175038337708
+    },
+    {
+      "w": "at",
+      "s": 33.22,
+      "e": 33.42,
+      "probability": 0.9878963232040405
+    },
+    {
+      "w": "about",
+      "s": 33.42,
+      "e": 33.58,
+      "probability": 0.9884329438209534
+    },
+    {
+      "w": "1",
+      "s": 33.58,
+      "e": 33.92,
+      "probability": 0.9896809458732605
+    },
+    {
+      "w": ".3",
+      "s": 33.92,
+      "e": 34.3,
+      "probability": 0.9951159656047821
+    },
+    {
+      "w": "million",
+      "s": 34.3,
+      "e": 34.5,
+      "probability": 0.9651075601577759
+    },
+    {
+      "w": "Earth",
+      "s": 34.5,
+      "e": 34.8,
+      "probability": 0.8667527437210083
+    },
+    {
+      "w": "volumes.",
+      "s": 34.8,
+      "e": 35.18,
+      "probability": 0.9561785459518433
+    },
+    {
+      "w": "That",
+      "s": 35.36,
+      "e": 35.46,
+      "probability": 0.9925779700279236
+    },
+    {
+      "w": "is",
+      "s": 35.46,
+      "e": 35.56,
+      "probability": 0.9892613887786865
+    },
+    {
+      "w": "a",
+      "s": 35.56,
+      "e": 35.7,
+      "probability": 0.9809823632240295
+    },
+    {
+      "w": "volume",
+      "s": 35.7,
+      "e": 35.94,
+      "probability": 0.9906169772148132
+    },
+    {
+      "w": "ratio,",
+      "s": 35.94,
+      "e": 36.4,
+      "probability": 0.9951519966125488
+    },
+    {
+      "w": "rather",
+      "s": 36.54,
+      "e": 36.78,
+      "probability": 0.9940462112426758
+    },
+    {
+      "w": "than",
+      "s": 36.78,
+      "e": 37.0,
+      "probability": 0.9977144002914429
+    },
+    {
+      "w": "a",
+      "s": 37.0,
+      "e": 37.1,
+      "probability": 0.9785877466201782
+    },
+    {
+      "w": "claim",
+      "s": 37.1,
+      "e": 37.28,
+      "probability": 0.9983219504356384
+    },
+    {
+      "w": "about",
+      "s": 37.28,
+      "e": 37.52,
+      "probability": 0.977462649345398
+    },
+    {
+      "w": "tightly",
+      "s": 37.52,
+      "e": 37.78,
+      "probability": 0.9971160888671875
+    },
+    {
+      "w": "packing",
+      "s": 37.78,
+      "e": 38.16,
+      "probability": 0.9741227030754089
+    },
+    {
+      "w": "actual",
+      "s": 38.16,
+      "e": 38.56,
+      "probability": 0.9952757358551025
+    },
+    {
+      "w": "planets",
+      "s": 38.56,
+      "e": 38.9,
+      "probability": 0.9954196214675903
+    },
+    {
+      "w": "inside",
+      "s": 38.9,
+      "e": 39.22,
+      "probability": 0.9960269927978516
+    },
+    {
+      "w": "a",
+      "s": 39.22,
+      "e": 39.38,
+      "probability": 0.9934651255607605
+    },
+    {
+      "w": "hollow",
+      "s": 39.38,
+      "e": 39.5,
+      "probability": 0.9407588839530945
+    },
+    {
+      "w": "star.",
+      "s": 39.5,
+      "e": 39.86,
+      "probability": 0.996321439743042
+    },
+    {
+      "w": "Now",
+      "s": 40.1,
+      "e": 40.24,
+      "probability": 0.9959568381309509
+    },
+    {
+      "w": "return",
+      "s": 40.24,
+      "e": 40.54,
+      "probability": 0.8442919850349426
+    },
+    {
+      "w": "to",
+      "s": 40.54,
+      "e": 40.76,
+      "probability": 0.997772753238678
+    },
+    {
+      "w": "the",
+      "s": 40.76,
+      "e": 40.86,
+      "probability": 0.9984468817710876
+    },
+    {
+      "w": "original",
+      "s": 40.86,
+      "e": 41.18,
+      "probability": 0.9722228646278381
+    },
+    {
+      "w": "Earth",
+      "s": 41.18,
+      "e": 41.52,
+      "probability": 0.932176411151886
+    },
+    {
+      "w": "marker.",
+      "s": 41.52,
+      "e": 41.8,
+      "probability": 0.9813616871833801
+    },
+    {
+      "w": "Nothing",
+      "s": 42.08,
+      "e": 42.28,
+      "probability": 0.9935682415962219
+    },
+    {
+      "w": "about",
+      "s": 42.28,
+      "e": 42.52,
+      "probability": 0.9992486834526062
+    },
+    {
+      "w": "its",
+      "s": 42.52,
+      "e": 42.66,
+      "probability": 0.9665329456329346
+    },
+    {
+      "w": "size",
+      "s": 42.66,
+      "e": 42.88,
+      "probability": 0.9978221654891968
+    },
+    {
+      "w": "has",
+      "s": 42.88,
+      "e": 43.06,
+      "probability": 0.9942383766174316
+    },
+    {
+      "w": "changed.",
+      "s": 43.06,
+      "e": 43.46,
+      "probability": 0.999309778213501
+    },
+    {
+      "w": "The",
+      "s": 43.58,
+      "e": 43.68,
+      "probability": 0.9968780279159546
+    },
+    {
+      "w": "camera",
+      "s": 43.68,
+      "e": 43.88,
+      "probability": 0.9992226362228394
+    },
+    {
+      "w": "has",
+      "s": 43.88,
+      "e": 44.1,
+      "probability": 0.9949100613594055
+    },
+    {
+      "w": "simply",
+      "s": 44.1,
+      "e": 44.32,
+      "probability": 0.9962617754936218
+    },
+    {
+      "w": "shown",
+      "s": 44.32,
+      "e": 44.54,
+      "probability": 0.9967801570892334
+    },
+    {
+      "w": "the",
+      "s": 44.54,
+      "e": 44.72,
+      "probability": 0.9904160499572754
+    },
+    {
+      "w": "larger",
+      "s": 44.72,
+      "e": 45.04,
+      "probability": 0.9929418563842773
+    },
+    {
+      "w": "reference",
+      "s": 45.04,
+      "e": 45.4,
+      "probability": 0.9962104558944702
+    },
+    {
+      "w": "beside",
+      "s": 45.4,
+      "e": 45.78,
+      "probability": 0.9965780377388
+    },
+    {
+      "w": "it.",
+      "s": 45.78,
+      "e": 46.0,
+      "probability": 0.9979643821716309
+    },
+    {
+      "w": "A",
+      "s": 46.06,
+      "e": 46.18,
+      "probability": 0.989947497844696
+    },
+    {
+      "w": "close",
+      "s": 46.18,
+      "e": 46.44,
+      "probability": 0.989963710308075
+    },
+    {
+      "w": "shot",
+      "s": 46.44,
+      "e": 46.74,
+      "probability": 0.9949706196784973
+    },
+    {
+      "w": "made",
+      "s": 46.74,
+      "e": 46.96,
+      "probability": 0.9983310103416443
+    },
+    {
+      "w": "our",
+      "s": 46.96,
+      "e": 47.12,
+      "probability": 0.995439350605011
+    },
+    {
+      "w": "planet",
+      "s": 47.12,
+      "e": 47.4,
+      "probability": 0.9974013566970825
+    },
+    {
+      "w": "fill",
+      "s": 47.4,
+      "e": 47.62,
+      "probability": 0.9959139227867126
+    },
+    {
+      "w": "the",
+      "s": 47.62,
+      "e": 47.76,
+      "probability": 0.9969751834869385
+    },
+    {
+      "w": "frame,",
+      "s": 47.76,
+      "e": 48.02,
+      "probability": 0.998960018157959
+    },
+    {
+      "w": "while",
+      "s": 48.14,
+      "e": 48.24,
+      "probability": 0.9890605211257935
+    },
+    {
+      "w": "the",
+      "s": 48.24,
+      "e": 48.36,
+      "probability": 0.9532620906829834
+    },
+    {
+      "w": "wider",
+      "s": 48.36,
+      "e": 48.58,
+      "probability": 0.996364414691925
+    },
+    {
+      "w": "shot",
+      "s": 48.58,
+      "e": 48.88,
+      "probability": 0.9975842237472534
+    },
+    {
+      "w": "made",
+      "s": 48.88,
+      "e": 49.06,
+      "probability": 0.998704195022583
+    },
+    {
+      "w": "the",
+      "s": 49.06,
+      "e": 49.22,
+      "probability": 0.9931043982505798
+    },
+    {
+      "w": "same",
+      "s": 49.22,
+      "e": 49.44,
+      "probability": 0.9990436434745789
+    },
+    {
+      "w": "planet",
+      "s": 49.44,
+      "e": 49.72,
+      "probability": 0.9951401948928833
+    },
+    {
+      "w": "appear",
+      "s": 49.72,
+      "e": 49.96,
+      "probability": 0.99901282787323
+    },
+    {
+      "w": "tiny.",
+      "s": 49.96,
+      "e": 50.26,
+      "probability": 0.997077465057373
+    },
+    {
+      "w": "Keeping",
+      "s": 50.52,
+      "e": 50.68,
+      "probability": 0.9967132806777954
+    },
+    {
+      "w": "that",
+      "s": 50.68,
+      "e": 50.9,
+      "probability": 0.9847955703735352
+    },
+    {
+      "w": "marker",
+      "s": 50.9,
+      "e": 51.18,
+      "probability": 0.9972761273384094
+    },
+    {
+      "w": "visible",
+      "s": 51.18,
+      "e": 51.48,
+      "probability": 0.9993419051170349
+    },
+    {
+      "w": "during",
+      "s": 51.48,
+      "e": 51.74,
+      "probability": 0.9985135197639465
+    },
+    {
+      "w": "the",
+      "s": 51.74,
+      "e": 51.9,
+      "probability": 0.9938931465148926
+    },
+    {
+      "w": "move",
+      "s": 51.9,
+      "e": 52.12,
+      "probability": 0.9976544976234436
+    },
+    {
+      "w": "lets",
+      "s": 52.12,
+      "e": 52.3,
+      "probability": 0.9429249167442322
+    },
+    {
+      "w": "us",
+      "s": 52.3,
+      "e": 52.5,
+      "probability": 0.9990028738975525
+    },
+    {
+      "w": "follow",
+      "s": 52.5,
+      "e": 52.72,
+      "probability": 0.9989258646965027
+    },
+    {
+      "w": "the",
+      "s": 52.72,
+      "e": 52.88,
+      "probability": 0.9973065853118896
+    },
+    {
+      "w": "scale",
+      "s": 52.88,
+      "e": 53.12,
+      "probability": 0.9961699843406677
+    },
+    {
+      "w": "change.",
+      "s": 53.12,
+      "e": 53.44,
+      "probability": 0.9987583160400391
+    },
+    {
+      "w": "The",
+      "s": 53.62,
+      "e": 53.7,
+      "probability": 0.9964319467544556
+    },
+    {
+      "w": "camera",
+      "s": 53.7,
+      "e": 53.9,
+      "probability": 0.9994951486587524
+    },
+    {
+      "w": "creates",
+      "s": 53.9,
+      "e": 54.22,
+      "probability": 0.9990193843841553
+    },
+    {
+      "w": "the",
+      "s": 54.22,
+      "e": 54.42,
+      "probability": 0.9972537159919739
+    },
+    {
+      "w": "reveal,",
+      "s": 54.42,
+      "e": 54.72,
+      "probability": 0.9872044324874878
+    },
+    {
+      "w": "and",
+      "s": 54.9,
+      "e": 54.98,
+      "probability": 0.9982956051826477
+    },
+    {
+      "w": "the",
+      "s": 54.98,
+      "e": 55.06,
+      "probability": 0.997282862663269
+    },
+    {
+      "w": "measurement",
+      "s": 55.06,
+      "e": 55.32,
+      "probability": 0.9956353306770325
+    },
+    {
+      "w": "keeps",
+      "s": 55.32,
+      "e": 55.58,
+      "probability": 0.9982919096946716
+    },
+    {
+      "w": "it",
+      "s": 55.58,
+      "e": 55.76,
+      "probability": 0.9985659718513489
+    },
+    {
+      "w": "honest.",
+      "s": 55.76,
+      "e": 55.96,
+      "probability": 0.9989987015724182
+    },
+    {
+      "w": "One",
+      "s": 56.22,
+      "e": 56.38,
+      "probability": 0.9814181923866272
+    },
+    {
+      "w": "small",
+      "s": 56.38,
+      "e": 56.62,
+      "probability": 0.9978583455085754
+    },
+    {
+      "w": "familiar",
+      "s": 56.62,
+      "e": 56.92,
+      "probability": 0.9739034175872803
+    },
+    {
+      "w": "sphere",
+      "s": 56.92,
+      "e": 57.26,
+      "probability": 0.9983590245246887
+    },
+    {
+      "w": "gives",
+      "s": 57.26,
+      "e": 57.48,
+      "probability": 0.9927234053611755
+    },
+    {
+      "w": "the",
+      "s": 57.48,
+      "e": 57.68,
+      "probability": 0.9838885068893433
+    },
+    {
+      "w": "much",
+      "s": 57.68,
+      "e": 57.86,
+      "probability": 0.9913175106048584
+    },
+    {
+      "w": "larger",
+      "s": 57.86,
+      "e": 58.2,
+      "probability": 0.9957641363143921
+    },
+    {
+      "w": "sphere",
+      "s": 58.2,
+      "e": 58.44,
+      "probability": 0.9967604279518127
+    },
+    {
+      "w": "a",
+      "s": 58.44,
+      "e": 58.58,
+      "probability": 0.8787862658500671
+    },
+    {
+      "w": "meaning.",
+      "s": 58.58,
+      "e": 58.7,
+      "probability": 0.9967093467712402
+    }
+  ],
+  "recognizedRaw": "This little sphere is Earth. Pull the camera back, and the bright sphere beside it keeps getting bigger. We are comparing sizes, so their spacing here is an illustration. The Sun is about 109 times wider than Earth. That is a measurement across one dimension, from one side to the other. Place Earth -size markers along the Sun's diameter, and the line explains the comparison. But a line of planets does not tell us how much space is inside the sphere. Width. Area and volume grow at different rates. Double a sphere's width while keeping its shape, and its volume grows by a factor of 8. Apply that idea to a ratio as large as this one. And the volume difference becomes enormous. NASA's comparison puts the Sun's volume at about 1 .3 million Earth volumes. That is a volume ratio, rather than a claim about tightly packing actual planets inside a hollow star. Now return to the original Earth marker. Nothing about its size has changed. The camera has simply shown the larger reference beside it. A close shot made our planet fill the frame, while the wider shot made the same planet appear tiny. Keeping that marker visible during the move lets us follow the scale change. The camera creates the reveal, and the measurement keeps it honest. One small familiar sphere gives the much larger sphere a meaning. Thank you for watching.",
+  "review": {
+    "kind": "partial user listening correction",
+    "reviewer": "User",
+    "verbatimFeedback": "It ends at “a meaning”",
+    "rawAuditPath": "voice/speech-audit.raw.json",
+    "rawAuditSha256": "28f3a6f198491d9012fc3e28cbcdd41274fabb7860cf75cb89b28d2551d276b3",
+    "correction": "Remove the four unsupported recognizer-only closing words from derived timing/caption data",
+    "remainingReview": "Numeric renderings and other word timings are still provisional; no full narration/mix approval inferred"
+  }
+}

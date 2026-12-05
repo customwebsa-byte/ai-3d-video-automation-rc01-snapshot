@@ -1,0 +1,43 @@
+{
+  "accepted": true,
+  "reviewer": "User",
+  "question": "In the scale ending audio above, does the narrator say anything after “a meaning”?",
+  "verbatimFeedback": "It ends at “a meaning”",
+  "reviewedAudioPath": "assets/verification/2026-11-22/listening-review/scale-ending-original.wav",
+  "reviewedAudioSha256": "e92f13637166d12313d2a160324788d586bd479c852e7277c0c1c28cfc622304",
+  "reviewedSourceRangeSeconds": [
+    54.5,
+    58.88
+  ],
+  "sourceNarrationSha256": "c8f67bd705346baede1071773b7fdcf86170dbf2c6ab179357c852010b266940",
+  "removedRecognizerWords": [
+    {
+      "w": "Thank",
+      "s": 58.7,
+      "e": 58.7,
+      "probability": 0.010847496800124645
+    },
+    {
+      "w": "you",
+      "s": 58.7,
+      "e": 58.7,
+      "probability": 0.9495465159416199
+    },
+    {
+      "w": "for",
+      "s": 58.7,
+      "e": 58.7,
+      "probability": 0.372050940990448
+    },
+    {
+      "w": "watching.",
+      "s": 58.7,
+      "e": 58.8,
+      "probability": 0.6282728314399719
+    }
+  ],
+  "interpretation": "The appended closing phrase is an ASR artifact, not an approved spoken addition",
+  "scope": "Scale ending only; remaining speech timings and complete mix listening still open",
+  "narrationAudioModified": false,
+  "generationSettingsModified": false
+}

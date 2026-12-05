@@ -1,0 +1,30 @@
+{
+  "release": "ab337917bfaa",
+  "checkedSourceFiles": 949,
+  "deltaBundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\ab337917bfaa-from-bac9d1e42ab6.zip",
+  "bundleSHA256": "2b24e00ffe353b9abba5a8322b3cdf51cb7f507b4bff22f7b812448eb69a9e74",
+  "deltaContents": [
+    "SKILL.md",
+    "assets/remotion-starter/DIRECTING.md",
+    "assets/remotion-starter/src/studio/EpisodeScene.tsx",
+    "assets/remotion-starter/src/studio/action-camera.ts",
+    "assets/remotion-starter/src/studio/foot-contact.ts",
+    "assets/remotion-starter/src/studio/human-walker.ts",
+    "assets/remotion-starter/src/videos/bridge/toon.ts",
+    "assets/voice/model-lock.json",
+    "references/production.md",
+    "scripts/lock-direction.py",
+    "scripts/setup-render.ps1",
+    "scripts/setup-voice.ps1",
+    "scripts/test-direction-handoff.py",
+    "scripts/test-production-handoff.cjs"
+  ],
+  "picture": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-camera-continuous.mp4",
+  "exportSHA256": "d1dca93bb30b2fae39aed3018ccc0908eb118c66abc237008d3b1321b8a7d1d5",
+  "checkedAudioMixSHA256": "68fe746a3da9497a36f6d7ea8b02494604fd5d0901ec729a85d842bbf3b7109d",
+  "lockedDirectionSHA256": "af4258894c3a5544007b4f26d8a65241e7828cbc556de7b44965da4c3da8e645",
+  "baseline": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-foot-support.mp4",
+  "sameDirectionBeforeCameraMathFix": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-camera-handoff-revised.mp4",
+  "role": "G2 engineering comparison on existing narration, character, set and lights",
+  "newProductionAcceptance": false
+}

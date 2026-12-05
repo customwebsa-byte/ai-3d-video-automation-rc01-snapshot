@@ -1,0 +1,54 @@
+{
+  "trial": "drama-tonga-vulkan-01",
+  "removedGeneratedScratchBytes": 27920166,
+  "files": [
+    {
+      "path": "audiocpp-gguf/ab1452d14ca45635/.gitattributes",
+      "bytes": 1570,
+      "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930"
+    },
+    {
+      "path": "audiocpp-gguf/ab1452d14ca45635/chat_template.jinja",
+      "bytes": 7756,
+      "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+    },
+    {
+      "path": "audiocpp-gguf/ab1452d14ca45635/config.json",
+      "bytes": 5534,
+      "sha256": "aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111"
+    },
+    {
+      "path": "audiocpp-gguf/ab1452d14ca45635/LICENSE",
+      "bytes": 19685,
+      "sha256": "733a32442087acbda12ecafe8e71eb8ee5890c89b50ce7ac4ea3777faa3c823e"
+    },
+    {
+      "path": "audiocpp-gguf/ab1452d14ca45635/model.safetensors.index.json",
+      "bytes": 6880196,
+      "sha256": "a8e9aca4e9fddca51f03fad63f52c82c470e98e28b6b0b1b1562dbe6456b50bb"
+    },
+    {
+      "path": "audiocpp-gguf/ab1452d14ca45635/README.md",
+      "bytes": 7996,
+      "sha256": "6d147e079b87e0b9bb4e1c899f75da3e658754933457a3ca753ca9912d1f5e10"
+    },
+    {
+      "path": "audiocpp-gguf/ab1452d14ca45635/special_tokens_map.json",
+      "bytes": 102779,
+      "sha256": "08aed9e321dc05275ac68cf883bfa96006b3fc09ff5cccadf262b6bce0873adb"
+    },
+    {
+      "path": "audiocpp-gguf/ab1452d14ca45635/tokenizer.json",
+      "bytes": 20791070,
+      "sha256": "0e9b9db76b2f0389b04b6ef057a2ac3b89100b7e96f2dd7034d19580a09654d6"
+    },
+    {
+      "path": "audiocpp-gguf/ab1452d14ca45635/tokenizer_config.json",
+      "bytes": 103580,
+      "sha256": "00e800279d8436c324b924e97872c7eacd2b19406aa0fe71eeb557b4cd53aa3e"
+    }
+  ],
+  "scratchRemoved": true,
+  "sourceCheckpointPreserved": true,
+  "runLogPreserved": true
+}

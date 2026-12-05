@@ -1,0 +1,10 @@
+{
+  "threeRevision": "182",
+  "identifiedCacheBehavior": true,
+  "colorAndDataSeparated": true,
+  "independentRepeat": [
+    2,
+    3
+  ],
+  "scope": "Actual texture factories instantiated with a canvas stub. No pixels, WebGL or artistic review."
+}

@@ -1,0 +1,71 @@
+{
+  "trials": [
+    {
+      "radius": 0.124,
+      "chamberHeight": 0.219,
+      "approaches": [
+        {
+          "face": 1,
+          "paneDistanceMetres": 0.9083343295508435
+        },
+        {
+          "face": 2,
+          "paneDistanceMetres": 0.9083343259990213
+        },
+        {
+          "face": 3,
+          "paneDistanceMetres": 0.9083343296453135
+        },
+        {
+          "face": 4,
+          "paneDistanceMetres": 0.9083343295508437
+        },
+        {
+          "face": 5,
+          "paneDistanceMetres": 0.9083343259990218
+        },
+        {
+          "face": 6,
+          "paneDistanceMetres": 0.9083343296453135
+        }
+      ],
+      "separateGlassDraws": 1,
+      "shellDraws": 1,
+      "meshTriangles": 396
+    },
+    {
+      "radius": 0.245,
+      "chamberHeight": 0.405,
+      "approaches": [
+        {
+          "face": 1,
+          "paneDistanceMetres": 0.8188863765339243
+        },
+        {
+          "face": 2,
+          "paneDistanceMetres": 0.8188863769173622
+        },
+        {
+          "face": 3,
+          "paneDistanceMetres": 0.8188863737640284
+        },
+        {
+          "face": 4,
+          "paneDistanceMetres": 0.8188863765339243
+        },
+        {
+          "face": 5,
+          "paneDistanceMetres": 0.818886376917362
+        },
+        {
+          "face": 6,
+          "paneDistanceMetres": 0.818886373764028
+        }
+      ],
+      "separateGlassDraws": 1,
+      "shellDraws": 1,
+      "meshTriangles": 396
+    }
+  ],
+  "scope": "Ray and part check. The encoded comparison provides separate evidence of visual lighting and material behavior."
+}

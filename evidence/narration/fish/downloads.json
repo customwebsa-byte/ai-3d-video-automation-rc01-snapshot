@@ -1,0 +1,137 @@
+[
+  {
+    "group": "s2",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\s2\\tokenizer.json",
+    "url": "https://huggingface.co/rodrigomt/s2-pro-gguf/resolve/a7320690b5585b03b20ed6484b55926f3015f48d/tokenizer.json",
+    "revision": "a7320690b5585b03b20ed6484b55926f3015f48d",
+    "size": 12217872,
+    "sha256": "f24e08099d45a8adf3f52f5f0b03276e433bb9d689bb15fcbcc48ce58744588b",
+    "gitBlob": "afa762738efa064eb11720c934271b739b02cf97"
+  },
+  {
+    "group": "s2",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\s2\\s2-pro-q8_0.gguf",
+    "url": "https://huggingface.co/rodrigomt/s2-pro-gguf/resolve/a7320690b5585b03b20ed6484b55926f3015f48d/s2-pro-q8_0.gguf",
+    "revision": "a7320690b5585b03b20ed6484b55926f3015f48d",
+    "size": 5630037088,
+    "sha256": "e2043182234786e7b975547d3bbcb23ff02e4ff684b82f7fa851287e4cb4f267",
+    "gitBlob": "28e7f122896610dab230693c9156e8967b551a6a"
+  },
+  {
+    "group": "s2",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\s2\\s2-pro-q6_k.gguf",
+    "url": "https://huggingface.co/rodrigomt/s2-pro-gguf/resolve/a7320690b5585b03b20ed6484b55926f3015f48d/s2-pro-q6_k.gguf",
+    "revision": "a7320690b5585b03b20ed6484b55926f3015f48d",
+    "size": 4525266528,
+    "sha256": "84ac904172a2cadb84e8f7f14ea3f1acef0584987635e85f7207fd254eafa235",
+    "gitBlob": "be0077770edd415c28af76f127654be738eaf9ca"
+  },
+  {
+    "group": "s2",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\s2\\s2-pro-q4_k_m.gguf",
+    "url": "https://huggingface.co/rodrigomt/s2-pro-gguf/resolve/a7320690b5585b03b20ed6484b55926f3015f48d/s2-pro-q4_k_m.gguf",
+    "revision": "a7320690b5585b03b20ed6484b55926f3015f48d",
+    "size": 3566165088,
+    "sha256": "83963e1b7cec980b41eb2163d617e2b6241bfd1564dd880e5b43fc4834807bd9",
+    "gitBlob": "82d016a8e48e2b747c3b4e961b3b2e64d3cd37d2"
+  },
+  {
+    "group": "s2",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\s2\\s2-pro-f16.gguf",
+    "url": "https://huggingface.co/rodrigomt/s2-pro-gguf/resolve/a7320690b5585b03b20ed6484b55926f3015f48d/s2-pro-f16.gguf",
+    "revision": "a7320690b5585b03b20ed6484b55926f3015f48d",
+    "size": 9906568704,
+    "sha256": "d404c8bc0cdcb533fddc02a7d53c1a9697d876b927915604080f3c3afcf8996c",
+    "gitBlob": "f149865978b1fb432c9d8a063338f35e9318314e"
+  },
+  {
+    "group": "drama",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\drama\\drama-3-backbone-8bit-F32-routers-BF16-embed-head-experts-Q4_K_S.gguf",
+    "url": "https://huggingface.co/Jmica/Drama-3-GGUF/resolve/060acc8e5d9e5d16baf647c775dfe1a1438f5f35/drama-3-backbone-8bit-F32-routers-BF16-embed-head-experts-Q4_K_S.gguf",
+    "revision": "060acc8e5d9e5d16baf647c775dfe1a1438f5f35",
+    "size": 25634025024,
+    "sha256": "415e20ee598f51409864517b8e8b5efd51e50c45583a37c8ffaa70952fa15bd5",
+    "gitBlob": "3407b81fe858e760f0f8c6a2c2f3df64e35c6d10"
+  },
+  {
+    "group": "engine",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\engine\\audio-v0.9.6-bin-windows-x64-cpu.zip",
+    "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.6/audio-v0.9.6-bin-windows-x64-cpu.zip",
+    "revision": "v0.9.6",
+    "size": 35341052,
+    "sha256": "9f4d9956400e9510b0ca48ce4fe576c887673ad6f6feeadc82ee679f27d794f7"
+  },
+  {
+    "group": "engine",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\engine\\audio-v0.9.6-bin-windows-x64-vulkan.zip",
+    "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.6/audio-v0.9.6-bin-windows-x64-vulkan.zip",
+    "revision": "v0.9.6",
+    "size": 87148788,
+    "sha256": "94c6e1df6d98176eb5f0e3ad6c16e419f548bce3c65ccd8da97abf4c3966a7aa"
+  },
+  {
+    "group": "compiler",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\compiler\\llvm-mingw-20261117-ucrt-x86_64.zip",
+    "url": "https://github.com/mstorsjo/llvm-mingw/releases/download/20261117/llvm-mingw-20261117-ucrt-x86_64.zip",
+    "revision": "20261117",
+    "size": 191082415,
+    "sha256": "4d002e330a0f703625aa5ccbc37e96f8f824413e163bfc7336774aabd2c3a412"
+  },
+  {
+    "group": "vulkan",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\vulkan\\mingw-w64-clang-x86_64-glslang-16.6.0-1-any.pkg.tar.zst",
+    "url": "https://repo.msys2.org/mingw/clang64/mingw-w64-clang-x86_64-glslang-16.6.0-1-any.pkg.tar.zst",
+    "revision": "16.6.0-1",
+    "size": 1843913,
+    "sha256": "9f1d5ee3deeee13f2c24bbd47c394f251f03c2ad567f656ff2402c006b7db00e"
+  },
+  {
+    "group": "vulkan",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\vulkan\\mingw-w64-clang-x86_64-shaderc-2026.4-1-any.pkg.tar.zst",
+    "url": "https://repo.msys2.org/mingw/clang64/mingw-w64-clang-x86_64-shaderc-2026.4-1-any.pkg.tar.zst",
+    "revision": "2026.4-1",
+    "size": 2972799,
+    "sha256": "1eb1df14e08720f354e4a99bb8d8512ab4d6c2a8179023ee60f809a66bbe13b4"
+  },
+  {
+    "group": "vulkan",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\vulkan\\mingw-w64-clang-x86_64-spirv-headers-2~1.4.363.0-1-any.pkg.tar.zst",
+    "url": "https://repo.msys2.org/mingw/clang64/mingw-w64-clang-x86_64-spirv-headers-2~1.4.363.0-1-any.pkg.tar.zst",
+    "revision": "2~1.4.363.0-1",
+    "size": 207738,
+    "sha256": "bd00e5589a326b15c3c7c23916551eb6b6657065e539eff08be6170c89493f02"
+  },
+  {
+    "group": "vulkan",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\vulkan\\mingw-w64-clang-x86_64-spirv-tools-3~1.4.363.0-1-any.pkg.tar.zst",
+    "url": "https://repo.msys2.org/mingw/clang64/mingw-w64-clang-x86_64-spirv-tools-3~1.4.363.0-1-any.pkg.tar.zst",
+    "revision": "3~1.4.363.0-1",
+    "size": 3322586,
+    "sha256": "36cc50416ce16081510b196e7fabdb07fd2220f54d21e3290d87b90db797ddd0"
+  },
+  {
+    "group": "vulkan",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\vulkan\\mingw-w64-clang-x86_64-vulkan-headers-1~1.4.363.0-1-any.pkg.tar.zst",
+    "url": "https://repo.msys2.org/mingw/clang64/mingw-w64-clang-x86_64-vulkan-headers-1~1.4.363.0-1-any.pkg.tar.zst",
+    "revision": "1~1.4.363.0-1",
+    "size": 1799074,
+    "sha256": "7eabb1efd99c5bd80d2a2b3b5f9ef76afee32f096a175e0e4d0f86793fcb7247"
+  },
+  {
+    "group": "vulkan",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\vulkan\\mingw-w64-clang-x86_64-vulkan-loader-1~1.4.363.0-1-any.pkg.tar.zst",
+    "url": "https://repo.msys2.org/mingw/clang64/mingw-w64-clang-x86_64-vulkan-loader-1~1.4.363.0-1-any.pkg.tar.zst",
+    "revision": "1~1.4.363.0-1",
+    "size": 229565,
+    "sha256": "1299c3ffd60fefbb22cb985ea1d81f3a36dd5185f6c5ac8e5ff0e3257b37e2f5"
+  },
+  {
+    "group": "drama-q8-head",
+    "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\drama\\drama-3-backbone-8bit-F32-routers-experts-Q4_K_S.gguf",
+    "url": "https://huggingface.co/Jmica/Drama-3-GGUF/resolve/060acc8e5d9e5d16baf647c775dfe1a1438f5f35/drama-3-backbone-8bit-F32-routers-experts-Q4_K_S.gguf",
+    "revision": "060acc8e5d9e5d16baf647c775dfe1a1438f5f35",
+    "size": 24665239072,
+    "sha256": "d0da72ffdbba62965c92653ed40d0851ccc80f335de02bc7d8a7c61b305c9011",
+    "gitBlob": "8c9581b9b8e9adc37f43d47d19d5f42db41f12dd"
+  }
+]

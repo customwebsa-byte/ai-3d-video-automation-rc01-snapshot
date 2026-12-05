@@ -1,0 +1,31 @@
+{
+  "sourceSha256": "b646afc6bae246993b5989e75373311f58fafa488c609fc265eaaf296c707406",
+  "quietThresholdDbfs": -49,
+  "reviewGapMs": 280,
+  "longestInternalQuietMs": 110,
+  "leadingQuietMs": 30,
+  "trailingQuietMs": 150,
+  "editorialEndHoldMs": 0,
+  "joins": [],
+  "quietGapsForReview": [],
+  "voicedPulsesForReview": [
+    {
+      "startSeconds": 5.24,
+      "endSeconds": 5.28,
+      "peakRmsDbfs": -33.24,
+      "wordBefore": "pump.",
+      "wordAfter": "Pull",
+      "overlappingWords": []
+    },
+    {
+      "startSeconds": 7.795,
+      "endSeconds": 7.885,
+      "peakRmsDbfs": -15.3,
+      "wordBefore": "bigger.",
+      "wordAfter": "pressure",
+      "overlappingWords": [
+        "The"
+      ]
+    }
+  ]
+}

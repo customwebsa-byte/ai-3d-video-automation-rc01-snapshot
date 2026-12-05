@@ -1,0 +1,166 @@
+{
+  "ordinarySources": [
+    {
+      "identity": "Master",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Master_Reconstruction_and_Integration_Specification.pdf",
+      "sha256": "c15463c12544d994bd99dfa88cdee08e5b18ad47742a976fce15d3690d6268c4",
+      "pages": 8
+    },
+    {
+      "identity": "Issue 01",
+      "revision": "03",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_01_Engineering_Handoff_Rev03.pdf",
+      "sha256": "ad1d0576e6859c6268c2427f065856050d1afe9eec11cfe00439afac268a4ad5",
+      "pages": 24
+    },
+    {
+      "identity": "Issue 02",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_02_Engineering_Handoff.pdf",
+      "sha256": "21869f5c169cd2cf27c6fa9909ce840fe902499e6deccc2a32565881876a712e",
+      "pages": 17
+    },
+    {
+      "identity": "Issue 03",
+      "revision": "03",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_03_Engineering_Handoff_Rev03.pdf",
+      "sha256": "de53e338eecc704a406982783fc670e6ff1264484f503cb94eb22d091a001bf7",
+      "pages": 13
+    },
+    {
+      "identity": "Issue 04",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_04_Engineering_Handoff.pdf",
+      "sha256": "15e6a0f773299593a72dc6c5fda07e95458eb52517269c1a4d31b16531ed1392",
+      "pages": 14
+    },
+    {
+      "identity": "Issue 05",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_05_Engineering_Handoff.pdf",
+      "sha256": "6a52a02204a5cecb96db0fadf42e5c800c5676798a1fef0fbc9cb0c11b4d1ddd",
+      "pages": 3
+    },
+    {
+      "identity": "Issue 06",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_06_Engineering_Handoff.pdf",
+      "sha256": "a2a22a32be6541c37f87ec9159a877b1fdad8b2ba94006f441133724b5ad8b51",
+      "pages": 20
+    },
+    {
+      "identity": "Issue 07",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_07_Engineering_Handoff.pdf",
+      "sha256": "37139a557deb27353b29fa75d4e93e32b0bf8a15da8b3ead259dc0f8cc2d161a",
+      "pages": 7
+    },
+    {
+      "identity": "Issue 08",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_08_Engineering_Handoff.pdf",
+      "sha256": "52ea4caaee8999c5222292b1848607e398feece40d4320c7a8cc266318ae0c71",
+      "pages": 14
+    },
+    {
+      "identity": "Issue 09",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_09_Engineering_Handoff.pdf",
+      "sha256": "fd6e527aa0a8aacda13852199274d7a4bf00ecc5e976ac6514fe978df4fcc327",
+      "pages": 10
+    },
+    {
+      "identity": "Issue 10",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_10_Engineering_Handoff.pdf",
+      "sha256": "19ff2ad2877a628426165d6e300b076fc76388eb1e69e5eab7d540fa00a06b8f",
+      "pages": 10
+    },
+    {
+      "identity": "Issue 11",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_11_Engineering_Handoff.pdf",
+      "sha256": "fa4da3347bf69965bc7ab470ee000dd5b16fb4ad739acc9f251bc7dedf7f2517",
+      "pages": 8
+    },
+    {
+      "identity": "Issue 12",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_12_Engineering_Handoff.pdf",
+      "sha256": "9c02f2b1708553defdd0b041970476be5d72e004501d2d1b28a7051f19519085",
+      "pages": 12
+    },
+    {
+      "identity": "Issue 13",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_13_Engineering_Handoff.pdf",
+      "sha256": "dfb52ffe2f5b5b33a07d39c09258675dd7cbdad143ccad2a77b9021738e0ba5b",
+      "pages": 9
+    },
+    {
+      "identity": "Issue 14",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_14_Engineering_Handoff.pdf",
+      "sha256": "b744d4191c9d8756b34a32537868c1ceb9f1498149a00cff05554f49f086bb6c",
+      "pages": 7
+    },
+    {
+      "identity": "Issue 15",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_15_Engineering_Handoff.pdf",
+      "sha256": "0f344146ec31ba0d168ef705d1f7eaced2506d7bb781f38219e952b2cf2258a1",
+      "pages": 9
+    },
+    {
+      "identity": "Issue 16",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_16_Engineering_Handoff.pdf",
+      "sha256": "8907818f52d34f1db42342ea8f9103ffc350ae42cfc3ec321c19e3ca78c7b2cd",
+      "pages": 9
+    },
+    {
+      "identity": "Issue 17",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_17_Engineering_Handoff.pdf",
+      "sha256": "9da9d516299779cd2a3c4da3b12e32da4dcf5739ea13e3ad5f1d94d0814ac8d7",
+      "pages": 9
+    },
+    {
+      "identity": "Issue 18",
+      "revision": "01",
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\AI_3D_Video_Automation_Issue_18_Engineering_Handoff.pdf",
+      "sha256": "6fc40709476def2086626ce1bbaf67a901c9b03776af24f167e103fab41a4a6f",
+      "pages": 10
+    },
+    {
+      "identity": "Historical H1",
+      "revision": null,
+      "path": "C:\\Users\\USER\\Documents\\TemporaryPDFStorage\\Shorts_Knowledge_Base_Production_Handoff.pdf",
+      "sha256": "f439a0ff7ba4184c98618e6a3f075119adf997334658ee86ecc6878ac29f90ec",
+      "pages": 232
+    }
+  ],
+  "supplements": [
+    {
+      "issue": 8,
+      "revision": "02",
+      "historicalSource": "C:\\Users\\USER\\Downloads\\AI_3D_Video_Automation_Issue_08_Supplement_01_Surface_and_Prop_Detail_Rev02.pdf",
+      "historicalSourceSHA256": "c16ac3f714a0f6878e486926e008bc4aa0a5c9838770692cdfad999806faceb8",
+      "pages": 6,
+      "retainedExtract": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\documents\\AI_3D_Video_Automation_Issue_08_Supplement_01_Surface_and_Prop_Detail_Rev02.txt",
+      "retainedExtractSHA256": "82fa24dac43dbf104436f9a4ddb0cf78814fc8e093ca4906c83ec65ba20a5bfd",
+      "originalAvailable": false
+    },
+    {
+      "issue": 12,
+      "revision": "02",
+      "historicalSource": "C:\\Users\\USER\\Downloads\\AI_3D_Video_Automation_Issue_12_Supplement_01_Expressive_Lighting_Calibration_Rev02.pdf",
+      "historicalSourceSHA256": "3bd73fa4f9a599d9cc1fbe75b38eae89924cd8fd6925f1ee812fbfc533a92b28",
+      "pages": 9,
+      "retainedExtract": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\documents\\AI_3D_Video_Automation_Issue_12_Supplement_01_Expressive_Lighting_Calibration_Rev02.txt",
+      "retainedExtractSHA256": "4ca06cee7e70417b6214b6267d9fd7d66890ae6b7a973646583981a12338bf89",
+      "originalAvailable": false
+    }
+  ]
+}

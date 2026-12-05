@@ -1,0 +1,624 @@
+{
+  "history": {
+    "path": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\history\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4",
+    "sha256": "4c90961e7ed1401c222a641bee1e2083a79b15be3510eb43c912ea9413e11538",
+    "decodedFrames": 1868,
+    "seconds": 62.266666666666666,
+    "blackFrames": [],
+    "whiteFrames": [],
+    "exactRepeatedFrames": [],
+    "largestDifferencesOutsideTaggedCuts": [
+      {
+        "frame": 512,
+        "mean": 118.9851350308642,
+        "std": 66.20144189845058,
+        "mad": 75.93447530864198
+      },
+      {
+        "frame": 511,
+        "mean": 113.78241898148148,
+        "std": 69.92404223455715,
+        "mad": 74.47704089506173
+      },
+      {
+        "frame": 513,
+        "mean": 123.46483410493828,
+        "std": 61.007484566092764,
+        "mad": 67.75671682098765
+      },
+      {
+        "frame": 510,
+        "mean": 115.61934799382716,
+        "std": 69.49721530996995,
+        "mad": 65.9259837962963
+      },
+      {
+        "frame": 412,
+        "mean": 136.02558256172838,
+        "std": 70.02353493697368,
+        "mad": 64.41187114197531
+      },
+      {
+        "frame": 514,
+        "mean": 123.48223572530864,
+        "std": 57.8506494651139,
+        "mad": 64.17976273148147
+      },
+      {
+        "frame": 411,
+        "mean": 131.80136188271604,
+        "std": 70.60995190168914,
+        "mad": 61.70156442901234
+      },
+      {
+        "frame": 509,
+        "mean": 117.38065200617284,
+        "std": 68.75309008122372,
+        "mad": 60.22469521604938
+      },
+      {
+        "frame": 515,
+        "mean": 123.1050887345679,
+        "std": 55.8544215802256,
+        "mad": 58.83179976851852
+      },
+      {
+        "frame": 413,
+        "mean": 137.2970351080247,
+        "std": 69.15204844188938,
+        "mad": 57.86894483024691
+      }
+    ],
+    "taggedCuts": [
+      252,
+      715,
+      886
+    ],
+    "visualReview": "sheets generated; inspection recorded separately",
+    "listeningReview": "not established by numeric analysis",
+    "evidenceReuse": "Byte-identical to the previously fully decoded and visually sampled final export",
+    "retainedPictureInputPacketUnchanged": true
+  },
+  "unusual": {
+    "path": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\unusual\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4",
+    "sha256": "1b157330885c5f2e5c7c21138c00b7d1a2ee6d85ba4949b05a4b66ed1e0ee4e2",
+    "decodedFrames": 1906,
+    "seconds": 63.53333333333333,
+    "blackFrames": [],
+    "whiteFrames": [],
+    "exactRepeatedFrames": [
+      948,
+      949,
+      950,
+      951,
+      952,
+      953,
+      956,
+      957,
+      958,
+      959,
+      960,
+      961,
+      964,
+      965,
+      966,
+      967,
+      968,
+      969,
+      972,
+      973,
+      974,
+      975,
+      976,
+      977,
+      988,
+      989,
+      992,
+      993,
+      996,
+      997,
+      1000,
+      1001,
+      1004,
+      1005,
+      1008,
+      1009,
+      1212,
+      1213,
+      1216,
+      1217,
+      1220,
+      1221,
+      1224,
+      1225,
+      1228,
+      1229,
+      1682,
+      1683,
+      1684,
+      1687,
+      1688,
+      1689,
+      1690,
+      1691,
+      1692,
+      1695,
+      1696,
+      1697,
+      1698,
+      1699,
+      1700,
+      1703,
+      1704,
+      1755,
+      1756,
+      1763,
+      1764,
+      1767,
+      1768,
+      1771,
+      1772,
+      1775,
+      1776,
+      1779,
+      1780,
+      1783,
+      1784,
+      1787,
+      1788
+    ],
+    "largestDifferencesOutsideTaggedCuts": [
+      {
+        "frame": 1177,
+        "mean": 174.54696952160495,
+        "std": 51.32949759334323,
+        "mad": 33.08857060185185
+      },
+      {
+        "frame": 1178,
+        "mean": 169.0624035493827,
+        "std": 48.667300407410856,
+        "mad": 33.015846836419755
+      },
+      {
+        "frame": 1179,
+        "mean": 162.77026427469136,
+        "std": 44.37791028153977,
+        "mad": 31.599369212962962
+      },
+      {
+        "frame": 1176,
+        "mean": 178.7545061728395,
+        "std": 52.49665100785083,
+        "mad": 31.453096064814815
+      },
+      {
+        "frame": 442,
+        "mean": 168.50866319444444,
+        "std": 47.749120343959234,
+        "mad": 28.16155285493827
+      },
+      {
+        "frame": 1175,
+        "mean": 180.0405034722222,
+        "std": 52.69168146691971,
+        "mad": 26.95265625
+      },
+      {
+        "frame": 441,
+        "mean": 161.0932175925926,
+        "std": 44.26063382187115,
+        "mad": 25.21011959876543
+      },
+      {
+        "frame": 443,
+        "mean": 174.2126311728395,
+        "std": 49.671925680337566,
+        "mad": 25.10657600308642
+      },
+      {
+        "frame": 1180,
+        "mean": 163.15143904320988,
+        "std": 39.0583492640781,
+        "mad": 21.882255015432097
+      },
+      {
+        "frame": 444,
+        "mean": 177.69637538580247,
+        "std": 51.44311614835876,
+        "mad": 21.47265625
+      }
+    ],
+    "taggedCuts": [],
+    "visualReview": "sheets generated; inspection recorded separately",
+    "listeningReview": "not established by numeric analysis",
+    "evidenceReuse": "Byte-identical to the previously fully decoded and visually sampled final export",
+    "retainedPictureInputPacketUnchanged": true
+  },
+  "mechanism": {
+    "path": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\mechanism\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4",
+    "sha256": "0df4961acdcf080326cbab5629b15a04e2f1961e443f19c7d683887b572342cb",
+    "decodedFrames": 1709,
+    "seconds": 56.96666666666667,
+    "blackFrames": [],
+    "whiteFrames": [],
+    "exactRepeatedFrames": [],
+    "largestDifferencesOutsideTaggedCuts": [
+      {
+        "frame": 1317,
+        "mean": 139.28481674382715,
+        "std": 61.82709640372614,
+        "mad": 41.38584104938272
+      },
+      {
+        "frame": 1318,
+        "mean": 140.52328125,
+        "std": 61.17157225349762,
+        "mad": 41.26148148148148
+      },
+      {
+        "frame": 1319,
+        "mean": 141.96250771604937,
+        "std": 60.40788293907092,
+        "mad": 40.85914158950617
+      },
+      {
+        "frame": 1316,
+        "mean": 138.38255208333334,
+        "std": 62.4344769375237,
+        "mad": 40.72809799382716
+      },
+      {
+        "frame": 1320,
+        "mean": 143.65272955246914,
+        "std": 59.490157326616064,
+        "mad": 39.87004050925926
+      },
+      {
+        "frame": 1315,
+        "mean": 137.58367862654322,
+        "std": 62.73931420784081,
+        "mad": 38.922793209876545
+      },
+      {
+        "frame": 1321,
+        "mean": 144.96685185185186,
+        "std": 58.721786835842295,
+        "mad": 38.52597029320987
+      },
+      {
+        "frame": 1322,
+        "mean": 145.9822511574074,
+        "std": 58.17915686385529,
+        "mad": 37.27003665123457
+      },
+      {
+        "frame": 1611,
+        "mean": 139.8538522376543,
+        "std": 60.8343921522372,
+        "mad": 37.080042438271605
+      },
+      {
+        "frame": 17,
+        "mean": 138.6526388888889,
+        "std": 61.519280984509884,
+        "mad": 36.573883101851855
+      }
+    ],
+    "taggedCuts": [],
+    "visualReview": "sheets generated; inspection recorded separately",
+    "listeningReview": "not established by numeric analysis",
+    "evidenceReuse": "Byte-identical to the previously fully decoded and visually sampled final export",
+    "retainedPictureInputPacketUnchanged": true
+  },
+  "ocean": {
+    "path": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\ocean\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4",
+    "sha256": "464d273ab98e3e6a5186c4dea29e07a4c3f71d1f3c89ac0655912475ea59e9e0",
+    "decodedFrames": 1822,
+    "seconds": 60.733333333333334,
+    "blackFrames": [],
+    "whiteFrames": [],
+    "exactRepeatedFrames": [],
+    "largestDifferencesOutsideTaggedCuts": [
+      {
+        "frame": 17,
+        "mean": 195.01711419753087,
+        "std": 35.38852809652883,
+        "mad": 35.63099151234568
+      },
+      {
+        "frame": 10,
+        "mean": 186.74688078703704,
+        "std": 38.94271719739775,
+        "mad": 14.425314429012346
+      },
+      {
+        "frame": 14,
+        "mean": 187.71323302469136,
+        "std": 38.98623582940929,
+        "mad": 13.730686728395062
+      },
+      {
+        "frame": 15,
+        "mean": 189.34484760802468,
+        "std": 37.368295079090515,
+        "mad": 13.453998842592593
+      },
+      {
+        "frame": 13,
+        "mean": 186.9162114197531,
+        "std": 39.86319938778886,
+        "mad": 12.86050925925926
+      },
+      {
+        "frame": 982,
+        "mean": 198.30101466049382,
+        "std": 38.69862578773764,
+        "mad": 12.026263503086419
+      },
+      {
+        "frame": 983,
+        "mean": 197.7282137345679,
+        "std": 38.171252983021446,
+        "mad": 11.871415895061729
+      },
+      {
+        "frame": 16,
+        "mean": 190.58503472222222,
+        "std": 35.02972832207294,
+        "mad": 11.69027199074074
+      },
+      {
+        "frame": 984,
+        "mean": 197.48264467592594,
+        "std": 37.51342341678572,
+        "mad": 11.42475887345679
+      },
+      {
+        "frame": 12,
+        "mean": 186.6757638888889,
+        "std": 39.71925613191474,
+        "mad": 11.349010416666667
+      }
+    ],
+    "taggedCuts": [],
+    "visualReview": "sheets generated; inspection recorded separately",
+    "listeningReview": "not established by numeric analysis",
+    "evidenceReuse": "Byte-identical to the previously fully decoded and visually sampled final export",
+    "retainedPictureInputPacketUnchanged": true
+  },
+  "scale": {
+    "path": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\scale\\out\\caption-review-c7c9ca5eb670\\captioned-preview.mp4",
+    "sha256": "bf30671c1c6d6df457075db11649dfbdedb6b54f36dba4f64eaa62f7df71f3e3",
+    "decodedFrames": 1767,
+    "seconds": 58.9,
+    "blackFrames": [],
+    "whiteFrames": [],
+    "exactRepeatedFrames": [
+      252,
+      253,
+      256,
+      257,
+      260,
+      261,
+      264,
+      265,
+      268,
+      269,
+      272,
+      273,
+      276,
+      277,
+      280,
+      281,
+      284,
+      285,
+      297,
+      300,
+      301,
+      304,
+      305,
+      308,
+      309,
+      312,
+      313,
+      324,
+      325,
+      328,
+      329,
+      332,
+      333,
+      336,
+      337,
+      340,
+      341,
+      344,
+      345,
+      348,
+      349,
+      352,
+      353,
+      1006,
+      1007,
+      1010,
+      1011,
+      1014,
+      1015,
+      1018,
+      1019,
+      1022,
+      1023,
+      1026,
+      1027,
+      1030,
+      1031,
+      1034,
+      1035,
+      1038,
+      1039,
+      1114,
+      1115,
+      1118,
+      1119,
+      1122,
+      1123,
+      1506,
+      1507,
+      1510,
+      1514,
+      1515,
+      1518,
+      1519,
+      1522,
+      1523,
+      1658,
+      1659,
+      1666,
+      1667,
+      1749,
+      1759,
+      1760,
+      1761,
+      1762
+    ],
+    "largestDifferencesOutsideTaggedCuts": [
+      {
+        "frame": 1202,
+        "mean": 209.5714776234568,
+        "std": 41.8190434929518,
+        "mad": 11.860189043209877
+      },
+      {
+        "frame": 1201,
+        "mean": 218.30442901234568,
+        "std": 35.6451498741486,
+        "mad": 8.168805941358025
+      },
+      {
+        "frame": 705,
+        "mean": 220.32433641975308,
+        "std": 34.51224183896229,
+        "mad": 7.3901311728395065
+      },
+      {
+        "frame": 19,
+        "mean": 216.93544945987654,
+        "std": 36.23204666489533,
+        "mad": 7.256714891975308
+      },
+      {
+        "frame": 20,
+        "mean": 220.14735918209877,
+        "std": 33.4616059145325,
+        "mad": 6.566365740740741
+      },
+      {
+        "frame": 18,
+        "mean": 213.57189429012345,
+        "std": 38.584946982990445,
+        "mad": 6.222602237654321
+      },
+      {
+        "frame": 1358,
+        "mean": 215.65965470679012,
+        "std": 37.801434182708746,
+        "mad": 6.147559799382716
+      },
+      {
+        "frame": 524,
+        "mean": 222.37969714506173,
+        "std": 21.828344660513206,
+        "mad": 5.951643518518519
+      },
+      {
+        "frame": 1359,
+        "mean": 219.29581597222221,
+        "std": 34.66201288999968,
+        "mad": 5.685459104938271
+      },
+      {
+        "frame": 931,
+        "mean": 223.8828298611111,
+        "std": 30.51681091457964,
+        "mad": 5.580586419753087
+      }
+    ],
+    "taggedCuts": [],
+    "visualReview": "sheets generated; inspection recorded separately",
+    "listeningReview": "not established by numeric analysis"
+  },
+  "walking": {
+    "path": "F:\\ToolResources\\AI-3D-Video-Automation\\assets\\verification\\2026-11-22\\morphed-walking-review.mp4",
+    "sha256": "3e631b4a53bf090e9300d1e7ecdbec6e5611f75eb3de4e5ed321fe689333bc70",
+    "decodedFrames": 240,
+    "seconds": 8.0,
+    "blackFrames": [],
+    "whiteFrames": [],
+    "exactRepeatedFrames": [],
+    "largestDifferencesOutsideTaggedCuts": [
+      {
+        "frame": 209,
+        "mean": 156.50159915123456,
+        "std": 52.958422149922306,
+        "mad": 39.044400077160496
+      },
+      {
+        "frame": 210,
+        "mean": 155.11257330246914,
+        "std": 53.440588161565366,
+        "mad": 38.311205632716046
+      },
+      {
+        "frame": 208,
+        "mean": 158.53332947530865,
+        "std": 51.815477976886754,
+        "mad": 38.12462962962963
+      },
+      {
+        "frame": 207,
+        "mean": 160.47015046296298,
+        "std": 51.34180748860033,
+        "mad": 37.9804012345679
+      },
+      {
+        "frame": 206,
+        "mean": 160.87966049382717,
+        "std": 51.69955466002806,
+        "mad": 37.39007523148148
+      },
+      {
+        "frame": 205,
+        "mean": 160.51308449074074,
+        "std": 52.51846602139619,
+        "mad": 37.37878472222222
+      },
+      {
+        "frame": 211,
+        "mean": 154.5290297067901,
+        "std": 52.99605387876128,
+        "mad": 37.34022183641975
+      },
+      {
+        "frame": 204,
+        "mean": 160.69795331790124,
+        "std": 52.515384581326956,
+        "mad": 36.159619984567904
+      },
+      {
+        "frame": 15,
+        "mean": 145.50732831790123,
+        "std": 56.57436276870156,
+        "mad": 35.95432098765432
+      },
+      {
+        "frame": 16,
+        "mean": 145.25097608024691,
+        "std": 56.166786159514466,
+        "mad": 35.65371334876543
+      }
+    ],
+    "taggedCuts": [],
+    "visualReview": "sheets generated; inspection recorded separately",
+    "listeningReview": "not established by numeric analysis"
+  }
+}

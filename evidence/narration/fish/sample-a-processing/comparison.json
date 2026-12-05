@@ -1,0 +1,12 @@
+{
+  "sourceSHA256": "81093d9a1532ba4d2036545ce79fd7700816797a690b8fdda858cda057d92b16",
+  "generatedCodesSHA256": "b1bb85ae995f47c58202d16ece2211924153e17dc643374964eeccdf72c17eac",
+  "approvedSHA256": "63f73132a4b2e5838aaeb27d228bdafff80c3c639b1496ea96ca289d072b34e3",
+  "frameCount": 238080,
+  "rateHz": 48000,
+  "targetLUFS": -20,
+  "gainAppliedToDryDb": -3.714,
+  "peakMatchedDryDBTP": -8.61930522771969,
+  "pearsonGainMatched": 0.9184487343319049,
+  "scope": "Same generated code, community decoding and duration. Dry clip adds fixed gain. Matched example isolates the assembly/mastering treatment for later listening. No acoustic perception claim."
+}

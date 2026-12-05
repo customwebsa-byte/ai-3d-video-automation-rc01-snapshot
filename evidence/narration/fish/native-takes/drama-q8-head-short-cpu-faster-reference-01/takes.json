@@ -1,0 +1,14 @@
+[
+  {
+    "id": "approved",
+    "seed": 1006,
+    "audio": {
+      "inputForASR": {
+        "file": "speech-review-48k.wav",
+        "sha256": "47d9259ffd146ac7d0e337dd9a6ae6ad68f4524a60a2f566707ca21133615ce2",
+        "sampleRate": 48000,
+        "frames": 294244
+      }
+    }
+  }
+]

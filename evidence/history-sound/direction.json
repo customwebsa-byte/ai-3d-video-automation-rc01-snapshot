@@ -1,0 +1,1180 @@
+{
+  "topic": "Broughton bridge",
+  "fps": 30,
+  "events": {
+    "opening": {
+      "frame": 0
+    },
+    "structure": {
+      "phrase": "The bridge carried its deck"
+    },
+    "rhythm": {
+      "phrase": "The soldiers were crossing together"
+    },
+    "motion": {
+      "phrase": "A bridge can move"
+    },
+    "analogy": {
+      "phrase": "A playground swing"
+    },
+    "qualification": {
+      "phrase": "That comparison helps explain"
+    },
+    "fastener": {
+      "phrase": "Its connections and construction"
+    },
+    "failure": {
+      "phrase": "Contemporary accounts"
+    },
+    "loadpath": {
+      "phrase": "A small component"
+    },
+    "consequence": {
+      "phrase": "When that connection failed"
+    },
+    "reconstruction": {
+      "phrase": "We are showing a simplified"
+    },
+    "payoff": {
+      "phrase": "An impressive bridge"
+    },
+    "boltFailure": {
+      "phrase": "failure of a fastening",
+      "offsetFrames": 0
+    },
+    "deckDrop": {
+      "phrase": "fall of part",
+      "offsetFrames": 0
+    },
+    "deckSettled": {
+      "phrase": "fall of part",
+      "offsetFrames": 18
+    },
+    "followChain": {
+      "phrase": "The animation follows",
+      "offsetFrames": 0
+    },
+    "failedConnection": {
+      "phrase": "failed connection",
+      "offsetFrames": 0
+    },
+    "pullBack": {
+      "phrase": "pulls back",
+      "offsetFrames": 0
+    },
+    "pullBackArrival": {
+      "phrase": "pulls back",
+      "offsetFrames": 27
+    }
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "March onto bridge",
+      "narration": "A line of marching soldiers crosses a suspension bridge, and their ordinary footsteps become a serious problem.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ]
+      },
+      "boxes": [
+        {
+          "label": "Soldiers",
+          "x": -100,
+          "y": 0,
+          "width": 90,
+          "height": 60
+        },
+        {
+          "label": "Deck",
+          "x": -150,
+          "y": 70,
+          "width": 300,
+          "height": 12
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "history": {
+        "sourceKnots": [
+          {
+            "event": "opening",
+            "offset": 0,
+            "source": 0
+          },
+          {
+            "event": "structure",
+            "offset": -1,
+            "source": 129
+          },
+          {
+            "event": "structure",
+            "offset": 0,
+            "source": 130
+          },
+          {
+            "event": "rhythm",
+            "offset": -1,
+            "source": 282
+          },
+          {
+            "event": "rhythm",
+            "offset": 0,
+            "source": 283
+          },
+          {
+            "event": "motion",
+            "offset": 0,
+            "source": 444
+          },
+          {
+            "event": "analogy",
+            "offset": -1,
+            "source": 642
+          },
+          {
+            "event": "analogy",
+            "offset": 0,
+            "source": 1411
+          },
+          {
+            "event": "qualification",
+            "offset": -1,
+            "source": 1619
+          },
+          {
+            "event": "qualification",
+            "offset": 0,
+            "source": 643
+          },
+          {
+            "event": "fastener",
+            "offset": 0,
+            "source": 871
+          },
+          {
+            "event": "failure",
+            "offset": 0,
+            "source": 987
+          },
+          {
+            "event": "boltFailure",
+            "offset": 0,
+            "source": 1038.6
+          },
+          {
+            "event": "deckDrop",
+            "offset": 0,
+            "source": 1090.5
+          },
+          {
+            "event": "deckSettled",
+            "offset": 0,
+            "source": 1108.5
+          },
+          {
+            "event": "loadpath",
+            "offset": 0,
+            "source": 1112
+          },
+          {
+            "event": "consequence",
+            "offset": 0,
+            "source": 1128
+          },
+          {
+            "event": "followChain",
+            "offset": 0,
+            "source": 1133
+          },
+          {
+            "event": "failedConnection",
+            "offset": 0,
+            "source": 1134
+          },
+          {
+            "event": "pullBack",
+            "offset": 0,
+            "source": 1136
+          },
+          {
+            "event": "reconstruction",
+            "offset": 0,
+            "source": 1160
+          },
+          {
+            "event": "payoff",
+            "offset": 0,
+            "source": 1250
+          },
+          {
+            "event": "end",
+            "offset": -1,
+            "source": 1302
+          }
+        ],
+        "cameraSegments": [
+          {
+            "event": "opening",
+            "reason": "Opening preview of repeated loading",
+            "keys": [
+              {
+                "event": "opening",
+                "offset": 0,
+                "pos": [
+                  1.9,
+                  8.6,
+                  -11
+                ],
+                "look": [
+                  0,
+                  7.4,
+                  2
+                ],
+                "fov": 44,
+                "roll": 0,
+                "followCrowd": true
+              },
+              {
+                "event": "opening",
+                "offset": 27,
+                "pos": [
+                  1.4,
+                  7.6,
+                  -6.5
+                ],
+                "look": [
+                  0,
+                  7.3,
+                  1
+                ],
+                "fov": 42,
+                "roll": -0.04,
+                "followCrowd": true
+              },
+              {
+                "event": "opening",
+                "offset": 100,
+                "pos": [
+                  -1,
+                  6.5,
+                  -4.2
+                ],
+                "look": [
+                  0,
+                  6.4,
+                  0.8
+                ],
+                "fov": 40,
+                "roll": 0.04,
+                "followCrowd": true
+              },
+              {
+                "event": "opening",
+                "offset": 180,
+                "pos": [
+                  1.3,
+                  7.8,
+                  -6
+                ],
+                "look": [
+                  0,
+                  7.4,
+                  1
+                ],
+                "fov": 42,
+                "roll": -0.025,
+                "followCrowd": true
+              }
+            ]
+          },
+          {
+            "event": "structure",
+            "reason": "Motivated time reset from preview to the historical setting",
+            "keys": [
+              {
+                "event": "structure",
+                "offset": 0,
+                "pos": [
+                  17,
+                  13,
+                  -52
+                ],
+                "look": [
+                  0,
+                  9,
+                  4
+                ],
+                "fov": 44,
+                "roll": 0,
+                "followCrowd": false
+              },
+              {
+                "event": "structure",
+                "offset": 27,
+                "pos": [
+                  10,
+                  10.5,
+                  -42
+                ],
+                "look": [
+                  0,
+                  8,
+                  8
+                ],
+                "fov": 43,
+                "roll": 0.025,
+                "followCrowd": false
+              },
+              {
+                "event": "rhythm",
+                "offset": -16,
+                "pos": [
+                  6,
+                  18,
+                  -10
+                ],
+                "look": [
+                  0,
+                  7.3,
+                  1
+                ],
+                "fov": 46,
+                "roll": 0.025,
+                "followCrowd": true
+              },
+              {
+                "event": "rhythm",
+                "offset": 0,
+                "pos": [
+                  1.3,
+                  7.6,
+                  -6.5
+                ],
+                "look": [
+                  0,
+                  7.3,
+                  0.6
+                ],
+                "fov": 43,
+                "roll": -0.025,
+                "followCrowd": true
+              },
+              {
+                "event": "rhythm",
+                "offset": 73,
+                "pos": [
+                  0.6,
+                  6.6,
+                  -4
+                ],
+                "look": [
+                  0,
+                  6.35,
+                  0.5
+                ],
+                "fov": 42,
+                "roll": 0.03,
+                "followCrowd": true
+              },
+              {
+                "event": "motion",
+                "offset": -14,
+                "pos": [
+                  5,
+                  14,
+                  0
+                ],
+                "look": [
+                  0,
+                  7,
+                  4
+                ],
+                "fov": 46,
+                "roll": 0.025,
+                "followCrowd": true
+              },
+              {
+                "event": "motion",
+                "offset": 0,
+                "pos": [
+                  10,
+                  8.5,
+                  5
+                ],
+                "look": [
+                  0,
+                  7,
+                  4
+                ],
+                "fov": 46,
+                "roll": 0.025,
+                "followCrowd": true
+              },
+              {
+                "event": "motion",
+                "offset": 83,
+                "pos": [
+                  7.5,
+                  7.8,
+                  5
+                ],
+                "look": [
+                  0,
+                  6.8,
+                  4
+                ],
+                "fov": 46,
+                "roll": -0.03,
+                "followCrowd": true
+              }
+            ]
+          },
+          {
+            "event": "analogy",
+            "reason": "Motivated change of place for the swing analogy",
+            "keys": [
+              {
+                "event": "analogy",
+                "offset": 0,
+                "pos": [
+                  70.55,
+                  7.8,
+                  -83
+                ],
+                "look": [
+                  70.55,
+                  7.6,
+                  -75
+                ],
+                "fov": 43,
+                "roll": 0,
+                "followCrowd": false
+              },
+              {
+                "event": "analogy",
+                "offset": 80,
+                "pos": [
+                  68.4,
+                  8,
+                  -84.5
+                ],
+                "look": [
+                  70.4,
+                  7.7,
+                  -75
+                ],
+                "fov": 44,
+                "roll": 0.035,
+                "followCrowd": false
+              }
+            ]
+          },
+          {
+            "event": "qualification",
+            "reason": "Motivated return from the analogy to the bridge",
+            "keys": [
+              {
+                "event": "qualification",
+                "offset": 0,
+                "pos": [
+                  10,
+                  11,
+                  -35
+                ],
+                "look": [
+                  0,
+                  7,
+                  -3
+                ],
+                "fov": 46,
+                "roll": 0,
+                "followCrowd": false
+              },
+              {
+                "event": "fastener",
+                "offset": 0,
+                "pos": [
+                  -2.35,
+                  7.25,
+                  -38.9
+                ],
+                "look": [
+                  -2.7,
+                  6.92,
+                  -37
+                ],
+                "fov": 36,
+                "roll": 0.025,
+                "followCrowd": false
+              },
+              {
+                "event": "boltFailure",
+                "offset": 0,
+                "pos": [
+                  -2.3,
+                  7.2,
+                  -38.7
+                ],
+                "look": [
+                  -2.7,
+                  6.92,
+                  -37
+                ],
+                "fov": 36,
+                "roll": 0.025,
+                "followCrowd": false
+              },
+              {
+                "event": "boltFailure",
+                "offset": 27,
+                "pos": [
+                  -0.5,
+                  10.2,
+                  -39
+                ],
+                "look": [
+                  -3.2,
+                  10,
+                  -33
+                ],
+                "fov": 44,
+                "roll": -0.035,
+                "followCrowd": false
+              },
+              {
+                "event": "deckDrop",
+                "offset": 0,
+                "pos": [
+                  16,
+                  17,
+                  -45
+                ],
+                "look": [
+                  0,
+                  2.5,
+                  -10
+                ],
+                "fov": 48,
+                "roll": 0.025,
+                "followCrowd": false
+              },
+              {
+                "event": "deckSettled",
+                "offset": 8,
+                "pos": [
+                  16,
+                  17,
+                  -45
+                ],
+                "look": [
+                  0,
+                  2.5,
+                  -10
+                ],
+                "fov": 48,
+                "roll": 0.025,
+                "followCrowd": false
+              },
+              {
+                "event": "loadpath",
+                "offset": 24,
+                "pos": [
+                  -2.1,
+                  8,
+                  -39.5
+                ],
+                "look": [
+                  -2.7,
+                  7,
+                  -37
+                ],
+                "fov": 40,
+                "roll": -0.025,
+                "followCrowd": false
+              },
+              {
+                "event": "consequence",
+                "offset": 0,
+                "pos": [
+                  -1,
+                  9.5,
+                  -40
+                ],
+                "look": [
+                  -3,
+                  6.3,
+                  -34.5
+                ],
+                "fov": 44,
+                "roll": 0.025,
+                "followCrowd": false
+              },
+              {
+                "event": "followChain",
+                "offset": 0,
+                "pos": [
+                  -5.4,
+                  8.2,
+                  -35
+                ],
+                "look": [
+                  -3,
+                  6.2,
+                  -31.5
+                ],
+                "fov": 43,
+                "roll": -0.025,
+                "followCrowd": false
+              },
+              {
+                "event": "failedConnection",
+                "offset": 0,
+                "pos": [
+                  -2.1,
+                  8,
+                  -39.5
+                ],
+                "look": [
+                  -2.7,
+                  7,
+                  -37
+                ],
+                "fov": 40,
+                "roll": 0.025,
+                "followCrowd": false
+              },
+              {
+                "event": "pullBackArrival",
+                "offset": 0,
+                "pos": [
+                  18,
+                  22,
+                  -48
+                ],
+                "look": [
+                  0,
+                  3,
+                  -8
+                ],
+                "fov": 50,
+                "roll": -0.025,
+                "followCrowd": false
+              },
+              {
+                "event": "reconstruction",
+                "offset": 0,
+                "pos": [
+                  7,
+                  3.2,
+                  -25
+                ],
+                "look": [
+                  0,
+                  2,
+                  -17.5
+                ],
+                "fov": 48,
+                "roll": 0.025,
+                "followCrowd": false
+              },
+              {
+                "event": "payoff",
+                "offset": -54,
+                "pos": [
+                  1,
+                  10,
+                  -23
+                ],
+                "look": [
+                  0,
+                  2,
+                  -17.5
+                ],
+                "fov": 48,
+                "roll": 0,
+                "followCrowd": false
+              },
+              {
+                "event": "payoff",
+                "offset": -27,
+                "pos": [
+                  0,
+                  10,
+                  -39
+                ],
+                "look": [
+                  0,
+                  2,
+                  -17.5
+                ],
+                "fov": 50,
+                "roll": 0,
+                "followCrowd": false
+              },
+              {
+                "event": "payoff",
+                "offset": 0,
+                "pos": [
+                  -3,
+                  10,
+                  -47
+                ],
+                "look": [
+                  -3,
+                  6.3,
+                  -36.8
+                ],
+                "fov": 54,
+                "roll": 0,
+                "followCrowd": false
+              },
+              {
+                "event": "end",
+                "offset": -1,
+                "pos": [
+                  -3,
+                  9.8,
+                  -46.8
+                ],
+                "look": [
+                  -3,
+                  6.3,
+                  -36.8
+                ],
+                "fov": 54,
+                "roll": 0,
+                "followCrowd": false
+              }
+            ]
+          }
+        ],
+        "cutEvents": [
+          "structure",
+          "analogy",
+          "qualification"
+        ]
+      }
+    },
+    {
+      "phrase": "The bridge carried its deck",
+      "purpose": "Trace load path",
+      "narration": "The bridge carried its deck beneath iron chains.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ]
+      },
+      "boxes": [
+        {
+          "label": "Deck",
+          "x": -150,
+          "y": 70,
+          "width": 300,
+          "height": 12
+        },
+        {
+          "label": "Chain",
+          "x": -100,
+          "y": -100,
+          "width": 200,
+          "height": 12
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative"
+    },
+    {
+      "phrase": "The soldiers were crossing together",
+      "purpose": "Repeat synchronized loads",
+      "narration": "The soldiers were crossing together, so many footfalls arrived in a repeated rhythm.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ]
+      },
+      "boxes": [
+        {
+          "label": "Feet",
+          "x": -80,
+          "y": 20,
+          "width": 160,
+          "height": 30
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative"
+    },
+    {
+      "phrase": "A bridge can move",
+      "purpose": "Show oscillating support",
+      "narration": "A bridge can move under a changing load.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ]
+      },
+      "boxes": [
+        {
+          "label": "Deck",
+          "x": -150,
+          "y": 40,
+          "width": 300,
+          "height": 12
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative"
+    },
+    {
+      "phrase": "A playground swing",
+      "purpose": "Demonstrate well-timed pushes",
+      "narration": "A playground swing gives us a simple demonstration.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ]
+      },
+      "boxes": [
+        {
+          "label": "Swing",
+          "x": -30,
+          "y": -80,
+          "width": 60,
+          "height": 120
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative"
+    },
+    {
+      "phrase": "That comparison helps explain",
+      "purpose": "Distinguish analogy from full cause",
+      "narration": "That comparison helps explain the loading, but it does not tell the whole story of this bridge.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ]
+      },
+      "boxes": [
+        {
+          "label": "Bridge",
+          "x": -120,
+          "y": 0,
+          "width": 240,
+          "height": 60
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative"
+    },
+    {
+      "phrase": "Its connections and construction",
+      "purpose": "Reveal vulnerable connection",
+      "narration": "Its connections and construction also mattered.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ]
+      },
+      "boxes": [
+        {
+          "label": "Bolt",
+          "x": -20,
+          "y": -40,
+          "width": 40,
+          "height": 80
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative"
+    },
+    {
+      "phrase": "Contemporary accounts",
+      "purpose": "Connection fails before deck falls",
+      "narration": "Contemporary accounts describe the failure of a fastening in the suspension system, followed by the fall of part of the deck.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ]
+      },
+      "boxes": [
+        {
+          "label": "Connection",
+          "x": -45,
+          "y": -40,
+          "width": 90,
+          "height": 50
+        },
+        {
+          "label": "Deck",
+          "x": -150,
+          "y": 70,
+          "width": 300,
+          "height": 12
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative"
+    },
+    {
+      "phrase": "A small component",
+      "purpose": "Trace force through connection",
+      "narration": "A small component sat on the route carrying a much larger load.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ]
+      },
+      "boxes": [
+        {
+          "label": "Bolt",
+          "x": -20,
+          "y": -40,
+          "width": 40,
+          "height": 80
+        },
+        {
+          "label": "Chain",
+          "x": -120,
+          "y": -70,
+          "width": 240,
+          "height": 12
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative"
+    },
+    {
+      "phrase": "When that connection failed",
+      "purpose": "Reveal unsupported deck",
+      "narration": "When that connection failed, the load no longer had its intended path.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ]
+      },
+      "boxes": [
+        {
+          "label": "Deck",
+          "x": -150,
+          "y": 110,
+          "width": 300,
+          "height": 12
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative"
+    },
+    {
+      "phrase": "We are showing a simplified",
+      "purpose": "State reconstruction limits",
+      "narration": "We are showing a simplified reconstruction, not a frame accurate recording of the accident.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ]
+      },
+      "boxes": [
+        {
+          "label": "Load path",
+          "x": -100,
+          "y": -70,
+          "width": 200,
+          "height": 140
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative"
+    },
+    {
+      "phrase": "An impressive bridge",
+      "purpose": "Close on structural detail",
+      "narration": "An impressive bridge still depends on the details that join its parts.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ]
+      },
+      "boxes": [
+        {
+          "label": "Fastening",
+          "x": -20,
+          "y": -20,
+          "width": 40,
+          "height": 40
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative"
+    }
+  ],
+  "audio": {
+    "targetLUFS": -16,
+    "cues": [
+      {
+        "id": "incidental",
+        "priority": 0,
+        "purpose": "Omit decorative motion and irrelevant environment sounds"
+      },
+      {
+        "id": "camera-reveal",
+        "event": "pullBack",
+        "priority": 2,
+        "purpose": "Support the explanatory pull-back; not a recording of the bridge breaking",
+        "duration": 0.7,
+        "realism": "synthetic",
+        "recipe": {
+          "kind": "whoosh",
+          "seed": 91
+        },
+        "peakDBFS": -25,
+        "musicDuckDB": -3
+      },
+      {
+        "id": "fastening-fracture",
+        "event": "boltFailure",
+        "priority": 3,
+        "purpose": "Make the visible fastening fracture recognizable using the approved stylized metal effect",
+        "musicDuckDB": -4,
+        "approvedPreset": "history-metal-fracture"
+      },
+      {
+        "id": "deck-impact",
+        "event": "deckSettled",
+        "priority": 3,
+        "purpose": "Mark the deck reaching the water with the approved designed water impact",
+        "musicDuckDB": -4,
+        "approvedPreset": "history-deck-impact"
+      }
+    ],
+    "music": [
+      {
+        "startFrame": 0,
+        "endFrame": null,
+        "gainDB": 0,
+        "identity": "Warm pad and pluck",
+        "purpose": "Support the question, mechanism and payoff",
+        "recipe": {
+          "kind": "score",
+          "tempo": 100,
+          "mode": "minor",
+          "tonicMidi": 48,
+          "seed": 41,
+          "peakDBFS": -28,
+          "intensity": [
+            {
+              "event": "opening",
+              "value": 0.25
+            },
+            {
+              "event": "fastener",
+              "value": 0.65
+            },
+            {
+              "event": "payoff",
+              "value": 0.2
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "captionY": 1680
+}

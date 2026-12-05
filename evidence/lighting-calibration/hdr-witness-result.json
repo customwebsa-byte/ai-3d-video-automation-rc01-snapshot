@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "linearInput": 0.5,
+      "sampleAt": [
+        187,
+        650
+      ],
+      "medianAfterQuarterScaleSRGB": [
+        99,
+        99,
+        99
+      ],
+      "singleSRGBExpected": 99,
+      "highestAbsoluteCodeDifference": 0
+    },
+    {
+      "linearInput": 1,
+      "sampleAt": [
+        422,
+        650
+      ],
+      "medianAfterQuarterScaleSRGB": [
+        137,
+        137,
+        137
+      ],
+      "singleSRGBExpected": 137,
+      "highestAbsoluteCodeDifference": 0
+    },
+    {
+      "linearInput": 2,
+      "sampleAt": [
+        657,
+        650
+      ],
+      "medianAfterQuarterScaleSRGB": [
+        188,
+        188,
+        188
+      ],
+      "singleSRGBExpected": 188,
+      "highestAbsoluteCodeDifference": 0
+    },
+    {
+      "linearInput": 4,
+      "sampleAt": [
+        892,
+        650
+      ],
+      "medianAfterQuarterScaleSRGB": [
+        255,
+        255,
+        255
+      ],
+      "singleSRGBExpected": 255,
+      "highestAbsoluteCodeDifference": 0
+    }
+  ],
+  "scope": "Test-only composer marks neutral linear values 0.5, 1, 2 and 4 on opaque NOINK mesh cards. Uses the normal render, ink and lens passes, with zero bloom. Replaces final tone/grade by a linear quarter-scale effect to make over-range values observable before automatic renderer output conversion. Samples avoid outline crossings. A clipping framebuffer would make the last three patches equal."
+}

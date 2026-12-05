@@ -1,0 +1,640 @@
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+1
+ISSUE 06 / REVISION 01 • 27 NOVEMBER 2026
+Character modeling and animation
+Purpose. Reconstruct a reusable character system for curiosity-driven animated Shorts. Characters
+must have reference-calibrated artwork, expressive continuous movement, convincing physical
+interaction and consistent identity across camera angles. The system must support new story-specific
+actions and costumes without requiring a new renderer for every episode.
+Owner decisions
+• Retain illustrated 2.5D humans within genuine 3D environments. Use simplified illustrated
+background animals; prefer actual 3D geometry for animals central to a story. Apply moderate
+exaggeration by default; stronger exaggeration is permitted where suitable.
+• Use reference-average head and torso parameters, with controlled per-character variation.
+Reproduce recognizable bodily features when a real or existing character is specified or relevant.
+Keep the recognizable style.
+• Do not draw noses. Preserve two readable eyes at most side/oblique views; a one-eye profile is
+permitted only as a brief turning transition, preferably less than one second.
+• Use smooth frame-driven movement, complete physical actions, detailed garments, facial
+imperfections, mouth interior artwork and periodic blinks. No unintended clipping or stretched limbs.
+Authority and scope
+Issue 01 Rev03 governs guidance, capability routing, research uncertainty, shared Studio protection
+and final audit. Issue 03 Rev03 governs timing; Issue 04 governs camera; Issue 05 removes spoken
+captions. This document supersedes the old fixed officer torso default and routine single-eye
+side-face/nose behavior for new 3D productions. Keep the historical officer and other proven
+examples as evidence. Do not change the separate 2D Studio.
+Status: engineering handoff only. No live code changes or new animation renders were made. The reference
+creator’s exact software and formulas are not known.
+Reading map
+Pages 2–3: baseline and requirements. Pages 4–10: head, torso, costume, orientation, face,
+locomotion and action mathematics. Pages 11–15: production integration, investigations, verification
+and sources. Pages 16–20: owner reference images.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+2
+ISSUE 06 / ENGINEERING SPECIFICATION
+Baseline and confirmed failure
+modes
+Source [S1]: 23 November handoff (physical PDF pages 25, 56, 67–71); embedded
+shorts-evidence.zip. Source [S2]: archived local code. These establish a historical implementation,
+not current live state.
+Observed problem
+Existing correction / outstanding risk
+Narrow torso; merely widening
+capsule failed
+Fixed compact officer contour in front and profile. New owner preference
+supersedes fixed default; preserve the proven shape as a preset.
+Straight segmented arms/legs,
+disappearing hands, cap
+clipping, unnatural profile gait
+Whole-curve strokes with invisible guides, view-specific attachment and
+support tests. Naturalness and new outfits remain unproven.
+Static characters and
+independent prop animation
+Shared intention, contact, manipulation and consequence controls exist.
+Normal episodes can still bypass them.
+Actor starts hidden; deck
+moves under fixed feet
+Explicit visibility, pool flush/bind; stable deck used for isolated proof.
+Moving support requires shared support transform.
+Straight interpolation changes
+lever radius
+Constant-radius pivot arc with shared hand/prop target; actual world-space
+contact required.
+Camera override after
+view-dependent decisions
+Apply camera before visibility, cast selection and shadows. Prevent stale
+view state.
+One-eye profiles and nose ticks
+Explicit faceSide code; faceFront also has angle-dependent suppression.
+Change active paths, not merely prose.
+Limited Outfit and discrete
+expression modes
+Layered artwork, continuous face deformation and novel costume
+generation require investigation.
+Retained measurements (historical)
+216 contours; 4,001 gait samples; 8,004 curve cases; 584 cap cases. One fallback hand discontinuity
+changed from 59.57 canvas units to about 0.000008. These are tested cases, not evidence of
+universal naturalness or fresh-episode success. A passing typecheck, contour overlay or planted-foot
+measurement is not sufficient to approve motion.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+3
+ISSUE 06 / ENGINEERING SPECIFICATION
+Requirements register
+ ID / classification
+Outcome for new 3D productions
+06-A Mandatory
+Accessory attachment, correct visibility, local deformation and consistent
+appearance.
+06-B Default / discretionary
+Reuse action controls; author novel actions as needed. No closed
+animation list.
+06-C Mandatory
+Blend consecutive actions without unintended jumps or loss of balance.
+06-D Mandatory
+Frame-driven motion and stable identity; deliberate stillness allowed.
+06-E Default
+Reference-average head and torso; controlled seeded variation.
+06-F Default / conditional
+Rich story-specific costumes; stylized likeness when needed.
+06-G Mandatory / default
+Smooth facial capability; no noses; irregular shapes; periodic blinks;
+teeth/tongue where appropriate.
+06-H Conditional
+Continuity-preserving instance handoff; no unintended duplicates.
+06-I Mandatory
+Coordinated characters and physical reactions when story requires
+interaction.
+06-J Mandatory
+Reachable contact, planted support, attachment/release, body
+compensation; no unnatural stretch.
+06-K Default
+Reference-matched stylized alternating walking; stable support and
+forward arm posture.
+06-L Conditional
+Illustrated background animals; 3D central animals. Choose other creature
+techniques by role and evidence.
+06-M Default / conditional
+Camera-biased readable face; brief one-eye turn allowed, rear art when
+appropriate.
+06-N Mandatory
+Continuous curved visible limbs; compatible pose deformation.
+06-O Mandatory
+Normal production route uses working character capabilities and shared
+timing.
+06-P Mandatory
+One responsible reviewer verifies actual moving renders, not only data.
+Classification: mandatory = required outcome; default = preferred with justified exceptions; conditional = applies
+when triggered; discretionary = select method for story. Technical proposals on following pages are candidates until
+tested.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+4
+ISSUE 06 / ENGINEERING SPECIFICATION
+Head geometry and reference fitting
+The archived local toon.ts implements blobPts(), headBlob(), rnd(), thickAngle() and inkRing(). The
+upstream characters.md study measured 96 frames from 20 videos, 38 head fits, 23 usable front
+views and 8 three-quarter views; 10 front fits were marked reliable. It is a recreation study, not the
+original creator’s code.
+Parameter
+Historical front median / archived headBlob starting values
+H/W parameter
+0.93 measured; 0.94 ± 0.04 in code
+Crown exponent
+1.70 measured; 1.75 ± 0.15
+Jaw exponent
+2.26 measured; 2.30 ± 0.15
+Chin taper
+−0.125 measured; −0.12 ± 0.03
+Asymmetry
+0.10 measured; magnitude 0.06–0.10, facing or seed sign
+Rotation
+−1° median measured; ±4° seed variation
+Wobble
+1% W RMS measured; noise amplitude 0.008 (not same metric)
+Sampling
+72 contour points in archived code
+Actual contour formula (canvas y increases downwards)
+t = 2πi/N; c = cos(t); s = sin(t)
+n = nTop if s < 0 else nBot; e = 2/n
+X = sign(c)|c|^e; Y = sign(s)|s|^e
+X ← X(1 + egg·Y)(1 + asym·sign(X))
+r = 1 + noise[cos(2t+φ1)+0.7cos(3t+φ2)+0.5cos(4t+φ3)]
+(x,y) = (a·X·r, b·Y·r); P = center + R(rot)(x,y)
+At n=2 the base is elliptical; lower exponent produces more pointed regions, higher produces
+rounder-square fullness. Separate crown/jaw, taper and side bulge produce the intended uneven
+appearance. Phases come from stable seeds. Do not introduce frame-random noise. Parameters are
+not final rendered H/W measurements.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+5
+ISSUE 06 / ENGINEERING SPECIFICATION
+Average body and controlled identity
+Fit the new owner references, not one officer
+• Group the 19 screenshots by distinct character. Do not give repeated views of the red-clothed
+character extra statistical weight. Record pose, camera angle, occlusion, hat and garment coverage.
+Trace face fill/outline consistently and label reliable front, oblique and rear samples.
+• Normalize head width W and head height HH; remove or account for tilt and projection. Fit head
+contours and body silhouettes. Under armor or long garments the body is unknown: exclude
+obscured boundaries or report uncertainty rather than infer a flat base.
+• Calculate representative central parameters (mean of reliable unique characters, compare robust
+median and spread); inspect outliers and age/build differences. Validate the resulting average head
+and torso visually. Keep officer as optional preset. Derive bounded correlated variation; avoid
+implausible combinations.
+• For a named/required likeness, modify head width, jaw, hair, height, body fullness and clothing to
+reflect the source without losing style. Use a persistent seed and identity state for all views, poses
+and instance handoffs.
+p_i = μ_i + σ_i z_i; z_i bounded and seeded
+Candidate parameter variation; distribution and covariance must be fitted and tested, not chosen
+arbitrarily. Do not redraw identities randomly per frame.
+Historical torso evidence
+Upstream adult median: total 3.5 HH, chin-to-torso bottom 1.1 HH, torso-bottom-to-sole 1.4 HH, torso
+width 0.80 W. Measured width examples: seated .58, walker .68, soldier .71, woman .74, coat .80,
+father .85, bald man .90, hat man .97. Clothing, seating and projection affect these values. Kids
+measured 2.7–3.0 HH. None are new screenshot measurements.
+Archived compactTorso: a=(0.92W/2)/1.06; b=(1.15+0.25)HH/2; nTop=2.2, nBot=2.6, egg=.17,
+asym=0, rot=0, noise=.006, seed=9. compactBodyHeight uses head seed 2. Old adult/stout/kid
+presets remain. Replace default only after fitting/verification. Candidate torso family uses the same
+superellipse taper with independently fitted height, width, fullness and lean.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+6
+ISSUE 06 / ENGINEERING SPECIFICATION
+Costumes, materials and outlines
+Owner references show fabric grain, seams, repeating armor plates, chainmail, trim, collars, buckles,
+pouches, headbands, cap highlights, hair and side/rear detail. These are artwork layers, not
+necessarily volumetric body geometry. Flat hems belong to clothing, not the underlying body. The
+source Outfit type is limited (jacket, pants, boots, hat, belt, buttons, sash, weapon flags, moustache,
+skin, head, cap, hair, dress, build). Do not rely on “add more detail” alone.
+Reusable capability
+Implementation intent
+Garment silhouettes
+Independent jacket, robe, armor, uniform and hem paths; preserve
+appropriate shape as torso leans.
+Surface artwork
+Clip fabric grain, stripes, weave, armor plates, chainmail, stitching and
+folds to garment contours. Use local coordinates and deterministic
+patterns.
+Layered accessories
+Belts, buckles, badges, pouches, headwear and ties attach to stable
+anchors; correct overlaps in front, side and rear views.
+Perspective and deformation
+Transform garment details with body, do not slide textures or omit rear
+layers; combine canvas artwork with world-space prop geometry.
+Material and shading
+Preserve approved bright neutral light and relevant shadow/gradient
+behavior; coordinate with Issue 12.
+Novel costumes
+Prove complete worker, armored, civilian and elaborate historical outfits,
+then a different untested outfit through normal production.
+Directional ink and fullness
+w(θ) = w0[1 + 0.45 cos(θ − θthick)]
+θthick = atan2(−sin(light)+0.8, −cos(light))
+Archived ink #241726. Historical report: median outline 5–5.9% W; p90/p10 thick/thin 2.9–3.5; soft
+crescent shadow about 0.88–0.89 of face lit value; torso lit-to-shadow 0.55–0.66. These measured
+values are not identical to code parameters. Compare actual render, not merely line settings. Do not
+mistake pure black or perfectly even strokes for the target.
+Permitted techniques: Canvas 2D paths, clipping, gradients, generated texture layers, independently
+authored drawings, Three.js props. Verify source licensing for downloaded assets as in Issue 04. No
+unsupported accessory may silently disappear.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+7
+ISSUE 06 / ENGINEERING SPECIFICATION
+Perspective and shoulder
+attachment
+Reference observations: the red-clothed character keeps a readable two-eye face at substantial body
+angles, then displays rear hair/headband when facing away. The construction-worker reference
+shows shoulder projection closer to the head/body central axis in side views. This is not evidence of
+the exact original rendering technique.
+Orientation
+Responsibility
+Root yaw / world trajectory
+Physical travel and character direction; independent of camera.
+Body yaw / garment view
+Torso, clothing, limbs and props face intended direction; retain side/rear
+detail.
+Head display yaw
+Camera-biased artwork, independent of body; keep both eyes at suitable
+oblique and sustained side views.
+Rear view
+Use appropriate hair, cap, tie and rear garment art; no permanently frontal
+face on rear.
+Brief profile
+Optional one-eye transitional pose, preferably <1 s. Never mandatory and
+not a sustained default.
+Nose
+Remove visible nose marks from all active human routes, including
+faceSide and oblique variants.
+Candidate method
+Compute relative view yaw from character forward and camera direction using atan2/dot products.
+Compare view-dependent single-card drawing with independently oriented head/body layers and
+hybrid world-space limbs. A head bias can reduce frontal-to-profile feature displacement, but exact
+yaw thresholds are unknown. Do not merely fade the face into the back of the head; author
+compatible artwork and transitions.
+δ = atan2(signed lateral projection, forward projection)
+δ_display = (1 − b)δ (candidate frontal-zone bias)
+b is a configurable bias, not an approved numeric value. Rear transition requires separate view logic.
+Earlier demonstration used 100–145° blend and b=.8 only to illustrate; do not adopt as measured
+settings.
+Correct projected shoulder and forearm
+Shoulder anchor follows torso orientation; in side projection it naturally approaches the central
+torso/head axis. Do not pin it to world-space head center. Upper arm extends down; lower arm bends
+forwards, not towards the face in a shy pose. Hand extent depends on action and reach. Correct arm
+alignment, near/far layering and prop grips throughout camera travel. No fixed shoulder/hand
+position for all angles.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+8
+ISSUE 06 / ENGINEERING SPECIFICATION
+Facial construction and motion
+Target: lidded dark eyes, tapered uneven eyebrows, asymmetric short tilted filled mouths, larger
+shocked eyes with pupils, curved closed eyes, soft shading. Avoid perfect circles/lines as universal
+primitives. No nose. Reference mouth interiors can include teeth and tongue. Historical
+measurements use face-fill head width W, not outer ink width.
+Feature
+Historical upstream measurement / candidate intent
+Eye spacing / normal eye
+0.26 W center spacing; lid .18 W; height .10–.12 W.
+Shock eyes
+Diameter .21–.24 W, pupil ~.06 W; fit actual reference.
+Brows
+Length .17–.18 W; thickness .045–.055 W; y≈−.20 W; vary angle/height.
+Neutral mouth
+Width .09–.14 W; height .04–.06 W; y≈+.19 W; shifted/tilted.
+Open mouth
+Grin .22–.42 W × .10–.17 W; O mouth .19–.21 W × .24–.29 W. Clip teeth
+and tongue.
+Shading
+Clean face fill and soft crescent; no compulsory blush/catchlights. New
+screenshots govern actual details.
+Proposed mathematical controls
+P'(t) = P(t) + d(t)N(t)
+d(t) = A1 sin(2πt+φ1) + A2 sin(4πt+φ2)
+p(u) = p0 + (p1−p0)S(u); S(u)=3u²−2u³
+Use asymmetric compatible Bézier paths, smooth low-frequency contour perturbations, stable
+feature seeds and a shared head-local coordinate system. Keep eye, brow, hair, mouth and hat
+anchors on the same head transform. Fit amplitudes from reference; no random jitter. Morph eye
+openness, brow curvature/height/tilt, pupil gaze, mouth width, openness and asymmetry; use
+compatible topology or intentional transition. Mouth interior masks clip teeth/tongue at every frame.
+Avoid feature displacement, clipping, overlap, sudden mode switches and incorrect layering.
+Archived 14 expression categories and discrete eye/mouth modes are a foundation, not proof of
+smooth interpolation. Walker blink uses 4 frames per 117 (~3.9 s at 30fps), boolean closure.
+Compare smoothly closing/reopening blinks, seeded intervals and staggered crowd schedules. Keep
+expressions and body reactions coordinated; periodic blinks without forced synchronized blinking.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+9
+ISSUE 06 / ENGINEERING SPECIFICATION
+Locomotion and stable cyclic
+keyframes
+Owner describes a stylized alternating gait, not realistic human biomechanics: one foot holds ground;
+other lifts, moves quickly forward, touches down; weight transfers only after stable contact; then
+alternate. Arms bent forwards with limited swing; subtle body lean/bob. Hands should neither point
+continually to head nor extend too far. The latest correction specifically rejects an unbalanced
+alternate pose before the next step.
+Gait contract
+• Use consistent cyclic keyframes with compatible beginning/end pose, velocity, support phase, and
+per-leg phase offset. Compare consecutive cycles including wraparound; no sudden reset,
+discontinuity, foot skate or body jump.
+• Define support/transfer explicitly: stance foot stationary in world or moving-support coordinates;
+swing foot clears ground; place it at target; transfer support before the old foot lifts. Adjust
+pelvis/root, knees and torso for a convincing balance. A short dual-support phase is a candidate, not a
+mandatory human-gait rule.
+• Keep reach feasible, use foot anchors and inverse kinematics, preserve correct bend direction, limb
+appearance and silhouette. Detect impossible stride/terrain/pose rather than silently stretch. Match
+cadence to distance travelled, speed and path. Test stops, turns, walking-to-running and
+reverse/mirrored travel.
+• Running is not just faster walking: adapt lean, cadence, stride, arm movement and airborne support
+if appropriate. Jump, climb, crawl, swim, fall, float, stumble and turn are examples; do not restrict
+future actions to this list.
+Candidate swing trajectory
+u ∈ [0,1]; S(u)=3u²−2u³
+x(u)=x0+(x1−x0)S(u); y(u)=ground+h sin(πu)
+Candidate only: sine lift has nonzero endpoint slopes. If endpoint velocity causes foot snap, compare
+a smooth endpoint envelope, e.g. h·sin²(πu), or a constrained spline. Evaluate actual frames. Use
+support-relative world coordinates and derive root motion continuously. For the historical side rig,
+step length = 370 × SU × stride, cycle distance = 740 × SU × stride; use distance/cycleDistance for
+phase. Verify conventions before reusing.
+Reference footage needed to measure lift, cadence, stance/swing fraction, step spacing, body motion
+and shoulder/arm angles. The owner’s description guides the tests. Do not present screenshot-only
+timing as measured.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+10
+ISSUE 06 / ENGINEERING SPECIFICATION
+Whole-body action and contact
+Latest owner correction: contact must not be achieved by stretching an arm from a stationary body.
+Move the character closer, lean, bend knees or change stance when a target is beyond the natural
+reach envelope. Small supporting movements matter: during handover, lean slightly forward; the
+other arm may remain stationary relative to the world while the body shifts, when appropriate. Do
+not make this a compulsory pose in every interaction.
+Continuous limb mathematics and reach
+B(t) = (1−t)²P0 + 2(1−t)tC + t²P2
+C = 2K − (P0+P2)/2 (passes through K at t=.5)
+Use invisible shoulder/hip, elbow/knee and endpoint guides; draw one continuous curved stroke, dot
+hand and short rounded shoe. Existing limbCurve is a foundation. Two-bone IK constrains guides, not
+visible segmented rods. A curve through the guide does not by itself preserve limb length. Test arc
+length and silhouette; constrain reach and bend, use compatible curves.
+|L1−L2| ≤ d = ||target−shoulder|| ≤ L1+L2
+Candidate reach test (with calibrated tolerance). For an infeasible goal, plan root/support/body
+adjustment, change target or reject the pose; do not clamp silently and leave a gap. Preserve reach
+continuity during changes in torso pose. Check balance and support as body moves.
+Shared physical interaction
+• Plan intention, preparation, reach, contact, manipulation, release, follow-through and consequence;
+phases may overlap or be omitted if irrelevant. Hand-driven prop follows grip after contact;
+object-driven hand follows actual handle/lever path. Two-character handoff uses shared object state
+and explicit ownership transfer.
+• Prop starts stationary unless authored otherwise; keep grip anchor in object coordinates. Convert
+hand/canvas target through scale, yaw and parent transform to the same world space. Lever follows
+fixed radius about pivot. Foot, seat, ladder and moving-platform support use actual transforms.
+• Add small coordinated torso/head/other-arm motions where they improve credibility; do not
+introduce distracting universal idle motion. Avoid hand-only acting and mechanical frozen torso.
+Verify contact from the actual moving camera, including occlusion and correct front/back ordering.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+11
+ISSUE 06 / ENGINEERING SPECIFICATION
+Action system and episode
+integration
+ Existing component [S2]
+Required audit / extension
+toon.ts / fisherman.ts
+Preserve useful contour, face, garment and pose tools; implement
+calibrated average and expanded artwork.
+human-walker.ts /
+walking-pose.ts
+Use current world curves, hand anchors and distance-based pose
+foundation. Audit support and cache key: frame, tilt, yaw and all changing
+identity/pose inputs.
+character-action.ts
+Extend reusable reach/contact/manipulation/settle controls, shared prop
+transforms and blending; correct impossible targets.
+cast.ts / Actor / Pool
+Retain working actor/texture management. Enable visibility, flush/bind,
+correct pose-dependent caching and view-aware layers.
+direction.json →
+src/direction.json
+Use Issue 03 authoritative word/event timing, actual action
+start/contact/effect/end, no separate timing authority.
+World.update / camera
+Apply camera before view selection, visibility and shadows. Keep animation
+independent of camera pointing direction.
+DIRECTING.md /
+character-actions.md
+Route normal episode production to working controls; replace obsolete
+compact-only/profile/nose instructions. Preserve historical evidence.
+Runtime behavior
+Evaluate pose and expression as functions of frame and authored state at source cadence;
+regenerate/deform artwork when required. No static frame replacement or camera movement
+masquerading as acting. Deterministic random-access rendering: same frame/input returns same
+pose, attachment, blink and costume state. Caching must not freeze actions. Pose blending and
+events stay on the authoritative timeline even when camera looks elsewhere; calculate offscreen
+state as needed, not unnecessary offscreen geometry.
+Scene handoffs may instantiate the same character at destination to compress time. Carry seed,
+dimensions, outfit, accessories, carried items, transparency and relevant story changes. Avoid visible
+duplicates and discontinuity. Issue 15 owns scene activation/time progression; Issue 06 owns
+identity/pose consistency. Background people/animals may use simpler contextual motion; stagger
+independent actions except deliberate synchrony. Central animals use actual 3D model/rig as
+approved; background animals use illustrated form. Imported models must meet license, style,
+animation and cleanup rules in Issue 04.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+12
+ISSUE 06 / ENGINEERING SPECIFICATION
+Action coverage and benchmark
+sequence
+The retained GitHub bridge includes marching, walking, falling, swimming reactions, a parent pushing
+a swing and an officer hammering a sign. The original controls are a capability map, not fully
+authored universal clips. Preserve the useful set, extend only as needed. Do not lock episodes to the
+original bridge story.
+Control family
+Representative applications
+Locomotion / support
+Walk, jog, run, stop, turn, jump, climb, crawl, swim, float, fall, stumble.
+Body pose / deformation
+Lean, crouch, kneel, sit, stand, bend down, brace, recover; head/torso
+independent where useful.
+Grip / manipulation
+Reach, lift, carry, place, release, push, pull, open door, drink, eat, throw,
+catch, operate equipment.
+Reaction / gesture
+Point, wave, look, surprise, fear, happiness, anger, concern, confusion;
+body and expression reinforce each other.
+Multi-actor / background
+Handover, shared task, turn toward speaker, response, appropriate
+environmental acting.
+Integrated proof: Door to Another Planet
+Use this approved directing benchmark as an example, not a fixed episode template: walk towards
+river → decelerate/stop → look down → bend knees and lean → reach → establish stone contact → lift
+while standing → examine and react → notice shrinking portal → turn and accelerate → jump through
+while retaining stone → land and recover balance. Camera can change viewpoint without breaking
+pose or object state. Use actual 3D forest and stone; verify intended subject visibility.
+Other representative proofs
+Cup pickup/drink: test near/far target, body adjustment and mouth contact; handover: two actors,
+shared grip transfer and supporting micro-movements; ladder worker: hands/feet follow rungs,
+shoulder central projection; cloak: reduced opacity, same identity and scene handoff; varied walk:
+multiple body builds and garments. Reference matching and novel episode tests are required; no
+mandate that every episode uses all these actions.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+13
+ISSUE 06 / ENGINEERING SPECIFICATION
+Research and implementation
+sequence
+Use one accountable reviewer for Issue 06. Preserve baseline and work in an isolated candidate. Do
+not promote an untested change to shared Studio; report failures, fix root cause, and retest. Normal
+production must not rewrite the shared system.
+Step
+Investigation / decision
+1 Baseline
+Inspect live release, active entry points, actual runtime consumers, original
+files and historical proofs. Record hashes. Compare current local
+implementation with retained sources. Distinguish missing capability,
+implementation defect, routing failure and artistic mismatch.
+2 Reference fitting
+Trace unique heads and observable torso boundaries; log confidence and
+exclusions; calculate central values, spread, silhouette and feature fits.
+Compare old vs proposed average, seeded variants and likenesses.
+3 Costume and orientation
+Prototype layered reusable costume toolkit, no-nose renderer,
+camera-biased head/body alternatives and side/rear anchors. Compare
+moving results.
+4 Motion and interaction
+Measure moving references if accessible; test gait, balance, reach limits,
+whole-body compensation, facial transitions, micro-movements,
+grip/release, blended sequences.
+5 Production integration
+Route ordinary agents to working controls, update affected instructions
+and shared interfaces without duplicating modules; preserve approved
+visual identity and no-caption policy.
+6 Validate and promote
+Render actual representative actions at source FPS, inspect frame ranges
+and normal playback. Fresh agent creates novel cast/outfit/action through
+normal workflow. Record evidence and owner approval where needed.
+Conditional response to results
+If existing implementation matches references, retain it and fix routing. If code differs, repair the
+actual component. If a new renderer/layer strategy demonstrably improves quality, compare
+compatibility, costs and regressions before proposing approval. If reference fits differ by
+age/build/garment/view, use conditional profiles rather than a single forced average. If motion data
+are unavailable, use owner descriptions and render comparisons, mark unmeasured parameters
+provisional. If tests fail, correct root cause and repeat; if inconclusive preserve working baseline and
+report limitations. No invented creator formula or retention claim.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+14
+ISSUE 06 / ENGINEERING SPECIFICATION
+Acceptance criteria and scope
+boundaries
+ Test
+Required proof
+A01 Geometry / identity
+Reference-fit records and actual front/oblique/profile/rear images. Average
+and seeded variation, no nose, recognizable likeness where specified.
+A02 Costume
+Detailed worker/armor/civilian/historical examples plus novel outfit from
+fresh production; no disappearing layers or attachments.
+A03 Perspective
+Moving viewpoint, both eyes where appropriate, brief optional profile, rear
+artwork, correct shoulders/arms and grip.
+A04 Gait
+Multiple complete cycles, support transfer, wraparound, starts/stops/turns;
+no foot skating, abrupt resets or visually unbalanced alternate step.
+A05 Contact
+Reachable and initially unreachable targets; root/body adjustment, lift,
+carry, release, door/pivot, moving support, handover. Measure grip error
+and inspect renders.
+A06 Face
+Intermediate transition frames, irregular contours, no
+displacement/clipping, mouth interior masks, staggered smooth blinks.
+A07 Combined action
+Integrated sequence in moving world, coherent body/face/object states,
+secondary movement and correct timing.
+A08 Determinism
+Out-of-order frames repeat same pose; correct cache, no frozen texture, no
+duplicate character handoffs.
+A09 Fresh route
+New topic and previously untested costume/action via normal entry, not
+isolated proof; actual encoded motion reviewed; no spoken captions.
+A10 Regression
+Retain working capabilities, old reproducibility/evidence, bright approved
+look, timing and camera integration; final Issue01 audit.
+One reviewer records source and output hashes, frame/time ranges, metrics where useful, visual
+defect, root cause, correction and retest. No fixed arbitrary tolerance before reference calibration.
+Technical checks and visual playback are both needed; do not add parallel redundant review layers.
+Scope: Issue 01 owns routing, 03 timing, 04 camera, 08 props/environment, 12 lighting/materials, 15
+scene instances, 16 QA, 18 directing. Issue 06 owns actual character artwork and motion. No prior
+PDF requires immediate revision: this handoff explicitly supersedes older conflicting character
+defaults only; final integration audit reconciles active instructions.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+15
+ISSUE 06 / SOURCE RECORD
+Evidence index and limitations
+Primary records
+[S1] Shorts_Knowledge_Base_Production_Handoff.pdf, 232 physical pages, current 23 November
+2026 guide. See pp. 2–3 (ant case and visual shortcomings), 25 (acting/perspective measurements),
+56 (source changes), 61, 63, 67–71 (character guides and integration). Embedded
+shorts-evidence.zip: 199 entries; fresh-chat-evidence.zip: 61 entries.
+[S2] shorts-evidence.zip: kb/assets/remotion-starter/src/videos/bridge/toon.ts and fisherman.ts;
+kb/scripts/human-walker.ts, walking-pose.ts, character-action.ts; kb/references/character-actions.md,
+look-and-review.md, production-decisions.md;
+kb/references/upstream/references/reports/characters.md. Local toon.ts and human-walker.ts were
+directly reopened. Other paths are documented in [S1].
+[S3] Original GitHub pinned commit e3b817b6afc6cd413466d43f11ba31209e034bbf, retained
+source: github.com/mromidev/claude-animated-shorts. Historical measurements from retained
+characters.md are upstream recreation analysis, not independent new measurements or creator
+source.
+[S4] Owner-provided screenshots dated 26 November 2026, 19 unique image files; repeated
+construction worker clarification is identical to the earlier image if hash confirms. Reference sheets
+follow. Captions visible in screenshots are reference-image content only; do not reproduce captions.
+Original supplied images are the requested artistic evidence.
+[S5] Issue 01 Rev03 pp.20–24; Issue 03 Rev03; Issue 04; Issue 05 Caption Removal. Current
+conversation: 19 screenshot analysis and refinements, shoulder clarification, animal/exaggeration
+approvals, movement alignment, final gait/support/reach and micro-movement correction.
+What remains unverified
+No new screenshot contour fit, reference motion measurements, render, live code audit, costume
+benchmark, audience test or creator-software confirmation was performed. The head formula and
+historical parameters are directly supported by archive code; facial perturbation, head bias, reach
+and gait formulas are candidates, not exact creator formulas. Reference average values and motion
+curves are deferred to implementation research. Do not equate better mathematical fit with
+naturalness without moving footage. The document captures substantive requirements and formulas,
+not a verbatim transcript of every exchange.
+Next issue: 07 — Depth of Field and Focal Control. Preserve story-driven focal attention and approved
+character visibility. Do not bake new blur policies into Issue 06.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+16
+ISSUE 06 / REFERENCE EVIDENCE
+Owner character references 1 / 5
+R01 • 202056 • 562 × 710
+R02 • 202104 • 411 × 313
+R03 • 202114 • 395 × 835
+R04 • 202118 • 447 × 627
+Original reference screenshot scaled to fit; no contour measurements inferred. Use original image for quantitative
+fitting.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+17
+ISSUE 06 / REFERENCE EVIDENCE
+Owner character references 2 / 5
+R05 • 202134 • 202 × 356
+R06 • 202137 • 243 × 331
+R07 • 202143 • 583 × 974
+R08 • 202151 • 362 × 569
+Original reference screenshot scaled to fit; no contour measurements inferred. Use original image for quantitative
+fitting.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+18
+ISSUE 06 / REFERENCE EVIDENCE
+Owner character references 3 / 5
+R09 • 202202 • 518 × 812
+R10 • 202217 • 621 × 796
+R11 • 202223 • 478 × 571
+R12 • 202227 • 619 × 811
+Original reference screenshot scaled to fit; no contour measurements inferred. Use original image for quantitative
+fitting.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+19
+ISSUE 06 / REFERENCE EVIDENCE
+Owner character references 4 / 5
+R13 • 205453 • 268 × 699
+R14 • 205457 • 347 × 515
+R15 • 205508 • 293 × 512
+R16 • 205514 • 239 × 537
+Original reference screenshot scaled to fit; no contour measurements inferred. Use original image for quantitative
+fitting.
+AI 3D VIDEO AUTOMATION  /  ISSUE 06  /  REV 01
+20
+ISSUE 06 / REFERENCE EVIDENCE
+Owner character references 5 / 5
+R17 • 205522 • 267 × 448
+R18 • 205528 • 249 × 517
+R19 • 205543 • 488 × 730
+Original reference screenshot scaled to fit; no contour measurements inferred. Use original image for quantitative
+fitting.

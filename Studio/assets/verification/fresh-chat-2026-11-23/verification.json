@@ -1,0 +1,82 @@
+{
+  "expectedFailures": [
+    "unedited example",
+    "single zone",
+    "single camera treatment",
+    "unexplained gap over four seconds",
+    "closing room would exceed exact output"
+  ],
+  "positive": [
+    "fresh copied packet locks",
+    "longer beat accepted with real timed event",
+    "clean tone unflagged",
+    "injected impulse detected"
+  ],
+  "newFrames": 1590,
+  "voice": {
+    "previousSeconds": 50.428,
+    "newSeconds": 50.716,
+    "addedSamples": 13824,
+    "releaseSeconds": 0.3,
+    "prefixMaxDifference": 1.1214879155549418e-10,
+    "candidates": [
+      {
+        "seconds": 10.47152,
+        "thought": "infection",
+        "nearWord": "body,",
+        "sourceSeconds": 5.12552,
+        "sourceCandidates": {
+          "community": true,
+          "native": true
+        },
+        "fromNearestJoinSeconds": 2.521
+      },
+      {
+        "seconds": 17.08852,
+        "thought": "departure",
+        "nearWord": "bites",
+        "sourceSeconds": 4.09552,
+        "sourceCandidates": {
+          "community": true,
+          "native": false
+        },
+        "fromNearestJoinSeconds": 2.106
+      },
+      {
+        "seconds": 46.34652,
+        "thought": "ending",
+        "nearWord": "becomes",
+        "sourceSeconds": 1.10552,
+        "sourceCandidates": {
+          "community": true,
+          "native": false
+        },
+        "fromNearestJoinSeconds": 1.093
+      },
+      {
+        "seconds": 49.03652,
+        "thought": "ending",
+        "nearWord": "helping",
+        "sourceSeconds": 3.79552,
+        "sourceCandidates": {
+          "community": true,
+          "native": false
+        },
+        "fromNearestJoinSeconds": 3.783
+      }
+    ]
+  },
+  "encoded": "f6a39a7982c02230be05004552f85c88cceeb85c464b77f20045a9f779b6e1bc",
+  "regularRenderRejections": [
+    "missing packet",
+    "changed direction source",
+    "untouched layout proof"
+  ],
+  "testFrameRange": [
+    45,
+    65
+  ],
+  "negativeRender": "Inserted HTML header rejected in a copied project; timed caption rendered",
+  "humanListening": false,
+  "observedFreshModelRunAfterChange": false
+}

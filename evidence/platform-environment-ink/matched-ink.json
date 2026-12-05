@@ -1,0 +1,34 @@
+{
+  "decodedRange": [
+    68,
+    131
+  ],
+  "fps": 30,
+  "sourceFrameSize": [
+    1080,
+    1920
+  ],
+  "analysisFrameSize": [
+    360,
+    640
+  ],
+  "method": "Mean absolute grayscale code difference from the no-ink picture and percent exceeding eight grayscale codes across all pixels and 64 frames. Includes independent H.264 compression. No change to color, materials or lights in strong/subtle/none. Selective also changes receiver layer for specified set objects.",
+  "result": {
+    "strong": {
+      "meanAbsoluteLumaVsNone": 7.556717258029514,
+      "pctPixelsDifferingOver8CodesVsNone": 10.641737196180557
+    },
+    "subtle": {
+      "meanAbsoluteLumaVsNone": 0.9729287380642361,
+      "pctPixelsDifferingOver8CodesVsNone": 3.58709716796875
+    },
+    "none": {
+      "meanAbsoluteLumaVsNone": 0.0,
+      "pctPixelsDifferingOver8CodesVsNone": 0.0
+    },
+    "selective": {
+      "meanAbsoluteLumaVsNone": 0.9983816867404514,
+      "pctPixelsDifferingOver8CodesVsNone": 3.6936781141493054
+    }
+  }
+}

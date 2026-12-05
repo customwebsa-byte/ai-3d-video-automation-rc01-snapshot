@@ -1,0 +1,22 @@
+{
+  "comparisonScene": "platform-turn-study scene reused through ordinary create and render",
+  "excerpt": [
+    0,
+    76
+  ],
+  "packetSHA256": "de525b99db79d209dbc2ff327649e747f0e64462f63ff00249873166c833a6a0",
+  "sameCameraWorldAndEvents": true,
+  "actionSourceDiffersOnly": true,
+  "priorActionSHA256": "646380107fe9c8707b67a9c43734035d7ba77f391f03b7883612969acd684a05",
+  "correctedActionSHA256": "9f73b1efbee1e6f0adfcfc56e22721bda861a1e4de0de0866f4f83d2eb68d34e",
+  "checkedVoiceSHA256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a",
+  "previewSilent": true,
+  "createdNarration": false,
+  "includedFrames": {
+    "idleContact": 8,
+    "walk": 25,
+    "arrive": 50,
+    "heldEffect": 73
+  },
+  "scratchRemoved": true
+}

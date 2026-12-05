@@ -1,0 +1,55 @@
+{
+  "sheet": "calibration.jpg",
+  "method": "Hand-read apparent garment and head spans in sheet pixels. Five distinct visible costumes; R15 represents repeated red figure. R04 flexed knees and masked feet in R15 excluded from upright leg estimate. Hair and hats obscure crowns. Visible clothes are not underlying anatomical widths.",
+  "observations": [
+    {
+      "ref": 3,
+      "width": 79,
+      "garment": 59,
+      "chin": 103,
+      "hem": 175,
+      "sole": 273
+    },
+    {
+      "ref": 4,
+      "width": 70,
+      "garment": 50,
+      "chin": 116,
+      "hem": 174,
+      "sole": 241
+    },
+    {
+      "ref": 6,
+      "width": 79,
+      "garment": 60,
+      "chin": 108,
+      "hem": 175,
+      "sole": 260
+    },
+    {
+      "ref": 8,
+      "width": 93,
+      "garment": 85,
+      "chin": 94,
+      "hem": 170,
+      "sole": 271
+    },
+    {
+      "ref": 15,
+      "width": 91,
+      "garment": 68,
+      "chin": 121,
+      "hem": 202,
+      "sole": null
+    }
+  ],
+  "garmentOverHead": {
+    "mean": 0.7763692140172336,
+    "median": 0.7472527472527473,
+    "range": [
+      0.7142857142857143,
+      0.9139784946236559
+    ]
+  },
+  "status": "Initial front/oblique silhouette estimate; multi-angle moving comparison pending"
+}

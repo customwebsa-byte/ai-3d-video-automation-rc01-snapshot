@@ -1,0 +1,16 @@
+{
+  "originalValidated": true,
+  "pictureSHA256": "2c0eb81ba47cb80b8bfc799392f40e044e238cf422765e4190eba45701d9d152",
+  "changedLockFields": [
+    "audio",
+    "directionSha256"
+  ],
+  "change": {
+    "cue": "opening-water",
+    "from": -32,
+    "to": -37
+  },
+  "previousPictureRejected": true,
+  "reason": "Picture or timing changed since rendering",
+  "scratchRemoved": true
+}

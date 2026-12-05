@@ -1,0 +1,32 @@
+{
+  "sourceSha256": "6fd62949b80970ad29a050834c4e4d600f782e7890f310cdb9c548c249239a6b",
+  "clickCandidatesForListening": [
+    {
+      "seconds": 2.76552,
+      "wordBefore": "the",
+      "wordAfter": "hasn't",
+      "overlappingWords": [
+        "bell"
+      ],
+      "nearestJoinMs": null
+    },
+    {
+      "seconds": 5.51919,
+      "wordBefore": "is",
+      "wordAfter": "overhead.",
+      "overlappingWords": [
+        "opening"
+      ],
+      "nearestJoinMs": null
+    }
+  ],
+  "quietThresholdDbfs": -49,
+  "reviewGapMs": 280,
+  "longestInternalQuietMs": 85,
+  "leadingQuietMs": 65,
+  "trailingQuietMs": 335,
+  "editorialEndHoldMs": 240,
+  "joins": [],
+  "quietGapsForReview": [],
+  "voicedPulsesForReview": []
+}

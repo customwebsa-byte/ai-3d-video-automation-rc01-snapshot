@@ -1,0 +1,35 @@
+{
+  "request": {
+    "schemaVersion": 2,
+    "profile": "sampleaudio-fast-short",
+    "maxAudioSeconds": 70,
+    "segments": [
+      {
+        "id": "narration",
+        "text": "This frog has a winter strategy that looks like a terrible idea. It freezes. A wood frog can spend winter on land beneath leaves while ice forms in its body. It becomes motionless, and its heart and breathing can stop. That sounds like the ending of the story. The surprising part is what happens when it thaws. First, look inside our simplified frog. Freezing threatens its cells in more than one way. Ice can damage delicate structures, and water moving out of cells can leave them dehydrated. The frog prepares a chemical defense. Its liver releases large amounts of glucose, a sugar that helps protect its tissues during freezing. In the successful frozen state, ice forms outside the cells while the cells themselves are protected. Our close view separates those locations because a lump of ice inside a cell would tell the wrong story. Now return to the frog beneath the leaves. It is not jumping around to keep warm. Its stillness is the meaningful visual state. When conditions warm, thawing allows activity to return, and the frog can head toward a breeding pond. The transformation from motionless winter frog to active spring frog is the payoff. This is a specialized adaptation, with limits that depend on conditions and the animal. It is not a trick that makes every creature safe to freeze. For this frog, looking finished can be part of getting through winter.",
+        "delivery": "Continuous clear and brisk narration. Preserve consonants and connected clauses. Stress the meaningful contrast and payoff without dramatic gaps.",
+        "seeds": [
+          1004
+        ],
+        "takeSeed": 1004,
+        "pauseAfterMs": 0
+      }
+    ],
+    "engine": "base",
+    "decoder": "community",
+    "master": {
+      "highPassHz": 75,
+      "mudCutDb": 1.8,
+      "presenceDb": 1.5
+    }
+  },
+  "takes": [
+    {
+      "file": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\unusual\\voice\\edit-Ta0Fym\\narration-1004-community.wav",
+      "sha256": "66e3e0e29ef7239d6ddec22698f64ef3b14052d50557fc0587ee1c554c99162c",
+      "sampleRate": 48000,
+      "frames": 3048960,
+      "codesSha256": "26c263c01656879011a8e8304545991d9a835f0a6167fc0095fbf0bc53cc025d"
+    }
+  ]
+}

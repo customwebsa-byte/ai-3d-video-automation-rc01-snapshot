@@ -1,0 +1,15 @@
+{
+  "source": "episode-set.ts",
+  "baseline": "../recessed-windows/recessed-street.mp4",
+  "pictureRange": [
+    165,
+    216
+  ],
+  "matchedPacketSHA256": "eba2339aa45a5fd0392dd5b119a55a4a73119499dc24034517f871244289ba85",
+  "baselineSHA256": "a493d169a220070390e99c4cb217dbaceb53cb2a0f4850267ec6d64b3d8497a3",
+  "namedLightsByteIdentical": true,
+  "sceneByteIdentical": true,
+  "candidateTypecheckPassed": true,
+  "disposableEpisodeRemoved": true,
+  "currentEvidence": "Successfully created, locked and checked a disposable episode through the current ordinary entry. Moving comparison pending release of the active inference GPU."
+}

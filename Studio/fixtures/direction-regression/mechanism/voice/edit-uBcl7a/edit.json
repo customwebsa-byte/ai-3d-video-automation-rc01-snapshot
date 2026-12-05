@@ -1,0 +1,28 @@
+{
+  "sampleRate": 48000,
+  "frames": 2734080,
+  "endHoldSamples": 0,
+  "placements": [
+    {
+      "file": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\mechanism\\voice\\edit-uBcl7a\\narration-1004-community.wav",
+      "sha256": "2610f3e5989db84ffbaff1754f0920b218002909f47842b528f759c0ec2ac9d3",
+      "sampleRate": 48000,
+      "frames": 2734080,
+      "codesSha256": "aae506eebc4553e1f9d76baa1aefa2ddfd4fc672c50d48deaac8acab1aa55f28",
+      "id": "narration",
+      "seed": 1004,
+      "sourceStartSampleAt48k": 0,
+      "sourceEndSampleAt48k": 2734080,
+      "startSample": 0,
+      "endSample": 2734080,
+      "activityStartSample": 0,
+      "activityEndSample": 2734080,
+      "measuredGapBeforeMs": null
+    }
+  ],
+  "masterMeasurements": {
+    "peakSafetyGainDb": 0.0
+  },
+  "premasterSha256": "5a7acd7147f7099061f6bf57247889ba1aacf4290015b696f7d55ffb3ed03bcc",
+  "audioSha256": "b646afc6bae246993b5989e75373311f58fafa488c609fc265eaaf296c707406"
+}

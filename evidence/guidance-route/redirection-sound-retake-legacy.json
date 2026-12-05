@@ -1,0 +1,12 @@
+[
+  {
+    "picture": "projects/canal-lock/out/picture-cues.mp4",
+    "legacyReceiptAccepted": true,
+    "receiptMatchesCurrentPacket": true
+  },
+  {
+    "picture": "projects/rain-window/out/rain-window-delivery.mp4",
+    "legacyReceiptAccepted": true,
+    "receiptMatchesCurrentPacket": true
+  }
+]

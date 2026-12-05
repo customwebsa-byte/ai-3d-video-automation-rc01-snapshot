@@ -1,0 +1,318 @@
+{
+  "baseline": "Studio\\exports\\canal-lock-study-cues.mp4",
+  "scoredExport": "Studio\\exports\\canal-lock-score-study.mp4",
+  "scoredExportSha256": "e770e53f088b3eb6ed69d9ed49870b6823069756ff5bb3ff22ac9db4d54200e2",
+  "sameVisualPlanAndSpeech": true,
+  "video": {
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 290,
+    "matchingDecodedFrames": 290
+  },
+  "score": {
+    "sections": [
+      {
+        "identity": "Canal lift",
+        "purpose": "A quiet three-beat figure supports the rise, then releases before the gate moves.",
+        "startFrame": 12,
+        "endFrame": 193,
+        "gainDB": -2,
+        "recipe": {
+          "kind": "score",
+          "tempo": 128,
+          "tonicMidi": 53,
+          "mode": "major",
+          "beatsPerBar": 3,
+          "layers": [
+            "pad",
+            "vibes",
+            "bass"
+          ],
+          "harmony": [
+            [
+              0,
+              4,
+              7
+            ],
+            [
+              5,
+              9,
+              12
+            ],
+            [
+              2,
+              7,
+              11
+            ]
+          ],
+          "peakDBFS": -20,
+          "seed": 41,
+          "intensity": [
+            {
+              "event": "start",
+              "value": 0.22
+            },
+            {
+              "event": "fill",
+              "value": 0.35
+            },
+            {
+              "event": "level",
+              "value": 0.5
+            },
+            {
+              "event": "open",
+              "value": 0.62
+            },
+            {
+              "event": "finish",
+              "value": 0.24
+            }
+          ]
+        }
+      },
+      {
+        "identity": "Canal lift",
+        "purpose": "Return to the same musical idea when the boat is underway, then let it fall away.",
+        "startFrame": 221,
+        "endFrame": 290,
+        "gainDB": -3,
+        "recipe": {
+          "kind": "score",
+          "tempo": 128,
+          "tonicMidi": 53,
+          "mode": "major",
+          "beatsPerBar": 3,
+          "layers": [
+            "pad",
+            "vibes",
+            "bass"
+          ],
+          "harmony": [
+            [
+              0,
+              4,
+              7
+            ],
+            [
+              5,
+              9,
+              12
+            ],
+            [
+              2,
+              7,
+              11
+            ]
+          ],
+          "peakDBFS": -20,
+          "seed": 41,
+          "intensity": [
+            {
+              "event": "start",
+              "value": 0.22
+            },
+            {
+              "event": "fill",
+              "value": 0.35
+            },
+            {
+              "event": "level",
+              "value": 0.5
+            },
+            {
+              "event": "open",
+              "value": 0.62
+            },
+            {
+              "event": "finish",
+              "value": 0.24
+            }
+          ]
+        }
+      }
+    ],
+    "silentScoreFrames": [
+      193,
+      221
+    ],
+    "absoluteClockCorrelation": 0.9999768208313032,
+    "restartedScoreCorrelation": -0.06482512270396033,
+    "stemLUFS": {
+      "voice": -16.0235399148626,
+      "effects": -42.05630489354569,
+      "music": -37.75058456880165,
+      "mix": -16.000001034503256
+    }
+  },
+  "audio": {
+    "encodedSamples": 463968,
+    "decodedMixLagSamples": 0,
+    "decodedMixCorrelation": 0.9999616703431627,
+    "truePeakDbTP": -3.634506123562595,
+    "encodedLUFS": -16.012782217944107
+  },
+  "scope": "Engineering comparison with the earlier picture and checked voice. Silence in the music stem leaves narration and sound effects. Musical appeal, audibility at playback level and masking need listening review.",
+  "higherMusicBalance": {
+    "baseline": "Studio\\exports\\canal-lock-study-cues.mp4",
+    "scoredExport": "Studio\\exports\\canal-lock-score-balance.mp4",
+    "scoredExportSha256": "4facb1dd19336f320bbd4089b291c086f21f4fe39a3a6b23ac474d9a277ed24e",
+    "sameVisualPlanAndSpeech": true,
+    "video": {
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fps": 30,
+      "frames": 290,
+      "matchingDecodedFrames": 290
+    },
+    "score": {
+      "sections": [
+        {
+          "identity": "Canal lift",
+          "purpose": "A quiet three-beat figure supports the rise, then releases before the gate moves.",
+          "startFrame": 12,
+          "endFrame": 193,
+          "gainDB": 5,
+          "recipe": {
+            "kind": "score",
+            "tempo": 128,
+            "tonicMidi": 53,
+            "mode": "major",
+            "beatsPerBar": 3,
+            "layers": [
+              "pad",
+              "vibes",
+              "bass"
+            ],
+            "harmony": [
+              [
+                0,
+                4,
+                7
+              ],
+              [
+                5,
+                9,
+                12
+              ],
+              [
+                2,
+                7,
+                11
+              ]
+            ],
+            "peakDBFS": -20,
+            "seed": 41,
+            "intensity": [
+              {
+                "event": "start",
+                "value": 0.22
+              },
+              {
+                "event": "fill",
+                "value": 0.35
+              },
+              {
+                "event": "level",
+                "value": 0.5
+              },
+              {
+                "event": "open",
+                "value": 0.62
+              },
+              {
+                "event": "finish",
+                "value": 0.24
+              }
+            ]
+          }
+        },
+        {
+          "identity": "Canal lift",
+          "purpose": "Return to the same musical idea when the boat is underway, then let it fall away.",
+          "startFrame": 221,
+          "endFrame": 290,
+          "gainDB": 4,
+          "recipe": {
+            "kind": "score",
+            "tempo": 128,
+            "tonicMidi": 53,
+            "mode": "major",
+            "beatsPerBar": 3,
+            "layers": [
+              "pad",
+              "vibes",
+              "bass"
+            ],
+            "harmony": [
+              [
+                0,
+                4,
+                7
+              ],
+              [
+                5,
+                9,
+                12
+              ],
+              [
+                2,
+                7,
+                11
+              ]
+            ],
+            "peakDBFS": -20,
+            "seed": 41,
+            "intensity": [
+              {
+                "event": "start",
+                "value": 0.22
+              },
+              {
+                "event": "fill",
+                "value": 0.35
+              },
+              {
+                "event": "level",
+                "value": 0.5
+              },
+              {
+                "event": "open",
+                "value": 0.62
+              },
+              {
+                "event": "finish",
+                "value": 0.24
+              }
+            ]
+          }
+        }
+      ],
+      "silentScoreFrames": [
+        193,
+        221
+      ],
+      "absoluteClockCorrelation": 0.9999768209945248,
+      "restartedScoreCorrelation": -0.06482512452154583,
+      "stemLUFS": {
+        "voice": -16.119347446158944,
+        "effects": -42.152112598763395,
+        "music": -30.84639211968148,
+        "mix": -16.000001034594412
+      }
+    },
+    "audio": {
+      "encodedSamples": 463968,
+      "decodedMixLagSamples": 0,
+      "decodedMixCorrelation": 0.9999391241593436,
+      "truePeakDbTP": -3.724600839151964,
+      "encodedLUFS": -16.014506053229503
+    },
+    "scope": "Engineering comparison with the earlier picture and checked voice. Silence in the music stem leaves narration and sound effects. Musical appeal, audibility at playback level and masking need listening review."
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "targets": [
+    {
+      "path": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-bac9d1e42ab6",
+      "reason": "Disposable source-only restore verification tree. Exact manifest exists in retained recovery bundle.",
+      "sourceBundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6-delta.zip",
+      "root": "E:\\3D-Studio-Reconstruction\\RC01\\recovery",
+      "kind": "tree"
+    },
+    {
+      "path": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-7b5982a43449",
+      "reason": "Disposable source-only restore verification tree. Exact manifest exists in retained recovery bundle.",
+      "sourceBundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\7b5982a43449-from-bac9d1e42ab6.zip",
+      "root": "E:\\3D-Studio-Reconstruction\\RC01\\recovery",
+      "kind": "tree"
+    },
+    {
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\cleanup-current-01",
+      "reason": "Completed staged cleanup exercise. Export and its receipt match the durable copies.",
+      "root": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence",
+      "kind": "tree"
+    },
+    {
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\cleanup-current-02",
+      "reason": "Completed staged cleanup exercise. Export and its receipt match the durable copies.",
+      "root": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence",
+      "kind": "tree"
+    },
+    {
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\rain-window\\cleanup-stage",
+      "reason": "Completed staged cleanup exercise. Export and its receipt match the durable copies.",
+      "root": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence",
+      "kind": "tree"
+    },
+    {
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation\\integrity-probe",
+      "reason": "Disposable failed integrity-label test. Host error receipt is stored separately.",
+      "root": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\write-isolation",
+      "kind": "tree"
+    },
+    {
+      "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\audiocpp-gguf\\ab1452d14ca45635",
+      "reason": "Only generated Drama model descriptors. See the retained GGUF and pinned license. No active model process.",
+      "root": "C:\\Users\\USER\\AppData\\Local\\Temp\\audiocpp-gguf",
+      "kind": "tree",
+      "children": [
+        ".gitattributes",
+        "LICENSE",
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "model.safetensors.index.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ]
+    },
+    {
+      "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\build-cpu",
+      "reason": "Delete compiler object and precompiled-header files only. Preserve executables, libraries and source for future runs.",
+      "root": "E:\\3D-Studio-Reconstruction\\RC01\\fish",
+      "kind": "buildIntermediates"
+    },
+    {
+      "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\build-vulkan",
+      "reason": "Delete compiler object and precompiled-header files only. Preserve executables, libraries and source for future runs.",
+      "root": "E:\\3D-Studio-Reconstruction\\RC01\\fish",
+      "kind": "buildIntermediates"
+    }
+  ],
+  "retainedWithHash": {
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\s2-q8-vulkan-01\\native.wav": "ba442dfe148eb58219cc1835782764dadd84a96a9b1212e770cb7d9c061bb0d3",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\drama-disk-short-01\\native.wav": "2e948fdaaac181e79da6390e187e87fa4ffc85372ebc4c91e6d48c52e9eebfcc",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\voice\\runtime\\05_Assets\\Reusable_Audio\\SampleAudio_Narrator_v1\\reference.wav": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\auditions\\A.wav": "63f73132a4b2e5838aaeb27d228bdafff80c3c639b1496ea96ca289d072b34e3",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\a9471d4d213f-from-bac9d1e42ab6.zip": "c2ecbdaf03c54e053ea15fc4ee5716ef8cf150a07f6fe335a6adf23b55815ad2",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\lantern-revised.export-qa.json": "8c9dd3960b7e262eade4ac0794df4e0b0ea7a27cf7d5dadfdf7ade80c3dae4e5",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\lantern-revised.mp4": "147f7c726307a4975bb595de09423aff2f90a2200bb53cc39000d0c0f23f1f3f",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-contact-planted.export-qa.json": "7607e4cee57952ec4ebbfa0f09af16942aa9f7a034fdb140fe3de909e48c2679",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-contact-planted.mp4": "8e1e756249d749cf573ef5aa8569d5f3f72a1bd5465eb62dc0dff853de9efd4f",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\rain-window.export-qa.json": "47e68fafa2ef9df0b976ac09a722bcca9734672ffe984689961ffb57e076c0df",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\rain-window.mp4": "02d9b79b45c07fd8986e6a2e3bc98ce98e5c9b5ceef116ce8b6fb3101af1d630",
+    "E:\\3D-Studio-Reconstruction\\RC01\\fish\\build-cpu\\s2.exe": "d5b04cba7272e9afe0028f5c8a4fa5faeae556256de9035fb57a029e286e07ca",
+    "E:\\3D-Studio-Reconstruction\\RC01\\fish\\build-vulkan\\s2.exe": "c9b5ae93a301b6378912c5ad305f5c44caeb8b21b374eeac86313c8e66634dd3"
+  },
+  "generationPauseVerified": true
+}

@@ -1,0 +1,14 @@
+{
+  "exitCode": null,
+  "state": "timed out",
+  "seconds": 50.39,
+  "receivedPage": false,
+  "stderr": "",
+  "browserHashes": {
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\.remotion\\chrome-headless-shell\\win64\\chrome-headless-shell-win64\\chrome-headless-shell.exe": "40fcceffa39380a1188ead560d9dea125d1075284ad56448be0c1282e4f652a7",
+    "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\source-e0a6a2641f51\\assets\\remotion-starter\\node_modules\\.remotion\\chrome-headless-shell\\win64\\chrome-headless-shell-win64\\chrome-headless-shell.exe": "40fcceffa39380a1188ead560d9dea125d1075284ad56448be0c1282e4f652a7"
+  },
+  "stockAndRecoveredBrowserMatch": true,
+  "temporaryEpisodePresent": false,
+  "temporaryBrowserProfilePresent": false
+}

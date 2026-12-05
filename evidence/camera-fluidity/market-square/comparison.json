@@ -1,0 +1,15 @@
+{
+  "encodedFrames": 200,
+  "fps": 30,
+  "comparisonSha256": "05f8a259626aaeed59169bf23c4874ed3b27a3cc057ee4c73f5fcce5209b6108",
+  "matchedFrames": [
+    96,
+    113,
+    138,
+    191
+  ],
+  "baseline": "inspection-v1",
+  "candidate": "inspection-v2",
+  "sourceAndPictorialScope": "Same voice timing, authored pose keys, geometry and scene settings in disposable replays. This picture-only comparison carries no perceptual soundtrack approval.",
+  "visualReview": "Inspected the matched encoded bell detail, move past the bike, initial awning reveal, and ending at source frames 96, 113, 138 and 191. The frame changes retain the reflected bell and recognizable reveal. Picture comparison uses exactly recovered market starter dependencies with the contemporaneous authored set."
+}

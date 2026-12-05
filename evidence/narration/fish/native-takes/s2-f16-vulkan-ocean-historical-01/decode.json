@@ -1,0 +1,26 @@
+{
+  "state": "passed process",
+  "command": [
+    "E:\\3D-Studio-Reconstruction\\RC01\\fish\\build-vulkan\\s2.exe",
+    "--model",
+    "E:\\3D-Studio-Reconstruction\\RC01\\fish\\s2\\s2-pro-f16.gguf",
+    "--decode-acoustic-codes",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\s2-f16-vulkan-ocean-historical-01\\acoustic.s2c",
+    "--codec-cpu",
+    "--threads",
+    "4",
+    "--no-trim-silence",
+    "--no-dynamic-normalize",
+    "--no-normalize",
+    "--output",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\s2-f16-vulkan-ocean-historical-01\\decode-scratch-3ohc7l2b\\decoded.wav"
+  ],
+  "acousticSha256": "3c597d981701ce8065b448e3d2fa5082e0eebef6738626f2d1a93e637c3b8af0",
+  "pid": 15908,
+  "exitCode": 0,
+  "wallSeconds": 248.64,
+  "nativeSha256": "fbd49e54eb92353ae91d2e690fe1f19b197d6475fd1e7b185dc86926e9b4809e",
+  "nativeBytes": 2170924,
+  "sampleRate": 44100,
+  "samples": 542720
+}

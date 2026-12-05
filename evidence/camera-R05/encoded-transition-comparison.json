@@ -1,0 +1,109 @@
+{
+  "picture": {
+    "file": "platform-camera-continuous.mp4",
+    "sha256": "d1dca93bb30b2fae39aed3018ccc0908eb118c66abc237008d3b1321b8a7d1d5",
+    "frames": 164,
+    "medianDifference": 12.42826,
+    "largestTransitions": [
+      {
+        "intoFrame": 100,
+        "difference": 69.11861
+      },
+      {
+        "intoFrame": 58,
+        "difference": 23.77528
+      },
+      {
+        "intoFrame": 59,
+        "difference": 23.55189
+      },
+      {
+        "intoFrame": 54,
+        "difference": 23.15087
+      },
+      {
+        "intoFrame": 55,
+        "difference": 22.82703
+      },
+      {
+        "intoFrame": 57,
+        "difference": 22.75443
+      },
+      {
+        "intoFrame": 60,
+        "difference": 22.63679
+      },
+      {
+        "intoFrame": 51,
+        "difference": 22.57243
+      }
+    ],
+    "handoffFrame32to42": [
+      11.66281,
+      10.6559,
+      12.1541,
+      13.93299,
+      15.68665,
+      17.08606,
+      17.33417,
+      16.46283,
+      15.70014,
+      15.91113,
+      17.16321
+    ]
+  },
+  "sameDirectionBeforeCameraMathFix": {
+    "file": "platform-camera-handoff-revised.mp4",
+    "sha256": "95111a6a5d18ba2699a02e74b1844f56696463e9c0929d21f565d971d98af2b8",
+    "frames": 164,
+    "medianDifference": 11.26146,
+    "largestTransitions": [
+      {
+        "intoFrame": 100,
+        "difference": 69.11406
+      },
+      {
+        "intoFrame": 59,
+        "difference": 25.15328
+      },
+      {
+        "intoFrame": 60,
+        "difference": 25.10293
+      },
+      {
+        "intoFrame": 50,
+        "difference": 24.52408
+      },
+      {
+        "intoFrame": 51,
+        "difference": 24.49821
+      },
+      {
+        "intoFrame": 58,
+        "difference": 24.30146
+      },
+      {
+        "intoFrame": 49,
+        "difference": 24.25043
+      },
+      {
+        "intoFrame": 53,
+        "difference": 24.14941
+      }
+    ],
+    "handoffFrame32to42": [
+      11.66182,
+      10.65762,
+      12.14984,
+      8.15988,
+      8.4313,
+      9.10488,
+      10.34248,
+      11.26146,
+      11.55017,
+      13.02661,
+      15.6649
+    ]
+  },
+  "scope": "Mean absolute grayscale change at 180x320 per adjacent encoded frame. Includes performer motion and shading. A diagnostic for where to inspect, not a camera trajectory or cut detector."
+}

@@ -1,0 +1,144 @@
+AI 3D VIDEO AUTOMATION  /  ISSUE 05  /  REV 01
+1
+Issue 05 / Engineering handoff
+Caption removal
+AI 3D Video Automation | Revision 01 | 26 November 2026
+Mandatory outcome: new 3D Studio productions have no spoken captions. Remove the
+caption production route. Do not replace it with an optional, backup or alternative
+caption system.
+01 Owner decision and scope
+Owner instruction: “we shouldn't have anymore captions. No need to add anything else that adds extra
+instructions such as a back-up caption system.” This decision supersedes the earlier caption-design
+discussion, including Montserrat, grouping, outline, color, placement and caption-retention experiments.
+No further design selection is required.
+Remove Studio-generated spoken captions from new 3D productions, including final burned-in text and
+any Studio-generated subtitle export or track. Retain the narration itself, its checked transcription and
+word timings for synchronized picture and sound. Platform-generated accessibility captions are outside
+the Studio’s control.
+Remove from active 3D production
+Preserve
+Caption grouping, styling, cue data, screen renderer,
+legacy ASS generation and caption-only instructions,
+tests and assets.
+Speech recognition, speech review, verified word
+timings, audio hashes, direction lock, camera, actor and
+sound-event timing.
+Any optional caption switch, replacement subtitle
+renderer or fallback generation path.
+Separate 2D Studio, shared narrator resources,
+approved 3D scene assets, existing exports and
+historical evidence.
+Automatic caption overlays and caption-specific layout
+reservations.
+Debug animatic labels and intentional world-space
+text, subject to Issue 14. Do not permit editorial screen
+overlays as a substitute for captions.
+02 Reason and evidence boundary
+The prior investigation identified a social-media experiment in which short portrait public-health videos
+without subtitles performed better on some retention measures. That finding is context-specific; it does
+not prove that captions reduce retention in all animated Shorts. The owner’s production preference is
+decisive. No additional caption experiments or fallback implementation are required.
+Status: engineering specification only. The live Studio has not been changed. The implementation owner must verify the
+live release before making edits.
+AI 3D VIDEO AUTOMATION  /  ISSUE 05  /  REV 01
+2
+Implementation / Remove the active
+route
+03 Source evidence and required changes
+Use the current production handoff (H1, 23 Nov 2026 release 3a60cf89903c) and its embedded
+fresh-chat-evidence.zip as the baseline. Confirm the actual paths and consumers in the live Studio; the
+archived code is evidence, not a live inventory.
+Component / evidence
+Required implementation
+scripts/lock-direction.py
+Archive lines 208–225: dynamic
+import of build-captions.py,
+partitioning words, creation of
+captions and captionY fields.
+Remove caption-specific import, partitioning, cue creation and fields
+from new locked and preview packets. Preserve checked-word inputs,
+wordTimingsPath, timingReview, events, actions, audio, plan, shots,
+hashes, validation and atomic output. Remove unused imports only
+when confirmed unused.
+assets/remotion-starter/src/studio/D
+irectedEpisode.tsx
+Archive lines 7–18: active cue lookup
+and styled HTML overlay.
+Remove caption lookup, caption element and caption-specific styling.
+Keep ThreeCanvas, EpisodeScene and normal screen wrapper. Change
+existing screen-copy check to reject unintended screen text rather than
+allow active spoken captions. Do not create a new renderer or
+verification subsystem.
+.../EpisodeScene.tsx
+Archive lines 16–19: EpisodePacket
+contains captions and captionY.
+Remove caption-only schema members and matching source/example
+fields from active templates, types, registration and consumers. Keep
+all non-caption fields and timing behavior. Regenerate new packets
+through the normal compiler.
+scripts/build-captions.py
+references/captions.md;
+assets/captions/vertical-shorts.ass
+(H1 pp.73–74).
+After removing active dependencies, retire caption-only scripts,
+presets, packages and commands from the 3D route. Remove packages
+only after checking other consumers; update lockfiles with normal
+tooling. Do not delete or modify the shared 2D Studio.
+Active guidance and QA
+SKILL.md, production-decisions.md,
+DIRECTING.md,
+fast-narration-tutorial.md,
+production/review guides, example
+packets and render/review entry
+points.
+Remove caption-generation, caption-style, caption-safe-area and
+caption-specific verification requirements. Keep speech accuracy
+checks and the existing no-unnecessary-screen-text protection.
+Update current release notes, manifests and active routes; retain
+incident records as history.
+Perform the changes as one coordinated migration. Do not leave a callable caption route, config flag or caption-only
+dependency in the normal 3D production workflow. Existing archived episodes and their original exports need not be
+regenerated; if reused for new production, migrate them to the caption-free route.
+AI 3D VIDEO AUTOMATION  /  ISSUE 05  /  REV 01
+3
+Integration and acceptance
+04 Implementation order and verification
+1. Trace the live caption path and all consumers of word timing. Record a working baseline. 2. Remove
+caption generation and rendering together, then remove unused caption-only resources. 3. Update
+active guides, schemas, examples and existing checks. 4. Run focused tests and a new representative
+episode through the normal workflow. Correct root causes before acceptance.
+ID / mandatory acceptance
+Evidence required
+A01 / Caption-free output
+New locked and preview packets contain no caption cues or caption settings.
+No active generation or rendering route, no fallback or optional switch.
+Inspect actual output at beginning, middle, end and relevant transitions; no
+spoken-caption text or subtitle track generated by the Studio.
+A02 / Shared timing preserved
+Using matched source audio and direction data, compare non-caption timing
+outputs before and after removal. Camera arrivals, action events, audio cues,
+duration and verified word hashes remain correct. Retake and stale-lock
+checks still operate.
+A03 / Normal production works
+Fresh episode creation, typecheck, lock, render, mux and decoded playback
+succeed. Existing screen-text check still rejects unauthorized overlays;
+preserve permitted world-space content and debug-only labels. Verify a
+representative new story, not only a proof set.
+A04 / Scope and guidance clean
+No active instruction or dependency requests captions. Separate 2D Studio
+and historical evidence remain intact. Report the removed paths, changed
+files and test results to the owner.
+05 Cross-issue precedence
+This handoff narrowly supersedes all earlier requirements to produce, preserve, group, style or verify
+spoken captions in new 3D videos. Issue 01 Rev03 pp.4, 10, 12 and 17: remove caption-specific
+guidance; include the removal in the existing final project-wide audit. Issue 03 Rev03 pp.2–4, 6, 8 and
+12: retain speech/clock checks and remove caption consumer requirements. Issue 04 pp.5 and 13:
+remove spoken-caption preservation; retain 2.5D characters and spatial presentation. Issue 04
+reference footage can still be caption-masked for motion analysis. Issue 02 speech-recognition research
+remains valid for narration quality and timing. Issue 14 continues to own other text.
+No earlier PDF needs a separate full revision for this narrow override. Apply the override in the final Master
+Reconstruction and Integration Specification and the active Studio guidance.
+06 Source trail and limitation
+H1: Shorts_Knowledge_Base_Production_Handoff.pdf, pp.3, 7, 9, 27, 73–74; embedded fresh-chat-evidence.zip, files
+and line ranges on page 2. Prior Issue 01 Rev03, Issue 02, Issue 03 Rev03 and Issue 04 handoffs. Owner instruction in
+Issue 05 discussion. No live code edits, render tests or retention experiments were performed for this document.

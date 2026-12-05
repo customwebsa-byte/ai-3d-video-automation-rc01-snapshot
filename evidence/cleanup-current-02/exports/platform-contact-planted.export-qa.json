@@ -1,0 +1,32 @@
+{
+  "artifactSha256": "8e1e756249d749cf573ef5aa8569d5f3f72a1bd5465eb62dc0dff853de9efd4f",
+  "exporterSha256": "0ab94ab15d39f6e76f17b97da00be17229f1f5fcbf2401eb597d190bb951a910",
+  "pictureSha256": "30aa169bb3779e561f4f8b74e062283bcd3adaff268cb05a9d9671fa1f2c240e",
+  "mixSha256": "68fe746a3da9497a36f6d7ea8b02494604fd5d0901ec729a85d842bbf3b7109d",
+  "attribution": [],
+  "encodedPeakCeilingDBTP": -2.0,
+  "encodedPeakPass": true,
+  "exportGainDB": 0.0,
+  "attempts": [
+    {
+      "gainDB": 0.0,
+      "truePeakDBTP": -3.825285035618115,
+      "integratedLUFS": -16.015129587916636
+    }
+  ],
+  "video": {
+    "codec_type": "video",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1",
+    "duration": "5.466667",
+    "nb_read_packets": "164",
+    "side_data_list": [
+      {}
+    ]
+  },
+  "decodedAudioSeconds": 5.482666666666667,
+  "decodedAudioVideoDifferenceSeconds": 0.015999666666666634,
+  "artisticReview": "pending listening",
+  "narratorSettingsChanged": false
+}

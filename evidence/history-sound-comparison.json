@@ -1,0 +1,24 @@
+{
+  "candidateRun": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\history-sound\\out\\directed-audio-preview\\runs\\233cda97c8d06a03da17528b4ca9736247cbcf0984131e82532774be8de7fbef",
+  "matches": [
+    {
+      "fixture": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\direction-regression\\history\\out\\directed-audio-preview\\runs\\2986531e101ae4dc894afcab400ea702c2e48531ed6247fdda6af83a85e701cb",
+      "stems": {
+        "effects.wav": true,
+        "music.wav": true,
+        "mix.wav": true,
+        "voice.wav": true
+      }
+    },
+    {
+      "fixture": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\direction-regression\\history\\out\\directed-audio-preview\\runs\\43ffd6a89a95b9ac0127b931fbb948034261fbdb2f2363911898d55a8111a1a2",
+      "stems": {
+        "effects.wav": true,
+        "music.wav": true,
+        "mix.wav": true,
+        "voice.wav": true
+      }
+    }
+  ],
+  "scope": "Exact procedural preset and musical output in the retained history episode. Perceptual assessment is separate."
+}

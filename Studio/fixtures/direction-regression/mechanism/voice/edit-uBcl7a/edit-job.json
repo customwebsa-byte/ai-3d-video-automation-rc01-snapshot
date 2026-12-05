@@ -1,0 +1,35 @@
+{
+  "request": {
+    "schemaVersion": 2,
+    "profile": "sampleaudio-fast-short",
+    "maxAudioSeconds": 70,
+    "segments": [
+      {
+        "id": "narration",
+        "text": "This handle moves up and down, but the air keeps going one way. Watch the two little doors inside our pump. Pull the piston upward and the chamber gets bigger. The pressure inside falls, the inlet opens, and outside air enters the space. Now push the handle down. The piston squeezes that air into a smaller volume. The inlet shuts, so the air cannot simply escape the way it came in. When the chamber pressure is high enough, the outlet opens and air moves into the container. Then something easy to miss happens. Pull the handle up again and the outlet closes. The air already delivered stays on the other side while the chamber fills for another stroke. Without that one way action, pulling the handle could undo the work of pushing it. Here is the same cycle from the side. More space draws air in. Less space raises its pressure and pushes it out. The doors respond to the pressure difference, so they take turns without a tiny person opening them. We have slowed the motion and enlarged the valves to make their jobs visible. Real pumps can arrange their seals and valves differently. But in this simplified piston pump, the handle supplies the work and the valves decide the route. One hand moves back and forth. The air makes progress.",
+        "delivery": "One continuous clear, energetic explanation. Keep clauses connected. Stress the contrast between handle motion and one-way air flow.",
+        "seeds": [
+          1004
+        ],
+        "takeSeed": 1004,
+        "pauseAfterMs": 0
+      }
+    ],
+    "engine": "base",
+    "decoder": "community",
+    "master": {
+      "highPassHz": 75,
+      "mudCutDb": 1.8,
+      "presenceDb": 1.5
+    }
+  },
+  "takes": [
+    {
+      "file": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\mechanism\\voice\\edit-uBcl7a\\narration-1004-community.wav",
+      "sha256": "2610f3e5989db84ffbaff1754f0920b218002909f47842b528f759c0ec2ac9d3",
+      "sampleRate": 48000,
+      "frames": 2734080,
+      "codesSha256": "aae506eebc4553e1f9d76baa1aefa2ddfd4fc672c50d48deaac8acab1aa55f28"
+    }
+  ]
+}

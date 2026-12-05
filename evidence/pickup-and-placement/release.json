@@ -1,0 +1,29 @@
+{
+  "record": {
+    "revision": "eb37a503a4a1",
+    "files": 950,
+    "manifest": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json"
+  },
+  "verify": {
+    "revision": "eb37a503a4a1",
+    "scope": "all",
+    "filesChecked": 950,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "state": "candidate pending evidence and owner review",
+      "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+    }
+  },
+  "changes": [
+    "assets/remotion-starter/src/studio/EpisodeScene.tsx",
+    "assets/remotion-starter/src/studio/human-walker.ts",
+    "references/production.md",
+    "scripts/lock-direction.py"
+  ],
+  "membersVerified": 30,
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\eb37a503a4a1-from-bac9d1e42ab6.zip",
+  "bundleSha256": "cb600d9cac3864b7229003ab49b853c7f7fe0b68dd10cab4723fc6d56d50c783"
+}

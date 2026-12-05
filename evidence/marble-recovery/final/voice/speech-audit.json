@@ -1,0 +1,93 @@
+{
+  "sourceSha256": "9f6dface4084b64bb878c0ccfd94af77a0f4aa6604003776165f0b2f97febc2b",
+  "expected": "The marble rolls down the rail. One tiny tap makes the brass chime sing.",
+  "recognized": "the marble rolls down the rail, one tiny tap makes the brass chime sing.",
+  "normalizedWordsMatch": true,
+  "validTimes": true,
+  "words": [
+    {
+      "w": "the",
+      "s": 0.0,
+      "e": 0.12,
+      "probability": 0.4708760678768158
+    },
+    {
+      "w": "marble",
+      "s": 0.12,
+      "e": 0.4,
+      "probability": 0.9977042078971863
+    },
+    {
+      "w": "rolls",
+      "s": 0.4,
+      "e": 0.72,
+      "probability": 0.9949367046356201
+    },
+    {
+      "w": "down",
+      "s": 0.72,
+      "e": 0.96,
+      "probability": 0.9977726340293884
+    },
+    {
+      "w": "the",
+      "s": 0.96,
+      "e": 1.1,
+      "probability": 0.998691976070404
+    },
+    {
+      "w": "rail,",
+      "s": 1.1,
+      "e": 1.38,
+      "probability": 0.994691789150238
+    },
+    {
+      "w": "one",
+      "s": 1.64,
+      "e": 1.76,
+      "probability": 0.9937503933906555
+    },
+    {
+      "w": "tiny",
+      "s": 1.76,
+      "e": 2.04,
+      "probability": 0.9974421262741089
+    },
+    {
+      "w": "tap",
+      "s": 2.04,
+      "e": 2.32,
+      "probability": 0.9904288053512573
+    },
+    {
+      "w": "makes",
+      "s": 2.32,
+      "e": 2.54,
+      "probability": 0.9964990615844727
+    },
+    {
+      "w": "the",
+      "s": 2.54,
+      "e": 2.74,
+      "probability": 0.9974365830421448
+    },
+    {
+      "w": "brass",
+      "s": 2.74,
+      "e": 3.02,
+      "probability": 0.9948084950447083
+    },
+    {
+      "w": "chime",
+      "s": 3.02,
+      "e": 3.46,
+      "probability": 0.9234694242477417
+    },
+    {
+      "w": "sing.",
+      "s": 3.46,
+      "e": 3.7,
+      "probability": 0.9907122254371643
+    }
+  ]
+}

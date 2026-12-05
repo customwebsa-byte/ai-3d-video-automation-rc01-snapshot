@@ -1,0 +1,735 @@
+{
+  "topic": "Broughton suspension bridge incident, 1831",
+  "fps": 30,
+  "cameraMode": "inspection-v1",
+  "events": {
+    "march_start": {
+      "frame": 0
+    },
+    "march_contact": {
+      "frame": 18
+    },
+    "march_effect": {
+      "frame": 30
+    },
+    "march_end": {
+      "frame": 390
+    },
+    "push_start": {
+      "frame": 540
+    },
+    "push_contact": {
+      "frame": 570
+    },
+    "push_effect": {
+      "frame": 600
+    },
+    "push_end": {
+      "frame": 615
+    },
+    "push2_start": {
+      "frame": 660
+    },
+    "push2_contact": {
+      "frame": 690
+    },
+    "push2_effect": {
+      "frame": 720
+    },
+    "push2_end": {
+      "frame": 750
+    },
+    "fastening_failure": {
+      "phrase": "a fastening failing"
+    },
+    "deck_loss": {
+      "phrase": "followed by the loss"
+    },
+    "comparison": {
+      "phrase": "Keep two things in view"
+    }
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "Present coordinated steps and the unusual consequence",
+      "narration": "A troop marched in step. Then part of the bridge was lost. What happened at Broughton?",
+      "camera": {
+        "world": {
+          "pos": [
+            -4,
+            3.5,
+            7
+          ],
+          "look": [
+            0,
+            1.5,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "feet and deck-loss inset",
+        "departure": {
+          "at": {
+            "frame": 173
+          },
+          "pose": {
+            "pos": [
+              -3.75,
+              3.6,
+              6.85
+            ],
+            "look": [
+              0,
+              1.5,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "worldBoxes": [
+        {
+          "label": "deck",
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "size": [
+            7,
+            0.2,
+            1.6
+          ]
+        },
+        {
+          "label": "troop leader",
+          "actor": "troop_leader",
+          "center": [
+            -2,
+            1.9,
+            0
+          ],
+          "size": [
+            0.6,
+            1.8,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 195,
+      "purpose": "Locate the incident and repeated loading",
+      "narration": "Near Manchester, in eighteen thirty-one, the troop crossed a suspension bridge together, their steps repeating in time.",
+      "camera": {
+        "world": {
+          "pos": [
+            -2,
+            2.6,
+            5
+          ],
+          "look": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "column and repeating foot contacts",
+        "departure": {
+          "at": {
+            "frame": 398
+          },
+          "pose": {
+            "pos": [
+              -1.75,
+              2.7,
+              4.85
+            ],
+            "look": [
+              0,
+              1.2,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "worldBoxes": [
+        {
+          "label": "deck",
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "size": [
+            7,
+            0.2,
+            1.6
+          ]
+        },
+        {
+          "label": "troop leader",
+          "actor": "troop_leader",
+          "center": [
+            -2,
+            1.9,
+            0
+          ],
+          "size": [
+            0.6,
+            1.8,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 420,
+      "purpose": "Introduce a separate general-principle demonstration",
+      "narration": "Repeated loads can add energy to motion when their timing lines up. Think of pushing a swing.",
+      "camera": {
+        "world": {
+          "pos": [
+            3,
+            3,
+            5
+          ],
+          "look": [
+            3,
+            1.3,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "marked swing seat",
+        "departure": {
+          "at": {
+            "frame": 608
+          },
+          "pose": {
+            "pos": [
+              3.25,
+              3.1,
+              4.85
+            ],
+            "look": [
+              3,
+              1.3,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "cut": true
+      },
+      "worldBoxes": [
+        {
+          "label": "swing seat",
+          "center": [
+            3,
+            1.1,
+            0
+          ],
+          "size": [
+            0.8,
+            0.15,
+            0.5
+          ]
+        },
+        {
+          "label": "demonstrator",
+          "center": [
+            2.3,
+            0.9,
+            0
+          ],
+          "size": [
+            0.6,
+            1.8,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 630,
+      "purpose": "Compare two timed pushes",
+      "narration": "A push at the right moment adds to the movement. Another well-timed push can add more. This is an analogy.",
+      "camera": {
+        "world": {
+          "pos": [
+            4,
+            2.4,
+            4
+          ],
+          "look": [
+            3,
+            1.3,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "hand and marked seat",
+        "departure": {
+          "at": {
+            "frame": 863
+          },
+          "pose": {
+            "pos": [
+              4.25,
+              2.5,
+              3.85
+            ],
+            "look": [
+              3,
+              1.3,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "worldBoxes": [
+        {
+          "label": "swing seat",
+          "center": [
+            3,
+            1.1,
+            0
+          ],
+          "size": [
+            0.8,
+            0.15,
+            0.5
+          ]
+        },
+        {
+          "label": "demonstrator",
+          "center": [
+            2.3,
+            0.9,
+            0
+          ],
+          "size": [
+            0.6,
+            1.8,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 885,
+      "purpose": "Preserve uncertainty before returning to history",
+      "narration": "It does not tell us exactly how this bridge moved, or how large that movement became.",
+      "camera": {
+        "world": {
+          "pos": [
+            3.5,
+            3,
+            6
+          ],
+          "look": [
+            3,
+            1.4,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "analogy boundary label",
+        "departure": {
+          "at": {
+            "frame": 1058
+          },
+          "pose": {
+            "pos": [
+              3.75,
+              3.1,
+              5.85
+            ],
+            "look": [
+              3,
+              1.4,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "worldBoxes": [
+        {
+          "label": "swing seat",
+          "center": [
+            3,
+            1.1,
+            0
+          ],
+          "size": [
+            0.8,
+            0.15,
+            0.5
+          ]
+        },
+        {
+          "label": "demonstrator",
+          "center": [
+            2.3,
+            0.9,
+            0
+          ],
+          "size": [
+            0.6,
+            1.8,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1080,
+      "purpose": "Show reported failure order without exact geometry",
+      "narration": "Contemporary accounts describe a fastening failing in the suspension system, followed by the loss of part of the deck.",
+      "camera": {
+        "world": {
+          "pos": [
+            -1,
+            2,
+            3
+          ],
+          "look": [
+            0,
+            1.4,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "generic suspension fastening",
+        "departure": {
+          "at": {
+            "frame": 1313
+          },
+          "pose": {
+            "pos": [
+              -0.75,
+              2.1,
+              2.85
+            ],
+            "look": [
+              0,
+              1.4,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "cut": true
+      },
+      "worldBoxes": [
+        {
+          "label": "deck",
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "size": [
+            7,
+            0.2,
+            1.6
+          ]
+        },
+        {
+          "label": "troop leader",
+          "actor": "troop_leader",
+          "center": [
+            -2,
+            1.9,
+            0
+          ],
+          "size": [
+            0.6,
+            1.8,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1335,
+      "purpose": "Restore construction to the causal account",
+      "narration": "So the connections and construction matter too. A rhythm alone is not a complete explanation of this failure.",
+      "camera": {
+        "world": {
+          "pos": [
+            -2,
+            3.1,
+            5
+          ],
+          "look": [
+            0,
+            1.5,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "connection and deck",
+        "departure": {
+          "at": {
+            "frame": 1523
+          },
+          "pose": {
+            "pos": [
+              -1.75,
+              3.2,
+              4.85
+            ],
+            "look": [
+              0,
+              1.5,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "worldBoxes": [
+        {
+          "label": "deck",
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "size": [
+            7,
+            0.2,
+            1.6
+          ]
+        },
+        {
+          "label": "troop leader",
+          "actor": "troop_leader",
+          "center": [
+            -2,
+            1.9,
+            0
+          ],
+          "size": [
+            0.6,
+            1.8,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1545,
+      "purpose": "End on a qualified visible comparison",
+      "narration": "Keep two things in view: repeated loading can feed motion; a real bridge also depends on its connections. This is a simplified reconstruction, not proof that resonance alone brought Broughton down.",
+      "camera": {
+        "world": {
+          "pos": [
+            0,
+            4,
+            9
+          ],
+          "look": [
+            0,
+            1.5,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "inspectionTarget": "separate loading and connection panels",
+        "departure": {
+          "at": {
+            "end": true
+          },
+          "pose": {
+            "pos": [
+              0.25,
+              4.1,
+              8.85
+            ],
+            "look": [
+              0,
+              1.5,
+              0
+            ],
+            "fov": 43,
+            "roll": 0
+          }
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "cut": true
+      },
+      "worldBoxes": [
+        {
+          "label": "loading panel",
+          "center": [
+            -1.5,
+            1.5,
+            0
+          ],
+          "size": [
+            2,
+            2,
+            0.1
+          ]
+        },
+        {
+          "label": "connection panel",
+          "center": [
+            1.5,
+            1.5,
+            0
+          ],
+          "size": [
+            2,
+            2,
+            0.1
+          ]
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "actor": "troop_leader",
+      "target": "deck",
+      "purpose": "Cross in step; show repeating foot-contact load markers",
+      "start": "march_start",
+      "contact": "march_contact",
+      "effect": "march_effect",
+      "end": "march_end",
+      "motion": {
+        "kind": "linear",
+        "from": [
+          -2,
+          1,
+          0
+        ],
+        "to": [
+          1,
+          1,
+          0
+        ],
+        "fromYaw": 0,
+        "toYaw": 0
+      }
+    },
+    {
+      "actor": "demonstrator",
+      "target": "swing seat",
+      "purpose": "Illustrate a timed push, hand contact, increased excursion and release",
+      "start": "push_start",
+      "contact": "push_contact",
+      "effect": "push_effect",
+      "end": "push_end"
+    },
+    {
+      "actor": "demonstrator",
+      "target": "swing seat",
+      "purpose": "Illustrate a timed push, hand contact, increased excursion and release",
+      "start": "push2_start",
+      "contact": "push2_contact",
+      "effect": "push2_effect",
+      "end": "push2_end"
+    }
+  ],
+  "audio": {
+    "cues": [
+      {
+        "id": "history-metal-fracture",
+        "priority": 3,
+        "purpose": "Mark reported fastening failure without claiming a field recording",
+        "event": "fastening_failure",
+        "duration": 1.6,
+        "realism": "stylized",
+        "recipe": {
+          "kind": "bolt_snap",
+          "seed": 41
+        },
+        "peakDBFS": -16,
+        "musicDuckDB": -4
+      }
+    ],
+    "music": [
+      {
+        "identity": "restrained explanatory pulse",
+        "purpose": "Develop the analogy, subside at failure, end quietly on uncertainty",
+        "startFrame": 0,
+        "gainDB": -8,
+        "recipe": {
+          "kind": "score",
+          "tempo": 88,
+          "tonicMidi": 57,
+          "mode": "minor",
+          "seed": 19,
+          "peakDBFS": -25,
+          "intensity": [
+            {
+              "event": "march_start",
+              "value": 0.2
+            },
+            {
+              "event": "push_contact",
+              "value": 0.35
+            },
+            {
+              "event": "fastening_failure",
+              "value": 0.1
+            },
+            {
+              "event": "comparison",
+              "value": 0.18
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "customImplementationNotes": {
+    "status": "Source only. Estimated 60s/1800 frames, not aligned or locked. All frame anchors require retiming after actual narration. Descriptions do not implement scene behavior.",
+    "cuts": {
+      "420": "Historical reconstruction to explicitly separate swing analogy",
+      "1080": "Analogy to reported historical connection failure",
+      "1545": "Historical scene to final comparison board"
+    },
+    "limits": "No measured amplitude, recorded motion, casualty counts, exact fastening shape or exclusive resonance claim. Opening deck loss is a symbolic preview inset.",
+    "staging": "Metres, y up. Parent feet to moving deck_support. Swing is a separate labelled analogy stage. Implement labels, group visibility, contact and state changes in scene code; boxes are proxies."
+  }
+}

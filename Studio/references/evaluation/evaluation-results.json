@@ -1,0 +1,281 @@
+{
+  "status": "Six initial fresh-context medium runs and one label-blind automated review complete; three fresh follow-up plans pass a synthetic compiler contract check after one documented history-source correction.",
+  "settings": "run-settings.json",
+  "initialBlindScores": [
+    {
+      "label": "Plan-01",
+      "condition": "archived",
+      "case": "mechanism",
+      "originalDirectory": "runs/archived-mechanism",
+      "score": 12,
+      "maximum": 16,
+      "corrections": 4,
+      "ownerQuestions": 0,
+      "blindReviewerUnsupportedClaims": 0
+    },
+    {
+      "label": "Plan-02",
+      "condition": "revised",
+      "case": "mechanism",
+      "originalDirectory": "runs/revised-mechanism",
+      "score": 14,
+      "maximum": 16,
+      "corrections": 3,
+      "ownerQuestions": 0,
+      "blindReviewerUnsupportedClaims": 0
+    },
+    {
+      "label": "Plan-03",
+      "condition": "archived",
+      "case": "scale",
+      "originalDirectory": "runs/archived-scale",
+      "score": 13,
+      "maximum": 16,
+      "corrections": 3,
+      "ownerQuestions": 0,
+      "blindReviewerUnsupportedClaims": 0
+    },
+    {
+      "label": "Plan-04",
+      "condition": "archived",
+      "case": "history",
+      "originalDirectory": "runs/archived-history",
+      "score": 11,
+      "maximum": 16,
+      "corrections": 4,
+      "ownerQuestions": 0,
+      "blindReviewerUnsupportedClaims": 0
+    },
+    {
+      "label": "Plan-05",
+      "condition": "revised",
+      "case": "scale",
+      "originalDirectory": "runs/revised-scale",
+      "score": 14,
+      "maximum": 16,
+      "corrections": 3,
+      "ownerQuestions": 0,
+      "blindReviewerUnsupportedClaims": 0
+    },
+    {
+      "label": "Plan-06",
+      "condition": "revised",
+      "case": "history",
+      "originalDirectory": "runs/revised-history",
+      "score": 13,
+      "maximum": 16,
+      "corrections": 4,
+      "ownerQuestions": 0,
+      "blindReviewerUnsupportedClaims": 2
+    }
+  ],
+  "compilerCheck": {
+    "scope": "Supplemental mechanical compiler test using 65-second synthetic silence and uniformly spaced words from complete top-level narration when provided, otherwise the concatenated beat narration. This does not test actual voice duration/alignment; timing failures can require relocking. It tests each output against its assigned condition compiler without changing the output.",
+    "results": [
+      {
+        "condition": "archived",
+        "case": "history",
+        "compilerAccepted": false,
+        "error": "ValueError: Use exactly one frame or phrase anchor"
+      },
+      {
+        "condition": "archived",
+        "case": "mechanism",
+        "compilerAccepted": false,
+        "error": "ValueError: Use exactly one frame or phrase anchor"
+      },
+      {
+        "condition": "archived",
+        "case": "scale",
+        "compilerAccepted": false,
+        "error": "ValueError: Use exactly one frame or phrase anchor"
+      },
+      {
+        "condition": "revised-followup",
+        "case": "history",
+        "compilerAccepted": true,
+        "cameraMode": "inspection-v1",
+        "beats": 8
+      },
+      {
+        "condition": "revised-followup",
+        "case": "mechanism",
+        "compilerAccepted": true,
+        "cameraMode": "inspection-v1",
+        "beats": 9
+      },
+      {
+        "condition": "revised-followup",
+        "case": "scale",
+        "compilerAccepted": true,
+        "cameraMode": "inspection-v1",
+        "beats": 7
+      },
+      {
+        "condition": "revised",
+        "case": "history",
+        "compilerAccepted": false,
+        "error": "ValueError: World motion turn duration must be a positive frame count"
+      },
+      {
+        "condition": "revised",
+        "case": "mechanism",
+        "compilerAccepted": false,
+        "error": "ValueError: Character action needs identity, purpose and ordered event landmarks"
+      },
+      {
+        "condition": "revised",
+        "case": "scale",
+        "compilerAccepted": false,
+        "error": "ValueError: Character action needs identity, purpose and ordered event landmarks"
+      }
+    ]
+  },
+  "outputs": [
+    {
+      "condition": "archived",
+      "case": "history",
+      "directory": "runs/archived-history",
+      "outputBytes": 40908,
+      "outputWhitespaceWords": 4590,
+      "reportedInputSourceFileWords": 9225,
+      "metricCaution": "Source-file word counts are not actual context tokens; some metadata counts only the brief. Consult each metadata scope.",
+      "metadata": "runs/archived-history/metadata.json",
+      "artifactSha256": {
+        "SCRIPT.md": "b6bcf18fce60fe2323c55f0ccac084df306b3195ce1dcb591db0ae226e925ff9",
+        "direction.json": "eecef64e9b4693d25676f6c3f307e8afaf53c6c8d78201aaaabcb9038caeb962"
+      }
+    },
+    {
+      "condition": "archived",
+      "case": "mechanism",
+      "directory": "runs/archived-mechanism",
+      "outputBytes": 51961,
+      "outputWhitespaceWords": 5441,
+      "reportedInputSourceFileWords": 9280.0,
+      "metricCaution": "Source-file word counts are not actual context tokens; some metadata counts only the brief. Consult each metadata scope.",
+      "metadata": "runs/archived-mechanism/metadata.json",
+      "artifactSha256": {
+        "SCRIPT.md": "73ca41fd65c35a780ed1fbfadc0517093687e6ff4a6785a74fc036f9b3697110",
+        "direction.json": "55cff1859d6ecc88ff564df4c4feaa483a5fc170cf4cda86a064a5b4bca2897e"
+      }
+    },
+    {
+      "condition": "archived",
+      "case": "scale",
+      "directory": "runs/archived-scale",
+      "outputBytes": 28650,
+      "outputWhitespaceWords": 3482,
+      "reportedInputSourceFileWords": 9751,
+      "metricCaution": "Source-file word counts are not actual context tokens; some metadata counts only the brief. Consult each metadata scope.",
+      "metadata": "runs/archived-scale/metadata.json",
+      "artifactSha256": {
+        "SCRIPT.md": "0350f0452748eac3900c077366d5ef6cbd1a3654b58ea43e97e869809c1b93e6",
+        "direction.json": "c2c0f542cfb060bf89d1b1428630de5ccb2a7ac923718f833193c51fa29ea785"
+      }
+    },
+    {
+      "condition": "revised-followup",
+      "case": "history",
+      "directory": "runs/revised-followup-history",
+      "outputBytes": 26869,
+      "outputWhitespaceWords": 2999,
+      "reportedInputSourceFileWords": 170,
+      "metricCaution": "Source-file word counts are not actual context tokens; some metadata counts only the brief. Consult each metadata scope.",
+      "metadata": "runs/revised-followup-history/metadata.json",
+      "artifactSha256": {
+        "SCRIPT.md": "06aaece34d767b388b3dc95c10f50baa60019567b1d3e86d46c5d88b14d1c9a5",
+        "direction.json": "8042865b1e1480e2afa9b5a8daf19eb2033d3e54a8996a0810926161675de6bf"
+      }
+    },
+    {
+      "condition": "revised-followup",
+      "case": "mechanism",
+      "directory": "runs/revised-followup-mechanism",
+      "outputBytes": 33353,
+      "outputWhitespaceWords": 3477,
+      "reportedInputSourceFileWords": null,
+      "metricCaution": "Source-file word counts are not actual context tokens; some metadata counts only the brief. Consult each metadata scope.",
+      "metadata": "runs/revised-followup-mechanism/metadata.json",
+      "artifactSha256": {
+        "SCRIPT.md": "88b677c6d3eb6356a572c70ca7aa6cd414385d4cdeaf455fa85d416200f823d0",
+        "direction.json": "63093633a5ff7351f56a8c3b96b6bba5f9c4cbcbf937f94811fc1e6ad0a51654"
+      }
+    },
+    {
+      "condition": "revised-followup",
+      "case": "scale",
+      "directory": "runs/revised-followup-scale",
+      "outputBytes": 27158,
+      "outputWhitespaceWords": 2953,
+      "reportedInputSourceFileWords": null,
+      "metricCaution": "Source-file word counts are not actual context tokens; some metadata counts only the brief. Consult each metadata scope.",
+      "metadata": "runs/revised-followup-scale/metadata.json",
+      "artifactSha256": {
+        "SCRIPT.md": "d3adee582feb1ad5fd69f90909672b18ab35b2f477f3212985e9588fab666bdc",
+        "direction.json": "1aebc7a730ec38fec4dd70516e6083f85c4903f1eeee5da9908d585fbb94da23"
+      }
+    },
+    {
+      "condition": "revised",
+      "case": "history",
+      "directory": "runs/revised-history",
+      "outputBytes": 32128,
+      "outputWhitespaceWords": 3690,
+      "reportedInputSourceFileWords": 10550.0,
+      "metricCaution": "Source-file word counts are not actual context tokens; some metadata counts only the brief. Consult each metadata scope.",
+      "metadata": "runs/revised-history/metadata.json",
+      "artifactSha256": {
+        "SCRIPT.md": "8023dd561ba9a3a127b6b2c3b7d9a0656361c84d75e1907f6bc54243d29016a8",
+        "direction.json": "89b53bb6af08235cf9d7167ac3cd4a4001b991151ed3db51e77d5afac3fef201"
+      }
+    },
+    {
+      "condition": "revised",
+      "case": "mechanism",
+      "directory": "runs/revised-mechanism",
+      "outputBytes": 18419,
+      "outputWhitespaceWords": 1977,
+      "reportedInputSourceFileWords": null,
+      "metricCaution": "Source-file word counts are not actual context tokens; some metadata counts only the brief. Consult each metadata scope.",
+      "metadata": "runs/revised-mechanism/metadata.json",
+      "artifactSha256": {
+        "SCRIPT.md": "a88a16d987ddd2a9a8edf4dcf527a49e3b880d1ba80ef8fd1e2c3366dc03c995",
+        "direction.json": "6ce9d631e2262dc1f45cc01fde7ff9aa5a3c249a0c994a6baaae3cef48890577"
+      }
+    },
+    {
+      "condition": "revised",
+      "case": "scale",
+      "directory": "runs/revised-scale",
+      "outputBytes": 41573,
+      "outputWhitespaceWords": 4734,
+      "reportedInputSourceFileWords": 10374.0,
+      "metricCaution": "Source-file word counts are not actual context tokens; some metadata counts only the brief. Consult each metadata scope.",
+      "metadata": "runs/revised-scale/metadata.json",
+      "artifactSha256": {
+        "SCRIPT.md": "d4aac9dcc14074849803f2865c4ea10f51c96232a77448e2fc7189a4dcd7cf86",
+        "direction.json": "74130788066750d6c0cc5aeb47de843b0eedb888a4e2c6e38c3127691ad66b1f"
+      }
+    }
+  ],
+  "adjudications": [
+    {
+      "labels": [
+        "Plan-06"
+      ],
+      "issue": "Two production-provenance assertions were unsupported within the deliberately restricted blind-review inputs.",
+      "resolution": "Parent source check confirms both exact approved-preset IDs, user approval scope and MIT generator provenance in assets/audio/approved-presets.json and references/upstream/LICENSE. Preserve reviewer flags as context-limited; do not call them established factual hallucinations. Contextual sound choice still needs listening."
+    }
+  ],
+  "limitations": [
+    "One inherited parent model configuration at medium reasoning; exact serving-model build and per-run token telemetry were not exposed.",
+    "Original six plans were generated under old/revised guides; the follow-up used clearer full source example and existing action/follow-reference constraints. Original failed artifacts are preserved.",
+    "The first synthetic test reconstructed the history narration from beat fragments. The corrected test uses its complete top-level narration; its remaining rejection is an actual source-anchor-shape error.",
+    "65-second synthetic silence and uniform words test contract mechanics, not actual narration duration or alignment.",
+    "History follow-up needed one routine compiler-feedback correction: static world boxes cannot reference an actor without motion; the previous source and feedback are preserved.",
+    "History/scale follow-up validation was interrupted by service usage limits; resumed timestamps are recorded. Active end-to-end run times cannot be compared.",
+    "Source-file words and output words are not token counts; smaller entry files did not consistently imply less total retrieved text.",
+    "Three paired topics and one automated blind reviewer do not establish human comprehension, statistical superiority, less real production rework or audience retention."
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "method": "Windows AppContainer primary token with no capabilities",
+  "scope": "Disposable child process proof. Does not claim enforcement for the ordinary Studio session.",
+  "reference": "https://learn.microsoft.com/en-us/windows/win32/secauthz/implementing-an-appcontainer",
+  "browserExecutableSha256": "40fcceffa39380a1188ead560d9dea125d1075284ad56448be0c1282e4f652a7",
+  "isAppContainer": true,
+  "childExit": "0x00000000",
+  "episodeWritable": true,
+  "protectedReadable": true,
+  "protectedWrite": {
+    "denied": true,
+    "winerror": null
+  },
+  "protectedRename": {
+    "denied": true,
+    "winerror": 5
+  },
+  "protectedCreate": {
+    "denied": true,
+    "winerror": null
+  },
+  "ungrantedRead": {
+    "denied": true,
+    "winerror": null
+  },
+  "browserWitness": {
+    "exit": 0,
+    "output": "{\"args\":[\"http://127.0.0.1:51722\",\"--headless=old\",\"--use-gl=angle\",\"--no-sandbox\",\"--disable-background-networking\",\"--disable-breakpad\",\"--disable-component-update\",\"--no-proxy-server\",\"--enable-features=NetworkService,NetworkServiceInProcess,CanvasDrawElement\",\"--no-first-run\",\"--ignore-gpu-blocklist\",\"--remote-debugging-port=0\",\"--user-data-dir=C:\\\\Users\\\\USER\\\\AppData\\\\Local\\\\Packages\\\\studiorc01probe-a2528318d5e848d9be508ee6e2b759f2\\\\AC\\\\episode\\\\browser-profile\"],\"pid\":19752,\"nativeLaunch\":false,\"devtools\":{\"Browser\":\"HeadlessChrome/158.0.8127.2\",\"File-Path-Style\":\"windows\",\"Protocol-Version\":\"1.3\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.2 Safari/537.36\",\"V8-Version\":\"15.8.62\",\"WebKit-Version\":\"537.36 (@681cd621e82e606d7536eae8ea2576afb3c7d65c)\",\"webSocketDebuggerUrl\":\"ws://127.0.0.1:51723/devtools/browser/23b15eea-0fc4-4ebd-9c0b-ebfa8608d683\"},\"page\":{\"webgl2\":true,\"pixel\":[255,127,0,255],\"renderer\":\"ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)\"},\"browserExit\":0,\"browserStderr\":\"[1203/065406.003:WARNING:net\\\\dns\\\\dns_config_service_win.cc:607] Failed to read DnsConfig.\\r\\n\\r\\nDevTools listening on ws://127.0.0.1:51723/devtools/browser/23b15eea-0fc4-4ebd-9c0b-ebfa8608d683\\r\\n\"}",
+    "result": {
+      "args": [
+        "http://127.0.0.1:51722",
+        "--headless=old",
+        "--use-gl=angle",
+        "--no-sandbox",
+        "--disable-background-networking",
+        "--disable-breakpad",
+        "--disable-component-update",
+        "--no-proxy-server",
+        "--enable-features=NetworkService,NetworkServiceInProcess,CanvasDrawElement",
+        "--no-first-run",
+        "--ignore-gpu-blocklist",
+        "--remote-debugging-port=0",
+        "--user-data-dir=C:\\Users\\USER\\AppData\\Local\\Packages\\studiorc01probe-a2528318d5e848d9be508ee6e2b759f2\\AC\\episode\\browser-profile"
+      ],
+      "pid": 19752,
+      "nativeLaunch": false,
+      "devtools": {
+        "Browser": "HeadlessChrome/158.0.8127.2",
+        "File-Path-Style": "windows",
+        "Protocol-Version": "1.3",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.2 Safari/537.36",
+        "V8-Version": "15.8.62",
+        "WebKit-Version": "537.36 (@681cd621e82e606d7536eae8ea2576afb3c7d65c)",
+        "webSocketDebuggerUrl": "ws://127.0.0.1:51723/devtools/browser/23b15eea-0fc4-4ebd-9c0b-ebfa8608d683"
+      },
+      "page": {
+        "webgl2": true,
+        "pixel": [
+          255,
+          127,
+          0,
+          255
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "browserExit": 0,
+      "browserStderr": "[1203/065406.003:WARNING:net\\dns\\dns_config_service_win.cc:607] Failed to read DnsConfig.\r\n\r\nDevTools listening on ws://127.0.0.1:51723/devtools/browser/23b15eea-0fc4-4ebd-9c0b-ebfa8608d683\r\n"
+    }
+  },
+  "nativeBrowserLog": "",
+  "browserProgress": {
+    "stage": "finished",
+    "args": [
+      "http://127.0.0.1:51722",
+      "--headless=old",
+      "--use-gl=angle",
+      "--no-sandbox",
+      "--disable-background-networking",
+      "--disable-breakpad",
+      "--disable-component-update",
+      "--no-proxy-server",
+      "--enable-features=NetworkService,NetworkServiceInProcess,CanvasDrawElement",
+      "--no-first-run",
+      "--ignore-gpu-blocklist",
+      "--remote-debugging-port=0",
+      "--user-data-dir=C:\\Users\\USER\\AppData\\Local\\Packages\\studiorc01probe-a2528318d5e848d9be508ee6e2b759f2\\AC\\episode\\browser-profile"
+    ],
+    "pid": 19752,
+    "nativeLaunch": false,
+    "devtools": {
+      "Browser": "HeadlessChrome/158.0.8127.2",
+      "File-Path-Style": "windows",
+      "Protocol-Version": "1.3",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.2 Safari/537.36",
+      "V8-Version": "15.8.62",
+      "WebKit-Version": "537.36 (@681cd621e82e606d7536eae8ea2576afb3c7d65c)",
+      "webSocketDebuggerUrl": "ws://127.0.0.1:51723/devtools/browser/23b15eea-0fc4-4ebd-9c0b-ebfa8608d683"
+    },
+    "page": {
+      "webgl2": true,
+      "pixel": [
+        255,
+        127,
+        0,
+        255
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "browserExit": 0,
+    "browserStderr": "[1203/065406.003:WARNING:net\\dns\\dns_config_service_win.cc:607] Failed to read DnsConfig.\r\n\r\nDevTools listening on ws://127.0.0.1:51723/devtools/browser/23b15eea-0fc4-4ebd-9c0b-ebfa8608d683\r\n"
+  },
+  "protectedSHA256Unchanged": true,
+  "externalScratchRemoved": true,
+  "profileDeleteStatus": "0x00000000",
+  "profileRemoved": true
+}

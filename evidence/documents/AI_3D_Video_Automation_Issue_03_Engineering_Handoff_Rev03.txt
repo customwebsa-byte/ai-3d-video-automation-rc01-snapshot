@@ -1,0 +1,481 @@
+AI-3D-Video-Automation  |  Issue 03  |  Planning handoff
+1
+ISSUE 03 / 01
+Audio Continuity and
+Synchronization
+AI-3D-Video-Automation | Engineering handoff / Module 03 of 18
+Requirements, documented behavior, targeted investigation, conditional corrections and
+integration acceptance. Prepared 24 November 2026.
+Document control
+Value
+Status
+Requirements agreed for investigation; implementation and listening acceptance
+pending.
+Live root (documented)
+F:/ToolResources/AI-3D-Video-Automation
+Baseline
+23 November 2026 release 3a60cf89903c; inspect actual live release before
+changes.
+Authority
+Authorized engineering assignment only. Normal episode production must not edit
+the shared Studio. User retains final approval of core changes.
+Scope
+Audio assembly, protected speech boundaries, shared timing, event application,
+pause execution, revision propagation and vocal continuity.
+Primary objective
+Preserve the existing synchronization architecture when it works. Establish whether actual
+production consumes the correct timing and whether audio assembly preserves a coherent
+human-like performance. Fix only evidenced defects at their source; do not add a competing
+timeline, redundant agents or speculative universal timing rules.
+Reader map
+02 Scope and decisions • 03 Existing contract • 04 Evidence and limits • 05 Audio assembly and pauses • 06 Event
+and clock integration • 07 Revision and precision • 08 Focused investigation and acceptance • 09 Project-wide
+guidance integration • 10 Owner record and sources.
+REVISION 02  |  25 November 2026
+Supersedes original Issue 03. Read the retained technical requirements on pp. 2–10 with the revised
+content identity, guidance classifications, research protocol and integration acceptance on pp. 11–13.
+REVISION 03 | CURRENT AUTHORITY (26 November 2026)
+Supersedes Revision 02. Technical requirements unchanged. Page 11 limits narrative policy to Issue 18; page 13
+references Issue 01 Rev03.AI-3D-Video-Automation  |  Issue 03  |  Planning handoff
+2
+ISSUE 03 / 02
+Scope and decision baseline
+ ID
+Requirement
+03-A Audio assembly
+Combine approved takes into a coherent continuous performance.
+03-B Boundary
+protection
+Preserve complete speech sounds and appropriate natural breaths.
+03-C Clock consistency
+Use one resolved production clock; local timing may derive from it.
+03-D Event accuracy
+Resolve anchors and intended event relationships accurately.
+03-E Event application
+Ensure actual rendered motion and audio cues consume resolved events.
+03-F Pause
+implementation
+Honor intentional pause semantics and measure actual gaps.
+03-G Revision
+propagation
+Invalidate stale data and rebuild affected consumers after revisions.
+03-H Timing precision
+Avoid rounding drift; preserve sample-level audio timing where needed.
+03-I Vocal continuity
+Maintain coherent pitch, tone, intensity, cadence and narrator identity.
+Boundaries with adjacent modules
+Issue 02 owns acoustic source quality, model/decoder selection and the requested comparative
+narration auditions. Issue 03 executes the chosen pacing and assembly policy. Issue 18 owns script,
+narrative pacing, emotional progression and why/where a pause or reveal occurs. Issue 04 owns
+camera movement, Issue 05 recognition/caption accuracy, Issue 13 concluding performance, Issue
+15 overall production architecture, and Issue 17 effect/score design. Share contracts; do not
+duplicate policy.
+No exact speaking rate, articulation rate or preferred pause duration has been approved. Preserve the open
+audition decision. Do not restore a blanket 250 ms pause cap or treat 1 second as an approved universal
+maximum.
+Current project scope
+Use curiosity-driven storytelling for broad, younger-leaning audiences. Technical Explainer is a separate
+project. Issue 18 owns narrative intent; Issue 03 executes timing. See p. 11.AI-3D-Video-Automation  |  Issue 03  |  Planning handoff
+3
+ISSUE 03 / 03
+Existing timing contract
+The Nov 22–23 records describe a source plan and an atomically locked packet. This is the baseline
+to inspect, not a new proposed architecture. [H1 pp.7–9, 24, 66–67; H2 timing route]
+Source / consumer
+Role
+SCRIPT.md;
+voice-request.json
+Story intent and narration generation/placement decisions.
+voice/voice.wav;
+voice/words.json
+Final placed narration and checked word times; retain raw recognition separately.
+direction.json
+Episode source plan: topic, fps, events, beats, actions and audio; frame OR phrase
+anchors, one-based occurrence, optional offsetFrames.
+scripts/lock-direction.py
+After alignment resolves and validates anchors, ranges, landmarks and audio
+decisions; writes src/direction.json atomically with source hashes.
+src/direction.json
+Locked direction packet for normal animatic and final render; includes timing,
+shot/action data and audio.
+src/timing.json;
+audio-plan.json
+Earlier documented adapter route. Inspect actual active contract; do not create a
+second source of truth.
+scripts/directed-audio.p
+y
+Current packet consumer; rejects stale source, words or WAV. Mix and export with
+matching picture.
+EpisodeScene.tsx;
+DirectedEpisode.tsx
+World/action and screen-caption consumers in starter. Inspect actual runtime calls
+and properties.
+Invariants to preserve
+Exactly one anchor type per event; disambiguate repeated phrases. Opening at frame zero; strictly
+ordered beat starts and ordered action landmarks. Preserve half-open shot ranges and intentional
+transition overlap. Fixed anchors remain fixed unless explicitly revised. Same checked word data
+drives word-related consumers. Keep a last valid packet on a failed lock, but never use it as current
+when sources have changed. Verify live names and schema before edits.
+AI-3D-Video-Automation  |  Issue 03  |  Planning handoff
+4
+ISSUE 03 / 04
+Documented evidence and
+uncertainty
+ Evidence [H1]
+Interpretation / status
+Ant: p.4, p.8
+Eight selected thoughts, seed 1004; seven joins requested zero inserted silence.
+Join times 5.354, 12.993, 19.195, 25.359, 32.273, 38.890, 45.254 s. Listen for
+pitch, phonemes and continuity.
+Ant: p.4
+Dry end 50.428 s; only 13 ms trailing quiet. Audio decoded 20 ms longer than
+picture; no early mux cutoff evidence. Added 13,824 samples (288 ms) to reserve
+300 ms after estimated activity. Does not repair a truncated or rising delivery.
+Ant: p.4
+Four click candidates inside thoughts: 10.47152, 17.08852, 46.34652, 49.03652 s.
+Not confirmed audible defects; refer to Issue 02. Do not blame joins automatically.
+Historical camera:
+pp.17–18
+Long repeated poses and delayed ocean location change. Later arrival/departure
+and event controls address aspects; not proof all production routes use them.
+Music: pp.28, 73
+Pattern previously restarted at a later section. Absolute clock correction tested
+from frame 123; retain corrected behavior, not an unfixed diagnosis.
+Current tests: p.9
+Stale props/direction and untouched proof world rejected; camera and planning
+tests passed. No independent finished new topic or confirmed candidate listening.
+Caption: p.27
+Scale ASR added nonexistent ending words; derivative corrected after user
+listening. Four other packets provisional. Word accuracy is Issue 05; timing
+depends on corrected words.
+Evidence archives: H1 embeds fresh-chat-evidence.zip (join and click excerpts), shorts-evidence.zip and
+original-system-report.pdf. Inspect receipts and source hashes before reuse. Technical checks do not establish
+perceptual acceptance.
+AI-3D-Video-Automation  |  Issue 03  |  Planning handoff
+5
+ISSUE 03 / 05
+Audio assembly and pause execution
+03-A / 03-B — Assembly and speech protection
+Inspect scripts/voice.mjs, voice-edit.py, voice-align.py, voice-review.py and the active fast profile.
+Document current trim detection, available quiet margins, fades and output precision. Baseline uses
+12 ms guards and up to 4 ms fades within available quiet margins; zero added silence is a default,
+not zero actual silence. [H1 pp.26, 38, 75]
+Use the retained ant joins and selected raw takes. Compare source, assembled premaster,
+mastered narration and decoded export at matched level. Compare a connected read of the same
+adjacent thoughts if transitions sound unnatural. Inspect exact trim boundaries and phoneme
+completion; a waveform activity threshold alone is not a speech-boundary proof. Correct a source
+defect by retake (Issue 02); correct an edit defect in the responsible assembly logic. Preserve clean
+raw takes and record placement.
+03-F — Pause semantics
+Distinguish requested added silence, target total quiet, actual measured quiet, breath and editorial
+end hold. Confirm the live meaning of pauseAfterMs and pauseReason; do not silently change their
+contract. Historical whale test: requests of 120 ms and 510 ms produced approximately 175 ms and
+565 ms measured quiet respectively. [H1 p.75]
+Test no added pause, deliberate pause with natural margins, and a case with insufficient safe
+margins. Report realized gap and reason for discrepancy; preserve phonemes, do not force a trim to
+achieve a number. If a schema change is warranted, update all callers and examples together. Story
+direction supplies intent; audio assembly executes it. The Issue 02 user-selected auditions
+determine preferred cadence. Do not make suggested numerical ranges permanent defaults before
+approval.
+03-I — Vocal continuity
+Compare adjacent takes as a continuous passage. Retain intentional expressive variation while
+avoiding sudden incompatible pitch, loudness, register or repeated breaths. Select takes together;
+retake a connected thought or change the boundary when needed. Avoid processing that conceals
+an unsuitable performance. Acceptance is listening-based, not equal pitch or loudness on every
+sentence.
+AI-3D-Video-Automation  |  Issue 03  |  Planning handoff
+6
+ISSUE 03 / 06
+Shared events and clock application
+03-C / 03-D — Trace actual timing
+Read the live compiler and consumers. Trace source anchor → resolved event →
+camera/actor/caption/effect/score consumer → actual rendered or decoded result. Verify frame and
+phrase anchors, occurrence selection, signed offsets, out-of-range and missing anchors. Use
+corrected words tied to the exact WAV. Record whether failure is incorrect plan intent, alignment,
+resolution, consumer bypass or output latency.
+03-E — Verify physical and editorial synchronization
+Event relationship
+Required evidence
+Physical contact
+Compare rendered contact frame with audible attack/envelope, not just file start.
+Use actual object/actor contact, not a guessed fixed interval.
+Camera motion
+Distinguish departure, fastest movement and arrival. A whoosh should follow its
+intended motion phase; do not equate arrival with launch. H1 p.73 records
+travelLaunch.
+Word-related reveal
+Use planned anticipation, simultaneous or delayed relationship. Historical 0–3
+frames before word is a starting reference, not a universal rule.
+Continuous action
+Multiple visual events can occur within one thought; do not force a one-to-one
+beat mapping.
+Score
+Preserve absolute picture clock for generated sections unless an explicit planned
+restart; recorded assets can use sourceOffset.
+Caption timing
+Use checked words and final audio identity; transfer wording/recognition
+corrections to Issue 05.
+The existing Nov 23 camera contract defines arrival as beat start and departure as last inspection
+frame. A 22-frame move arriving at 110 uses departure 88. This is an example, not a mandatory
+duration. [H1 p.7] Camera method changes belong to Issue 04. Do not add a duplicate timing
+controller for these relationships.
+AI-3D-Video-Automation  |  Issue 03  |  Planning handoff
+7
+ISSUE 03 / 07
+Revision propagation and precision
+03-G — Controlled retake regression
+Use an isolated episode with one phrase-anchored contact, associated effect, a camera event and a
+fixed-frame opening. Save original WAV, checked words, source plan, packet, outputs and hashes.
+Replace one earlier take with a genuinely different duration, align it, and attempt the old packet
+through the normal render and audio routes. Verify rejection of stale sources. Relock and
+regenerate only affected outputs. Confirm the later phrase and dependent events move to the
+newly resolved positions; fixed anchors stay fixed unless deliberately changed. Check actual frames
+and decoded soundtrack, not only JSON.
+Exercise invalid/missing/ambiguous anchor and repeated lock cases. A failed lock must preserve the
+prior valid packet but must not permit stale delivery. The repeat lock must remain deterministic for
+identical inputs. If unaffected outputs are reused, establish their dependency identity; otherwise
+rerender. Preserve prior good export on failure.
+03-H — Units and conversion
+At documented 48 kHz and 30 fps, one frame represents exactly 1,600 samples. This identity does
+not require every audio onset to occur at a frame boundary. Store authoritative event timing in the
+existing contract; define explicit conversions, rounding and range semantics. Use integer sample
+positions for audio placement when practical, derive frame positions consistently, and avoid
+accumulating independently rounded segment lengths.
+Test start, middle and end of a complete normal-duration production for offset and drift. Inspect
+stream PTS, sample counts, video frame count and decoded duration, including encoder priming or
+padding. Define expected offset per event type and a justified tolerance after inspecting actual
+frame/sample resolution and acoustic onset. Do not invent a single universal tolerance or mistake
+equal stream duration for semantic sync. If other frame/sample rates are supported, test their
+conversion rules without altering the approved default.
+Illustrative regression only
+If a later phrase moves from 4.2 s to 5.4 s after a retake, a dependent event at the phrase should
+move by 1.2 s; a reaction with a planned +0.2 s offset should preserve that relationship. These
+values are examples, not measured production evidence.
+AI-3D-Video-Automation  |  Issue 03  |  Planning handoff
+8
+ISSUE 03 / 08
+Focused implementation and
+acceptance
+ Test / gate
+Required result
+T1 Baseline / trace
+Record actual release, active guide, scripts, packet consumers and retained
+evidence. Classify each issue as pass, reproduced defect or untested.
+T2 Join / pause audition
+Matched listening and waveform review preserve phonemes, natural breaths,
+planned pause semantics and vocal continuity; report unresolved defects.
+T3 Anchor / clock test
+Existing deterministic tests plus targeted missing cases establish valid resolution,
+error handling, ordering and repeatability.
+T4 Event application
+Actual rendered and audible events match intended relationships; test contact
+and camera movement phase in context.
+T5 Retake regression
+Old data rejected; new word alignment and lock correctly propagate to relevant
+render, captions and mix. Verify fixed anchors and unaffected outputs.
+T6 Export precision
+Check full-duration start/middle/end, stream decode, sample/frame counts and no
+unintended drift or cutoff; compare actual encoded audio/video.
+T7 Normal route
+One fresh-topic production using normal entry, not a bespoke test-only route,
+demonstrates correct behavior. Coordinate reuse with final integration test.
+T8 Regression / report
+Preserve protected functionality, list modified files and guidance, exact evidence,
+limitations and proposed release.
+Use existing checks before adding new ones. One accountable reviewer per issue; a focused retest after a fix is
+required, not redundant. Technical tests and listening serve different purposes. No claim of listening, phone
+playback, full production acceptance or retention without actual evidence. If physical listening is unavailable,
+present samples and mark the listening gate pending.
+Supplemental acceptance
+T1–T8 remain in force. Use the research and conditional correction protocol on p. 12 and additional
+acceptance conditions on p. 13. Select a representative storytelling episode for T7.AI-3D-Video-Automation  |  Issue 03  |  Planning handoff
+9
+ISSUE 03 / 09
+Project-wide guidance and
+reconstruction order
+Cross-module coordination note proposed in the Issue 03 discussion; incorporate into the final
+master reconstruction specification. It extends the Issue 01 sequencing, rather than claiming the
+earlier PDF already required it.
+What Issue 01 already says
+Issue 01 p.12 steps 1–3 establish baseline and audit routes/capabilities; steps 4–7 refine guidance,
+foundation, planning and recovery; step 8 validates baseline and new route. Page 13 acceptance
+A01–A09 includes fresh-chat routing, no stale/contradictory active route, actual capability use,
+preservation and generalization. It does not explicitly require another whole-project audit after all
+18 changes.
+Recommended phase
+Scope
+1 Initial project-wide
+audit
+Map active instructions, dependencies, capability consumers and protected
+behavior. Establish guidance architecture before modifications.
+2 Dependency-led
+changes
+Implement issue fixes in an order determined by prerequisites and shared
+contracts, not numerical discussion order. Update affected instructions and
+examples within each change.
+3 Focused regression
+Test only affected paths and shared contracts when changed; avoid full
+project-wide AI review after each small modification.
+4 Final integration audit
+After all approved modifications, re-audit all active instruction paths, rule
+priorities, references, capability use and stage interfaces. Resolve contradictions
+and stale examples.
+5 Integrated
+acceptance
+Run representative fresh-topic productions through normal route; verify actual
+output and protected behavior, report limitations and obtain owner approval
+before promotion.
+Guidance quality criteria
+Accurate, actionable, complete, precise, consistent, findable, executable, maintainable and
+applicable across topics. Audit actual execution, not just document prose. Keep archive evidence
+separate from operational rules. Retain mandatory/default/conditional/discretionary classifications.
+Quality first; token reduction is a bonus. Final master document coordinates all 18 handoffs without
+repeating each specification. This PDF does not modify Issue 01 or authorize core changes by itself.
+Revision update — Issue 01 Rev02
+The final audit is now mandatory in Issue 01 Rev02 (D11, steps 9–12, A10–A13). The original discussion
+above is retained as historical context. Follow the current approved revision and p. 13.AI-3D-Video-Automation  |  Issue 03  |  Planning handoff
+10
+ISSUE 03 / 10
+Owner record and source index
+Relevant owner statements (verbatim excerpts)
+“I think that we should leave the pacing part as a gray area that we must prove.”
+“I think that we should instead instruct the agent that will be reconstructing and fixing our project create a
+few samples of speaking speeds and the articulation. After the options are shown let's choose what fits
+best.”
+“I think that this would relate more on issue number 18 which relates to the story direction, Visual
+Progression, and Retention correct?”
+“Also, don't you think that we should either put the first issue as the last check or have the agent check
+the continuity or the guidance a second time AFTER every modification has been done.”
+Interpretation: keep exact pacing open for approved auditions; assign narrative decisions to Issue
+18 and technical execution to Issue 03. Use an initial guidance baseline and final whole-project
+integration review, with focused affected-guide updates between them. This sequencing is an
+engineering recommendation for the future master handoff, not an already executed change.
+Source index — physical PDF page numbers
+H1: Shorts_Knowledge_Base_Production_Handoff.pdf (232 pages). Current revision pp.4, 7–9; field
+guide pp.14, 17–18, 24, 26–28; historical embedded report pp.63, 66, 71–76. Source archives and
+live paths are documented there. H2:
+YouTube_Shorts_Knowledge_Base_Conversation_and_System_Report_2026-11-22.pdf (182 pages);
+overlapping historical report, corresponding H1 report pages minus 50. Prefer the latest H1 current
+revision where routes differ.
+I01: AI_3D_Video_Automation_Issue_01_Engineering_Handoff.pdf, pp.7–13, 15–17. I02:
+AI_3D_Video_Automation_Issue_02_Engineering_Handoff.pdf; acoustic investigation, approved
+narrator and local-first policy, pending audition. Current planning conversation establishes
+narrowed scope and final guidance-audit question.
+Next: Issue 04 — Camera Movement and Transitions
+Investigate static holds, camera travel and inspection, motivated transitions and spatial continuity.
+Preserve brisk approved starting reference (22 frames at 30 fps), not a compulsory cut interval.
+Verify actual motion and visual development; distinguish historical fixes from remaining issues. No
+live Studio modification or practical audio test was performed for this handoff.
+Updated source and revision trail
+I01 current authority: AI_3D_Video_Automation_Issue_01_Engineering_Handoff_Rev02.pdf, pp. 3, 7, 12–13,
+18–19. See pp. 11–13 for the 25 November decisions and revision record.ISSUE 03 / 11  |  REVISION 02
+Content identity and execution rules
+Project scope — approved direction
+Create curiosity-driven animated Shorts for a broad audience, with younger viewers a primary
+consideration. Entertain first; provide the simplest accurate scientific or factual explanation that
+resolves the story. Technical Explainer is a separate project; do not expand this Studio into a
+general technical visualization system. Preserve the approved visual identity and existing shared
+production capabilities. Author episode-specific stories and scenes; do not force a fixed scene
+sequence.
+Narrative intent versus technical execution
+Mandatory: preserve speech boundaries, one authoritative timing contract, correct event
+application, revision invalidation, source identity, scope protection and honest evidence status. All
+T1–T8 gates must be addressed; applicable missing evidence remains pending.
+Default: reuse existing verified timing and assembly paths, natural continuous delivery,
+narration-led timing lock, one accountable reviewer and focused regression.
+Conditional: if an edit causes a phoneme defect, correct the assembly; if a take causes it, retake
+under Issue 02; if a consumer bypasses timing, correct that consumer. If a scene needs deliberate
+silence, execute the planned semantics.
+Discretionary: select episode-specific anchor types, planned offsets, takes and local
+implementation techniques within the approved contract. Do not invent permanent pacing
+thresholds.
+Representative production evidence
+Use a curiosity-driven episode with immediate action, a meaningful visual development and a
+consequence. Exercise speech continuity, a physical contact cue, a camera handoff and a
+narration retake. Prefer a normal-route production test shared with the integration effort; do not
+require a separate technical-explainer video merely to test synchronization. Historical fixtures
+remain valid targeted regression evidence.
+AI-3D-Video-Automation  |  Issue 03  |  Planning handoff  |  Rev 02
+11
+Issue 18 owns script, opening, story progression, placement and purpose of pauses and revelations. Use the
+approved episode brief and narrative intent as inputs to the timing plan. Do not introduce compulsory category
+labels, introductory disclaimers or additional scripting rules in the synchronization module. Issue 03 executes
+the selected timing intent; do not alter the script to satisfy a fixed technical clock without coordinated approval of
+the episode plan.
+Four classes of guidance - apply Issue 01 Rev03ISSUE 03 / 12  |  REVISION 02
+Research and conditional correction
+protocol
+This protocol supplements the original T1–T8 investigation. It is mandatory whenever a claim or
+proposed correction depends on unverified evidence. Use existing tests first and avoid duplicate
+reviews.
+1 | Define and isolate the unknown
+Record the affected requirement, observed symptom, expected behavior, exact release, source or
+output identity, relevant timecodes and missing evidence. Distinguish measured findings, user
+observations, hypotheses and approved preferences. Inspect the actual live routes and
+appropriate artifacts; do not infer audible quality from waveforms or visual timing from a JSON
+event alone.
+2 | Test and select the response
+Source or vocal defect: compare matched source takes and a connected read; transfer
+generation/decoder failures to Issue 02.
+Assembly or pause defect: compare source, edit and decoded audio; repair the responsible
+trim, placement or pause semantics and verify complete speech sounds.
+Incorrect intent or anchor: distinguish direction (Issue 18), speech timing (Issue 05) and
+compiler accuracy (Issue 03); correct the responsible layer.
+Correct event, wrong consumer: trace actual camera, actor, sound or caption application;
+repair the bypass and retest the dependent route.
+Drift or stale outputs: test sample/frame conversion and revision propagation; correct the
+responsible implementation, relock and rebuild affected outputs.
+Existing behavior passes: retain it. Do not create a duplicate controller, check or agent.
+Inconclusive: retain the working baseline; document missing evidence, next test and pending
+acceptance. If materially different techniques remain plausible, compare them under matched
+conditions and report trade-offs.
+3 | Acceptance and escalation
+Provide source-bound before/after evidence and a focused retest. Preserve protected behavior. If
+the defect persists, vary the technique or isolate a different responsible stage; do not repeat an
+ineffective correction indefinitely. Present unresolved defects and proposed core changes for
+owner approval. A numerical pass is not a substitute for listening or watching the actual result.
+Open evidence requirements
+Exact narration pacing and acoustic continuity: comparative auditions and actual listening. Timing
+and drift: final source audio, checked word times, render, decoded mix and stream timestamps.
+Camera motion: reference footage and actual rendered frames (Issue 04). Retention: publication
+evidence (Issue 18). None of these measurements has been performed for this revision.
+AI-3D-Video-Automation  |  Issue 03  |  Planning handoff  |  Rev 02
+12
+ISSUE 03 / 13  |  REVISION 02
+Revision record and integration
+acceptance
+Current authority and supersession
+Supplemental acceptance conditions
+R02-A Scope: the normal-route test supports the approved storytelling identity, not an unrelated
+technical tutorial; preserve the original nine Issue 03 responsibilities.
+R02-B Rule clarity: applicable timing rules are distinguishable as mandatory, default,
+conditional or discretionary in active guidance; preserve explicit open audition decisions.
+R02-C Evidence: the engineering report names unknowns, test methods, materially different
+findings, corresponding actions and unresolved limits. No successful acoustic or video acceptance
+claim without review.
+R02-D Integration: update affected guides with actual contracts; participate in the final Issue 01
+audit after all authorized module changes. Reuse valid evidence, retest invalidated outputs and
+obtain owner approval before promotion.
+Owner clarification and interpretation
+Owner: “we are mainly creating Curiosity-driven storytelling and we should create a separate
+project for the Technical Explainer”. Owner also approved the research and uncertainty protocol
+and requested immediate storytelling openings rather than abrupt formulaic questions. These are
+shared scope and direction decisions, not new synchronization algorithms. Issue 18 will define the
+detailed script method; Issue 04 remains open for reference motion analysis. Do not infer a
+mandatory camera movement or narration rate from the examples.
+Revision 02 | 25 November 2026
+Supersedes the original 24 November 2026 Issue 03 handoff. Original 10 pages are retained;
+revision notes on pp. 1, 2, 8–10 and supplementary pp. 11–13 clarify current scope, rule
+classification, uncertainty handling and the now-approved final guidance audit. No live Studio
+modification, listening test, frame measurement or model change was performed. No changes to
+Issue 01, Issue 02 or Issue 04 are authorized by this document alone.
+AI-3D-Video-Automation  |  Issue 03  |  Planning handoff  |  Rev 02
+13
+Use Issue 01 Revision 03 (AI_3D_Video_Automation_Issue_01_Engineering_Handoff_Rev03.pdf). D04/D11
+and steps 9-12 / A10-A13 remain mandatory; new D12-D19 and A14-A18 establish project identity and research
+protocol. Page 9 of this handoff describes the earlier proposal and is historical. Initial audit, affected-guide
+updates, focused retests and final integration audit are required. The master specification coordinates
+dependency order and contracts.
+REVISION 03 | 26 November 2026
+Narrow scope and authority update only. All timing investigations and acceptance gates remain. Earlier revision
+labels identify retained historical material.

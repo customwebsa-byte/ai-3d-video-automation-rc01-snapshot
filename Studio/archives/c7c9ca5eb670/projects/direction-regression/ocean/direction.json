@@ -1,0 +1,1050 @@
+{
+  "topic": "Ocean teleport",
+  "fps": 30,
+  "events": {
+    "opening": {
+      "frame": 0
+    },
+    "descent": {
+      "phrase": "The camera can race downward"
+    },
+    "arrival": {
+      "phrase": "kilometers deep"
+    },
+    "load": {
+      "phrase": "More water sits above us"
+    },
+    "pressure": {
+      "phrase": "water adds roughly"
+    },
+    "air": {
+      "phrase": "Now look at the air spaces"
+    },
+    "adaptation": {
+      "phrase": "That makes an unprotected person"
+    },
+    "uncertainty": {
+      "phrase": "This fictional teleport"
+    },
+    "protection": {
+      "phrase": "Change one thing"
+    },
+    "hull": {
+      "phrase": "The outside water still pushes"
+    },
+    "payoff": {
+      "phrase": "but the boundary"
+    },
+    "teleportAnticipation": {
+      "frame": 8
+    },
+    "teleportDepart": {
+      "frame": 9
+    },
+    "teleportArrive": {
+      "frame": 10
+    },
+    "teleportSettled": {
+      "frame": 11
+    },
+    "switchStart": {
+      "phrase": "Change one thing",
+      "offsetFrames": 28
+    },
+    "switchContact": {
+      "phrase": "Change one thing",
+      "offsetFrames": 54
+    },
+    "switchEffect": {
+      "phrase": "Change one thing",
+      "offsetFrames": 78
+    },
+    "switchEnd": {
+      "phrase": "Change one thing",
+      "offsetFrames": 102
+    }
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "purpose": "Immediate teleport",
+      "narration": "You vanish from the sunshine and appear at the bottom of the ocean.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            8,
+            0,
+            29
+          ],
+          "look": [
+            0,
+            -0.5,
+            0
+          ],
+          "fov": 52,
+          "roll": -0.025
+        },
+        "travelFrames": 22,
+        "delayFrames": 5,
+        "worldStart": {
+          "pos": [
+            1.5,
+            9.7,
+            5.5
+          ],
+          "look": [
+            0,
+            8.8,
+            0
+          ],
+          "fov": 43,
+          "roll": 0
+        },
+        "openingArrivalFrames": 32
+      },
+      "boxes": [
+        {
+          "label": "Person",
+          "x": 0,
+          "y": 0,
+          "width": 35,
+          "height": 80
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Surface",
+          "center": [
+            0,
+            8,
+            0
+          ],
+          "size": [
+            3,
+            0.15,
+            2
+          ]
+        },
+        {
+          "label": "Person",
+          "actor": "person",
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "size": [
+            0.7,
+            1.8,
+            0.1
+          ]
+        },
+        {
+          "label": "Seafloor",
+          "center": [
+            0,
+            -10.05,
+            0
+          ],
+          "size": [
+            8,
+            0.1,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "The camera can race downward",
+      "purpose": "Explain depth through travel",
+      "narration": "The camera can race downward to show the distance, but you have already arrived.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            1.3,
+            -8,
+            6
+          ],
+          "look": [
+            0,
+            -9,
+            0
+          ],
+          "fov": 45,
+          "roll": 0.04
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "boxes": [
+        {
+          "label": "Surface",
+          "x": -100,
+          "y": -120,
+          "width": 200,
+          "height": 12
+        },
+        {
+          "label": "Depth marker",
+          "x": -20,
+          "y": 60,
+          "width": 40,
+          "height": 80
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "offsetFrames": 27,
+      "worldBoxes": [
+        {
+          "label": "Surface",
+          "center": [
+            0,
+            8,
+            0
+          ],
+          "size": [
+            3,
+            0.15,
+            2
+          ]
+        },
+        {
+          "label": "Person",
+          "actor": "person",
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "size": [
+            0.7,
+            1.8,
+            0.1
+          ]
+        },
+        {
+          "label": "Seafloor",
+          "center": [
+            0,
+            -10.05,
+            0
+          ],
+          "size": [
+            8,
+            0.1,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "kilometers deep",
+      "purpose": "Establish dark destination",
+      "narration": "At almost eleven kilometers deep, the surroundings are dark and the water pressure is enormous.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            -1.3,
+            -8,
+            6
+          ],
+          "look": [
+            0,
+            -9,
+            0
+          ],
+          "fov": 43,
+          "roll": -0.025
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "boxes": [
+        {
+          "label": "Person",
+          "x": 0,
+          "y": 0,
+          "width": 35,
+          "height": 80
+        },
+        {
+          "label": "Seafloor",
+          "x": -150,
+          "y": 85,
+          "width": 300,
+          "height": 12
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Person",
+          "actor": "person",
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "size": [
+            0.7,
+            1.8,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "More water sits above us",
+      "purpose": "Reveal water above",
+      "narration": "More water sits above us, and its weight raises the pressure.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            7,
+            0,
+            25
+          ],
+          "look": [
+            0,
+            -1,
+            0
+          ],
+          "fov": 52,
+          "roll": 0.035
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "boxes": [
+        {
+          "label": "Water column",
+          "x": -50,
+          "y": -150,
+          "width": 100,
+          "height": 220
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Surface",
+          "center": [
+            0,
+            8,
+            0
+          ],
+          "size": [
+            3,
+            0.15,
+            2
+          ]
+        },
+        {
+          "label": "Person",
+          "actor": "person",
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "size": [
+            0.7,
+            1.8,
+            0.1
+          ]
+        },
+        {
+          "label": "Seafloor",
+          "center": [
+            0,
+            -10.05,
+            0
+          ],
+          "size": [
+            8,
+            0.1,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "water adds roughly",
+      "purpose": "Show accumulating pressure",
+      "narration": "Go down another ten meters and the water adds roughly another atmosphere.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            3.6,
+            -7.8,
+            7
+          ],
+          "look": [
+            1.2,
+            -8.8,
+            0
+          ],
+          "fov": 46,
+          "roll": -0.035
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "boxes": [
+        {
+          "label": "Pressure",
+          "x": -60,
+          "y": -40,
+          "width": 120,
+          "height": 80
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Gas diagram",
+          "center": [
+            3,
+            -8.6,
+            0
+          ],
+          "size": [
+            2.4,
+            2,
+            0.2
+          ]
+        },
+        {
+          "label": "Person",
+          "actor": "person",
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "size": [
+            0.7,
+            1.8,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "Now look at the air spaces",
+      "purpose": "Compress gas space",
+      "narration": "Now look at the air spaces in our simplified diagram.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            3.4,
+            -7.5,
+            7
+          ],
+          "look": [
+            3,
+            -8.65,
+            0
+          ],
+          "fov": 46,
+          "roll": 0.025
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "boxes": [
+        {
+          "label": "Air space",
+          "x": -40,
+          "y": -40,
+          "width": 80,
+          "height": 80
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Gas diagram",
+          "center": [
+            3,
+            -8.6,
+            0
+          ],
+          "size": [
+            2.4,
+            2,
+            0.2
+          ]
+        },
+        {
+          "label": "Person",
+          "actor": "person",
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "size": [
+            0.7,
+            1.8,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "That makes an unprotected person",
+      "purpose": "Compare exposed states",
+      "narration": "That makes an unprotected person very different from an animal adapted to the deep sea.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            -2.3,
+            -8.1,
+            7
+          ],
+          "look": [
+            -0.5,
+            -9,
+            0
+          ],
+          "fov": 45,
+          "roll": -0.035
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "boxes": [
+        {
+          "label": "Person",
+          "x": -80,
+          "y": 0,
+          "width": 35,
+          "height": 80
+        },
+        {
+          "label": "Adapted animal",
+          "x": 40,
+          "y": 20,
+          "width": 80,
+          "height": 30
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Person",
+          "actor": "person",
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "size": [
+            0.7,
+            1.8,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "This fictional teleport",
+      "purpose": "Qualify hypothetical result",
+      "narration": "This fictional teleport does not give us a reliable survival stopwatch, so the animation shows the pressure problem instead of inventing a countdown.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            1.5,
+            -7.6,
+            6
+          ],
+          "look": [
+            0,
+            -8.9,
+            0
+          ],
+          "fov": 44,
+          "roll": 0.025
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "boxes": [
+        {
+          "label": "Pressure diagram",
+          "x": -65,
+          "y": -40,
+          "width": 130,
+          "height": 80
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Person",
+          "actor": "person",
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "size": [
+            0.7,
+            1.8,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "Change one thing",
+      "purpose": "Introduce protective boundary",
+      "narration": "Change one thing.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            1,
+            -7.3,
+            10.5
+          ],
+          "look": [
+            0,
+            -8.8,
+            0
+          ],
+          "fov": 50,
+          "roll": -0.035
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "boxes": [
+        {
+          "label": "Cabin",
+          "x": -100,
+          "y": -60,
+          "width": 200,
+          "height": 140
+        },
+        {
+          "label": "Person",
+          "x": -20,
+          "y": -10,
+          "width": 35,
+          "height": 80
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Cutaway hull",
+          "center": [
+            0,
+            -8.8,
+            0
+          ],
+          "size": [
+            3.3,
+            2.8,
+            1.5
+          ]
+        },
+        {
+          "label": "Person",
+          "actor": "person",
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "size": [
+            0.7,
+            1.8,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "The outside water still pushes",
+      "purpose": "Show load carried by hull",
+      "narration": "The outside water still pushes on the hull.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            -1.6,
+            -7.3,
+            10.5
+          ],
+          "look": [
+            0,
+            -8.8,
+            0
+          ],
+          "fov": 50,
+          "roll": 0.025
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "boxes": [
+        {
+          "label": "Hull",
+          "x": -100,
+          "y": -60,
+          "width": 200,
+          "height": 140
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Cutaway hull",
+          "center": [
+            0,
+            -8.8,
+            0
+          ],
+          "size": [
+            3.3,
+            2.8,
+            1.5
+          ]
+        },
+        {
+          "label": "Person",
+          "actor": "person",
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "size": [
+            0.7,
+            1.8,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "phrase": "but the boundary",
+      "purpose": "Compare protected and exposed",
+      "narration": "The location has barely changed, but the boundary around the person has.",
+      "camera": {
+        "mode": "brisk",
+        "from": [
+          0,
+          0,
+          1
+        ],
+        "to": [
+          0,
+          0,
+          1.12
+        ],
+        "world": {
+          "pos": [
+            0.7,
+            -7.3,
+            13
+          ],
+          "look": [
+            -0.8,
+            -8.8,
+            0
+          ],
+          "fov": 47,
+          "roll": 0
+        },
+        "travelFrames": 22,
+        "delayFrames": 5
+      },
+      "boxes": [
+        {
+          "label": "Exposed",
+          "x": -120,
+          "y": 0,
+          "width": 40,
+          "height": 80
+        },
+        {
+          "label": "Protected",
+          "x": 40,
+          "y": -20,
+          "width": 100,
+          "height": 120
+        }
+      ],
+      "sound": "Selected event cues only",
+      "music": "Develop one theme through the narrative",
+      "worldBoxes": [
+        {
+          "label": "Cutaway hull",
+          "center": [
+            0,
+            -8.8,
+            0
+          ],
+          "size": [
+            3.3,
+            2.8,
+            1.5
+          ]
+        },
+        {
+          "label": "Person",
+          "actor": "person",
+          "center": [
+            0,
+            0.9,
+            0
+          ],
+          "size": [
+            0.7,
+            1.8,
+            0.1
+          ]
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "targetLUFS": -16,
+    "cues": [
+      {
+        "id": "incidental",
+        "priority": 0,
+        "purpose": "Omit decorative motion and irrelevant environment sounds"
+      },
+      {
+        "id": "travel",
+        "event": "descent",
+        "priority": 3,
+        "purpose": "Emphasize the explanatory camera journey",
+        "duration": 0.7,
+        "realism": "synthetic",
+        "recipe": {
+          "kind": "whoosh",
+          "seed": 7
+        },
+        "peakDBFS": -23,
+        "musicDuckDB": -4
+      },
+      {
+        "id": "teleport",
+        "event": "teleportArrive",
+        "priority": 3,
+        "purpose": "Mark fictional teleport, without implying water entry",
+        "duration": 0.3,
+        "realism": "synthetic",
+        "recipe": {
+          "kind": "whoosh",
+          "seed": 37
+        },
+        "peakDBFS": -24,
+        "musicDuckDB": -3
+      },
+      {
+        "id": "cabin-confirmation",
+        "event": "switchEffect",
+        "priority": 2,
+        "purpose": "Confirm the visible control operation, not the pressure-hull safety rating",
+        "duration": 0.25,
+        "realism": "synthetic",
+        "recipe": {
+          "kind": "ding",
+          "frequency": 720
+        },
+        "peakDBFS": -26
+      }
+    ],
+    "music": [
+      {
+        "startFrame": 0,
+        "endFrame": null,
+        "gainDB": 0,
+        "identity": "Warm pad and pluck",
+        "purpose": "Support the question, mechanism and payoff",
+        "recipe": {
+          "kind": "score",
+          "tempo": 100,
+          "mode": "minor",
+          "tonicMidi": 48,
+          "seed": 41,
+          "peakDBFS": -28,
+          "intensity": [
+            {
+              "event": "opening",
+              "value": 0.25
+            },
+            {
+              "event": "air",
+              "value": 0.65
+            },
+            {
+              "event": "payoff",
+              "value": 0.2
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "captionY": 1680,
+  "actions": [
+    {
+      "actor": "person",
+      "target": "deep seafloor",
+      "purpose": "Instant teleport before the explanatory camera journey",
+      "start": "teleportAnticipation",
+      "contact": "teleportDepart",
+      "effect": "teleportArrive",
+      "end": "teleportSettled",
+      "motion": {
+        "kind": "linear",
+        "from": [
+          0,
+          8,
+          0
+        ],
+        "to": [
+          0,
+          -10,
+          0
+        ]
+      }
+    },
+    {
+      "actor": "person",
+      "target": "cabin switch",
+      "purpose": "Reach and press a shared world-space cabin control; green readout confirms operation",
+      "start": "switchStart",
+      "contact": "switchContact",
+      "effect": "switchEffect",
+      "end": "switchEnd"
+    }
+  ]
+}

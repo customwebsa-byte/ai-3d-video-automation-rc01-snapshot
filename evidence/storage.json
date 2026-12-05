@@ -1,0 +1,499 @@
+{
+  "groups": {
+    "AGENTS.md": [
+      1,
+      383
+    ],
+    "SKILL.md": [
+      1,
+      4676
+    ],
+    ".cache/assemble-voice-repair.py": [
+      1,
+      1729
+    ],
+    ".cache/audit-voice-source-options.py": [
+      1,
+      1998
+    ],
+    ".cache/decode-context-audit.py": [
+      1,
+      1757
+    ],
+    ".cache/decode-retake-context.py": [
+      1,
+      1844
+    ],
+    ".cache/directed-voice-guide.txt": [
+      1,
+      6667
+    ],
+    ".cache/fast-narration-guide-section.txt": [
+      1,
+      3375
+    ],
+    ".cache/forensic-voice.py": [
+      1,
+      4508
+    ],
+    ".cache/package-blip-repair.py": [
+      1,
+      1976
+    ],
+    ".cache/package-fast-narration.py": [
+      1,
+      2713
+    ],
+    ".cache/package-voice-auditions.py": [
+      1,
+      2391
+    ],
+    ".cache/package-voice-source-options.py": [
+      1,
+      698
+    ],
+    ".cache/reference-audit.py": [
+      1,
+      3175
+    ],
+    ".cache/select-voice-takes.py": [
+      1,
+      2550
+    ],
+    ".cache/voice-audit.py": [
+      1,
+      3679
+    ],
+    ".cache/voice-audition-report.txt": [
+      1,
+      1469
+    ],
+    ".cache/voice-model-download.py": [
+      1,
+      3845
+    ],
+    ".cache/voice-native-baseline.py": [
+      1,
+      1265
+    ],
+    ".cache/voice-source-options.py": [
+      1,
+      2225
+    ],
+    ".cache/voice-source-report.txt": [
+      1,
+      1377
+    ],
+    ".cache/wait-for-voice-auditions.py": [
+      1,
+      828
+    ],
+    ".cache/handoff-empty-queue-01": [
+      18214,
+      4269323431
+    ],
+    ".cache/handoff-empty-queue-02": [
+      104820,
+      10335790186
+    ],
+    ".cache/native-voice-smoke": [
+      25,
+      4763386
+    ],
+    ".cache/voice-edit-rerun": [
+      3,
+      4322518
+    ],
+    ".cache/webpack": [
+      2,
+      287687942
+    ],
+    ".remotion/chrome-headless-shell": [
+      20,
+      317670442
+    ],
+    "AI_Models/Qwen3TTS_1.7B_Base": [
+      14,
+      4544231327
+    ],
+    "AI_Models/Qwen3TTS_1.7B_CustomVoice": [
+      11,
+      4520159586
+    ],
+    "AI_Models/Qwen3TTS_1.7B_VoiceDesign": [
+      11,
+      4520159099
+    ],
+    "AI_Models/WhisperSmallEn": [
+      5,
+      486475630
+    ],
+    "archives/c7c9ca5eb670": [
+      498,
+      955045641
+    ],
+    "assets/audio": [
+      3,
+      372073
+    ],
+    "assets/captions": [
+      1,
+      565
+    ],
+    "assets/character-reference": [
+      4,
+      869092
+    ],
+    "assets/remotion-starter": [
+      17065,
+      593949930
+    ],
+    "assets/verification": [
+      126,
+      136637993
+    ],
+    "assets/voice": [
+      3,
+      9033
+    ],
+    "caption-previews/captions-side-by-side.png": [
+      1,
+      295730
+    ],
+    "caption-previews/jupiter-robot-caption-preview.png": [
+      1,
+      619056
+    ],
+    "caption-previews/jupiter-robot-preview.ass": [
+      1,
+      665
+    ],
+    "caption-previews/jupiter-robot-render.log": [
+      1,
+      6785
+    ],
+    "caption-previews/whale-fall-caption-preview.png": [
+      1,
+      241939
+    ],
+    "caption-previews/whale-fall-preview.ass": [
+      1,
+      660
+    ],
+    "caption-previews/whale-fall-render.log": [
+      1,
+      6736
+    ],
+    "Dependencies/QwenTTS": [
+      33804,
+      7456652176
+    ],
+    "Dependencies/restore-scratch": [
+      90,
+      3424154166
+    ],
+    "Dependencies/VideoAnalysis": [
+      6635,
+      470288678
+    ],
+    "Dependencies/Whisper": [
+      23,
+      501526939
+    ],
+    "fixtures/tsconfig.shorts.json": [
+      1,
+      1004
+    ],
+    "fixtures/action-world-proof": [
+      3,
+      14381
+    ],
+    "fixtures/character-locomotion-proof": [
+      3,
+      14752
+    ],
+    "fixtures/character-previews": [
+      8,
+      1017012
+    ],
+    "fixtures/character-proportion-proof": [
+      1,
+      3700
+    ],
+    "fixtures/character-strike-proof": [
+      2,
+      9942
+    ],
+    "fixtures/direction-regression": [
+      348,
+      2381632422
+    ],
+    "fixtures/revisions": [
+      46,
+      202908532
+    ],
+    "projects/tsconfig.shorts.json": [
+      1,
+      501
+    ],
+    "projects/action-world-proof": [
+      3,
+      14381
+    ],
+    "projects/character-locomotion-proof": [
+      3,
+      14752
+    ],
+    "projects/character-previews": [
+      9,
+      1017258
+    ],
+    "projects/character-proportion-proof": [
+      1,
+      3700
+    ],
+    "projects/character-strike-proof": [
+      2,
+      9942
+    ],
+    "projects/direction-regression": [
+      335,
+      2370260402
+    ],
+    "projects/rail-gap-style": [
+      17049,
+      586714574
+    ],
+    "projects/revisions": [
+      47,
+      202909147
+    ],
+    "projects/zombie-ant": [
+      17169,
+      872341892
+    ],
+    "references/audio-direction.md": [
+      1,
+      11774
+    ],
+    "references/captions.md": [
+      1,
+      4920
+    ],
+    "references/character-actions.md": [
+      1,
+      13297
+    ],
+    "references/character-proportion-validation.json": [
+      1,
+      2192
+    ],
+    "references/fast-narration-tutorial.md": [
+      1,
+      6521
+    ],
+    "references/fixtures.md": [
+      1,
+      2312
+    ],
+    "references/fresh-chat-review.md": [
+      1,
+      10492
+    ],
+    "references/implementation-verification.md": [
+      1,
+      18842
+    ],
+    "references/look-and-review.md": [
+      1,
+      13579
+    ],
+    "references/motion-reference-analysis.json": [
+      1,
+      4447
+    ],
+    "references/pdf-page-audit-2026-11-23.md": [
+      1,
+      92262
+    ],
+    "references/production-decisions.md": [
+      1,
+      6939
+    ],
+    "references/production-handoff-status.md": [
+      1,
+      13177
+    ],
+    "references/production.md": [
+      1,
+      16596
+    ],
+    "references/reference-capabilities.json": [
+      1,
+      136500
+    ],
+    "references/requirements-verification.md": [
+      1,
+      16087
+    ],
+    "references/story-direction.md": [
+      1,
+      23282
+    ],
+    "references/tutorial-analysis.md": [
+      1,
+      6890
+    ],
+    "references/validation.md": [
+      1,
+      4386
+    ],
+    "references/voice.md": [
+      1,
+      15758
+    ],
+    "references/evaluation": [
+      86,
+      1036259
+    ],
+    "references/handoffs": [
+      2,
+      3127548
+    ],
+    "references/research": [
+      4,
+      385667
+    ],
+    "references/upstream": [
+      98,
+      18900622
+    ],
+    "scripts/action-camera.ts": [
+      1,
+      138
+    ],
+    "scripts/animatic-cues.ts": [
+      1,
+      70
+    ],
+    "scripts/audio-library.py": [
+      1,
+      7997
+    ],
+    "scripts/audit-projected-camera.cjs": [
+      1,
+      3044
+    ],
+    "scripts/bright-look.ts": [
+      1,
+      136
+    ],
+    "scripts/build-captions.py": [
+      1,
+      5738
+    ],
+    "scripts/character-action-proof.tsx": [
+      1,
+      2524
+    ],
+    "scripts/character-action.ts": [
+      1,
+      141
+    ],
+    "scripts/check-empty-queue.py": [
+      1,
+      5727
+    ],
+    "scripts/create-episode.py": [
+      1,
+      2557
+    ],
+    "scripts/directed-audio.py": [
+      1,
+      21434
+    ],
+    "scripts/direction-animatic.tsx": [
+      1,
+      75
+    ],
+    "scripts/episode-world.ts": [
+      1,
+      138
+    ],
+    "scripts/human-walker.ts": [
+      1,
+      137
+    ],
+    "scripts/lock-direction.py": [
+      1,
+      16369
+    ],
+    "scripts/record-kb-release.py": [
+      1,
+      2294
+    ],
+    "scripts/review-episode.py": [
+      1,
+      5125
+    ],
+    "scripts/setup-voice.ps1": [
+      1,
+      4450
+    ],
+    "scripts/test-direction-handoff.py": [
+      1,
+      4328
+    ],
+    "scripts/test-production-handoff.cjs": [
+      1,
+      8928
+    ],
+    "scripts/verify-kb-release.py": [
+      1,
+      2211
+    ],
+    "scripts/voice-align.py": [
+      1,
+      2924
+    ],
+    "scripts/voice-edit.py": [
+      1,
+      7630
+    ],
+    "scripts/voice-review.py": [
+      1,
+      3148
+    ],
+    "scripts/voice-takes.py": [
+      1,
+      5704
+    ],
+    "scripts/voice.mjs": [
+      1,
+      23488
+    ],
+    "scripts/voice_quality.py": [
+      1,
+      5136
+    ],
+    "scripts/voice_transcript.py": [
+      1,
+      1213
+    ],
+    "scripts/walking-pose.ts": [
+      1,
+      137
+    ],
+    "scripts/__pycache__": [
+      7,
+      84627
+    ]
+  },
+  "links": [
+    "F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-01\\copy-1\\fixtures\\node_modules",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\copy-1\\fixtures\\node_modules",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\.cache\\handoff-empty-queue-02\\copy-2\\fixtures\\node_modules",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\fixtures\\node_modules",
+    "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\node_modules"
+  ]
+}

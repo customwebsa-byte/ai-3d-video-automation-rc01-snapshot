@@ -1,0 +1,31 @@
+{
+  "measurements": [
+    {
+      "file": "Ocean-01.wav",
+      "model": "Drama 3 Q8 head, Q4_K experts and CPU codec",
+      "stageWallSeconds": 624.454,
+      "codecWallSeconds": null,
+      "generationPeaks": {
+        "systemRamInUseBytes": 34276589568,
+        "processWorkingSetBytes": 23068954624,
+        "processPeakWorkingSetBytes": 23071498240,
+        "processPrivateBytes": 13055475712,
+        "deviceGpuUsedMiB": 1107
+      }
+    },
+    {
+      "file": "Ocean-02.wav",
+      "model": "S2 Pro F16, 12 Vulkan layers and CPU codec",
+      "stageWallSeconds": 240.906,
+      "codecWallSeconds": 248.64,
+      "generationPeaks": {
+        "systemRamInUseBytes": 25038397440,
+        "processWorkingSetBytes": 7781785600,
+        "processPeakWorkingSetBytes": 7791980544,
+        "processPrivateBytes": 12085882880,
+        "deviceGpuUsedMiB": 4681
+      }
+    }
+  ],
+  "scope": "Host GPU use includes other processes. S2 stage has a separately timed CPU decode. Drama stage includes codec synthesis. Keep compute timings separate from acoustic quality."
+}

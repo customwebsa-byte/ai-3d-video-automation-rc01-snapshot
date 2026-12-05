@@ -1,0 +1,95 @@
+{
+  "referenceInputs": {
+    "retainedRev02TextHashesMatched": true,
+    "sourceFilesRehashed": 59,
+    "referenceImagesRehashed": 44,
+    "ownerDirective": "C:\\Users\\USER\\.codex\\attachments\\1547f922-64e4-4300-a197-66cfd1e31425\\Pasted text.txt",
+    "ownerDirectiveSHA256": "d87f0a0ac2678cb1e5e60d5655879a598ae223228af608deb9001dff48b1e1ea"
+  },
+  "archivedFootage": [
+    {
+      "export": "exports/market-daylight-shared.mp4",
+      "sha256": "8055d2eecc230a8018c19f5e51e3aad521eac3cc09d6cc55c016964afa565ade",
+      "decodedFrames": 200,
+      "stream": {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuvj420p",
+        "color_range": "pc",
+        "color_space": "bt470bg",
+        "r_frame_rate": "30/1",
+        "nb_read_frames": "200",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "earlierEvidence": "lighting-calibration/shared-daylight-result.json"
+    },
+    {
+      "export": "exports/platform-shadow-refined.mp4",
+      "sha256": "d038458ebddd7b6c8bb766cd7db1b5dbc19f166aed69b43b05966c0262aa1955",
+      "decodedFrames": 164,
+      "stream": {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuvj420p",
+        "color_range": "pc",
+        "color_space": "bt470bg",
+        "r_frame_rate": "30/1",
+        "nb_read_frames": "164",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "earlierEvidence": "spot-shadow-study/result.json"
+    },
+    {
+      "export": "exports/rain-atmosphere-study.mp4",
+      "sha256": "84eb3bdf7e223617f63b1dbd00169fe6ec3c6ae17f2939cbab36202a984a69ba",
+      "decodedFrames": 217,
+      "stream": {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuvj420p",
+        "color_range": "pc",
+        "color_space": "bt470bg",
+        "r_frame_rate": "30/1",
+        "nb_read_frames": "217",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "earlierEvidence": "lighting-calibration/animating-atmosphere/encoded-atmosphere.json"
+    },
+    {
+      "export": "exports/platform-local-lantern.mp4",
+      "sha256": "a7f86da2ad3bdb0be78e8f15457546ab53433dd17bd9b509793e64e82379419c",
+      "decodedFrames": 164,
+      "stream": {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuvj420p",
+        "color_range": "pc",
+        "color_space": "bt470bg",
+        "r_frame_rate": "30/1",
+        "nb_read_frames": "164",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "earlierEvidence": "lighting-calibration/integrated-result.json"
+    }
+  ],
+  "scope": "Rechecked archived MP4 bytes and counted decoded picture frames with bundled ffprobe. Earlier matched experiments remain scoped to their authored controls. No current candidate render, listening or independent artistic acceptance.",
+  "requirementTrace": {
+    "updatedRows": 33,
+    "rows": 689,
+    "rowsWithEvidence": 276,
+    "localReferencesResolved": 997,
+    "remaining": "Visual import, individual configuration coverage, complete artistic review and independent production."
+  }
+}

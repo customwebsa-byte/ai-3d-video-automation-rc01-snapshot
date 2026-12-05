@@ -1,0 +1,28 @@
+{
+  "sampleRate": 48000,
+  "frames": 2826240,
+  "endHoldSamples": 0,
+  "placements": [
+    {
+      "file": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\scale\\voice\\edit-NWNah5\\narration-1004-community.wav",
+      "sha256": "cec173c12bc6dff19079aa73afa63ff49e1610595da8dad0a148ee60fb1a0cd8",
+      "sampleRate": 48000,
+      "frames": 2826240,
+      "codesSha256": "c68a8ccae06640b93852f7046ddff5411026f150766ea5e24e3c21e198d2d364",
+      "id": "narration",
+      "seed": 1004,
+      "sourceStartSampleAt48k": 0,
+      "sourceEndSampleAt48k": 2826240,
+      "startSample": 0,
+      "endSample": 2826240,
+      "activityStartSample": 0,
+      "activityEndSample": 2826240,
+      "measuredGapBeforeMs": null
+    }
+  ],
+  "masterMeasurements": {
+    "peakSafetyGainDb": 0.0
+  },
+  "premasterSha256": "a08988d9f7fe816d45d20807190a2a386e4ba474d21df22fe0354908678f4a50",
+  "audioSha256": "c8f67bd705346baede1071773b7fdcf86170dbf2c6ab179357c852010b266940"
+}

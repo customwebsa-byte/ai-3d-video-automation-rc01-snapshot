@@ -1,0 +1,9 @@
+{
+  "missingReceiptRejected": "ValueError: This export name is already occupied. Choose a new filename for this revision.",
+  "otherVerifiedFilmRejected": "ValueError: This export name is already occupied. Choose a new filename for this revision.",
+  "identicalRetryPreservedBothFiles": true,
+  "receiptOnlyRestartRestoredIdenticalMP4": true,
+  "previewOutsideEpisodeDenied": "directed-audio.py: error: Keep preview exports inside the episode out folder",
+  "expectedFilmSHA256": "65a4905de6458e183612849a27b61654f21b25eb8557bb20ce066fdd68cc1348",
+  "scope": "Normal candidate CLI tested with two occupied names in an isolated temporary export directory, one new name, an identical retry, receipt-only recovery and outside preview. No published film was used as a write target."
+}

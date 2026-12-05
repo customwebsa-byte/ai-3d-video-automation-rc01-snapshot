@@ -1,0 +1,73 @@
+{
+  "revision": "63677ed04fd0",
+  "stage": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\guidance-recovery-970a27a9d9",
+  "firstHop": {
+    "revision": "bac9d1e42ab6",
+    "restored": 948,
+    "fromBundle": 142,
+    "fromBaseline": 806,
+    "destination": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\guidance-recovery-970a27a9d9\\base",
+    "historical": {
+      "revision": "c7c9ca5eb670",
+      "files": 495
+    }
+  },
+  "secondHop": {
+    "revision": "63677ed04fd0",
+    "restored": 951,
+    "fromBundle": 48,
+    "fromBaseline": 903,
+    "destination": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\guidance-recovery-970a27a9d9\\candidate",
+    "historical": {
+      "revision": "c7c9ca5eb670",
+      "files": 495
+    }
+  },
+  "verification": {
+    "revision": "63677ed04fd0",
+    "scope": "all",
+    "filesChecked": 951,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "state": "candidate pending evidence and owner review",
+      "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+    }
+  },
+  "historicalVerification": {
+    "revision": "c7c9ca5eb670",
+    "scope": "all",
+    "filesChecked": 495,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "overallGoalComplete": false,
+      "researchAndPreferencesApplied": true,
+      "engineeringRoutesImplemented": true,
+      "recordedTechnicalChecksPass": true,
+      "focalSoundUserApproved": true,
+      "scaleEndingUserConfirmed": true,
+      "fullMixUserReviewed": false,
+      "narrationInvestigation": "Deferred by the user; no model, decoder, generation profile or source voice edited",
+      "physicalPhonePlayback": "Not tested",
+      "publishedRetentionImprovement": "Not measured",
+      "fixturePublicationApproval": false,
+      "fixtureLimit": "Four word-timing packets remain explicitly provisional. The user confirmed the scale ending, and its recognizer-only closing caption was corrected without changing audio. Do not publish these QA fixtures as approved masters."
+    }
+  },
+  "restoredFromLiveBaseline": "F:\\ToolResources\\AI-3D-Video-Automation",
+  "sourceQueueEmpty": true,
+  "sourceExportsEmpty": true,
+  "newRendererConfigSHA256": "5158613264db0ee4534f1c039c120166c182311534d82dc3cb87b87770a30001",
+  "elapsedRestoreSeconds": 142.75,
+  "protectedBefore": {
+    "F:\\ToolResources\\AI-3D-Video-Automation\\SKILL.md": "f40458bd19fcbcec2c238b33a938e0a50c7d57884826da7947c4afcecaaa3320",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json": "4d3521ac984b6699ca08d9995438c8fdd870fd9da6eec97634d2e994049661a7",
+    "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\platform-turn-study.mp4": "36f3f7556d80615bea7f5b9427687b7ac3aae257937fb83765371b6ac877044f"
+  },
+  "scope": "Two-hop source recovery and archive verification. Runtime smoke test is separate."
+}

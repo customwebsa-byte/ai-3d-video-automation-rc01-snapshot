@@ -1,0 +1,166 @@
+{
+  "frame": 87,
+  "codeValues": "R, G and B medians of 13 by 13 patches from decoded 1080x1920 pictures. Range decoded consistently.",
+  "patches": {
+    "lantern-side floor": [
+      452,
+      1573
+    ],
+    "far floor": [
+      955,
+      1643
+    ],
+    "near brick": [
+      499,
+      1359
+    ],
+    "far brick": [
+      427,
+      528
+    ],
+    "cheek": [
+      258,
+      931
+    ],
+    "ribbed jacket near handle": [
+      336,
+      1235
+    ],
+    "bloom beside glass": [
+      397,
+      1304
+    ],
+    "contact patch": [
+      308,
+      1594
+    ]
+  },
+  "variants": {
+    "lantern-emission": {
+      "lantern-side floor": [
+        135,
+        98,
+        62
+      ],
+      "far floor": [
+        85,
+        66,
+        44
+      ],
+      "near brick": [
+        170,
+        100,
+        51
+      ],
+      "far brick": [
+        160,
+        84,
+        42
+      ],
+      "cheek": [
+        200,
+        189,
+        182
+      ],
+      "ribbed jacket near handle": [
+        0,
+        68,
+        76
+      ],
+      "bloom beside glass": [
+        159,
+        83,
+        41
+      ],
+      "contact patch": [
+        196,
+        123,
+        58
+      ]
+    },
+    "lantern-local": {
+      "lantern-side floor": [
+        252,
+        211,
+        177
+      ],
+      "far floor": [
+        150,
+        112,
+        67
+      ],
+      "near brick": [
+        239,
+        156,
+        91
+      ],
+      "far brick": [
+        172,
+        93,
+        47
+      ],
+      "cheek": [
+        200,
+        189,
+        182
+      ],
+      "ribbed jacket near handle": [
+        0,
+        68,
+        76
+      ],
+      "bloom beside glass": [
+        219,
+        131,
+        70
+      ],
+      "contact patch": [
+        255,
+        254,
+        209
+      ]
+    },
+    "lantern-bloom": {
+      "lantern-side floor": [
+        253,
+        214,
+        182
+      ],
+      "far floor": [
+        150,
+        116,
+        66
+      ],
+      "near brick": [
+        241,
+        160,
+        98
+      ],
+      "far brick": [
+        172,
+        93,
+        47
+      ],
+      "cheek": [
+        203,
+        190,
+        185
+      ],
+      "ribbed jacket near handle": [
+        10,
+        63,
+        66
+      ],
+      "bloom beside glass": [
+        228,
+        142,
+        78
+      ],
+      "contact patch": [
+        254,
+        254,
+        213
+      ]
+    }
+  }
+}

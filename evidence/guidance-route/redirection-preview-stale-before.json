@@ -1,0 +1,11 @@
+{
+  "reproduced": true,
+  "frames": 290,
+  "earlierFill": 64,
+  "laterFill": 68,
+  "oldPicture": "redirection-animatic-preview.mp4",
+  "oldPictureSHA256": "43e8f787d57c821b8400f0a27dad549ce6d77fe27f4c77127835509f324c9500",
+  "publishedMisalignedPreview": true,
+  "scope": "Run reproduced on the candidate before source edits. Old animatic and retimed provisional mix shared runtime length.",
+  "scratchRemoved": true
+}

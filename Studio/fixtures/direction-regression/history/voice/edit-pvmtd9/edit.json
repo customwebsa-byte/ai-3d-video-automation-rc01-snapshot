@@ -1,0 +1,28 @@
+{
+  "sampleRate": 48000,
+  "frames": 2987520,
+  "endHoldSamples": 0,
+  "placements": [
+    {
+      "file": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\history\\voice\\edit-pvmtd9\\narration-1004-community.wav",
+      "sha256": "39d151ebcfc4cef706a627d696a815eccf41696ba66f45aa514123d7df1608c0",
+      "sampleRate": 48000,
+      "frames": 2987520,
+      "codesSha256": "706bb9e3517aa84c43432626776585eadb755b9c0c148a00cb09f5866cb49fb8",
+      "id": "narration",
+      "seed": 1004,
+      "sourceStartSampleAt48k": 0,
+      "sourceEndSampleAt48k": 2987520,
+      "startSample": 0,
+      "endSample": 2987520,
+      "activityStartSample": 0,
+      "activityEndSample": 2987520,
+      "measuredGapBeforeMs": null
+    }
+  ],
+  "masterMeasurements": {
+    "peakSafetyGainDb": 0.0
+  },
+  "premasterSha256": "300529506e0f01dc3d0520584ef85fcb255c59e4155e68ac0c135b65edcd9038",
+  "audioSha256": "341fb9cdf4bff9eff632e00faf65e78c24339d5519b2d09c098e2dfc6c7e9730"
+}

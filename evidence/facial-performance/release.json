@@ -1,0 +1,35 @@
+{
+  "record": {
+    "revision": "2db0fa4aa146",
+    "files": 950,
+    "manifest": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\verification\\reconstruction\\release-manifest.json"
+  },
+  "verify": {
+    "revision": "2db0fa4aa146",
+    "scope": "all",
+    "filesChecked": 950,
+    "missing": [],
+    "changed": [],
+    "recordedHashesMatch": true,
+    "meaning": "Hash verification confirms the recorded revision; it does not replace visual, listening or publication review.",
+    "recordedAcceptance": {
+      "state": "candidate pending evidence and owner review",
+      "scope": "Reusable source, configuration, assets and retained fixtures. Runtime and model installation checks are separate."
+    }
+  },
+  "changes": [
+    "assets/remotion-starter/src/studio/EpisodeScene.tsx",
+    "assets/remotion-starter/src/studio/character-action.ts",
+    "assets/remotion-starter/src/studio/human-walker.ts",
+    "assets/remotion-starter/src/videos/bridge/toon.ts",
+    "references/production.md",
+    "scripts/lock-direction.py",
+    "scripts/test-direction-handoff.py",
+    "scripts/test-production-handoff.cjs"
+  ],
+  "previousCandidate": "a621c140522f",
+  "membersVerified": 39,
+  "firstHop": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6-delta.zip",
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\2db0fa4aa146-from-bac9d1e42ab6.zip",
+  "bundleSha256": "575549bc659f4ac82147c01ee5c61765fe70f9b125d751342a8bb311fb01aad7"
+}

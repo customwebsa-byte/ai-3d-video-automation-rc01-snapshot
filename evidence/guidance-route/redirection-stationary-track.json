@@ -1,0 +1,179 @@
+{
+  "revision": "37057725b2b9",
+  "condition": "Same endpoint and heading throughout the authored linear track.",
+  "finding": "The selected stock actor leaves its settled stance within a stationary interval and regains it after the effect landmark.",
+  "observations": [
+    {
+      "frame": 0,
+      "root": [
+        1,
+        0,
+        2
+      ],
+      "yaw": 0.8,
+      "settle": 1,
+      "feet": [
+        [
+          0.32574000000000003,
+          0.0203904,
+          0.075
+        ],
+        [
+          0.1750908,
+          0.020390400000000003,
+          -0.075
+        ]
+      ],
+      "lean": 0
+    },
+    {
+      "frame": 10,
+      "root": [
+        1,
+        0,
+        2
+      ],
+      "yaw": 0.8,
+      "settle": 0.5,
+      "feet": [
+        [
+          0.32574000000000003,
+          0.0203904,
+          0.075
+        ],
+        [
+          -0.009324600000000016,
+          0.055390400000000006,
+          -0.075
+        ]
+      ],
+      "lean": 0.02181661564992912
+    },
+    {
+      "frame": 14,
+      "root": [
+        1,
+        0,
+        2
+      ],
+      "yaw": 0.8,
+      "settle": 0,
+      "feet": [
+        [
+          0.32574000000000003,
+          0.0203904,
+          0.075
+        ],
+        [
+          -0.19374000000000002,
+          0.0203904,
+          -0.075
+        ]
+      ],
+      "lean": 0.04363323129985824
+    },
+    {
+      "frame": 22,
+      "root": [
+        1,
+        0,
+        2
+      ],
+      "yaw": 0.8,
+      "settle": 0,
+      "feet": [
+        [
+          0.32574000000000003,
+          0.0203904,
+          0.075
+        ],
+        [
+          -0.19374000000000002,
+          0.0203904,
+          -0.075
+        ]
+      ],
+      "lean": 0.04363323129985824
+    },
+    {
+      "frame": 30,
+      "root": [
+        1,
+        0,
+        2
+      ],
+      "yaw": 0.8,
+      "settle": 0,
+      "feet": [
+        [
+          0.32574000000000003,
+          0.0203904,
+          0.075
+        ],
+        [
+          -0.19374000000000002,
+          0.0203904,
+          -0.075
+        ]
+      ],
+      "lean": 0.04363323129985824
+    },
+    {
+      "frame": 38,
+      "root": [
+        1,
+        0,
+        2
+      ],
+      "yaw": 0.8,
+      "settle": 1,
+      "feet": [
+        [
+          0.32574000000000003,
+          0.0203904,
+          0.075
+        ],
+        [
+          0.1750908,
+          0.020390400000000003,
+          -0.075
+        ]
+      ],
+      "lean": 0
+    },
+    {
+      "frame": 45,
+      "root": [
+        1,
+        0,
+        2
+      ],
+      "yaw": 0.8,
+      "settle": 1,
+      "feet": [
+        [
+          0.32574000000000003,
+          0.0203904,
+          0.075
+        ],
+        [
+          0.1750908,
+          0.020390400000000003,
+          -0.075
+        ]
+      ],
+      "lean": 0
+    }
+  ],
+  "frameDrivenModules": [
+    {
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\remotion-starter\\src\\studio\\character-action.ts",
+      "sha256": "646380107fe9c8707b67a9c43734035d7ba77f391f03b7883612969acd684a05"
+    },
+    {
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\remotion-starter\\src\\studio\\walking-pose.ts",
+      "sha256": "452c3e7621563c947f05a1afd0affa5277dac3ac33f09e4db2c3c5d23a47a26d"
+    }
+  ],
+  "scope": "Rendered-motion and aesthetic acceptance are outside this computational diagnostic."
+}

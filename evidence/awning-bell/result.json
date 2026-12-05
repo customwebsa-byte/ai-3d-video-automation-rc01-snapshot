@@ -1,0 +1,188 @@
+{
+  "revision": "551ab1fb9f05",
+  "verifiedSourceFiles": 950,
+  "changedPaths": [
+    "assets/remotion-starter/src/studio/surface-reflection.ts",
+    "references/audio-direction.md",
+    "references/production.md",
+    "scripts/directed-audio.py"
+  ],
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\551ab1fb9f05-from-bac9d1e42ab6.zip",
+  "bundleSHA256": "bddda8275860b457b600443b8ddd12485c71799ab8a4a4057c8d5a72f20c2404",
+  "deltaMembersVerified": 18,
+  "role": "G2 market environment, surface reflection and camera coverage. Engineering-directed normal entry. G4 remains pending.",
+  "film": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\exports\\awning-bell-market-square.mp4",
+  "filmSHA256": "65a4905de6458e183612849a27b61654f21b25eb8557bb20ce066fdd68cc1348",
+  "bytes": 9905058,
+  "encodedQA": {
+    "artifactSha256": "65a4905de6458e183612849a27b61654f21b25eb8557bb20ce066fdd68cc1348",
+    "exporterSha256": "4ce9926ccad2da9eed30a3bdad2c0c56c3cfd88b5226a0c5bec87a1f9804faee",
+    "pictureSha256": "80ea4b688c5a705dfe11514a4b2df6b5b894dcd07b0626e9146330d420708327",
+    "mixSha256": "b915265201f9489ebce0a21f8ef9558452d145362b67f87743404295dcaa0f42",
+    "attribution": [],
+    "encodedPeakCeilingDBTP": -2.0,
+    "encodedPeakPass": true,
+    "exportGainDB": 0.0,
+    "attempts": [
+      {
+        "gainDB": 0.0,
+        "truePeakDBTP": -4.942903709920866,
+        "integratedLUFS": -16.013553500133675
+      }
+    ],
+    "video": {
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "r_frame_rate": "30/1",
+      "duration": "6.666667",
+      "nb_read_packets": "200",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "decodedAudioSeconds": 6.677333333333333,
+    "decodedAudioVideoDifferenceSeconds": 0.010666333333333,
+    "artisticReview": "pending listening",
+    "narratorSettingsChanged": false
+  },
+  "checkedWords": 21,
+  "voiceSHA256": "6fd62949b80970ad29a050834c4e4d600f782e7890f310cdb9c548c249239a6b",
+  "wordsSHA256": "33588599f5b51947360e877fb1ffadf75dbd983045b66e794db1575cec7f24aa",
+  "preservedEpisodeSources": [
+    "direction.json",
+    "src/direction.json",
+    "SCRIPT.md",
+    "voice-request.json",
+    "src/studio/episode-set.ts",
+    "src/studio/EpisodeScene.tsx",
+    "src/studio/surface-reflection.ts",
+    "voice/words.json",
+    "voice/narration.json",
+    "voice/speech-audit.json",
+    "voice/pacing-audit.json"
+  ],
+  "matchedClipsSHA256": {
+    "paint.mp4": "485ad843a752dcbd72328e8dc344a9eb26d8763d4f2368df9f27f87c6e7adb28",
+    "specular.mp4": "d0a64231d8927eef5b66c3913d5090ccf9e2376626db2f22fe2ad0b7aa0a522b",
+    "static.mp4": "e99148d1a5f27bfae8d6f8fa280324941bb397078cec68f1337a1f687676b022",
+    "moving.mp4": "0ea5ca3637ec55adbad48ddc92fd625f993f61df4fd708e94b8263a4fa70f9b0"
+  },
+  "comparisonScope": "All 51 frames of each localized material comparison, completed before the market-ground revision.",
+  "frameSamples": {
+    "paint": {
+      "0": {
+        "frame": 0,
+        "area": 51020,
+        "p50Luma": 120.94,
+        "p95Luma": 170.94,
+        "redPercent": 0.0
+      },
+      "25": {
+        "frame": 25,
+        "area": 51558,
+        "p50Luma": 129.03,
+        "p95Luma": 173.51,
+        "redPercent": 0.0
+      },
+      "47": {
+        "frame": 47,
+        "area": 53336,
+        "p50Luma": 150.66,
+        "p95Luma": 179.08,
+        "redPercent": 0.0
+      }
+    },
+    "specular": {
+      "0": {
+        "frame": 0,
+        "area": 51020,
+        "p50Luma": 7.29,
+        "p95Luma": 31.57,
+        "redPercent": 0.0
+      },
+      "25": {
+        "frame": 25,
+        "area": 51558,
+        "p50Luma": 8.29,
+        "p95Luma": 32.57,
+        "redPercent": 0.0
+      },
+      "47": {
+        "frame": 47,
+        "area": 53336,
+        "p50Luma": 11.73,
+        "p95Luma": 35.28,
+        "redPercent": 0.0
+      }
+    },
+    "static": {
+      "0": {
+        "frame": 0,
+        "area": 51020,
+        "p50Luma": 119.34,
+        "p95Luma": 175.22,
+        "redPercent": 3.597
+      },
+      "25": {
+        "frame": 25,
+        "area": 51558,
+        "p50Luma": 119.76,
+        "p95Luma": 175.37,
+        "redPercent": 3.557
+      },
+      "47": {
+        "frame": 47,
+        "area": 53336,
+        "p50Luma": 121.97,
+        "p95Luma": 175.3,
+        "redPercent": 3.097
+      }
+    },
+    "moving": {
+      "0": {
+        "frame": 0,
+        "area": 51020,
+        "p50Luma": 119.34,
+        "p95Luma": 175.25,
+        "redPercent": 3.591
+      },
+      "25": {
+        "frame": 25,
+        "area": 51558,
+        "p50Luma": 119.34,
+        "p95Luma": 175.8,
+        "redPercent": 5.793
+      },
+      "47": {
+        "frame": 47,
+        "area": 53336,
+        "p50Luma": 115.82,
+        "p95Luma": 174.83,
+        "redPercent": 9.468
+      }
+    }
+  },
+  "resources": {
+    "paint": {
+      "wallSeconds": 11.11,
+      "peakDeviceMiB": 1789
+    },
+    "specular": {
+      "wallSeconds": 11.08,
+      "peakDeviceMiB": 1779
+    },
+    "static": {
+      "wallSeconds": 11.81,
+      "peakDeviceMiB": 1784
+    },
+    "moving": {
+      "wallSeconds": 12.05,
+      "peakDeviceMiB": 1784
+    }
+  },
+  "resourceScope": "One run per finish, whole-device peak and wall time including startup and bundling.",
+  "reference": "Issue 08 R09 and R13, localized surface highlights; upstream method unknown.",
+  "limits": "Moving metal and second daylight location demonstrated. Shadow edges, broader material palette, post processing and overall reference fidelity still open. AAC extraction and decode verified. No new listening observation. Pacing audit flags at 2.766 and 5.519 seconds are unconfirmed.",
+  "exportPublicationRegression": "export-collision-regression.json"
+}

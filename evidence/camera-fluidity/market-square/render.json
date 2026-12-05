@@ -1,0 +1,21 @@
+{
+  "v1": {
+    "wallSeconds": 149.41,
+    "videoSha256": "e2ffcaa67001bc4dc0fa76e340b357f7e21d717eae4c528420d3eabc7be43f1a"
+  },
+  "v2": {
+    "wallSeconds": 33.18,
+    "videoSha256": "2881298c41e5d4d0ad1a6d014b16e3ebda71a5ce92d8fb163b89ec276c79644b"
+  },
+  "encodedRange": [
+    0,
+    199
+  ],
+  "sameAuthoredCameraKeys": true,
+  "sameSceneAndSet": {
+    "studio/EpisodeScene.tsx": "f5169870048e3a8f87c6f0436af1b3d6a719b9a4bc6288b4660dfd5ce6066261",
+    "studio/episode-set.ts": "85d7b68e3467133234c491457e05a68f6a37e01bab9c3b2e4e6e0ca9afc5c5e5"
+  },
+  "sameTimingAndSpeech": true,
+  "queueScratchRemoved": true
+}

@@ -1,0 +1,507 @@
+{
+  "revision": "067b13313728",
+  "parentRevision": "0b37ecb64e5e",
+  "sourceHashes": {
+    "assets/remotion-starter/package-lock.json": "9559a785727b4afdd63231ab89e4c8b913b4b208b1258f174137c1b012a3d092",
+    "assets/remotion-starter/package.json": "d064ec8939e5d3bea769e31775f0d30e114246141c32107186fe7b67829be0bf",
+    "assets/remotion-starter/src/Root.tsx": "1fa3a05f5c57f1b35688ad38ee9871763fff059045d3feec95f9e91fa504b627",
+    "assets/remotion-starter/src/index.ts": "4d28b6df4ff0abf3c2d99a0e1acc318531f1915e6034c8ae06dc04263efc2c81",
+    "assets/remotion-starter/src/videos/bridge/Bridge.tsx": "835007abd5ad9b1ee5f76ed5ce1c64dc9a10558efa590369d70e506be8651d2f",
+    "assets/remotion-starter/src/videos/bridge/build.ts": "123661159440d3f80a279b858e944d375c11565dfe4444867e9e2aff857f130d",
+    "assets/remotion-starter/src/videos/bridge/cardshade.ts": "1fd5ac260f6b3bd9870c02de0b9ba1048feac7e371d64ba71c41332ecc0797f9",
+    "assets/remotion-starter/src/videos/bridge/cast.ts": "263810c8382b7bd5221032fdb58a0a2b3079b0d655e2c02d7eef370b192e8a9b",
+    "assets/remotion-starter/src/videos/bridge/fisherman.ts": "21b8a7d06f390062296c69496dff1e063d9aceaa026fbbebac7982c1f0fc8376",
+    "assets/remotion-starter/src/videos/bridge/grade.ts": "7990d14890fd5b3c1a9eeca025dcd182bc80b354088deb24259bd8ad665a8460",
+    "assets/remotion-starter/src/videos/bridge/ink.ts": "081e2312e270db2e155dc27f12918bf2f33c8afdc6fad2d64ac5c21a01052e90",
+    "assets/remotion-starter/src/videos/bridge/lensblur.ts": "9127af79670739c43126c603ee1afd42b25b4f79881d9a77d4656b2de50c769b",
+    "assets/remotion-starter/src/videos/bridge/lights.ts": "3680bf5d46f243e6989eb883e48d7e4d83d985e855e68a3a89dfb299f026b935",
+    "assets/remotion-starter/src/videos/bridge/paint.ts": "87fd1869dda4d535a6e3c3dd8c72cacd95c090050fbf5b65eb9a2abcea61a745",
+    "assets/remotion-starter/src/videos/bridge/shade.ts": "8ae15854315c3e365dbb181e8d85570e19fe2655069e3dc6c76c2412a51c41a5",
+    "assets/remotion-starter/src/videos/bridge/story.ts": "1f6f46068fb983856dcdde2d292e12370ee225258eca4a6e3e1e1d67b74db781",
+    "assets/remotion-starter/src/videos/bridge/toon.ts": "3e7339890ce841566ff58d2dd265dd9dcaf58ff5aae6190a1c7775863d47d3ac",
+    "assets/remotion-starter/src/videos/bridge/world.ts": "30e76897f04e47a6e2295b78a5a5f3caca391771549b9c32dfa55f98603fccab",
+    "projects/character-locomotion-proof/index.tsx": "ecea91560dc6efd43a978fe98feaa412bef556ff787fb891a3dc12ab46b84541",
+    "projects/character-locomotion-proof/interaction.ts": "0bdf10699f5a3c66f2503352e63a1b4368596f8982de9df36a52c2df67ae60bc",
+    "projects/character-proportion-proof/index.tsx": "2804289cdebe56ed03319d07719a3de1cbb7b2cc77b56dbde9f2625046a0f664",
+    "projects/direction-regression/history/bridge.tsx": "c8afcdf0230f9738fdf50e81f9a60abcf67f50e3635b299ea6e4ad06fccfbd2c",
+    "projects/direction-regression/history/direction.json": "7993797bdfdc845df8cb27e78733b093c3ccb1244d00fc3f545fd456d01ef334",
+    "projects/direction-regression/history/index.tsx": "aed303ad50b3a8a065610baec487adef7594595f6b5d4ebac9a3182b83e16f6b",
+    "projects/direction-regression/history/src/direction-preview.json": "c2454829955ddd0b92630946b139f864b5f5173eae19ef3daeec7d9322b344bb",
+    "projects/direction-regression/history/src/direction-world-animatic.json": "4ff804eb8e34c1de89064196dcd623e339664ee8ee0042a1d648015554ae20be",
+    "projects/direction-regression/history/timeline.ts": "f323ca92154996eaaa63da13879c54d4c28231b7feb5e3c63f97679de12c5a44",
+    "projects/direction-regression/history/voice/voice.wav": "341fb9cdf4bff9eff632e00faf65e78c24339d5519b2d09c098e2dfc6c7e9730",
+    "projects/direction-regression/mechanism/direction.json": "6e95c495b0e812578f7d33759fa26bc6547f552ed37e708361f0f0b0d78df9c4",
+    "projects/direction-regression/mechanism/index.tsx": "c77a27afb739d4529bf41f70d8d3cfea633538a8bf3caebc94f60eb3cb3d523e",
+    "projects/direction-regression/mechanism/interaction.ts": "55391fa959bc17c7b8917baaa891210cfed468b455b84e4c9e75253205ede9e0",
+    "projects/direction-regression/mechanism/src/direction-preview.json": "13671274a293fd3fd9c3ac4ece85adab8ea1e5da8c445629d902989b1ec94212",
+    "projects/direction-regression/mechanism/src/direction-world-animatic.json": "457e3c35181df14303373d3e07c9748f84ba411796bb3a5e0987eede115c007c",
+    "projects/direction-regression/mechanism/timeline.ts": "3755468d8b9203e00214eeec585b8da9bf761ee24add004bf9b09754cb3c9b26",
+    "projects/direction-regression/mechanism/voice/voice.wav": "b646afc6bae246993b5989e75373311f58fafa488c609fc265eaaf296c707406",
+    "projects/direction-regression/ocean/direction.json": "8f83ac23d5f2444be3f909229b75b0b0499f98275730e11ffa720e7ce6350e6a",
+    "projects/direction-regression/ocean/index.tsx": "ca1ce490c9a08455ff36c584474ff9c4545f2de238d23b316504f0b5a269b4dd",
+    "projects/direction-regression/ocean/interaction.ts": "a089277467d59bdaac041deb213e57211bf03f2ee69ab58c860a497952ad9349",
+    "projects/direction-regression/ocean/src/direction-preview.json": "00ea191d96fad359b3800f25553cd35ea4baafafff164bb16e3b635e6b7ac4c2",
+    "projects/direction-regression/ocean/voice/voice.wav": "780c3d6254e18821df5535f86187e9366a7c0d95bec4a83d73b4a66487e19bd5",
+    "projects/direction-regression/scale/direction.json": "27f8dc986d8c583123bfae8990f5ac27ec3e0bc21ca5790a1a9c714440d40582",
+    "projects/direction-regression/scale/index.tsx": "a468fc138eedd0840449d2388aed55f42ca1a17026107f27240314c2c20c7626",
+    "projects/direction-regression/scale/interaction.ts": "9e0dd53aea8c22fa8c9fb1b84627540531ddb8587732ad64b4490b150011e12b",
+    "projects/direction-regression/scale/src/direction-preview.json": "40dd2fe87eaa7c16166ef0716e40211ed5f34263b1fb7b2e0fd766e9f0999acc",
+    "projects/direction-regression/scale/voice/voice.wav": "c8f67bd705346baede1071773b7fdcf86170dbf2c6ab179357c852010b266940",
+    "projects/direction-regression/unusual/direction.json": "c3eed4e91c1bcc5c2133484aeece4fd1e6d71bd1398afe9f3d1ed72052c87972",
+    "projects/direction-regression/unusual/index.tsx": "c87c388548ef90f5f3ab0f9b821bfa8ab42a1f9ea02888373369cd3a861ee7c1",
+    "projects/direction-regression/unusual/interaction.ts": "0f015df172ed1dcdad2180febd30bac442563e7f05ab653dfa86907ae42626b9",
+    "projects/direction-regression/unusual/src/direction.json": "236eadaf7146ca58f59018078d71b9d4c0062bc72defd7cd3d442f5098aa5b79",
+    "projects/direction-regression/unusual/voice/voice.wav": "6e004e2694738470e0b0ed637f4f5b167fb6935faadda0060e970d31752ead12",
+    "scripts/action-camera.ts": "4720a123f4c56868b2cce4fad80680e3780ec0cf0cbf036248180b4c3b1b62e8",
+    "scripts/animatic-cues.ts": "2cc3a6da5d2adb62f2fddbc019747833f9a0363c9da6a1c5eae6f30a781ae705",
+    "scripts/audio-library.py": "c8d5989a3158c04aff1597a32e20baf64d3bc64d62dc6e81ec49f3a43721c005",
+    "scripts/bright-look.ts": "cdb2fc41f589bef35baaed9c9110ce61e96384a5ef3bb57f0d376384852f956f",
+    "scripts/build-captions.py": "55c58f926ad2732d910438e3eb22e295cba61f9fe74a3a46d1ea5378cd842104",
+    "scripts/character-action-proof.tsx": "1adc39d7527abfb6f75350c5fb9436c349c97ef10e8c61c81541b1cf738c87a4",
+    "scripts/character-action.ts": "063787c77ebd0b4e3b9665f20ee0459d00972fd8919bcc24284cda51fefbb499",
+    "scripts/directed-audio.py": "b0b4d8a436aaa95f40d92726b043a716d1f2ed7d575c3f3e9e76d4161ce4c138",
+    "scripts/direction-animatic.tsx": "5a9be1755eaaeac80c55be28f15b71a15019db5a9a2406beb3504b9183e3d920",
+    "scripts/episode-world.ts": "f613ab7e58f84e1ebfdcb119314989c6b3403b7806e7b29955a65a387f0b2a7f",
+    "scripts/human-walker.ts": "6102a2020a020419fe08c8451dd6baf8a251d82138874940840779217aac785c",
+    "scripts/lock-direction.py": "2dee50adc90ffeb2ab0803bc0dc49244a28f9a025b3b40842981dd57f333ef56",
+    "scripts/voice-align.py": "518e188f3ced03ed893159395aebc1e8f61f6df52c7dd2a3a082321b1d47cf23",
+    "scripts/voice-edit.py": "be6c464521a4351371a5e4c6fbd89f44ea7e99a7cb3de5c2b9c39210eec58206",
+    "scripts/voice-review.py": "8bdd062cff668d66d53141eb61c0120e34d8a015f0e7190c7d8fc7d4412a8bf6",
+    "scripts/voice-takes.py": "d8492ee41d1d063ad8659daf2d8d91dc1b1422ccc193e849b52c9a769a3cd680",
+    "scripts/voice.mjs": "3929b47aab29935955daac6761672ba9882955c65c75d42e7ce94714eed73f80",
+    "scripts/voice_quality.py": "c83ace7bcd45d1dec7cd13e1d4e16b131ea5203b99b0dc82a0db4943dbf8db08",
+    "scripts/voice_transcript.py": "48bd09f524bce0fab21a0ecd11b938b49256f8273dddfc057b1247e02c0347f1",
+    "scripts/walking-pose.ts": "2fe419806638c664a68ea9ae02a7e88e4aa0a52453b24a5da6c5e0815a485747"
+  },
+  "jobs": [
+    {
+      "label": "mechanism-animatic",
+      "status": "pass",
+      "exitCode": 0
+    },
+    {
+      "label": "ocean-animatic",
+      "status": "pass",
+      "exitCode": 0
+    },
+    {
+      "label": "history-animatic",
+      "status": "pass",
+      "exitCode": 0
+    },
+    {
+      "label": "unusual-animatic",
+      "status": "pass",
+      "exitCode": 0
+    },
+    {
+      "label": "scale-animatic",
+      "status": "pass",
+      "exitCode": 0
+    }
+  ],
+  "episodes": {
+    "mechanism": {
+      "picture": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\mechanism\\out\\review-0777243c15cc\\picture.mp4",
+      "preview": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\mechanism\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4",
+      "sha256": "0df4961acdcf080326cbab5629b15a04e2f1961e443f19c7d683887b572342cb",
+      "packet": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\mechanism\\src\\direction-preview.json",
+      "expectedFrames": 1709,
+      "animatic": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\mechanism\\out\\audio-animatic-review-067b13313728\\animatic-with-audio.mp4",
+      "animaticSha256": "0ba8091f7106ac31d2f98c0351219dd195d5cb668ace09cd65b4706e2d4bf473",
+      "existingMixUnchanged": true,
+      "exportQA": {
+        "artifactSha256": "0df4961acdcf080326cbab5629b15a04e2f1961e443f19c7d683887b572342cb",
+        "exporterSha256": "b0b4d8a436aaa95f40d92726b043a716d1f2ed7d575c3f3e9e76d4161ce4c138",
+        "pictureSha256": "4a6d41ed2f88e3d5d72a39f6a5e71a6046a10ace9d95f50700a621709e80e73c",
+        "mixSha256": "521a5d8c5b4d2b26200d7068e4f7f79426d69740425a79339ddf4d44b5a7c547",
+        "encodedPeakCeilingDBTP": -2.0,
+        "encodedPeakPass": true,
+        "exportGainDB": 0.0,
+        "attempts": [
+          {
+            "gainDB": 0.0,
+            "truePeakDBTP": -3.2281444457310577,
+            "integratedLUFS": -16.01601714515321
+          }
+        ],
+        "video": {
+          "codec_type": "video",
+          "width": 540,
+          "height": 960,
+          "r_frame_rate": "30/1",
+          "duration": "56.966667",
+          "nb_read_packets": "1709",
+          "side_data_list": [
+            {}
+          ]
+        },
+        "decodedAudioSeconds": 56.98133333333333,
+        "decodedAudioVideoDifferenceSeconds": 0.014666333333330783,
+        "artisticReview": "pending listening",
+        "narratorSettingsChanged": false
+      },
+      "silentAnimatic": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\mechanism\\out\\audio-animatic-review-067b13313728\\perspective-animatic.mp4",
+      "animaticExportQA": {
+        "artifactSha256": "0ba8091f7106ac31d2f98c0351219dd195d5cb668ace09cd65b4706e2d4bf473",
+        "exporterSha256": "b0b4d8a436aaa95f40d92726b043a716d1f2ed7d575c3f3e9e76d4161ce4c138",
+        "pictureSha256": "042aa0671ead6161672537ca51b46bfc4616acc2647ed8e3b58a1b0b28847e13",
+        "mixSha256": "521a5d8c5b4d2b26200d7068e4f7f79426d69740425a79339ddf4d44b5a7c547",
+        "encodedPeakCeilingDBTP": -2.0,
+        "encodedPeakPass": true,
+        "exportGainDB": 0.0,
+        "attempts": [
+          {
+            "gainDB": 0.0,
+            "truePeakDBTP": -3.2281444457310577,
+            "integratedLUFS": -16.01601714515321
+          }
+        ],
+        "video": {
+          "codec_type": "video",
+          "width": 540,
+          "height": 960,
+          "r_frame_rate": "30/1",
+          "duration": "56.966667",
+          "nb_read_packets": "1709",
+          "side_data_list": [
+            {}
+          ]
+        },
+        "decodedAudioSeconds": 56.98133333333333,
+        "decodedAudioVideoDifferenceSeconds": 0.014666333333330783,
+        "artisticReview": "pending listening",
+        "narratorSettingsChanged": false
+      },
+      "retainedPictureImportGraphFiles": 18,
+      "retainedPictureImportGraphUnchanged": true
+    },
+    "ocean": {
+      "picture": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\ocean\\out\\review-0777243c15cc\\picture.mp4",
+      "preview": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\ocean\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4",
+      "sha256": "464d273ab98e3e6a5186c4dea29e07a4c3f71d1f3c89ac0655912475ea59e9e0",
+      "packet": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\ocean\\src\\direction-preview.json",
+      "expectedFrames": 1822,
+      "animatic": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\ocean\\out\\audio-animatic-review-067b13313728\\animatic-with-audio.mp4",
+      "animaticSha256": "8bd95065334f2d753e6cf8d2d7c5e3fa84d718ab9cc46426c393f37cfff6ec3e",
+      "existingMixUnchanged": true,
+      "exportQA": {
+        "artifactSha256": "464d273ab98e3e6a5186c4dea29e07a4c3f71d1f3c89ac0655912475ea59e9e0",
+        "exporterSha256": "b0b4d8a436aaa95f40d92726b043a716d1f2ed7d575c3f3e9e76d4161ce4c138",
+        "pictureSha256": "290bfda839e22a564d6871032ca9430709b0799f6fdf3bb38d3b161b06b419f9",
+        "mixSha256": "46167862609dd8a2fbe69093b10137324ebfd6e79ae7ee2e9f91ca0ab4c38cd3",
+        "encodedPeakCeilingDBTP": -2.0,
+        "encodedPeakPass": true,
+        "exportGainDB": 0.0,
+        "attempts": [
+          {
+            "gainDB": 0.0,
+            "truePeakDBTP": -2.5807987731278077,
+            "integratedLUFS": -16.013680404703265
+          }
+        ],
+        "video": {
+          "codec_type": "video",
+          "width": 540,
+          "height": 960,
+          "r_frame_rate": "30/1",
+          "duration": "60.733333",
+          "nb_read_packets": "1822",
+          "side_data_list": [
+            {}
+          ]
+        },
+        "decodedAudioSeconds": 60.736,
+        "decodedAudioVideoDifferenceSeconds": 0.002666999999995312,
+        "artisticReview": "pending listening",
+        "narratorSettingsChanged": false
+      },
+      "silentAnimatic": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\ocean\\out\\audio-animatic-review-067b13313728\\perspective-animatic.mp4",
+      "animaticExportQA": {
+        "artifactSha256": "8bd95065334f2d753e6cf8d2d7c5e3fa84d718ab9cc46426c393f37cfff6ec3e",
+        "exporterSha256": "b0b4d8a436aaa95f40d92726b043a716d1f2ed7d575c3f3e9e76d4161ce4c138",
+        "pictureSha256": "9a904b2577e00855c873cea921ddd174461bce7376f33c23ccb93addc83cacc0",
+        "mixSha256": "46167862609dd8a2fbe69093b10137324ebfd6e79ae7ee2e9f91ca0ab4c38cd3",
+        "encodedPeakCeilingDBTP": -2.0,
+        "encodedPeakPass": true,
+        "exportGainDB": 0.0,
+        "attempts": [
+          {
+            "gainDB": 0.0,
+            "truePeakDBTP": -2.5807987731278077,
+            "integratedLUFS": -16.013680404703265
+          }
+        ],
+        "video": {
+          "codec_type": "video",
+          "width": 540,
+          "height": 960,
+          "r_frame_rate": "30/1",
+          "duration": "60.733333",
+          "nb_read_packets": "1822",
+          "side_data_list": [
+            {}
+          ]
+        },
+        "decodedAudioSeconds": 60.736,
+        "decodedAudioVideoDifferenceSeconds": 0.002666999999995312,
+        "artisticReview": "pending listening",
+        "narratorSettingsChanged": false
+      },
+      "retainedPictureImportGraphFiles": 19,
+      "retainedPictureImportGraphUnchanged": true
+    },
+    "history": {
+      "picture": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\history\\out\\final-review-0b37ecb64e5e\\picture.mp4",
+      "preview": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\history\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4",
+      "sha256": "4c90961e7ed1401c222a641bee1e2083a79b15be3510eb43c912ea9413e11538",
+      "packet": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\history\\src\\direction-preview.json",
+      "expectedFrames": 1868,
+      "animatic": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\history\\out\\audio-animatic-review-067b13313728\\animatic-with-audio.mp4",
+      "animaticSha256": "c54508056b913213e043dddec649b029c23ac71e6f50df7675c068a77503987d",
+      "existingMixUnchanged": true,
+      "exportQA": {
+        "artifactSha256": "4c90961e7ed1401c222a641bee1e2083a79b15be3510eb43c912ea9413e11538",
+        "exporterSha256": "b0b4d8a436aaa95f40d92726b043a716d1f2ed7d575c3f3e9e76d4161ce4c138",
+        "pictureSha256": "ef96dbd3501b0834cb8044324e0530f7523b1e791ba082f731438ac04d034f07",
+        "mixSha256": "b8996234fe119eb82cf55b60700e4a0ae554a3ee5f73d03bba10b2ee0dbd9fb3",
+        "encodedPeakCeilingDBTP": -2.0,
+        "encodedPeakPass": true,
+        "exportGainDB": 0.0,
+        "attempts": [
+          {
+            "gainDB": 0.0,
+            "truePeakDBTP": -3.861171521402497,
+            "integratedLUFS": -16.01558887981031
+          }
+        ],
+        "video": {
+          "codec_type": "video",
+          "width": 540,
+          "height": 960,
+          "r_frame_rate": "30/1",
+          "duration": "62.266667",
+          "nb_read_packets": "1868",
+          "side_data_list": [
+            {}
+          ]
+        },
+        "decodedAudioSeconds": 62.272,
+        "decodedAudioVideoDifferenceSeconds": 0.005333000000000254,
+        "artisticReview": "pending listening",
+        "narratorSettingsChanged": false
+      },
+      "silentAnimatic": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\history\\out\\audio-animatic-review-067b13313728\\perspective-animatic.mp4",
+      "animaticExportQA": {
+        "artifactSha256": "c54508056b913213e043dddec649b029c23ac71e6f50df7675c068a77503987d",
+        "exporterSha256": "b0b4d8a436aaa95f40d92726b043a716d1f2ed7d575c3f3e9e76d4161ce4c138",
+        "pictureSha256": "d9e73348f48ed04acd9d351e325128da529d055b2bceab5a694cad8849185b77",
+        "mixSha256": "b8996234fe119eb82cf55b60700e4a0ae554a3ee5f73d03bba10b2ee0dbd9fb3",
+        "encodedPeakCeilingDBTP": -2.0,
+        "encodedPeakPass": true,
+        "exportGainDB": 0.0,
+        "attempts": [
+          {
+            "gainDB": 0.0,
+            "truePeakDBTP": -3.861171521402497,
+            "integratedLUFS": -16.01558887981031
+          }
+        ],
+        "video": {
+          "codec_type": "video",
+          "width": 540,
+          "height": 960,
+          "r_frame_rate": "30/1",
+          "duration": "62.266667",
+          "nb_read_packets": "1868",
+          "side_data_list": [
+            {}
+          ]
+        },
+        "decodedAudioSeconds": 62.272,
+        "decodedAudioVideoDifferenceSeconds": 0.005333000000000254,
+        "artisticReview": "pending listening",
+        "narratorSettingsChanged": false
+      },
+      "retainedPictureImportGraphFiles": 17,
+      "retainedPictureImportGraphUnchanged": true
+    },
+    "unusual": {
+      "picture": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\unusual\\out\\final-review-0b37ecb64e5e\\picture.mp4",
+      "preview": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\unusual\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4",
+      "sha256": "1b157330885c5f2e5c7c21138c00b7d1a2ee6d85ba4949b05a4b66ed1e0ee4e2",
+      "packet": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\unusual\\src\\direction.json",
+      "expectedFrames": 1906,
+      "animatic": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\unusual\\out\\audio-animatic-review-067b13313728\\animatic-with-audio.mp4",
+      "animaticSha256": "4a452fbd5d74957cb7252838f097640613a0e470a4905b8f315ed442d7e15453",
+      "existingMixUnchanged": true,
+      "exportQA": {
+        "artifactSha256": "1b157330885c5f2e5c7c21138c00b7d1a2ee6d85ba4949b05a4b66ed1e0ee4e2",
+        "exporterSha256": "b0b4d8a436aaa95f40d92726b043a716d1f2ed7d575c3f3e9e76d4161ce4c138",
+        "pictureSha256": "43fba505bacbfcf6cafc1683a7ebdc9ba0e7fefd93fbfe8cccbb699816f828c9",
+        "mixSha256": "a401cf6da2a1b62d840fa3b85098c6a746cdae09c2650cbd32e1a8aefa93c1f6",
+        "encodedPeakCeilingDBTP": -2.0,
+        "encodedPeakPass": true,
+        "exportGainDB": 0.0,
+        "attempts": [
+          {
+            "gainDB": 0.0,
+            "truePeakDBTP": -3.7535029910715503,
+            "integratedLUFS": -16.015579081992808
+          }
+        ],
+        "video": {
+          "codec_type": "video",
+          "width": 540,
+          "height": 960,
+          "r_frame_rate": "30/1",
+          "duration": "63.533333",
+          "nb_read_packets": "1906",
+          "side_data_list": [
+            {}
+          ]
+        },
+        "decodedAudioSeconds": 63.552,
+        "decodedAudioVideoDifferenceSeconds": 0.018667000000000655,
+        "artisticReview": "pending listening",
+        "narratorSettingsChanged": false
+      },
+      "silentAnimatic": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\unusual\\out\\audio-animatic-review-067b13313728\\perspective-animatic.mp4",
+      "animaticExportQA": {
+        "artifactSha256": "4a452fbd5d74957cb7252838f097640613a0e470a4905b8f315ed442d7e15453",
+        "exporterSha256": "b0b4d8a436aaa95f40d92726b043a716d1f2ed7d575c3f3e9e76d4161ce4c138",
+        "pictureSha256": "412d1cb77c4ce66937b3db40eab549347ca7387dc49585322fd2eb4f9a61b144",
+        "mixSha256": "a401cf6da2a1b62d840fa3b85098c6a746cdae09c2650cbd32e1a8aefa93c1f6",
+        "encodedPeakCeilingDBTP": -2.0,
+        "encodedPeakPass": true,
+        "exportGainDB": 0.0,
+        "attempts": [
+          {
+            "gainDB": 0.0,
+            "truePeakDBTP": -3.7535029910715503,
+            "integratedLUFS": -16.015579081992808
+          }
+        ],
+        "video": {
+          "codec_type": "video",
+          "width": 540,
+          "height": 960,
+          "r_frame_rate": "30/1",
+          "duration": "63.533333",
+          "nb_read_packets": "1906",
+          "side_data_list": [
+            {}
+          ]
+        },
+        "decodedAudioSeconds": 63.552,
+        "decodedAudioVideoDifferenceSeconds": 0.018667000000000655,
+        "artisticReview": "pending listening",
+        "narratorSettingsChanged": false
+      },
+      "retainedPictureImportGraphFiles": 18,
+      "retainedPictureImportGraphUnchanged": true
+    },
+    "scale": {
+      "picture": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\scale\\out\\review-0777243c15cc\\picture.mp4",
+      "preview": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\scale\\out\\audio-animatic-review-067b13313728\\captioned-preview.mp4",
+      "sha256": "486b8f69a264b69cc48a63e76062a4c9c29ee1e58dbae38b59c709ecc5762160",
+      "packet": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\scale\\src\\direction-preview.json",
+      "expectedFrames": 1767,
+      "animatic": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\scale\\out\\audio-animatic-review-067b13313728\\animatic-with-audio.mp4",
+      "animaticSha256": "f88f2316daa1ba6104ee0159f0617b9923384b62edd0e466c347d76a49e36fff",
+      "existingMixUnchanged": true,
+      "exportQA": {
+        "artifactSha256": "486b8f69a264b69cc48a63e76062a4c9c29ee1e58dbae38b59c709ecc5762160",
+        "exporterSha256": "b0b4d8a436aaa95f40d92726b043a716d1f2ed7d575c3f3e9e76d4161ce4c138",
+        "pictureSha256": "f146397c083470a5ebb1e3d75835de6bf80cf1aa44baabd75912ce9d8b91f6f2",
+        "mixSha256": "8f106bedc0487e9f85881fabca323e31b5f0b24c1e70d8444039dc248d4778cc",
+        "encodedPeakCeilingDBTP": -2.0,
+        "encodedPeakPass": true,
+        "exportGainDB": 0.0,
+        "attempts": [
+          {
+            "gainDB": 0.0,
+            "truePeakDBTP": -2.457841753548225,
+            "integratedLUFS": -16.01858533886938
+          }
+        ],
+        "video": {
+          "codec_type": "video",
+          "width": 540,
+          "height": 960,
+          "r_frame_rate": "30/1",
+          "duration": "58.900000",
+          "nb_read_packets": "1767",
+          "side_data_list": [
+            {}
+          ]
+        },
+        "decodedAudioSeconds": 58.90133333333333,
+        "decodedAudioVideoDifferenceSeconds": 0.0013333333333349628,
+        "artisticReview": "pending listening",
+        "narratorSettingsChanged": false
+      },
+      "silentAnimatic": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\scale\\out\\audio-animatic-review-067b13313728\\perspective-animatic.mp4",
+      "animaticExportQA": {
+        "artifactSha256": "f88f2316daa1ba6104ee0159f0617b9923384b62edd0e466c347d76a49e36fff",
+        "exporterSha256": "b0b4d8a436aaa95f40d92726b043a716d1f2ed7d575c3f3e9e76d4161ce4c138",
+        "pictureSha256": "043ce6812119a2317d14f0b12931229c320e4e8a79ebc30e823b4f5ae3eb7d1c",
+        "mixSha256": "8f106bedc0487e9f85881fabca323e31b5f0b24c1e70d8444039dc248d4778cc",
+        "encodedPeakCeilingDBTP": -2.0,
+        "encodedPeakPass": true,
+        "exportGainDB": 0.0,
+        "attempts": [
+          {
+            "gainDB": 0.0,
+            "truePeakDBTP": -2.457841753548225,
+            "integratedLUFS": -16.01858533886938
+          }
+        ],
+        "video": {
+          "codec_type": "video",
+          "width": 540,
+          "height": 960,
+          "r_frame_rate": "30/1",
+          "duration": "58.900000",
+          "nb_read_packets": "1767",
+          "side_data_list": [
+            {}
+          ]
+        },
+        "decodedAudioSeconds": 58.90133333333333,
+        "decodedAudioVideoDifferenceSeconds": 0.0013333333333349628,
+        "artisticReview": "pending listening",
+        "narratorSettingsChanged": false
+      },
+      "retainedPictureImportGraphFiles": 17,
+      "retainedPictureImportGraphUnchanged": true
+    }
+  },
+  "status": "rendered; visual and listening acceptance separate",
+  "createdUTC": "2026-11-22T14:51:39.955152+00:00",
+  "outputKind": "540x960 QA previews; not publication approval",
+  "retainedPictureDependencyChecks": {
+    "mechanism": {
+      "filesChecked": 30,
+      "allUnchanged": true,
+      "pictureSha256": "4a6d41ed2f88e3d5d72a39f6a5e71a6046a10ace9d95f50700a621709e80e73c"
+    },
+    "ocean": {
+      "filesChecked": 29,
+      "allUnchanged": true,
+      "pictureSha256": "290bfda839e22a564d6871032ca9430709b0799f6fdf3bb38d3b161b06b419f9"
+    },
+    "scale": {
+      "filesChecked": 29,
+      "allUnchanged": true,
+      "pictureSha256": "f146397c083470a5ebb1e3d75835de6bf80cf1aa44baabd75912ce9d8b91f6f2"
+    }
+  },
+  "walking": {
+    "path": "F:\\ToolResources\\AI-3D-Video-Automation\\assets\\verification\\2026-11-22\\morphed-walking-review.mp4",
+    "sha256": "3e631b4a53bf090e9300d1e7ecdbec6e5611f75eb3de4e5ed321fe689333bc70",
+    "expectedFrames": 240
+  },
+  "sourceUnchangedDuringRender": true,
+  "completedUTC": "2026-11-22T15:07:56.109081+00:00"
+}

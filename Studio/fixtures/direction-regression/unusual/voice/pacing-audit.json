@@ -1,0 +1,21 @@
+{
+  "sourceSha256": "6e004e2694738470e0b0ed637f4f5b167fb6935faadda0060e970d31752ead12",
+  "quietThresholdDbfs": -49,
+  "reviewGapMs": 280,
+  "longestInternalQuietMs": 100,
+  "leadingQuietMs": 30,
+  "trailingQuietMs": 25,
+  "editorialEndHoldMs": 0,
+  "joins": [],
+  "quietGapsForReview": [],
+  "voicedPulsesForReview": [
+    {
+      "startSeconds": 10.84,
+      "endSeconds": 10.875,
+      "peakRmsDbfs": -32.8,
+      "wordBefore": "stop.",
+      "wordAfter": "That",
+      "overlappingWords": []
+    }
+  ]
+}

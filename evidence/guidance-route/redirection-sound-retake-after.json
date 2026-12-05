@@ -1,0 +1,24 @@
+{
+  "videoPacketsIdentical": 290,
+  "audioPacketsChanged": true,
+  "sameNarration": "81b853e71648b94eb1ec91942b4b453807d07ec5a14bbc9ba31d908a7723d7ec",
+  "samePicture": "678674610b11f8c458755cf9b2f3f0ab866745a8120a902aef2364ccf964d988",
+  "oldMixRejectedAfterNewLock": true,
+  "pictureRenders": 1,
+  "reusedPictureReceipt": {
+    "pictureSha256": "678674610b11f8c458755cf9b2f3f0ab866745a8120a902aef2364ccf964d988",
+    "packetSha256": "4fdf9825f14cc5c6479fe60d7eaccd2d321d2628c8520b1fb881bee15f970621",
+    "visualSourceSha256": "01ee61c125c61c7c3e9d1d38a29e096a7b5747e072ef98690921376dc902abf2",
+    "pictureInputsSha256": "b037a256c2d8d706b615a2ea3577326c22c8fa0a9fb06aa6126b3ab2d98fcbec"
+  },
+  "changedCue": {
+    "id": "opening-water",
+    "beforeDBFS": -32,
+    "afterDBFS": -37
+  },
+  "eventRetimeRejected": true,
+  "editedVisualSourceRejected": true,
+  "earlierExportBytesUnchanged": true,
+  "scope": "Normal create, full render, lock, mixer and exports over a reused unchanged set and narrated audio. Media packets compared, no new artistic review.",
+  "scratchRemoved": true
+}

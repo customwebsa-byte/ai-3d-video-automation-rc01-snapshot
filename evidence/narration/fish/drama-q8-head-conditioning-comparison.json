@@ -1,0 +1,133 @@
+{
+  "script": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+  "sharedInferenceSettings": {
+    "--backend": "cpu",
+    "--max-tokens": "320",
+    "--seed": "1006",
+    "--moe-expert-cache-size": "32",
+    "--moe-cpu-expert-layers": "0",
+    "--threads": "4"
+  },
+  "baseline": {
+    "take": "Sample A",
+    "fileSeconds": 4.96,
+    "asrWordSpanSeconds": 4.78,
+    "firstSentenceWordSpanSeconds": 2.02,
+    "interSentenceAsrGapSeconds": 0.22,
+    "secondSentenceWordSpanSeconds": 2.54,
+    "lastWord": {
+      "w": "ground.",
+      "s": 4.58,
+      "e": 4.78,
+      "probability": 0.9997209906578064
+    },
+    "provenance": {
+      "nativeSha256": "63f73132a4b2e5838aaeb27d228bdafff80c3c639b1496ea96ca289d072b34e3",
+      "wallSeconds": null,
+      "peaks": null
+    }
+  },
+  "dramaOriginalReference": {
+    "take": "drama-q8-head-short-cpu-01",
+    "fileSeconds": 6.733791666666667,
+    "asrWordSpanSeconds": 6.42,
+    "firstSentenceWordSpanSeconds": 2.28,
+    "interSentenceAsrGapSeconds": 0.5,
+    "secondSentenceWordSpanSeconds": 3.64,
+    "lastWord": {
+      "w": "ground.",
+      "s": 6.14,
+      "e": 6.42,
+      "probability": 0.999722421169281
+    },
+    "provenance": {
+      "nativeSha256": "7b4aa94006be9fd3450aeb3505b447f8e1b0ece51c6f29a6bdef46b507dfea75",
+      "wallSeconds": 486.906,
+      "peaks": {
+        "systemRamInUseBytes": 33979404288,
+        "processWorkingSetBytes": 24859836416,
+        "processPeakWorkingSetBytes": 24860106752,
+        "processPrivateBytes": 12038615040,
+        "deviceGpuUsedMiB": 984
+      }
+    }
+  },
+  "dramaExtendedReference": {
+    "take": "drama-q8-head-short-cpu-longer-reference-01",
+    "fileSeconds": 6.408708333333333,
+    "asrWordSpanSeconds": 6.0,
+    "firstSentenceWordSpanSeconds": 2.2,
+    "interSentenceAsrGapSeconds": 0.28,
+    "secondSentenceWordSpanSeconds": 3.52,
+    "lastWord": {
+      "w": "ground.",
+      "s": 5.72,
+      "e": 6.0,
+      "probability": 0.999716579914093
+    },
+    "provenance": {
+      "nativeSha256": "8eb1a92620bf1f6eb38191a1e9080034d3cf400f992c8280fb7729b8c4d55c6e",
+      "wallSeconds": 436.516,
+      "peaks": {
+        "systemRamInUseBytes": 33745080320,
+        "processWorkingSetBytes": 25690030080,
+        "processPeakWorkingSetBytes": 25691168768,
+        "processPrivateBytes": 12029181952,
+        "deviceGpuUsedMiB": 954
+      }
+    }
+  },
+  "fasterReferenceTrial": {
+    "id": "drama-q8-head-short-cpu-faster-reference-01",
+    "statusAtComparison": "running",
+    "receipt": {
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\conditioning\\source00-faster.json",
+      "sha256": "b593b9dddca76301b6ec99c22d7e145e6c3ede881e26aa5fc62442992b11cab9"
+    }
+  },
+  "scope": "Pacing and transcript comparison. Word timestamps are existing recognizer estimates. Acoustic quality and speaker identity require listening.",
+  "dramaNaturallyFasterReference": {
+    "take": "drama-q8-head-short-cpu-faster-reference-01",
+    "fileSeconds": 6.130083333333333,
+    "asrWordSpanSeconds": 5.82,
+    "firstSentenceWordSpanSeconds": 2.22,
+    "interSentenceAsrGapSeconds": 0.26,
+    "secondSentenceWordSpanSeconds": 3.34,
+    "lastWord": {
+      "w": "ground.",
+      "s": 5.54,
+      "e": 5.82,
+      "probability": 0.9998145699501038
+    },
+    "transcriptMatches": true,
+    "provenance": {
+      "nativeSha256": "3c08def616ad0f57462f3daa5afe9d8391171f8739005ad9e318e7bb55b047bc",
+      "wallSeconds": 419.047,
+      "peaks": {
+        "systemRamInUseBytes": 33118617600,
+        "processWorkingSetBytes": 25337708544,
+        "processPeakWorkingSetBytes": 25338798080,
+        "processPrivateBytes": 11960786944,
+        "deviceGpuUsedMiB": 932
+      }
+    }
+  },
+  "connectedFollowup": {
+    "trial": "drama-q8-head-tonga-cpu-faster-reference-01",
+    "sameRealScriptAs": "drama-tonga-cpu-01",
+    "workerPid": 24652,
+    "supervisorPid": 23608,
+    "statusAtStart": "running",
+    "referenceSHA256": "93d7cb3307e4fa7dd9ce922768234a1da29e64a6659ffff6e7aaf72944d7af04",
+    "checkpoint": {
+      "group": "drama-q8-head",
+      "path": "E:\\3D-Studio-Reconstruction\\RC01\\fish\\drama\\drama-3-backbone-8bit-F32-routers-experts-Q4_K_S.gguf",
+      "url": "https://huggingface.co/Jmica/Drama-3-GGUF/resolve/060acc8e5d9e5d16baf647c775dfe1a1438f5f35/drama-3-backbone-8bit-F32-routers-experts-Q4_K_S.gguf",
+      "revision": "060acc8e5d9e5d16baf647c775dfe1a1438f5f35",
+      "size": 24665239072,
+      "sha256": "d0da72ffdbba62965c92653ed40d0851ccc80f335de02bc7d8a7c61b305c9011",
+      "gitBlob": "8c9581b9b8e9adc37f43d47d19d5f42db41f12dd"
+    },
+    "comparisonScope": "Combined best feasible Q8 hardware placement and naturally faster reference. Both differ from first connected Drama 3. No attribution between these changes without a further matched control."
+  }
+}

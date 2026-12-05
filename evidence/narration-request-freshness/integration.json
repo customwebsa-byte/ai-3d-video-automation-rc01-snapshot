@@ -1,0 +1,34 @@
+{
+  "existingDraftRejectsStaleRelock": {
+    "exitCode": 1,
+    "response": "ValueError: The narration script changed since alignment. Review the recording and align the intended passage.",
+    "cause": "script changed since alignment"
+  },
+  "normalRendererStopsBeforeLaunching": {
+    "exitCode": 1,
+    "response": "Node.js v26.13.1",
+    "cause": "script changed since alignment"
+  },
+  "normalMixerStopsBeforeWriting": {
+    "exitCode": 1,
+    "response": "ValueError: The narration script changed since alignment. Review the recording and align the intended passage.",
+    "cause": "script changed since alignment"
+  },
+  "realignmentReusesExistingWords": {
+    "exitCode": 0,
+    "response": "Existing word timing retained for the same recorded passage.",
+    "cause": null
+  },
+  "acceptedBoundRequest": {
+    "exitCode": 0,
+    "response": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\projects\\narration-freshness-pqaqka0w\\src\\direction.json",
+    "cause": null
+  },
+  "missingBoundRequestRejected": {
+    "exitCode": 1,
+    "response": "ValueError: The aligned narration request is missing. Restore it or align the intended request.",
+    "cause": "aligned narration request is missing"
+  },
+  "unchangedRainWindowLockAndAudio": true,
+  "noNewVoiceOrRender": true
+}

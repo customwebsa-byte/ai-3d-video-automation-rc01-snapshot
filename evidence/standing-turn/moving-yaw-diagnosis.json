@@ -1,0 +1,275 @@
+{
+  "candidate": "8624a6ada19d",
+  "actor": "operator",
+  "seed": 61,
+  "outfit": {
+    "build": "compact",
+    "jacket": "#ba4d3f",
+    "pants": "#43475d",
+    "boots": "#302f39",
+    "hat": "hair",
+    "hair": "#3d2924",
+    "skin": "#d99b71",
+    "cloth": "quilted",
+    "belt": "#524234",
+    "sash": "#e6bd65"
+  },
+  "stimulus": "Two metres along +X in 90 frames, with the same linear motion and three authored yaw endpoints.",
+  "method": "Pass the action through motionStatesAt and walkingPose. Use the same Three Object3D translation, yaw, and localToWorld order as HumanWalker. Measure the world heel within each unchanged stance interval. Stub the initial blank canvas only. No rendering.",
+  "results": [
+    {
+      "headingDegrees": 0,
+      "pairedFrames": 87,
+      "largestPlantMovePerFrameM": 4.440892098500626e-16,
+      "maximumDisplacementWithinOnePlantM": 4.440892098500626e-16,
+      "marked": [
+        {
+          "frame": 0,
+          "side": 1,
+          "heel": [
+            0.24474,
+            0.0203904,
+            0.075
+          ],
+          "driftM": 0
+        },
+        {
+          "frame": 15,
+          "side": 1,
+          "heel": [
+            0.24474,
+            0.0203904,
+            0.075
+          ],
+          "driftM": 0
+        },
+        {
+          "frame": 30,
+          "side": -1,
+          "heel": [
+            0.7642200000000002,
+            0.0203904,
+            -0.075
+          ],
+          "driftM": 1.1102230246251565e-16
+        },
+        {
+          "frame": 45,
+          "side": -1,
+          "heel": [
+            0.7642200000000001,
+            0.0203904,
+            -0.075
+          ],
+          "driftM": 0
+        },
+        {
+          "frame": 60,
+          "side": 1,
+          "heel": [
+            1.2837,
+            0.0203904,
+            0.075
+          ],
+          "driftM": 0
+        },
+        {
+          "frame": 75,
+          "side": -1,
+          "heel": [
+            1.8031800000000004,
+            0.0203904,
+            -0.075
+          ],
+          "driftM": 4.440892098500626e-16
+        },
+        {
+          "frame": 90,
+          "side": -1,
+          "heel": [
+            1.8031800000000002,
+            0.0203904,
+            -0.075
+          ],
+          "driftM": 2.220446049250313e-16
+        }
+      ]
+    },
+    {
+      "headingDegrees": 29.999999999999996,
+      "pairedFrames": 87,
+      "largestPlantMovePerFrameM": 0.011627791644329637,
+      "maximumDisplacementWithinOnePlantM": 0.20653609033022893,
+      "marked": [
+        {
+          "frame": 0,
+          "side": 1,
+          "heel": [
+            0.24474,
+            0.0203904,
+            0.075
+          ],
+          "driftM": 0
+        },
+        {
+          "frame": 15,
+          "side": 1,
+          "heel": [
+            0.24771477923873653,
+            0.0203904,
+            0.07837883582869618
+          ],
+          "driftM": 0.004501759997656336
+        },
+        {
+          "frame": 30,
+          "side": -1,
+          "heel": [
+            0.7531727012016589,
+            0.0203904,
+            -0.0875120496473212
+          ],
+          "driftM": 0.008938193569246482
+        },
+        {
+          "frame": 45,
+          "side": -1,
+          "heel": [
+            0.7528425802948745,
+            0.0203904,
+            -0.011420082517407816
+          ],
+          "driftM": 0.08451294757852827
+        },
+        {
+          "frame": 60,
+          "side": 1,
+          "heel": [
+            1.3157515563548274,
+            0.0203904,
+            0.08820061732241923
+          ],
+          "driftM": 0.08460882139591948
+        },
+        {
+          "frame": 75,
+          "side": -1,
+          "heel": [
+            1.7524951848275527,
+            0.0203904,
+            -0.12997828914124204
+          ],
+          "driftM": 0.038446513539478415
+        },
+        {
+          "frame": 90,
+          "side": -1,
+          "heel": [
+            1.792048880027147,
+            0.0203904,
+            0.03345809471616698
+          ],
+          "driftM": 0.20653609033022893
+        }
+      ]
+    },
+    {
+      "headingDegrees": 90,
+      "pairedFrames": 87,
+      "largestPlantMovePerFrameM": 0.03185309957966056,
+      "maximumDisplacementWithinOnePlantM": 0.5757263617920635,
+      "marked": [
+        {
+          "frame": 0,
+          "side": 1,
+          "heel": [
+            0.24474,
+            0.0203904,
+            0.075
+          ],
+          "driftM": 0
+        },
+        {
+          "frame": 15,
+          "side": 1,
+          "heel": [
+            0.25404600498584107,
+            0.0203904,
+            0.08477793506938028
+          ],
+          "driftM": 0.013498508918303358
+        },
+        {
+          "frame": 30,
+          "side": -1,
+          "heel": [
+            0.7265357261602571,
+            0.0203904,
+            -0.10750510945902718
+          ],
+          "driftM": 0.028785881773707375
+        },
+        {
+          "frame": 45,
+          "side": -1,
+          "heel": [
+            0.7802453545428448,
+            0.0203904,
+            0.11368862827917307
+          ],
+          "driftM": 0.25273737112632905
+        },
+        {
+          "frame": 60,
+          "side": 1,
+          "heel": [
+            1.3825407822949438,
+            0.0203904,
+            0.07528010855776085
+          ],
+          "driftM": 0.23688038334815947
+        },
+        {
+          "frame": 75,
+          "side": -1,
+          "heel": [
+            1.6080220205196367,
+            0.0203904,
+            -0.14429724756927104
+          ],
+          "driftM": 0.11092810019866416
+        },
+        {
+          "frame": 90,
+          "side": -1,
+          "heel": [
+            1.925,
+            0.0203904,
+            0.1968199999999998
+          ],
+          "driftM": 0.5757263617920635
+        }
+      ]
+    }
+  ],
+  "scope": "Isolated numerical diagnosis of simultaneous translation and body yaw on one straight path. Existing standing turns and aligned walking are separate and are not exercised beyond the aligned control.",
+  "retainedProjectReview": {
+    "scope": "Top-level directions in the current editable candidate queue. Cast actors with authored linear horizontal travel. Angular tolerance 0.1 degree.",
+    "episodes": [
+      "foot-support-study",
+      "lantern-walk-study",
+      "platform-camera-handoff",
+      "platform-environment-ink",
+      "platform-joined-arms",
+      "platform-street-reverse",
+      "platform-turn-control",
+      "platform-turn-study",
+      "practical-light-calibration",
+      "sluice-lever",
+      "spot-shadow-study"
+    ],
+    "alignedActions": 11,
+    "changingYawActions": 0,
+    "steadyYawOffPathActions": 0
+  }
+}

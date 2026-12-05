@@ -1,0 +1,7 @@
+{
+  "status": "waiting ended with insufficient VRAM for the matched configuration",
+  "created": "2026-12-01T17:53:14.7705183+03:00",
+  "prerequisite": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\native-takes\\drama-disk-short-01\\run.json",
+  "planned": "s2-q8-vulkan-pace-01",
+  "freeVramMiB": 52
+}

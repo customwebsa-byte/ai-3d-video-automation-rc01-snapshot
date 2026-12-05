@@ -1,0 +1,362 @@
+{
+  "revision": "6442c72fe6e5",
+  "routes": {
+    "entry": [
+      {
+        "path": "AGENTS.md",
+        "locations": {
+          "explicit, applicable updates": 5,
+          "Write the checked MP4": 7
+        }
+      },
+      {
+        "path": "SKILL.md",
+        "locations": {
+          "scripts/create-episode.py": 18,
+          "actual encoded MP4": 21
+        }
+      },
+      {
+        "path": "scripts/create-episode.py",
+        "locations": {
+          "shutil.copytree": 31,
+          "brief =": 44
+        }
+      }
+    ],
+    "voice": [
+      {
+        "path": "references/fast-narration-tutorial.md",
+        "locations": {
+          "node scripts/voice.mjs check": 3,
+          "checked words as an array": 7
+        }
+      },
+      {
+        "path": "scripts/voice.mjs",
+        "locations": {
+          "sampleaudio-fast-short.json": 12,
+          "async function align": 161
+        }
+      }
+    ],
+    "clock": [
+      {
+        "path": "references/story-direction.md",
+        "locations": {
+          "### Revise the episode": 43,
+          "Inspection camera contract": 65
+        }
+      },
+      {
+        "path": "scripts/lock-direction.py",
+        "locations": {
+          "Unsupported cameraMode": 217,
+          "def resolve_score_section": 34
+        }
+      }
+    ],
+    "picture": [
+      {
+        "path": "references/production.md",
+        "locations": {
+          "episode-set.ts": 7,
+          "Keep deep focus by default": 47
+        }
+      },
+      {
+        "path": "assets/remotion-starter/src/Root.tsx",
+        "locations": {
+          "component={DirectedEpisode}": 22
+        }
+      },
+      {
+        "path": "assets/remotion-starter/src/studio/DirectedEpisode.tsx",
+        "locations": {
+          "<EpisodeScene packet": 17
+        }
+      },
+      {
+        "path": "assets/remotion-starter/src/studio/EpisodeScene.tsx",
+        "locations": {
+          "new HumanWalker": 56,
+          "const pose=cameraFromPlan": 69
+        }
+      }
+    ],
+    "delivery": [
+      {
+        "path": "references/audio-direction.md",
+        "locations": {
+          "## Encode and review": 15
+        }
+      },
+      {
+        "path": "scripts/directed-audio.py",
+        "locations": {
+          "Give each audible cue one sound source": 134,
+          "recordedSources": 319
+        }
+      },
+      {
+        "path": "scripts/review-episode.py",
+        "locations": {
+          "The selected MP4 differs from its export receipt": 60
+        }
+      }
+    ]
+  },
+  "historicalDocumentsOutsideOrdinaryLinks": [
+    "references/voice.md",
+    "references/look-and-review.md",
+    "references/production-handoff-status.md",
+    "references/validation.md",
+    "references/fresh-chat-review.md",
+    "references/character-actions.md",
+    "references/production-decisions.md"
+  ],
+  "authoritativeEntryClasses": [
+    "Mandatory",
+    "Default",
+    "Conditional",
+    "Discretionary"
+  ],
+  "supportingPracticalEvidence": [
+    "redirection-ordinary-entry.json",
+    "redirection-render-paths.json",
+    "redirection-encoded-review.json",
+    "redirection-text-route.json",
+    "redirection-delivery-provenance.json",
+    "redirection-delivery-compiler.json"
+  ],
+  "governingScope": [
+    "Issue 01 Rev03 pages 3, 7 to 9 and 20",
+    "Issue 11 Rev01 pages 1, 2 and 7"
+  ],
+  "limits": "Verifies current code and guidance routing with scoped earlier execution. Full producer enforcement, controlled independent application and final closure remain open.",
+  "registerIntegrity": {
+    "issues": 18,
+    "rows": 689,
+    "rowsWithEvidence": 259,
+    "localReferencesResolved": 920,
+    "rowsAwaitingFirstEvidenceByIssue": {
+      "1": 22,
+      "2": 9,
+      "3": 22,
+      "4": 8,
+      "5": 0,
+      "6": 3,
+      "7": 3,
+      "8": 40,
+      "9": 23,
+      "10": 42,
+      "11": 11,
+      "12": 42,
+      "13": 24,
+      "14": 14,
+      "15": 43,
+      "16": 47,
+      "17": 37,
+      "18": 50
+    }
+  },
+  "characterReferencesChecked": [
+    {
+      "requirement": "R01",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 202056.png",
+      "dimensions": [
+        562,
+        710
+      ],
+      "sha256": "89ef5c26bea47d105aee945622ce3d7431c5a8067273c5297ad0fc3c637dcce6",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R02",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 202104.png",
+      "dimensions": [
+        411,
+        313
+      ],
+      "sha256": "1a66a5ffe09f89e3039307029f18f5de2bb8c7dbe2c492c12a15bc606023893a",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R03",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 202114.png",
+      "dimensions": [
+        395,
+        835
+      ],
+      "sha256": "6e6d45ad94106a097ac4bb30c326ecd0fbe86bcbf3b47cadca66b7c0c18bc26c",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R04",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 202118.png",
+      "dimensions": [
+        447,
+        627
+      ],
+      "sha256": "357a3205a4ffe8c21d98843b3f0c9bba7d1c86437a837a31fa83dbffb6b240dc",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R05",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 202134.png",
+      "dimensions": [
+        202,
+        356
+      ],
+      "sha256": "22ece71c9a16ec5e86a8169517f4f256a13e9d81a7d73521c9c6ad086bc2d7bc",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R06",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 202137.png",
+      "dimensions": [
+        243,
+        331
+      ],
+      "sha256": "65ec148cb2056c11a416b1f8dac3733fc21cc6f80100f2c41ef1165920a554da",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R07",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 202143.png",
+      "dimensions": [
+        583,
+        974
+      ],
+      "sha256": "d65e99cbeb7ae261e202d75c57af123a86cadd0a8163a48123efc13efc107900",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R08",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 202151.png",
+      "dimensions": [
+        362,
+        569
+      ],
+      "sha256": "b70cb2beb267ee52e43b3e7e3507cb8d45473f34ab36770a59c334c554f23fdb",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R09",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 202202.png",
+      "dimensions": [
+        518,
+        812
+      ],
+      "sha256": "79956b8e25befd04bca43d5fa359db7a478ac82e78dee8d3c42e94937f9fbcee",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R10",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 202217.png",
+      "dimensions": [
+        621,
+        796
+      ],
+      "sha256": "d0cfd6296151407ba00631ffbf1eef8251fea4fe50c10edbcb7f4608a75c9c47",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R11",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 202223.png",
+      "dimensions": [
+        478,
+        571
+      ],
+      "sha256": "5bfc7b8570b564b29f6399d743d4f546213f9f2a5c4541310f668b671c83fdab",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R12",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 202227.png",
+      "dimensions": [
+        619,
+        811
+      ],
+      "sha256": "391349ba2ab904a3b8825bf9ede2447d070daddf72382049bf97aa35b6a48306",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R13",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 205453.png",
+      "dimensions": [
+        268,
+        699
+      ],
+      "sha256": "19054fa808eab9de755616ed01e71d15e98ce4224cbbe5a3194eb3279e96c0cb",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R14",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 205457.png",
+      "dimensions": [
+        347,
+        515
+      ],
+      "sha256": "d324b67f9d703873285032f86e122b240cbbd5064da55cd81e55dd76b812285b",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R15",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 205508.png",
+      "dimensions": [
+        293,
+        512
+      ],
+      "sha256": "bc6d54fba9fd0c71ad96b24c10a0a315d2c03462a44a47c50f5325d6fcb078a4",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R16",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 205514.png",
+      "dimensions": [
+        239,
+        537
+      ],
+      "sha256": "da4b64199a36c30934e87e913a64f2c67e0d11cd70b90608b570b441f9322aa3",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R17",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 205522.png",
+      "dimensions": [
+        267,
+        448
+      ],
+      "sha256": "a347ba3972edde543c92e528f1388b1ff6829a2ed3edc18f383a8a9e30a63784",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R18",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 205528.png",
+      "dimensions": [
+        249,
+        517
+      ],
+      "sha256": "c98b55b74821b5e29c7af58ff801936d9e3a84d431cb3499da88a03f71837b2b",
+      "sourceState": "current original and retained image matched documented hash"
+    },
+    {
+      "requirement": "R19",
+      "file": "embedded/issue06-owner-references/Screenshot 2026-11-26 205543.png",
+      "dimensions": [
+        488,
+        730
+      ],
+      "sha256": "0d24d55f5401861b4fb5f6f3d2b7f2ed6991b29886f3f6ac8ece9cd97501abc8",
+      "sourceState": "current original and retained image matched documented hash"
+    }
+  ],
+  "cameraEvidenceBoundaries": {
+    "runtime": "Reused existing continuity regression and camera motion comparisons",
+    "directedSequence": "Paper bridge matched encoded retake used an authored reframe and retained a cut",
+    "pending": "No-cut editorial draft has a locked plan and projection evidence. Full encoded review and generalization remain pending."
+  },
+  "ownerRedirectionTextMatchesPromptAttachment": true,
+  "ownerRedirectionOriginalSHA256": "971ee7f19656bc14dcde1230aeab8e01489dd5ace3ebefe2c740640c04a73e0b"
+}

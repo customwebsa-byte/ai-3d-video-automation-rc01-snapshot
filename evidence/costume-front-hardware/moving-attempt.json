@@ -1,0 +1,35 @@
+{
+  "state": "pending moving output",
+  "frameRange": [
+    64,
+    107
+  ],
+  "frames": [
+    {
+      "f": 68,
+      "cameraForward": 0.09545257331431294,
+      "distance": 2.233333333333333
+    },
+    {
+      "f": 72,
+      "cameraForward": -0.9799360475955143,
+      "distance": 2.3666666666666663
+    },
+    {
+      "f": 96,
+      "cameraForward": -0.9736150758798457,
+      "distance": 3.0999999999999996
+    },
+    {
+      "f": 104,
+      "cameraForward": 0.5689407903672973,
+      "distance": 3.0999999999999996
+    }
+  ],
+  "attempt": "Current Remotion episode wrapper with software graphics and one render worker. Chrome did not connect within its fixed 25-second limit.",
+  "confirmedWith": "The installed headless browser also timed out on a local static page with the GPU disabled.",
+  "episodeTemplate": "platform-street-reverse",
+  "candidate": "06edcd666c1b",
+  "control": "79833a103067",
+  "temporaryStagesCleared": true
+}

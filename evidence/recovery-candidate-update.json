@@ -1,0 +1,14 @@
+{
+  "from": "bac9d1e42ab6",
+  "to": "c5aaa5bffc59",
+  "changed": [
+    "SKILL.md",
+    "assets/remotion-starter/src/videos/bridge/toon.ts",
+    "assets/voice/model-lock.json",
+    "scripts/setup-render.ps1",
+    "scripts/setup-voice.ps1"
+  ],
+  "bundle": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\recovery\\c5aaa5bffc59-from-bac9d1e42ab6.zip",
+  "destination": "E:\\3D-Studio-Reconstruction\\RC01\\recovery\\bac9d1e42ab6",
+  "sourceManifest": "assets/verification/reconstruction/release-manifest.json"
+}

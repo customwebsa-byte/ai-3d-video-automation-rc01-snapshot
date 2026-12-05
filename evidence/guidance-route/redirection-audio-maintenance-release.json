@@ -1,0 +1,23 @@
+{
+  "revision": "b7fa34db3ba4",
+  "prior": "f3117be4572b",
+  "files": 952,
+  "modifiedPaths": [
+    "references/audio-direction.md",
+    "scripts/audio-library.py"
+  ],
+  "bundle": "recovery/b7fa34db3ba4-from-bac9d1e42ab6.zip",
+  "bundleSHA256": "1a30d5249e75ae33319ba530bc27dd10bef00734f05c64915f3f14146aeecfec",
+  "bundleMembersVerified": 50,
+  "evidence": [
+    "guidance-route/redirection-audio-maintenance.json",
+    "guidance-route/redirection-audio-maintenance-compiler.json",
+    "guidance-route/redirection-audio-maintenance-runtime.json"
+  ],
+  "registerIntegrity": {
+    "updatedRows": 7,
+    "rows": 689,
+    "rowsWithLinks": 316,
+    "localReferencesResolved": 1206
+  }
+}

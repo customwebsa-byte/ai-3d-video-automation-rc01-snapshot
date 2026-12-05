@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Plan-01",
+    "condition": "archived",
+    "case": "mechanism",
+    "originalDirectory": "runs/archived-mechanism"
+  },
+  {
+    "label": "Plan-02",
+    "condition": "revised",
+    "case": "mechanism",
+    "originalDirectory": "runs/revised-mechanism"
+  },
+  {
+    "label": "Plan-03",
+    "condition": "archived",
+    "case": "scale",
+    "originalDirectory": "runs/archived-scale"
+  },
+  {
+    "label": "Plan-04",
+    "condition": "archived",
+    "case": "history",
+    "originalDirectory": "runs/archived-history"
+  },
+  {
+    "label": "Plan-05",
+    "condition": "revised",
+    "case": "scale",
+    "originalDirectory": "runs/revised-scale"
+  },
+  {
+    "label": "Plan-06",
+    "condition": "revised",
+    "case": "history",
+    "originalDirectory": "runs/revised-history"
+  }
+]

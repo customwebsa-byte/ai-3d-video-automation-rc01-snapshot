@@ -1,0 +1,12 @@
+{
+  "range": [
+    165,
+    216
+  ],
+  "exactCameraAndVoicePacket": "eba2339aa45a5fd0392dd5b119a55a4a73119499dc24034517f871244289ba85",
+  "originalSceneHash": "08d7f486c86e3b279ba5040150c6d703d60c17c2f83f274255a3c513c77088a8",
+  "renderSeconds": 58.33,
+  "gpuBefore": "5, 1179, 4777",
+  "queueScratchRemoved": true,
+  "pictureSha256": "a493d169a220070390e99c4cb217dbaceb53cb2a0f4850267ec6d64b3d8497a3"
+}

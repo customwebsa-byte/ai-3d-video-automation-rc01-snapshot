@@ -1,0 +1,28 @@
+{
+  "scope": "Synthetic silence tests format and atomic lock behavior only; no voice quality claim.",
+  "rejected": [
+    "unknown ending event",
+    "undeclared tail",
+    "departure before arrival",
+    "departure past next beat",
+    "missing departure",
+    "invalid pose",
+    "bad final endpoint",
+    "missing follow actor",
+    "unknown camera mode",
+    "missing event",
+    "spot shadow invalid focus",
+    "spot shadow invalid map size"
+  ],
+  "endingEventRetainsVoiceAndResolvesLastFrame": true,
+  "preservesNamedSpotlightSettings": true,
+  "repeatedLockDeterministic": true,
+  "failedLocksPreservePacket": true,
+  "eventAndPhraseDepartures": true,
+  "openingAndFinal": true,
+  "singleLocationAndContinuousActionAccepted": true,
+  "apostropheAlignedTranscriptAndAnchor": true,
+  "realRainWindowPacketByteIdentical": true,
+  "generationPaused": true,
+  "baselineFailure": "Checked transcript differs from the current narration request when the same contraction uses the right single quotation mark."
+}

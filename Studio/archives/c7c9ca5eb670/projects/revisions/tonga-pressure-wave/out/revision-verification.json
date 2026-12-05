@@ -1,0 +1,19 @@
+{
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "decodedFrames": 1484,
+  "durationSeconds": 49.466667,
+  "audioMatchedUncaptionedMaster": true,
+  "color": "BT.709 SDR, limited range",
+  "blackFrames": [],
+  "whiteFrames": [],
+  "frozenSpansOf12Frames": 0,
+  "narrationSha256": "a4d9b2b0fe77be9c8723e6dd31eea8f6485bf67026101df9822835ab1adf5456",
+  "narrationCueFrame": 43,
+  "craterPatchPeakRise8BitLuma": 136.54,
+  "medianAbsoluteRGBDeltaAfterGlobeShot": 0.0,
+  "p95AbsoluteRGBDeltaAfterGlobeShot": 0.053
+}

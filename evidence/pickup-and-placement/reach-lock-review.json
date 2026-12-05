@@ -1,0 +1,36 @@
+{
+  "single": {
+    "accepted": true,
+    "unchangedReachCue": true,
+    "audioHash": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a"
+  },
+  "sequence": {
+    "accepted": true,
+    "unchangedReachCue": true,
+    "audioHash": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a"
+  },
+  "overlap": {
+    "rejected": true,
+    "error": "ValueError: Reach windows must be ordered and cannot overlap on one actor"
+  },
+  "missingEvent": {
+    "rejected": true,
+    "error": "ValueError: Reach needs a finite world target, hand side and known events"
+  },
+  "waypointExactlyAtRelease": {
+    "accepted": true,
+    "unchangedReachCue": true
+  },
+  "waypointAtInitialContact": {
+    "rejected": true,
+    "error": "ValueError: A reach waypoint needs a finite world target and a later event through release"
+  },
+  "waypointAfterRelease": {
+    "rejected": true,
+    "error": "ValueError: A reach waypoint needs a finite world target and a later event through release"
+  },
+  "waypointMalformed": {
+    "rejected": true,
+    "error": "ValueError: A reach waypoint needs a finite world target and a later event through release"
+  }
+}

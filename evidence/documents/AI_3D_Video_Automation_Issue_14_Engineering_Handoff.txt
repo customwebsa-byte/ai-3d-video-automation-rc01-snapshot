@@ -1,0 +1,274 @@
+AI 3D VIDEO AUTOMATION  /  ISSUE 14  /  REV 01
+Engineering handoff  |  Planning specification
+1
+Issue 14 / Engineering handoff
+On-Screen Text and World-Space
+Annotations
+AI 3D Video Automation | Revision 01 | 28 November 2026
+01 / Objective and approved decisions
+Communicate the story through narration, physical action and spatial imagery. Written information is
+a supporting tool, not a substitute for a constructed scene. Preserve the curiosity-driven storytelling
+identity; do not produce presentation-style explanations.
+Class
+Approved requirement
+Mandatory
+No Studio-generated spoken captions or fallback subtitle route (Issue 05). No
+editorial overlays, introductory titles, chapter headings, explanatory panels,
+legends or persistent footers in the final picture. No automatically
+camera-facing text billboards or screen-fixed annotations.
+Mandatory
+Correct the underlying causes of presentation-style imagery, not only its
+symptoms. Investigate guidance, capability availability and use, planning,
+active examples and implementation. Correct additional causes discovered
+during reconstruction.
+Default
+Narration, recognizable physical action and spatial imagery communicate the
+story. Use natural environmental text as appropriate. World-fixed or
+object-attached orientation, not orientation driven by the camera.
+Conditional
+Use concise world-fixed numerical or written annotations when the story
+benefits. If a stated height or quantity needs visual support, show the spatial
+measurement. No universal requirement to add labels.
+Discretionary
+Choose geometry, textures, typography, placement and camera angle
+appropriate to the scene. A newspaper can be a physical textured object
+seen at an angle; letters need not be extruded.
+Authority and boundaries
+Engineering specification only. Verify the live release before authorized reconstruction. Normal
+producing agents must not modify protected shared Studio code. Preserve independent operation
+(Issue 09), shared clock (Issue 03), caption removal (Issue 05), flexible camera direction (Issue 04)
+and selective rendering effects (Issues 07/12). Use Issue 01 Rev03 guidance and Issue 11 conflict
+resolution. One accountable reviewer.
+The owner has resolved the artistic questions. All unmeasured implementation and reference investigations below
+are delegated to the reconstructing agent.
+AI 3D VIDEO AUTOMATION  /  ISSUE 14  /  REV 01
+Engineering handoff  |  Planning specification
+2
+02 / Historical evidence and actual cause
+ Source
+Established finding
+H1 p.3 / ant episode
+Episode-specific DirectedEpisode introduced HTML chapter numbers,
+introductory title, Latin name and definition, bite description, tissue heading,
+colored legend, brain label, ending explanation and footer. Timed caption
+was separate. The baseline starter contained captions alone.
+H1 p.3 / visual result
+A panel replaced spatial action for two consecutive beats. Enlarged tissue
+was arranged as a predominantly flat presentation, compounded by sparse
+surroundings. This is a documented production result, not evidence that all
+3D cutaways are unsuitable.
+H1 pp.6–7 / revised guidance
+Plan by change of attention, use recognizable spatial action, take camera
+through an identifiable surface into a 3D cutaway with depth/action, follow
+effect back out; put explanation in voice. Keep chapter and editing notes in
+planning or review animatic.
+H1 pp.3,9 / guard
+Revised wrapper checks visible DOM text against active caption. Injected
+heading rejected in fresh copy. Texture text still requires visual review. Full
+render rejects untouched proof world.
+H1 pp.7,9 / evidence gap
+Story example supplies director data, not rendered story assets. Two fresh
+installs and moving-frame tests passed; no independent model completed a
+fresh topic in that revision.
+Do not confuse rejection with correction
+Confirmed proximate cause: additional episode-authored HTML and board-like staging. The
+underlying reason the agent chose them is not established. The revised directing guidance
+addresses that choice in principle; the guard verifies only part of the output. Trace the actual route
+and test a fresh episode; passing a rejection test is insufficient.
+Hypotheses: misunderstanding of content identity; missing or unclear guidance; historical examples used as active
+instructions; unavailable/bypassed spatial capabilities; construction before visual planning; faulty implementation.
+Compare evidence and correct only demonstrated deficiencies. Preserve effective existing foundations.
+AI 3D VIDEO AUTOMATION  /  ISSUE 14  /  REV 01
+Engineering handoff  |  Planning specification
+3
+03 / Investigation ownership
+ ID
+Responsibility
+14-A Annotation placement
+Spatially relate useful text to its subject; choose a readable camera view.
+14-B Diegetic text
+Physical signs, newspapers, clocks, gauges and displays.
+14-C Editorial overlays
+Exclude screen-fixed titles, panels, explanatory copy, footers and captions.
+14-D Information density
+Avoid written repetition of narration; use the physical result first.
+14-E Measurements
+Optional world-fixed dimensions, quantities and comparisons.
+14-F Occlusion
+Correct depth test and material behavior; no unintended always-on-top text.
+14-G Perspective
+Text maintains world/object orientation, no automatic camera-facing
+rotation.
+14-H Readability
+Important text legible at phone size and intended time.
+14-I Rendering
+Select texture, mesh, text geometry or other suitable existing method.
+14-J Spatial attachment
+Text follows object transform and scale where appropriate.
+14-K Temporal application
+Animated displays follow shared timing; intentional annotation intervals.
+14-L Typography
+Context-sensitive readable lettering; no universal font requirement.
+14-M Verification
+Review encoded picture and correct underlying cause of violations.
+The responsibilities above are investigation areas, not independently confirmed defects. Do not create thirteen
+independent modules or checks. Use existing scene, camera, material and timing interfaces.
+AI 3D VIDEO AUTOMATION  /  ISSUE 14  /  REV 01
+Engineering handoff  |  Planning specification
+4
+04 / Spatial presentation and
+implementation
+ Situation
+Preferred construction
+Newspaper or document
+Physical object with surface texture, suitable thickness, perspective,
+shadows and surroundings. Camera approaches or changes angle to reveal
+the relevant headline. Avoid a full-screen flat newspaper graphic.
+Road sign / package / wall
+lettering
+Texture or geometry attached to its physical surface. Context-appropriate
+type and material. Distant decorative text can be simplified.
+Timer / dashboard / gauge
+Legible when story-critical; animate display values using the shared episode
+clock. Emissive material where appropriate, not arbitrary screen overlay.
+Height / distance comparison
+World-fixed measurement plane, ticks or endpoints aligned with actual
+subjects. Optional when useful; remove once no longer relevant. Use camera
+placement to keep it readable.
+Invisible scientific process
+Show spatial changes, scale, physical action and narration. Avoid a flat
+labeled board even if geometry is technically 3D.
+Production notes
+Keep chapter titles, scene directions and diagnostic labels in
+planning/review-only artifacts, never in final picture.
+Spatial contract
+Use scene or object transforms. Let homogeneous point p_local be attached to object M_object:
+p_world = M_object × p_local. Project via p_clip = M_projection × M_view × p_world; divide xyz by w
+to obtain normalized device coordinates. Respect near plane, viewport, visibility and depth. An
+annotation may have an authored world orientation or follow its object; it must not automatically
+track camera orientation.
+Approximate front-facing projected text height in pixels: h_px ≈ H × h / (2 d tan(θ/2)), where H is
+image height, h physical text height, d positive viewing-axis depth and θ vertical field of view. For
+oblique text, project actual corners/glyph bounds. Inspect encoded phone-size footage; no fixed
+universal pixel threshold.
+Use texture resolution, filtering, UV placement, material lighting, alpha/depth settings and
+antialiasing suited to actual appearance. Avoid z-fighting, mirrored lettering, clipping and unintended
+halos. No dedicated text renderer unless demonstrated necessary.
+AI 3D VIDEO AUTOMATION  /  ISSUE 14  /  REV 01
+Engineering handoff  |  Planning specification
+5
+05 / Root-cause investigation and
+integration
+ Investigation
+Required response
+E01 / Active text routes
+Trace actual entry guide, specialist routes, episode wrapper,
+canvas/texture/mesh render and final output. Identify how historical ant
+overlays entered source.
+E02 / Guidance and examples
+Check identity, scope, actual stage reads and examples. Resolve
+contradictions and obsolete routes with Issue 01/11; preserve useful
+compatible references.
+E03 / Capability and workflow
+Trace scene design before rendering. Determine whether suitable cutaways,
+physical props, text attachments and camera paths exist and are
+discoverable. Correct missing or bypassed capability.
+E04 / Reference suitability
+Inspect approved references, exclude spoken captions from measurements.
+Identify natural text frequency, authored world annotations, orientation and
+visual alternatives. Reject mismatched examples as benchmarks.
+E05 / Spatial test
+Test world-fixed and moving object-attached text, perspective, occlusion,
+readable camera path and relevant display changes.
+E06 / Phone-size and
+rendering
+Compare actual encoded footage for legibility, clipping, filtering,
+transparency, lighting and selective focus; test imported texture markings
+where applicable.
+E07 / Overlay protection
+Adapt existing DOM guard after caption removal; inject unauthorized
+editorial text in a test, preserve legitimate environmental text. Check
+non-DOM paths in actual render. No fallback caption route.
+E08 / Fresh production
+Use normal route with an unfamiliar topic requiring a meaningful spatial
+reveal; verify good result without reliance on repeated rejection. Reuse
+integrated tests.
+If evidence is inconclusive, record exact missing evidence and next test. Do not claim that the guard fixes narrative
+understanding. Report source/artifact, observed failure, responsible stage, change, retest and limitations. Do not add
+a separate full-Studio audit.
+AI 3D VIDEO AUTOMATION  /  ISSUE 14  /  REV 01
+Engineering handoff  |  Planning specification
+6
+06 / Conditional decisions and acceptance
+ Finding
+Engineering response
+Guidance is correct but not
+reached
+Correct routing; do not add another competing guide.
+Capability missing or
+awkward
+Implement or adapt reusable spatial construction through the normal route.
+Example or workflow causes
+slide-like design
+Correct active example or planning sequence; demonstrate meaningful
+spatial action.
+Unauthorized text found
+Remove it, diagnose actual reason; update responsible route. Retain
+proportionate existing guard.
+Text unreadable / obstructed
+Adjust authored position, scale, surface, contrast or camera. No automatic
+billboarding.
+Existing methods succeed
+Preserve them. If annotation adds no value, omit it.
+Other causes discovered
+Resolve in scope; update affected guidance and test. Use Issue 01/11 final
+corrective audit.
+Acceptance
+Required proof
+A01–A02
+No spoken captions, editorial overlays or camera-facing text; legitimate
+physical text works.
+A03–A04
+World/object attachment and perspective correct in moving footage.
+A05–A06
+Story-critical text readable; no unnecessary annotations or
+presentation-style imagery.
+A07–A08
+Shared timing for displays; correct materials, depth, occlusion and focal
+behavior.
+A09
+Guard rejects unauthorized screen text; actual rendered review covers
+non-DOM routes.
+A10
+Fresh topic succeeds through normal production; record root cause,
+correction and evidence.
+One accountable reviewer. Inspect actual moving encoded video at viewing size and relevant frames. Do not claim
+success from source inspection or an injected rejection alone.
+AI 3D VIDEO AUTOMATION  /  ISSUE 14  /  REV 01
+Engineering handoff  |  Planning specification
+7
+07 / Sources, coordination and limitations
+H1: Shorts_Knowledge_Base_Production_Handoff.pdf, physical pp.3,6–7,9–10. Current archived
+baseline 23 November 2026 release 3a60cf89903c. Relevant files: DirectedEpisode.tsx,
+EpisodeScene.tsx, episode-set.ts, DIRECTING.md, direction.story.example.json. The historical handoff
+documents the episode additions and revised guard, not a live post-reconstruction result.
+Issue 01 Rev03: guidance classification, root-cause correction, working foundations, initial and final
+full-Studio audits. Issue 03 Rev03: authoritative timing and revision propagation. Issue 05: remove
+all Studio-generated captions and subtitle routes; preserve checked word timing and review-only
+labels; intentional world text subject to Issue 14. Issue 11: resolve newly found conflicts during and
+after reconstruction. Issue 09: independent Studio and protected reusable resources. Owner
+decisions in Issue 14 discussion establish world-fixed orientation and no editorial overlays.
+Related responsibilities
+Issue 04 owns camera execution; Issue 08 owns environmental construction and props; Issue 07
+owns selective focus; Issue 12 owns rendering and material behavior; Issue 18 owns narrative
+purpose and progression. Issue 14 owns text presentation and spatial alternatives. Issue 15
+integrates interfaces. Issue 16 coordinates verification. No new timing authority or parallel QA
+system.
+Limitations and research delegation
+No live inspection, reference frame measurements, new video renders, typography trials or
+independent fresh-production tests were performed for this handoff. Actual underlying cause of the
+historical presentation choice remains unverified. The tests on pp.5–6 must resolve these questions.
+No universal retention claim is supported. Platform-generated accessibility captions remain outside
+Studio control. No previous PDF requires immediate revision; consolidate active guidance in
+reconstruction and final master specification.
+Status: Issue 14 planning complete. Implementation and acceptance pending. No live Studio files changed.

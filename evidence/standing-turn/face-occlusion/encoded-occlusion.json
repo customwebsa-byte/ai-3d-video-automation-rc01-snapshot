@@ -1,0 +1,25 @@
+{
+  "matchedExportSHA256": "d75dcc843d19d4d43feea494f5fd5fa089341209bec9e116111d21c904005f42",
+  "matchedDirectionSHA256": "82219f29ebb69e20f0b08c0981225632145e2eea28f2c48d1719bb3deb62e25c",
+  "matchedAndReverseDecodedFrames": [
+    164,
+    164
+  ],
+  "matchedExportPictureIsRender": true,
+  "matchedAACIdenticalToPrior": true,
+  "verifiedAudioSamplesPerChannel": 262368,
+  "reviewedFrames": [
+    38,
+    85,
+    89,
+    91,
+    93,
+    95,
+    97,
+    113
+  ],
+  "outputTruePeakDBTP": -3.8303432549524112,
+  "outputLUFS": -16.01384242109187,
+  "reversePictureSHA256": "8d370804e954b2a05942006962be84596a951103f2b2a34ac64d7e40b8d38d23",
+  "reverseDirectionSHA256": "b1a863c3365149db1e9556857dee7202e3a807abb9010dc6460c35464006d5ea"
+}

@@ -1,0 +1,242 @@
+{
+  "reference": "Why Astronauts Can\u2019t Flush in Space, NpRAk-5VKlo",
+  "sourceWindow": [
+    37.2,
+    38.134
+  ],
+  "analysisResolution": [
+    270,
+    480
+  ],
+  "search": "Adaptive 13 by 13 normalized template matching in the uncaptioned upper area. Per-frame integer centers. Lower correlation and frame margin end each track. Closed-frame visibility and identity checked manually. Movement is apparent screen motion.",
+  "threshold": 0.8,
+  "tracks": [
+    {
+      "landmark": "Blue door metal upper bend",
+      "positions": [
+        {
+          "seconds": 37.2,
+          "x": 34,
+          "y": 173
+        },
+        {
+          "seconds": 37.234,
+          "x": 46,
+          "y": 170,
+          "similarity": 0.9729
+        },
+        {
+          "seconds": 37.267,
+          "x": 60,
+          "y": 166,
+          "similarity": 0.984
+        },
+        {
+          "seconds": 37.3,
+          "x": 75,
+          "y": 162,
+          "similarity": 0.9699
+        },
+        {
+          "seconds": 37.334,
+          "x": 92,
+          "y": 156,
+          "similarity": 0.9553
+        },
+        {
+          "seconds": 37.367,
+          "x": 110,
+          "y": 150,
+          "similarity": 0.9646
+        },
+        {
+          "seconds": 37.4,
+          "x": 129,
+          "y": 143,
+          "similarity": 0.9742
+        },
+        {
+          "seconds": 37.434,
+          "x": 148,
+          "y": 136,
+          "similarity": 0.9706
+        },
+        {
+          "seconds": 37.467,
+          "x": 169,
+          "y": 127,
+          "similarity": 0.9579
+        },
+        {
+          "seconds": 37.5,
+          "x": 191,
+          "y": 118,
+          "similarity": 0.9538
+        },
+        {
+          "seconds": 37.534,
+          "x": 214,
+          "y": 107,
+          "similarity": 0.9326
+        },
+        {
+          "seconds": 37.567,
+          "x": 238,
+          "y": 95,
+          "similarity": 0.9435
+        }
+      ],
+      "stop": {
+        "seconds": 37.6,
+        "bestSimilarity": 0.6489,
+        "reason": "Below correlation threshold"
+      }
+    },
+    {
+      "landmark": "Wall notice",
+      "positions": [
+        {
+          "seconds": 37.334,
+          "x": 48,
+          "y": 198
+        },
+        {
+          "seconds": 37.367,
+          "x": 66,
+          "y": 193,
+          "similarity": 0.977
+        },
+        {
+          "seconds": 37.4,
+          "x": 84,
+          "y": 188,
+          "similarity": 0.8114
+        },
+        {
+          "seconds": 37.434,
+          "x": 103,
+          "y": 182,
+          "similarity": 0.8835
+        },
+        {
+          "seconds": 37.467,
+          "x": 122,
+          "y": 176,
+          "similarity": 0.9883
+        }
+      ],
+      "stop": {
+        "seconds": 37.5,
+        "bestSimilarity": 0.793,
+        "reason": "Below correlation threshold"
+      }
+    },
+    {
+      "landmark": "Left window trim beside wall",
+      "positions": [
+        {
+          "seconds": 37.6,
+          "x": 30,
+          "y": 117
+        },
+        {
+          "seconds": 37.634,
+          "x": 48,
+          "y": 112,
+          "similarity": 0.9963
+        },
+        {
+          "seconds": 37.667,
+          "x": 64,
+          "y": 106,
+          "similarity": 0.9977
+        },
+        {
+          "seconds": 37.7,
+          "x": 78,
+          "y": 98,
+          "similarity": 0.9893
+        },
+        {
+          "seconds": 37.734,
+          "x": 91,
+          "y": 90,
+          "similarity": 0.991
+        },
+        {
+          "seconds": 37.767,
+          "x": 102,
+          "y": 84,
+          "similarity": 0.9922
+        },
+        {
+          "seconds": 37.8,
+          "x": 110,
+          "y": 77,
+          "similarity": 0.9857
+        },
+        {
+          "seconds": 37.834,
+          "x": 115,
+          "y": 67,
+          "similarity": 0.9859
+        },
+        {
+          "seconds": 37.867,
+          "x": 118,
+          "y": 53,
+          "similarity": 0.9962
+        },
+        {
+          "seconds": 37.9,
+          "x": 121,
+          "y": 41,
+          "similarity": 0.9504
+        },
+        {
+          "seconds": 37.934,
+          "x": 131,
+          "y": 55,
+          "similarity": 0.9168
+        },
+        {
+          "seconds": 37.967,
+          "x": 132,
+          "y": 46,
+          "similarity": 0.9709
+        },
+        {
+          "seconds": 38.0,
+          "x": 133,
+          "y": 33,
+          "similarity": 0.9488
+        },
+        {
+          "seconds": 38.034,
+          "x": 128,
+          "y": 23,
+          "similarity": 0.9757
+        },
+        {
+          "seconds": 38.067,
+          "x": 118,
+          "y": 16,
+          "similarity": 0.9723
+        },
+        {
+          "seconds": 38.1,
+          "x": 108,
+          "y": 16,
+          "similarity": 0.9694
+        },
+        {
+          "seconds": 38.134,
+          "x": 102,
+          "y": 25,
+          "similarity": 0.9502
+        }
+      ],
+      "stop": null
+    }
+  ]
+}

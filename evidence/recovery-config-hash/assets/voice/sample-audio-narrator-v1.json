@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "sample-audio-narrator-v1",
+  "displayName": "SampleAudio Narrator",
+  "model": {
+    "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+    "manifestSha256": "9aca0581494b3ef65881d38382f127c68567a1b22ccdea9987d9f659f97b9a97"
+  },
+  "reference": {
+    "path": "05_Assets/Reusable_Audio/SampleAudio_Narrator_v1/reference.wav",
+    "sha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+    "transcript": "You see, memories are money here. There's a shop on every corner that'll pull one right out of your skull. Landlords take rent in birthdays, and a bag of groceries costs the day you learn to ride a bike.",
+    "sampleRateHz": 24000,
+    "durationSeconds": 9.66,
+    "sourceId": "00",
+    "sourceStartSeconds": 3.29,
+    "sourceEndSeconds": 12.95
+  },
+  "decoder": {
+    "path": "00_Project_Control/Experiments/2026-11-08-image-first-shorts/voice-audition-01/Qwen-Natural/Decoder48",
+    "weightsSha256": "3d669668df0923e2765c82c06e2d32605bca5c1a0b665d52c5ae07ee1544b536",
+    "sampleRateHz": 48000,
+    "files": {
+      "config.json": "b816f025cf6ac4ef796209db3d68a2efd06ab58720bd2af3e3af671217e9fe63",
+      "configuration.json": "6bc26d64eb5024b4d1dab5a52371958b429256d6c9d59787f1f5294a54e0cebd",
+      "preprocessor_config.json": "fcb3805e597e786d4067706e602f6688524640f8d3396790e2e09b5942fcbdfb",
+      "model.safetensors": "3d669668df0923e2765c82c06e2d32605bca5c1a0b665d52c5ae07ee1544b536"
+    }
+  },
+  "generation": {
+    "device": "cuda:0",
+    "dtype": "float16",
+    "threads": 6,
+    "seed": 1004,
+    "maxNewTokens": 1800
+  },
+  "packages": {
+    "qwen-tts": "0.1.1",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.3",
+    "soundfile": "0.14.0"
+  },
+  "workerSha256": "4abc229976c36921a1cd102ee3ceea5abd513ab8216ed6ad7021471f6854e104",
+  "corpus": {
+    "path": "05_Assets/Reusable_Audio/SampleAudio_Narrator_v1/corpus.json",
+    "sha256": "bf1b61d676cab24c82f80501e9c5d2d773cb227e6ee104ba96185d22837e3d55"
+  }
+}

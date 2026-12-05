@@ -1,0 +1,27 @@
+{
+  "nativeSHA256": "dee93a8beaca928b13c90f9380ae86cdcbd1ac633a8ad745eeb8da58b5b2d08e",
+  "resampledSHA256": "2ee662f6387184962935181b7c1a1b2355a2d226737415c961c8f470ec045e85",
+  "recordedDurationSeconds": 59.535979166666664,
+  "changesInRecognizerSpelling": [
+    "twenty twenty two → 2022",
+    "three hundred → 300"
+  ],
+  "wholeScriptMatchesAfterExplicitNumeralFormatting": true,
+  "recognizedEnding": [
+    "was",
+    "out",
+    "of",
+    "sight,",
+    "the",
+    "air",
+    "was",
+    "still",
+    "carrying",
+    "the",
+    "pulse."
+  ],
+  "wordGapsOverHalfSecond": [
+    0.54
+  ],
+  "acousticReview": "Owner listening pending. Measurements and recognizer do not assess perceived identity or acoustic artifacts."
+}

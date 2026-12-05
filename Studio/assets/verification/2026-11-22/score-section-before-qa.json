@@ -1,0 +1,12 @@
+{
+  "phase": "before",
+  "sectionStartFrame": 123,
+  "comparedFrames": [
+    138,
+    885
+  ],
+  "maxUnmasteredStemDifference": 0.032938077912059834,
+  "absoluteScoreTimelineMatches": false,
+  "productionVoiceSettingsChanged": false,
+  "fixtureOnly": true
+}

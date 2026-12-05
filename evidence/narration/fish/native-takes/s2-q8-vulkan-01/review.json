@@ -1,0 +1,167 @@
+{
+  "id": "s2-q8-vulkan-01",
+  "referenceSha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+  "nativeSha256": "ba442dfe148eb58219cc1835782764dadd84a96a9b1212e770cb7d9c061bb0d3",
+  "native": {
+    "rate": 44100,
+    "channels": 1,
+    "codec": "pcm_f32le",
+    "seconds": 6.037208333333333,
+    "loudnessLUFS": -18.11,
+    "truePeakDbTP": -6.48
+  },
+  "expected": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+  "recognized": "The light swings as she crosses the platform, then her shadow climbs the wall even though her feet stay on the ground.",
+  "expectedWordCount": 22,
+  "wordCount": 22,
+  "matchesExactly": true,
+  "endingWordsMatch": true,
+  "grossWPM": 218.64,
+  "timing": [
+    {
+      "w": "The",
+      "s": 0.0,
+      "e": 0.14,
+      "probability": 0.6139898896217346
+    },
+    {
+      "w": "light",
+      "s": 0.14,
+      "e": 0.34,
+      "probability": 0.9707476496696472
+    },
+    {
+      "w": "swings",
+      "s": 0.34,
+      "e": 0.74,
+      "probability": 0.9937108755111694
+    },
+    {
+      "w": "as",
+      "s": 0.74,
+      "e": 0.98,
+      "probability": 0.9859696626663208
+    },
+    {
+      "w": "she",
+      "s": 0.98,
+      "e": 1.12,
+      "probability": 0.9972612857818604
+    },
+    {
+      "w": "crosses",
+      "s": 1.12,
+      "e": 1.38,
+      "probability": 0.994938850402832
+    },
+    {
+      "w": "the",
+      "s": 1.38,
+      "e": 1.62,
+      "probability": 0.9951370358467102
+    },
+    {
+      "w": "platform,",
+      "s": 1.62,
+      "e": 2.08,
+      "probability": 0.9966487288475037
+    },
+    {
+      "w": "then",
+      "s": 2.44,
+      "e": 2.56,
+      "probability": 0.9736354947090149
+    },
+    {
+      "w": "her",
+      "s": 2.56,
+      "e": 2.74,
+      "probability": 0.9917396306991577
+    },
+    {
+      "w": "shadow",
+      "s": 2.74,
+      "e": 3.14,
+      "probability": 0.9950535893440247
+    },
+    {
+      "w": "climbs",
+      "s": 3.14,
+      "e": 3.52,
+      "probability": 0.986072301864624
+    },
+    {
+      "w": "the",
+      "s": 3.52,
+      "e": 3.72,
+      "probability": 0.9969696402549744
+    },
+    {
+      "w": "wall",
+      "s": 3.72,
+      "e": 4.0,
+      "probability": 0.9943660497665405
+    },
+    {
+      "w": "even",
+      "s": 4.0,
+      "e": 4.34,
+      "probability": 0.7437004446983337
+    },
+    {
+      "w": "though",
+      "s": 4.34,
+      "e": 4.54,
+      "probability": 0.9938212037086487
+    },
+    {
+      "w": "her",
+      "s": 4.54,
+      "e": 4.68,
+      "probability": 0.9964810609817505
+    },
+    {
+      "w": "feet",
+      "s": 4.68,
+      "e": 4.96,
+      "probability": 0.9982439279556274
+    },
+    {
+      "w": "stay",
+      "s": 4.96,
+      "e": 5.28,
+      "probability": 0.9954633116722107
+    },
+    {
+      "w": "on",
+      "s": 5.28,
+      "e": 5.44,
+      "probability": 0.9942154288291931
+    },
+    {
+      "w": "the",
+      "s": 5.44,
+      "e": 5.56,
+      "probability": 0.9982660412788391
+    },
+    {
+      "w": "ground.",
+      "s": 5.56,
+      "e": 5.82,
+      "probability": 0.9996731281280518
+    }
+  ],
+  "pacing": {
+    "clickCandidatesForListening": [],
+    "quietThresholdDbfs": -49,
+    "reviewGapMs": 280,
+    "longestInternalQuietMs": 185,
+    "leadingQuietMs": 0,
+    "trailingQuietMs": 17,
+    "editorialEndHoldMs": null,
+    "joins": [],
+    "quietGapsForReview": [],
+    "voicedPulsesForReview": []
+  },
+  "analysisScope": "Native level, unprompted transcript and timing. The analyzer resamples to 48 kHz in memory for the existing Studio recognizer. Acoustic quality, identity and ending perception require listening."
+}

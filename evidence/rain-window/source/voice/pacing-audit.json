@@ -1,0 +1,30 @@
+{
+  "sourceSha256": "95bfdb529ed60d1cdbc8f4566ce09ba596d733e4fd0d6e40407054ddef406c47",
+  "clickCandidatesForListening": [
+    {
+      "seconds": 0.34552,
+      "wordBefore": "Two",
+      "wordAfter": "of",
+      "overlappingWords": [
+        "beads"
+      ],
+      "nearestJoinMs": null
+    },
+    {
+      "seconds": 6.25919,
+      "wordBefore": "lamp.",
+      "wordAfter": null,
+      "overlappingWords": [],
+      "nearestJoinMs": null
+    }
+  ],
+  "quietThresholdDbfs": -49,
+  "reviewGapMs": 280,
+  "longestInternalQuietMs": 60,
+  "leadingQuietMs": 5,
+  "trailingQuietMs": 340,
+  "editorialEndHoldMs": 315,
+  "joins": [],
+  "quietGapsForReview": [],
+  "voicedPulsesForReview": []
+}

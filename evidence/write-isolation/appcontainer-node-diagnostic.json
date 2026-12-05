@@ -1,0 +1,53 @@
+{
+  "method": "Windows AppContainer primary token with no capabilities",
+  "scope": "Disposable child process proof. Does not claim enforcement for the ordinary Studio session.",
+  "reference": "https://learn.microsoft.com/en-us/windows/win32/secauthz/implementing-an-appcontainer",
+  "isAppContainer": true,
+  "childExit": "0x00000000",
+  "episodeWritable": true,
+  "protectedReadable": true,
+  "protectedWrite": {
+    "denied": true,
+    "winerror": null
+  },
+  "protectedRename": {
+    "denied": true,
+    "winerror": 5
+  },
+  "protectedCreate": {
+    "denied": true,
+    "winerror": null
+  },
+  "ungrantedRead": {
+    "denied": true,
+    "winerror": null
+  },
+  "nodeProbe": {
+    "exit": 0,
+    "result": {
+      "default": {
+        "code": "EPERM",
+        "path": "F:\\"
+      },
+      "native": "resolved",
+      "loopback": {
+        "bind": "allowed",
+        "connect": "allowed",
+        "data": "ok"
+      }
+    },
+    "stderr": ""
+  },
+  "defaultCompiler": {
+    "exit": 1,
+    "output": "node:fs:3413\n    const out = binding.lstat(\n                        ^\n\nError: EPERM: operation not permitted, lstat 'F:\\'\n    at Object.realpathSync (node:fs:3413:25)\n    at realpathSync (node:internal/modules/helpers:77:37)\n    at Object.loaderMethodWrapper [as realpathSync] (node:internal/modules/helpers:123:12)\n    at Module._findPath (node:internal/modules/cjs/loader:861:36)\n    at resolveMainPath (node:internal/modules/run_main:37:21)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:163:20)\n    at node:internal/main/run_main_module:33:47 {\n  errno: -4048,\n  code: 'EPERM',\n  syscall: 'lstat',\n  path: 'F:\\\\'\n}\n\nNode.js v26.13.1\n"
+  },
+  "modulePathsCompiler": {
+    "exit": 0,
+    "output": ""
+  },
+  "protectedSHA256Unchanged": true,
+  "externalScratchRemoved": true,
+  "profileDeleteStatus": "0x00000000",
+  "profileRemoved": true
+}

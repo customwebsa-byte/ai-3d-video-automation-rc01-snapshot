@@ -1,0 +1,266 @@
+{
+  "approved": {
+    "sample": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\auditions\\A.wav",
+    "metrics": {
+      "sample": "A",
+      "intent": "Fastest connected take",
+      "words": 22,
+      "seeds": [
+        1006
+      ],
+      "decoder": "community",
+      "placements": [
+        {
+          "file": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\projects\\lantern-walk-study\\voice\\takes\\passage-1006-community.wav",
+          "sha256": "81093d9a1532ba4d2036545ce79fd7700816797a690b8fdda858cda057d92b16",
+          "sampleRate": 48000,
+          "frames": 238080,
+          "codesSha256": "b1bb85ae995f47c58202d16ece2211924153e17dc643374964eeccdf72c17eac",
+          "id": "passage",
+          "seed": 1006,
+          "sourceStartSampleAt48k": 0,
+          "sourceEndSampleAt48k": 238080,
+          "startSample": 0,
+          "endSample": 238080,
+          "activityStartSample": 0,
+          "activityEndSample": 238080,
+          "measuredGapBeforeMs": null
+        }
+      ],
+      "addedPauseTargetsMs": [
+        0
+      ],
+      "tempoAdjustment": "none",
+      "asr": "exact normalized transcript for each selected take",
+      "seconds": 4.96,
+      "overallWPM": 266.13,
+      "articulationWPM": 284.48,
+      "quietIntervalsSec": [
+        [
+          2.12,
+          2.2
+        ],
+        [
+          4.88,
+          4.96
+        ]
+      ],
+      "loudnessLUFS": -20.0,
+      "peakDBTP": -8.951,
+      "sha256": "63f73132a4b2e5838aaeb27d228bdafff80c3c639b1496ea96ca289d072b34e3"
+    },
+    "script": "The light swings as she crosses the platform. Then her shadow climbs the wall, even though her feet stay on the ground.",
+    "reference": {
+      "path": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\assets\\voice\\runtime\\05_Assets\\Reusable_Audio\\SampleAudio_Narrator_v1\\reference.wav",
+      "sha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+      "transcript": "You see, memories are money here. There's a shop on every corner that'll pull one right out of your skull. Landlords take rent in birthdays, and a bag of groceries costs the day you learn to ride a bike.",
+      "sampleRateHz": 24000,
+      "durationSeconds": 9.66,
+      "sourceId": "00",
+      "sourceStartSeconds": 3.29,
+      "sourceEndSeconds": 12.95
+    },
+    "generationJob": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\qwen-control\\job.json",
+    "selectedSeed": 1006,
+    "experimentResults": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\qwen-control\\review.json",
+    "provenance": {
+      "identity.json": "98f8f79049f425e40e3bd4c16f7cdad9f613ad1a87f11716c76a027dd20509f2",
+      "job.json": "bad144f10dca0c55e3c0602cf73408530241dcdc1054eb2079ebb0875a27817a",
+      "passage-1006-community.wav": "81093d9a1532ba4d2036545ce79fd7700816797a690b8fdda858cda057d92b16",
+      "passage-1006-native.wav": "e008e831bf99723a466be0d62069ba04d45197577b247e04927b970ad7557f0e",
+      "passage-1006.npy": "b1bb85ae995f47c58202d16ece2211924153e17dc643374964eeccdf72c17eac",
+      "review.json": "04cf642f2e307c2151dad0ac287e50a4a269c7c145b1cdff538f98a7647ab736",
+      "synthesis.log": "9afb6ae8af10321336c3b1ba24a8234bdd867daac1082d54cc8fa5170ce44fc0",
+      "takes.json": "a62a5a1257b84a14449513f88fb7888041f6fbd6cfa5f090877a4d79275009b5"
+    }
+  },
+  "comparisonScripts": {
+    "connected": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\connected.json",
+    "tongaFull": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\revisions\\tonga-pressure-wave\\voice-request.json",
+    "ocean": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\direction-regression\\ocean\\voice-request.json",
+    "oceanHistorical": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\ocean-historical-excerpts.json",
+    "oceanWindowsSeconds": [
+      [
+        26.16,
+        26.24
+      ],
+      [
+        34.35,
+        34.46
+      ],
+      [
+        57.79,
+        57.89
+      ]
+    ]
+  },
+  "speakerPermission": "Owner confirmed narrator consent or other legal rights for the original reference on 2026-12-01.",
+  "production": "Qwen baseline",
+  "scope": "Private isolated local evaluation using the original reference. Sample A remains the performance benchmark. No production routing changes.",
+  "referenceReuse": {
+    "ownerConfirmed": true,
+    "date": "2026-12-01",
+    "ownerStatement": "I confirm that I have the narrator's consent or other legal rights to use the reference recording.",
+    "scope": "Local Fish Audio comparison using the original reference. Model eligibility, performance selection and production release approval remain separate."
+  },
+  "execution": {
+    "runner": "run-comparison.py",
+    "firstAttempt": "native-takes/s2-q8-short-01/run.json",
+    "firstRunnableComparison": "native-takes/s2-q8-short-02/run.json",
+    "schedule": "One inference process at a time. Q8 CPU feasibility first while the GPU is occupied. Compare Q6, Q4 and F16 on the same input and revisit the candidate backends with memory-based optional offloading. Run the staged Drama 3 mixed-precision model separately. Preserve native outputs and failed runs.",
+    "scope": "Use the existing short, Tonga and Ocean request texts. Reuse Studio transcription, pacing and audio analysis. Blind listening and production eligibility are independent acceptance conditions.",
+    "gpuTrial": "native-takes/s2-q8-vulkan-01/run.json",
+    "gpuObservation": {
+      "backend": "Vulkan",
+      "accelerator": "NVIDIA GeForce RTX 2060",
+      "slowLayersOffloaded": 1,
+      "slowLayerCount": 36,
+      "fastDecoderOffloaded": true,
+      "allocatedGpuWeightBufferReportedMB": 522.007,
+      "codec": "CPU"
+    },
+    "cpuControl": {
+      "state": "timeout",
+      "wallSeconds": 900.953,
+      "measuredInitSeconds": 347.7385487,
+      "nativeFileProduced": false
+    },
+    "result": {
+      "nativeReview": "native-takes/s2-q8-vulkan-01/review.json",
+      "hardware": "native-takes/s2-q8-vulkan-01/run.json",
+      "speech": "22 checked words, aligned final words, 6.037 s and 218.64 gross WPM",
+      "sampleASeconds": 4.96,
+      "sampleAGrossWPM": 266.13,
+      "wallSeconds": 582.547,
+      "reportedInitializationSeconds": 23.230678,
+      "initCacheCondition": "The GPU trial followed the CPU trial using the same checkpoint. Likely cached local reads and different desktop load preclude a cold-start speed comparison."
+    },
+    "dramaTrial": "native-takes/drama-disk-short-01/run.json",
+    "paceStudy": {
+      "finding": "The first complete S2 Q8 take produced the exact words at 218.64 gross words/min. Sample A for the same text was 266.13 words/min.",
+      "test": "Pass a short inline delivery cue separately from the spoken script, retaining the same reference, precision and native decode. Compare word coverage, duration, pauses, endings and blind listening with an undirected repeat. No time stretching.",
+      "cueForS2": "speaking briskly and clearly, with short pauses",
+      "sourceS2": "https://fish.audio/s2/",
+      "sourceDrama": "https://fish.audio/drama-3/",
+      "status": "Deferred by the earlier pause. Reopened for local comparison."
+    },
+    "generationPaused": true,
+    "pauseRecorded": "2026-12-01T18:01:47.962295+03:00",
+    "pauseScope": "Owner requested no new voice generation after the already-running Drama trial. Analysis and isolated engineering may continue.",
+    "dramaResult": {
+      "audioReview": "native-takes/drama-disk-short-01/review.json",
+      "wallSeconds": 1198.734,
+      "checkedWords": 22,
+      "nativeDurationSeconds": 6.548041666666666,
+      "grossWPM": 201.59,
+      "peakWorkingSetBytes": 23544942592,
+      "scope": "One native take. Machine transcript, timing and peak memory measured. Acoustic comparison and listening remain pending."
+    },
+    "preliminaryBlindAudition": {
+      "folder": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\audition-short-01",
+      "privateMapping": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\evidence\\narration\\fish\\audition-short-01-key.json",
+      "loudnessLUFS": -20,
+      "samples": 4,
+      "status": "Owner preferred Take 2 in the short comparison. Longer passages, repeat reliability, and production selection pending.",
+      "ownerSelection": {
+        "date": "2026-12-02T15:34:03.009315+03:00",
+        "label": "Take-2",
+        "role": "drama-disk-short-01",
+        "scope": "Owner preferred the audio in the preliminary short blind audition. The final model, longer performance, release and production license are separate.",
+        "recordingSHA256": "2e948fdaaac181e79da6390e187e87fa4ffc85372ebc4c91e6d48c52e9eebfcc",
+        "auditionSHA256": "451aa7aa254b807205c5195a6c612bf0413da9fd561cd99821bc9a05969ca21e"
+      }
+    },
+    "resumeRecorded": "2026-12-02T15:47:42.717757+03:00",
+    "resumeScope": "Owner explicitly resumed local narration testing. Initial short preference remains Take 2. The working Qwen route and any production model approval remain separate.",
+    "nextConnectedTrial": "native-takes/s2-q8-tonga-vulkan-01/run.json",
+    "dramaConnectedVulkan": {
+      "result": "native-takes/drama-tonga-vulkan-01/run.json",
+      "baselineGpuUsedMiB": 1393,
+      "peakGpuUsedMiB": 5304,
+      "wallSeconds": 88.485,
+      "failedStage": "Vulkan audio tower allocation of 1065586688 bytes after successful 3483.47 MiB backbone upload. Codec on CPU, 24 CPU expert layers, 8 staged slots.",
+      "next": "Use the previously working disk-backed CPU placement for the same text and weights; keep Vulkan evidence as an allocation failure.",
+      "derivedScratchCleanup": "native-takes/drama-tonga-vulkan-01/scratch-cleanup.json"
+    },
+    "lowerMemoryDramaTrial": {
+      "role": "A distinct V2 configuration with Q8 instead of BF16 text embedding and output head. Same Q8 dense backbone, FP32 routers, Q4 expert precision and F16 audio weights.",
+      "reason": "The BF16-head variant uploaded the backbone but was short of the additional 1,065,586,688-byte device allocation. The alternative reduces total tensor payload by 968,785,952 bytes. Actual Vulkan placement and acoustic parity require a new trial.",
+      "transfer": "drama-q8-head.jsonl",
+      "modelSource": "sources/Jmica--Drama-3-GGUF/meta.json",
+      "downloadGroup": "drama-q8-head"
+    },
+    "dramaConnectedCPU": {
+      "trial": "native-takes/drama-tonga-cpu-01/run.json",
+      "wordCount": 188,
+      "maxTokens": 1450,
+      "workflow": "Recorded run uses the approved original reference and the same checkpoint used for Take 2. Compare against the checked Tonga Qwen control once a native recording exists.",
+      "session": 44963,
+      "processId": 21912,
+      "launchState": "running",
+      "result": "native-takes/drama-tonga-cpu-01/connected-review.json",
+      "latestState": "passed process"
+    },
+    "s2ConnectedQ8": {
+      "run": "native-takes/s2-q8-tonga-vulkan-01/run.json",
+      "processId": 8000,
+      "session": 44812,
+      "launchState": "running",
+      "plannedGpuLayers": 24,
+      "comparison": "Exact same 188-word input and reference as connected Drama trial. Check actual placement in inference.log.",
+      "latestState": "interrupted by host restart",
+      "generatedAcousticFramesBeforeRestart": 1297,
+      "output": "No native WAV or checkpoint persisted for this attempt."
+    },
+    "completedTakeSpeechReviewer": "review-take.py",
+    "s2DecodeRecovery": {
+      "engine": "s2-decode-recovery/build.json",
+      "smoke": "s2-decode-recovery/checkpoint-format-smoke.json",
+      "retry": "s2-decode-recovery/retry.json",
+      "replayUtility": "decode-take.py",
+      "connectedReplay": "native-takes/s2-q8-tonga-vulkan-02/run.json"
+    },
+    "guidanceRedirection": {
+      "recordedAt": "2026-12-04T14:50:54.271964+03:00",
+      "state": "No new narration experiments while guidance reconciliation is in priority",
+      "ownerRequest": "guidance-route/owner-redirection-2026-12-04.txt",
+      "sourceSHA256": "971ee7f19656bc14dcde1230aeab8e01489dd5ace3ebefe2c740640c04a73e0b",
+      "lastRun": "native-takes/drama-q8-head-tonga-cpu-faster-reference-02/run.json",
+      "lastRunState": "Failed after 736.125 seconds with exit code 1, no WAV and scratch cleared. Cause not established.",
+      "resumption": "After the guidance review is verified and its report is delivered, resume the existing Issue 02 reliability and listening investigation from the retained takes."
+    }
+  },
+  "longPassageControls": {
+    "tongaFull": {
+      "codec": "PCM",
+      "route": "Qwen recorded Studio voice",
+      "audio": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\revisions\\tonga-pressure-wave\\voice\\voice.wav",
+      "audioSha256": "a4d9b2b0fe77be9c8723e6dd31eea8f6485bf67026101df9822835ab1adf5456",
+      "audit": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\revisions\\tonga-pressure-wave\\voice\\speech-audit.json",
+      "scriptHash": "d186ea7ca7bf86b02b5373639af03d3b30438e33fcfd7170997cefff7f992b52",
+      "expectedWords": 188,
+      "existingAuditWordsMatch": true,
+      "existingAuditValidTimes": true,
+      "durationSeconds": 49.28,
+      "sampleRateHz": 48000,
+      "channels": 1,
+      "role": "Comparison against the same script with existing checked normalization"
+    },
+    "ocean": {
+      "codec": "PCM",
+      "route": "Qwen recorded Studio voice",
+      "audio": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\direction-regression\\ocean\\voice\\voice.wav",
+      "audioSha256": "780c3d6254e18821df5535f86187e9366a7c0d95bec4a83d73b4a66487e19bd5",
+      "audit": "F:\\ToolResources\\3D-Studio-Reconstruction\\RC01\\Studio\\fixtures\\direction-regression\\ocean\\voice\\speech-audit.json",
+      "scriptHash": "6b5d04a4fd3e9a77499fdfda2ef224e80f03970c3e4aceaff3d67cdbdd6c98f3",
+      "expectedWords": 229,
+      "existingAuditWordsMatch": false,
+      "existingAuditValidTimes": true,
+      "durationSeconds": 60.72,
+      "sampleRateHz": 48000,
+      "channels": 1,
+      "role": "Historical defect baseline. Existing transcript differs. Keep the reported windows in context."
+    }
+  },
+  "connectedAuditionPreparation": "connected-audition-levels.json"
+}

@@ -1,0 +1,316 @@
+{
+  "preview": false,
+  "timingReview": "checked words file",
+  "wordTimingsPath": "voice/words.json",
+  "timing": {
+    "total": 164,
+    "fps": 30,
+    "events": {
+      "firstReach": 2,
+      "testDistance": 17,
+      "withdraw": 25,
+      "stepIntent": 23,
+      "stepStart": 26,
+      "plant": 62,
+      "stepEnd": 70,
+      "closeReach": 70,
+      "grip": 86,
+      "open": 115,
+      "letGo": 120,
+      "rest": 136
+    },
+    "actions": [
+      {
+        "actor": "operator",
+        "target": "tide-lever",
+        "purpose": "Step close enough to take the grip",
+        "start": "stepIntent",
+        "contact": "stepStart",
+        "effect": "plant",
+        "end": "stepEnd",
+        "motion": {
+          "kind": "linear",
+          "from": [
+            -1.29,
+            0,
+            0
+          ],
+          "to": [
+            -0.458,
+            0,
+            0
+          ],
+          "fromYaw": 0,
+          "toYaw": 0
+        }
+      }
+    ]
+  },
+  "audio": {
+    "cues": [],
+    "music": [],
+    "fps": 30
+  },
+  "plan": {
+    "topic": "The tide shed lever",
+    "fps": 30,
+    "total": 164,
+    "beats": [
+      {
+        "frame": 0,
+        "purpose": "Establish the gap between the worker and the lever",
+        "stage": {
+          "zone": "tide shed",
+          "move": "Establish the gap between the worker and the lever",
+          "change": "Establish the gap between the worker and the lever",
+          "handoff": "operator hand, lever and neighboring gate"
+        },
+        "camera": {
+          "world": {
+            "pos": [
+              -0.78,
+              1.54,
+              4.33
+            ],
+            "look": [
+              -0.52,
+              1.03,
+              0.16
+            ],
+            "fov": 43,
+            "roll": 0
+          },
+          "inspectionTarget": "Establish the gap between the worker and the lever",
+          "departure": {
+            "frame": 55,
+            "pose": {
+              "pos": [
+                -0.35,
+                1.61,
+                3.77
+              ],
+              "look": [
+                -0.37,
+                1.04,
+                0.18
+              ],
+              "fov": 43,
+              "roll": 0
+            }
+          },
+          "cut": false
+        },
+        "narration": "The light swings as she crosses the platform.",
+        "start": 0,
+        "end": 56
+      },
+      {
+        "frame": 56,
+        "purpose": "Steer toward the handle as both feet settle",
+        "stage": {
+          "zone": "tide shed",
+          "move": "Steer toward the handle as both feet settle",
+          "change": "Steer toward the handle as both feet settle",
+          "handoff": "operator hand, lever and neighboring gate"
+        },
+        "camera": {
+          "world": {
+            "pos": [
+              -0.32,
+              1.61,
+              3.76
+            ],
+            "look": [
+              -0.355,
+              1.04,
+              0.18
+            ],
+            "fov": 43,
+            "roll": 0
+          },
+          "inspectionTarget": "Steer toward the handle as both feet settle",
+          "departure": {
+            "frame": 94,
+            "pose": {
+              "pos": [
+                -0.02,
+                1.45,
+                3.41
+              ],
+              "look": [
+                -0.23,
+                1.02,
+                0.2
+              ],
+              "fov": 37,
+              "roll": 0
+            }
+          },
+          "cut": false
+        },
+        "narration": "Then her shadow climbs the wall.",
+        "start": 56,
+        "end": 95
+      },
+      {
+        "frame": 95,
+        "purpose": "Reveal the rising gate beside the hand",
+        "stage": {
+          "zone": "tide shed",
+          "move": "Reveal the rising gate beside the hand",
+          "change": "Reveal the rising gate beside the hand",
+          "handoff": "operator hand, lever and neighboring gate"
+        },
+        "camera": {
+          "world": {
+            "pos": [
+              0.0,
+              1.444,
+              3.41
+            ],
+            "look": [
+              -0.21,
+              1.02,
+              0.2
+            ],
+            "fov": 37,
+            "roll": 0
+          },
+          "inspectionTarget": "Reveal the rising gate beside the hand",
+          "departure": {
+            "frame": 163,
+            "pose": {
+              "pos": [
+                0.62,
+                1.7,
+                3.59
+              ],
+              "look": [
+                0.22,
+                1.12,
+                0.16
+              ],
+              "fov": 39,
+              "roll": 0
+            }
+          },
+          "cut": false
+        },
+        "narration": "the wall, even though her feet stay on the ground.",
+        "start": 95,
+        "end": 164
+      }
+    ],
+    "cameraMode": "inspection-v2"
+  },
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 56
+    },
+    {
+      "id": 2,
+      "a": 56,
+      "b": 95
+    },
+    {
+      "id": 3,
+      "a": 95,
+      "b": 164
+    }
+  ],
+  "voiceSha256": "b0ad6d726e5dbef6d645ed0f1e0a41a2ea1072099d74987b519cc6d1de86dd4a",
+  "wordsSha256": "651e7d511a13c0bb80ba300ca883e16b30b11a682015f8ca9b7633787eef8f9e",
+  "directionSha256": "10017c6d31169b437ef19445dc951d343e50396c16517f00309c59f14012f58a",
+  "cast": {
+    "operator": {
+      "outfit": {
+        "jacket": "#1d7a86",
+        "pants": "#493e50",
+        "boots": "#302b32",
+        "hat": "cap",
+        "cap": "#e0ad52",
+        "sash": "#edc283",
+        "skin": "#f7eade",
+        "cloth": "ribbed",
+        "hair": "#534239"
+      },
+      "seed": 32,
+      "reach": [
+        {
+          "side": 1,
+          "target": [
+            -0.06890933895424976,
+            1.2303154239845797,
+            0.225
+          ],
+          "start": "firstReach",
+          "contact": "testDistance",
+          "release": "testDistance",
+          "end": "withdraw"
+        },
+        {
+          "side": 1,
+          "target": [
+            -0.06890933895424976,
+            1.2303154239845797,
+            0.225
+          ],
+          "start": "closeReach",
+          "contact": "grip",
+          "release": "letGo",
+          "end": "rest",
+          "waypoints": [
+            {
+              "at": "open",
+              "target": [
+                -0.2363796438998292,
+                1.0713920386142892,
+                0.225
+              ],
+              "pivot": [
+                0,
+                0.99,
+                0.225
+              ]
+            }
+          ]
+        }
+      ],
+      "castShadow": true,
+      "reaction": {
+        "start": "testDistance",
+        "peak": "withdraw",
+        "end": "plant"
+      }
+    }
+  },
+  "lighting": {
+    "preset": "day",
+    "sunPosition": [
+      -4.5,
+      5.6,
+      4.8
+    ],
+    "target": [
+      0.3,
+      0.65,
+      -0.8
+    ],
+    "keyIntensity": 2.55,
+    "fillIntensity": 1.18,
+    "fillColor": "#def0ff",
+    "groundColor": "#f4ddba",
+    "bloom": 0.12,
+    "sunShadow": {
+      "span": 12,
+      "mapSize": 2048,
+      "filterRadius": 2
+    },
+    "keyColor": "#fff8ed",
+    "gradeAmount": 0.75,
+    "environmentInk": "subtle"
+  },
+  "planned": []
+}

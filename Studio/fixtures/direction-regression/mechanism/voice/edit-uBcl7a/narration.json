@@ -1,0 +1,94 @@
+{
+  "origin": "directed-local-qwen",
+  "identity": {
+    "model": {
+      "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+      "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+      "lockSha256": "8eeab37669b83e4b93b57a73023d0ddb8dc99baaf15848b1cf52bd9e978c842e"
+    },
+    "nativeDecoderSha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+    "communityDecoderSha256": "3d669668df0923e2765c82c06e2d32605bca5c1a0b665d52c5ae07ee1544b536",
+    "referenceSha256": "9f102f4bfed5d301cad00871757f613dd3d10c159ab1253893a2a2413b8e24d0",
+    "transcriptSha256": "7db7ce75d703d6b1381dc36460d06294cc415c4b67da03cb1fb13a612de2dfa8",
+    "generation": {
+      "device": "cuda:0",
+      "dtype": "float16",
+      "threads": 6,
+      "seed": 1004,
+      "maxNewTokens": 1800
+    },
+    "packages": {
+      "qwen-tts": "0.1.1",
+      "torch": "2.8.0+cu126",
+      "transformers": "4.57.3",
+      "soundfile": "0.14.0"
+    },
+    "workerSha256": "d8492ee41d1d063ad8659daf2d8d91dc1b1422ccc193e849b52c9a769a3cd680"
+  },
+  "narrationProfileSha256": "704121a43a8b6e1e2f781a801c9f1b327577dcb0f6c4a6c0087ca22c46828fdc",
+  "editWorkerSha256": "be6c464521a4351371a5e4c6fbd89f44ea7e99a7cb3de5c2b9c39210eec58206",
+  "request": {
+    "schemaVersion": 2,
+    "profile": "sampleaudio-fast-short",
+    "maxAudioSeconds": 70,
+    "segments": [
+      {
+        "id": "narration",
+        "text": "This handle moves up and down, but the air keeps going one way. Watch the two little doors inside our pump. Pull the piston upward and the chamber gets bigger. The pressure inside falls, the inlet opens, and outside air enters the space. Now push the handle down. The piston squeezes that air into a smaller volume. The inlet shuts, so the air cannot simply escape the way it came in. When the chamber pressure is high enough, the outlet opens and air moves into the container. Then something easy to miss happens. Pull the handle up again and the outlet closes. The air already delivered stays on the other side while the chamber fills for another stroke. Without that one way action, pulling the handle could undo the work of pushing it. Here is the same cycle from the side. More space draws air in. Less space raises its pressure and pushes it out. The doors respond to the pressure difference, so they take turns without a tiny person opening them. We have slowed the motion and enlarged the valves to make their jobs visible. Real pumps can arrange their seals and valves differently. But in this simplified piston pump, the handle supplies the work and the valves decide the route. One hand moves back and forth. The air makes progress.",
+        "delivery": "One continuous clear, energetic explanation. Keep clauses connected. Stress the contrast between handle motion and one-way air flow.",
+        "seeds": [
+          1004
+        ],
+        "takeSeed": 1004,
+        "pauseAfterMs": 0
+      }
+    ],
+    "engine": "base",
+    "decoder": "community",
+    "master": {
+      "highPassHz": 75,
+      "mudCutDb": 1.8,
+      "presenceDb": 1.5
+    }
+  },
+  "signal": {
+    "code": 1,
+    "channels": 1,
+    "sampleRate": 48000,
+    "byteRate": 96000,
+    "blockAlign": 2,
+    "bits": 16,
+    "frames": 2734080,
+    "seconds": 56.96,
+    "peak": 0.670745849609375,
+    "rms": 0.10842078627360772,
+    "clippedSamples": 0,
+    "sha256": "b646afc6bae246993b5989e75373311f58fafa488c609fc265eaaf296c707406"
+  },
+  "sampleRate": 48000,
+  "frames": 2734080,
+  "endHoldSamples": 0,
+  "placements": [
+    {
+      "file": "F:\\ToolResources\\AI-3D-Video-Automation\\projects\\direction-regression\\mechanism\\voice\\edit-uBcl7a\\narration-1004-community.wav",
+      "sha256": "2610f3e5989db84ffbaff1754f0920b218002909f47842b528f759c0ec2ac9d3",
+      "sampleRate": 48000,
+      "frames": 2734080,
+      "codesSha256": "aae506eebc4553e1f9d76baa1aefa2ddfd4fc672c50d48deaac8acab1aa55f28",
+      "id": "narration",
+      "seed": 1004,
+      "sourceStartSampleAt48k": 0,
+      "sourceEndSampleAt48k": 2734080,
+      "startSample": 0,
+      "endSample": 2734080,
+      "activityStartSample": 0,
+      "activityEndSample": 2734080,
+      "measuredGapBeforeMs": null
+    }
+  ],
+  "masterMeasurements": {
+    "peakSafetyGainDb": 0
+  },
+  "premasterSha256": "5a7acd7147f7099061f6bf57247889ba1aacf4290015b696f7d55ffb3ed03bcc",
+  "audioSha256": "b646afc6bae246993b5989e75373311f58fafa488c609fc265eaaf296c707406"
+}

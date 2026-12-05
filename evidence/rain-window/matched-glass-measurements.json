@@ -1,0 +1,260 @@
+{
+  "nativeBounds": [
+    413,
+    780,
+    663,
+    1270
+  ],
+  "frames": [
+    {
+      "frame": 136,
+      "clearP95HorizontalLumaGradient": 4.502600000000015,
+      "fixedP95HorizontalLumaGradient": 1.8556000000000097,
+      "patchMeanAbsCodeDifference": 42.31431517877551
+    },
+    {
+      "frame": 137,
+      "clearP95HorizontalLumaGradient": 4.574259999999976,
+      "fixedP95HorizontalLumaGradient": 1.9999999999999716,
+      "patchMeanAbsCodeDifference": 42.61776896653061
+    },
+    {
+      "frame": 138,
+      "clearP95HorizontalLumaGradient": 4.522600000000027,
+      "fixedP95HorizontalLumaGradient": 1.9999999999999716,
+      "patchMeanAbsCodeDifference": 46.04760495346938
+    },
+    {
+      "frame": 139,
+      "clearP95HorizontalLumaGradient": 4.68608999999965,
+      "fixedP95HorizontalLumaGradient": 1.9999999999999716,
+      "patchMeanAbsCodeDifference": 46.04688174367347
+    },
+    {
+      "frame": 140,
+      "clearP95HorizontalLumaGradient": 4.787399999999991,
+      "fixedP95HorizontalLumaGradient": 1.9999999999999716,
+      "patchMeanAbsCodeDifference": 46.01019255510204
+    },
+    {
+      "frame": 141,
+      "clearP95HorizontalLumaGradient": 5.0,
+      "fixedP95HorizontalLumaGradient": 1.9999999999999716,
+      "patchMeanAbsCodeDifference": 49.09679960979591
+    },
+    {
+      "frame": 142,
+      "clearP95HorizontalLumaGradient": 5.0,
+      "fixedP95HorizontalLumaGradient": 1.9999999999999716,
+      "patchMeanAbsCodeDifference": 51.34860887836735
+    },
+    {
+      "frame": 143,
+      "clearP95HorizontalLumaGradient": 5.3878599999999475,
+      "fixedP95HorizontalLumaGradient": 1.9999999999999716,
+      "patchMeanAbsCodeDifference": 54.73916361142856
+    },
+    {
+      "frame": 144,
+      "clearP95HorizontalLumaGradient": 6.0,
+      "fixedP95HorizontalLumaGradient": 1.8555999999999813,
+      "patchMeanAbsCodeDifference": 56.19208062204081
+    },
+    {
+      "frame": 145,
+      "clearP95HorizontalLumaGradient": 6.000000000000014,
+      "fixedP95HorizontalLumaGradient": 1.9960000000000093,
+      "patchMeanAbsCodeDifference": 56.08464261387754
+    },
+    {
+      "frame": 146,
+      "clearP95HorizontalLumaGradient": 6.000000000000014,
+      "fixedP95HorizontalLumaGradient": 1.9999999999999716,
+      "patchMeanAbsCodeDifference": 55.249818179591834
+    },
+    {
+      "frame": 147,
+      "clearP95HorizontalLumaGradient": 6.437859999999967,
+      "fixedP95HorizontalLumaGradient": 1.863599999999991,
+      "patchMeanAbsCodeDifference": 53.57168002938776
+    },
+    {
+      "frame": 148,
+      "clearP95HorizontalLumaGradient": 6.999999999999972,
+      "fixedP95HorizontalLumaGradient": 1.7192000000000007,
+      "patchMeanAbsCodeDifference": 51.5385178922449
+    },
+    {
+      "frame": 149,
+      "clearP95HorizontalLumaGradient": 7.0,
+      "fixedP95HorizontalLumaGradient": 1.5707999999999913,
+      "patchMeanAbsCodeDifference": 48.414035128163256
+    },
+    {
+      "frame": 150,
+      "clearP95HorizontalLumaGradient": 6.999999999999972,
+      "fixedP95HorizontalLumaGradient": 1.7192000000000007,
+      "patchMeanAbsCodeDifference": 43.47267057469388
+    },
+    {
+      "frame": 151,
+      "clearP95HorizontalLumaGradient": 8.000000000000028,
+      "fixedP95HorizontalLumaGradient": 2.0,
+      "patchMeanAbsCodeDifference": 34.00644935836735
+    },
+    {
+      "frame": 152,
+      "clearP95HorizontalLumaGradient": 10.950599999999952,
+      "fixedP95HorizontalLumaGradient": 4.0,
+      "patchMeanAbsCodeDifference": 31.923693394285714
+    },
+    {
+      "frame": 153,
+      "clearP95HorizontalLumaGradient": 11.511799999999965,
+      "fixedP95HorizontalLumaGradient": 4.449799999999949,
+      "patchMeanAbsCodeDifference": 35.46708172244898
+    },
+    {
+      "frame": 154,
+      "clearP95HorizontalLumaGradient": 12.199999999999967,
+      "fixedP95HorizontalLumaGradient": 5.0,
+      "patchMeanAbsCodeDifference": 40.46929279999999
+    },
+    {
+      "frame": 155,
+      "clearP95HorizontalLumaGradient": 12.0,
+      "fixedP95HorizontalLumaGradient": 4.282000000000011,
+      "patchMeanAbsCodeDifference": 40.87268676081633
+    },
+    {
+      "frame": 156,
+      "clearP95HorizontalLumaGradient": 10.367400000000007,
+      "fixedP95HorizontalLumaGradient": 3.0,
+      "patchMeanAbsCodeDifference": 36.66291393142857
+    },
+    {
+      "frame": 157,
+      "clearP95HorizontalLumaGradient": 8.0,
+      "fixedP95HorizontalLumaGradient": 1.0000000000000142,
+      "patchMeanAbsCodeDifference": 33.22583598530612
+    },
+    {
+      "frame": 158,
+      "clearP95HorizontalLumaGradient": 9.503259999999985,
+      "fixedP95HorizontalLumaGradient": 1.9959999999999951,
+      "patchMeanAbsCodeDifference": 28.983054706938777
+    },
+    {
+      "frame": 159,
+      "clearP95HorizontalLumaGradient": 10.496139999999963,
+      "fixedP95HorizontalLumaGradient": 2.0,
+      "patchMeanAbsCodeDifference": 31.837644924081633
+    },
+    {
+      "frame": 160,
+      "clearP95HorizontalLumaGradient": 10.31621999999979,
+      "fixedP95HorizontalLumaGradient": 1.570799999999977,
+      "patchMeanAbsCodeDifference": 30.91401782693878
+    },
+    {
+      "frame": 161,
+      "clearP95HorizontalLumaGradient": 10.481479999999952,
+      "fixedP95HorizontalLumaGradient": 1.0000000000000142,
+      "patchMeanAbsCodeDifference": 28.409024099591836
+    },
+    {
+      "frame": 162,
+      "clearP95HorizontalLumaGradient": 10.0,
+      "fixedP95HorizontalLumaGradient": 1.0000000000000142,
+      "patchMeanAbsCodeDifference": 27.215112511020404
+    },
+    {
+      "frame": 163,
+      "clearP95HorizontalLumaGradient": 10.0,
+      "fixedP95HorizontalLumaGradient": 1.0000000000000142,
+      "patchMeanAbsCodeDifference": 29.801349348571424
+    },
+    {
+      "frame": 164,
+      "clearP95HorizontalLumaGradient": 11.000000000000007,
+      "fixedP95HorizontalLumaGradient": 1.9999999999999858,
+      "patchMeanAbsCodeDifference": 28.12520100408163
+    },
+    {
+      "frame": 165,
+      "clearP95HorizontalLumaGradient": 11.999999999999972,
+      "fixedP95HorizontalLumaGradient": 2.0,
+      "patchMeanAbsCodeDifference": 34.99533407836734
+    },
+    {
+      "frame": 166,
+      "clearP95HorizontalLumaGradient": 12.075479999999963,
+      "fixedP95HorizontalLumaGradient": 2.0,
+      "patchMeanAbsCodeDifference": 40.508410143673466
+    },
+    {
+      "frame": 167,
+      "clearP95HorizontalLumaGradient": 12.572000000000017,
+      "fixedP95HorizontalLumaGradient": 2.0,
+      "patchMeanAbsCodeDifference": 45.19377441469388
+    },
+    {
+      "frame": 168,
+      "clearP95HorizontalLumaGradient": 13.404000000000025,
+      "fixedP95HorizontalLumaGradient": 2.0,
+      "patchMeanAbsCodeDifference": 47.29646917387755
+    },
+    {
+      "frame": 169,
+      "clearP95HorizontalLumaGradient": 13.000000000000014,
+      "fixedP95HorizontalLumaGradient": 2.0,
+      "patchMeanAbsCodeDifference": 48.61273094040816
+    },
+    {
+      "frame": 170,
+      "clearP95HorizontalLumaGradient": 13.000000000000007,
+      "fixedP95HorizontalLumaGradient": 2.0,
+      "patchMeanAbsCodeDifference": 48.59925649795918
+    },
+    {
+      "frame": 171,
+      "clearP95HorizontalLumaGradient": 13.2928,
+      "fixedP95HorizontalLumaGradient": 2.0,
+      "patchMeanAbsCodeDifference": 49.31085799673469
+    },
+    {
+      "frame": 172,
+      "clearP95HorizontalLumaGradient": 13.415600000000005,
+      "fixedP95HorizontalLumaGradient": 2.0,
+      "patchMeanAbsCodeDifference": 49.279886037551016
+    },
+    {
+      "frame": 173,
+      "clearP95HorizontalLumaGradient": 13.224779999999908,
+      "fixedP95HorizontalLumaGradient": 2.0,
+      "patchMeanAbsCodeDifference": 49.41467917714285
+    },
+    {
+      "frame": 174,
+      "clearP95HorizontalLumaGradient": 13.64179999999999,
+      "fixedP95HorizontalLumaGradient": 2.0,
+      "patchMeanAbsCodeDifference": 49.29373492571429
+    },
+    {
+      "frame": 175,
+      "clearP95HorizontalLumaGradient": 13.607679999999975,
+      "fixedP95HorizontalLumaGradient": 2.0,
+      "patchMeanAbsCodeDifference": 49.25053347428572
+    },
+    {
+      "frame": 176,
+      "clearP95HorizontalLumaGradient": 13.64179999999999,
+      "fixedP95HorizontalLumaGradient": 2.0,
+      "patchMeanAbsCodeDifference": 49.26990252244897
+    }
+  ],
+  "clearMeanOfP95": 9.404914878048757,
+  "fixedMeanOfP95": 2.1189902439024326,
+  "inputs": "Same scene, light, drop animation and pre-cut camera through frame 176. Both captures are PNG encoded as H.264 with matching settings. Only the evolving condensation data map was held fixed in the control.",
+  "scope": "Weighted display-code changes in a fixed lamp-area patch, p95 of horizontal adjacent-pixel magnitudes, averaged over 41 frames. Edge contrast rather than a physical refraction measurement."
+}
